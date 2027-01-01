@@ -1,0 +1,17 @@
+#+TITLE: Release Checklist
+#+DATE: [Academic Year]
+
+# Release Checklist (Pre-Publication)
+
+Before publishing or sharing the course materials:
+
+- Foundations Toolkit finalized and frozen
+- All chapters pass compliance checks
+- Notation and glossary consistent
+- Numerical examples reviewed for clarity
+- Exam philosophy matches book pedagogy
+- AI prompts tested on final content
+- Drafts and deprecated material archived
+- CHANGELOG updated
+
+If any item is unchecked, do not release.

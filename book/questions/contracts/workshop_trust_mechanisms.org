@@ -1,0 +1,87 @@
+#+ATTR_HTML: :data-question-id why-contracts-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Trust Mechanisms
+#+PROPERTY: chapter 13
+#+PROPERTY: source Question bank
+#+PROPERTY: points 40
+
+A small workshop builds custom-made machines to order for its customers. Since the workshop is low on cash, it prefers to receive half the payment before it starts building the machine. The remaining half of the payment is paid when the workshop delivers the machine to the customer.
+
+To attract customers, the workshop needs to convince customers that its promises of delivering machines are trustworthy. How can the workshop increase its customers' trust in the promises? Think of as many solutions as possible. For each solution, explain which factors determine whether the solution is likely to work and why these factors matter. Use economic theory and give concrete examples.
+
+#+begin_goodanswer
+A good answer should use the Legal Incentives Model. Good answers could also draw on Self-enforcement. The central task is to explain how the workshop can make “deliver after receiving half up front” credible by raising the expected consequences of breach, either through formal enforcement (making \(pS\) large) or through private mechanisms that make future business valuable enough to discipline current behavior. Strong answers identify concrete credibility devices (court-enforceable contracts, reputation systems, long-term relationships/relational contracts, changing payment timing, escrow) and explain what makes each device work or fail (verifiability, litigation costs and delay, fee rules, risk attitudes, information flow about past behavior, and the size of the one-shot gain from cheating relative to the value of future trade). The best answers tie these factors to realistic examples in the custom-build setting.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Legal Incentives Model and Self-enforcement, focusing on how the workshop can increase the expected consequences of non-delivery so that delivering is privately optimal even after receiving an upfront payment.
+
+*Object and counterfactual*
+The object is a set of “trust mechanisms” that make the workshop’s promise to deliver credible when it asks for 50% payment up front. The counterfactual is the same payment structure with weak consequences from breach (low expected sanction and weak reputational/relationship loss), so the customer rationally fears paying and receiving nothing.
+
+*Actors and decision margin*
+- The workshop chooses whether to actually build and deliver the machine (or to “cheat” after receiving the upfront payment).
+- The customer chooses whether to contract/pay, and (if breach occurs) whether to sue and/or publicize the breach.
+
+*Incentives and behavioral responses*
+1) *Formal contracts (court-enforceable promise)*
+A formal contract increases the workshop’s expected cost of cheating by enabling the customer to sue. Under the Legal Incentives Model, the workshop is deterred from breach when the private benefit of cheating is smaller than the expected consequence: deliver if “save build cost” is less attractive than paying expected damages/settlement.
+
+A concrete illustration (as in the prompt’s sketch):
+- Lawsuit cost is 20, paid by the loser.
+- If the workshop breaches, the customer wins with probability 90%.
+- If the customer wins, the court awards expectation damages of 120.
+Then suing yields the customer expected value \(0.9 \times 120 - 0.1 \times 20 = 106\). If there is no asymmetric information and the parties settle through Nash bargaining, the customer’s outside option is 106. The workshop’s expected cost of litigating is \(0.9 \times (120+20) = 126\) (i.e., expected damages plus expected fee payment when it loses). So the settlement range is [106, 126], and a midpoint settlement is \((106+126)/2 = 116\). If building the machine costs 80, then breach would lead to paying 116, so the workshop prefers to build and deliver. In this case, a formal contract makes the promise credible.
+
+However, formal contracts can fail to discipline behavior when litigation is slow or weak:
+- *Delay/impatience/credit constraints:* if a lawsuit takes four years, and paying/receiving 120 in four years is equivalent to 60 now for both parties, then the customer’s lawsuit value becomes \(0.9 \times 60 - 0.1 \times 20 = 52\). The workshop’s expected cost of losing becomes \(0.9 \times (60+20) = 72\). Settlement becomes \((52+72)/2 = 62\). If building costs 80, the workshop may prefer to breach and settle for 62.
+- *No credible threat to sue:* the customer may rationally not sue (so the workshop anticipates no enforcement) if the customer must pay its own legal fees even when it wins, if the customer is risk averse (lawsuits are risky), or if the probability of winning is low due to judicial errors or lack of verifiable evidence about what was promised and delivered.
+
+2) *Reputational incentives (market discipline)*
+Under Self-enforcement, cheating today reduces future business because future customers avoid the workshop. The workshop is trustworthy when the value of keeping a good reputation exceeds the one-shot gain from cheating. To strengthen this mechanism, the workshop can make its past behavior more observable to future customers—for example, operate on an online marketplace where buyers can rate sellers, publish case studies and references that are easy to verify, or encourage third-party reviews.
+
+This works better when:
+- Information about past behavior travels to future customers (many potential customers check ratings, the platform is viewed as credible).
+- The consequence of a bad rating is large (it materially reduces future sales).
+- The temptation to cheat is low (the promised machine is relatively cheap to build, so the workshop gains little by cheating compared to preserving future demand).
+
+3) *Relationships / relational contracts (repeat business with the same customer)*
+A long-term relationship can substitute for courts: the workshop keeps its promise to avoid losing profitable future transactions with that customer. A concrete example:
+- Suppose there is a 90% chance the same customer will need a new machine in the future each period.
+- The workshop earns profit 20 per machine.
+Then the relationship value is \(0.9 \times 20 + 0.9^2 \times 20 + 0.9^3 \times 20 + \ldots\). If this continuation value is larger than the one-shot gain from cheating (e.g., 30), then the workshop prefers to perform, and the customer can trust delivery.
+
+This works better when:
+- The temptation to cheat on any one project is low (each individual machine/project is small).
+- The likelihood of future collaboration is high (repeat demand, stable customer, limited switching).
+- The profit from each future transaction is high (relationship is valuable).
+
+The workshop can increase the likelihood that this works by splitting a large build into smaller milestones (and paying after each milestone is completed), and by making relationship-specific investments that raise the value of future cooperation (e.g., integrating with the customer’s operations so future projects are cheaper or more profitable for both sides).
+
+4) *Paying in the end (changing the payment timing, escrow as a complement)*
+A direct way to make the delivery promise credible is to eliminate (or reduce) the workshop’s ability to gain from non-performance by letting the customer pay only at delivery. Then the workshop’s incentive is straightforward: if building costs 80 and payment at delivery is 100, it builds and delivers to get paid.
+
+This solution shifts the trust problem to the other side: the workshop must trust the customer to pay after receiving the machine. If that trust is weak, an escrow arrangement can help. A trusted third party holds the customer’s payment and releases it to the workshop upon delivery/acceptance, increasing trust on both sides without relying entirely on litigation.
+
+*Real costs and benefits*
+- *Build and compliance costs:* mechanisms that induce performance increase real build effort (the machine gets made) and may require additional internal processes (documentation, milestone tracking).
+- *Enforcement and dispute-resolution costs:* formal contracting and the threat of suit can increase expected litigation and legal-administration costs, even if most cases settle. Escrow also has administrative costs.
+- *Delay costs:* slow dispute resolution or delayed payments can create real delay costs (projects postponed, resources tied up), especially for cash-constrained workshops and customers needing timely delivery.
+- *Information and monitoring costs:* reputation systems and milestone delivery require generating and communicating credible information (reviews, references, testing and acceptance procedures).
+- *Misallocation/foregone trade:* without credible trust mechanisms, efficient projects may not be started (customers walk away), wasting gains from trade.
+
+(Upfront payments, damages, and settlements are transfers, not real resource costs or benefits, but they matter because they change incentives to deliver, sue, rate, and continue the relationship.)
+
+*Verifiability and enforcement*
+Formal contracting works only if breach and performance are sufficiently verifiable (what was promised, what counts as “delivery”, and whether the machine meets objective criteria). Weak verifiability reduces the customer’s probability of winning \(p\), which reduces the expected sanction \(pS\) and can destroy the credibility of the threat to sue. Even when verifiable, increasing \(p\) (more monitoring, better documentation, audits, expert evidence) is costly, so the contract often relies on objective milestones and acceptance tests rather than unverifiable quality claims.
+
+*Bargaining and settlement*
+If both sides expect settlement, the credibility of legal enforcement still matters because it pins down outside options. The customer’s willingness to sue and expected trial payoff determine whether the customer can credibly threaten litigation and therefore extract a settlement that makes breach unattractive for the workshop. Long delays, high private legal costs, risk aversion, or low win probability weaken the customer’s outside option and shrink deterrence.
+
+*Transaction costs and private ordering*
+When court enforcement is weak or slow, private ordering can be cheaper: using escrow, splitting projects into paid milestones, and using established marketplaces with rating systems can reduce bargaining and enforcement frictions. These mechanisms are most attractive when they lower the need for expensive verification and litigation while still making cheating unprofitable.
+
+*Conditional conclusion*
+The workshop can increase customers’ trust by raising the expected consequences of non-delivery through (i) court-enforceable contracts (effective when breach is verifiable, the customer has incentives to sue, and delay/legal-cost frictions do not destroy deterrence), (ii) reputational mechanisms (effective when information about past behavior is widely and credibly observed and the loss from a bad reputation is large), and (iii) relationships/relational contracts (effective when repeat business is likely and valuable relative to the one-shot gain from cheating). If the workshop cannot credibly commit through enforcement or reputation, changing the payment structure—especially paying at delivery, potentially supported by escrow—can substitute by aligning incentives directly, but only if it also addresses the workshop’s concern about customer non-payment.
+#+end_examplesolution
+#+end_examquestion

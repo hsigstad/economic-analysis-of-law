@@ -1,0 +1,52 @@
+#+ATTR_HTML: :data-question-id debt-distress-eq1
+#+begin_examquestion
+#+EXAM_TITLE: What Should Happen to a Distressed Firm
+#+PROPERTY: chapter 18
+#+PROPERTY: source (new; offshore-drilling distress case)
+#+PROPERTY: points 25
+
+Nordrigg AS owns a fleet of offshore drilling rigs and is controlled by a single
+wealthy investor who has limited liability (/begrenset ansvar/). After a long slump in
+rig prices, the company owes far more than its rigs are now worth and will likely be
+unable to pay its creditors (/kreditorer/) as the debts come due. Some of the lenders
+are secured on specific rigs by a mortgage (/pant/). Others are unsecured.
+
+Three things could be done with the company:
+
+- *Close it.* Sell the rigs now and pay out the proceeds to those it owes, in order of
+  priority.
+- *Hand it to the lenders.* Cancel the debts in exchange for ownership: the lenders
+  become the new owners and the business keeps operating.
+- *Give it time.* Leave the current owner in charge to try to trade the company out of
+  trouble.
+
+What factors determine which of these is the best outcome? Discuss using economic
+theory.
+
+#+begin_goodanswer
+A good answer should reason in terms of Cost–Benefit Analysis, and may draw on the Legal Incentives Model. Good answers should note that once the firm is underwater the current owner’s own preference is no longer a reliable guide to efficiency, because limited liability gives the owner a reason to gamble rather than preserve value. The choice among closing, continuing under creditor ownership, and leaving the owner in charge then turns on a comparison of the real costs of each route: the fire-sale and lost-going-concern costs of selling the assets, the monitoring and coordination costs of creditors running the firm, and the risk-shifting costs of leaving the owner in control.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis. Nordrigg is insolvent — it owes more than its rigs are worth — and the question is which of the three resolutions maximizes total surplus: closing and selling the rigs now, cancelling the debt so the lenders take over and the business continues, or leaving the current limited-liability owner in charge to “give it time.” We weigh each option against the others through its effects on real resource costs.
+
+*Incentives and behavioral responses*
+The danger of “give it time” is risk-shifting (“gambling for resurrection”). With little or nothing left to lose, the owner prefers value-destroying gambles whose upside the owner keeps and whose downside largely falls on creditors. Suppose the firm owes \(6\) and its value is uncertain: a cautious strategy is worth \(6\) if conditions recover (probability \(20\%\)) and \(4.5\) otherwise, an expected \(0.2 \times 6 + 0.8 \times 4.5 = 4.8\). A risky strategy is worth \(9\) on recovery and \(3\) otherwise, an expected \(0.2 \times 9 + 0.8 \times 3 = 4.2\) — lower. Creditors prefer the cautious strategy, which preserves value. But the owner's equity is \(\max(\text{value} - 6,\, 0)\): nothing under the cautious strategy (the firm is worth at most \(6\)) and \(0.2 \times \max(9 - 6,\, 0) = 0.6\) under the gamble. So the owner gambles even though it destroys value. Keeping the underwater owner in control therefore tends to reduce expected firm value.
+
+*Real costs and benefits*
+The efficient resolution is the one with the lowest real cost.
+
+*Closing (sell the rigs now)* incurs two kinds of real cost:
+- *Misallocation and the costs of selling:* the depressed price itself is only a transfer from the creditors selling to the buyer, not a social cost. The real loss is that the natural high-value buyers — other rig operators — are credit-constrained in the same downturn, so the rigs may not reach those who value them most and end up in lower-value use or idle. On top of this are the resources the sale itself consumes (search, broking, legal work, delay).
+- *Loss of going-concern value:* breaking up a working, crewed, contracted fleet destroys the synergies that can make it worth more alive than as separate assets sold off.
+
+*Continuing under creditor ownership* avoids those losses but incurs its own:
+- *Monitoring, coordination, and governance costs:* coordinating many lenders with different priorities (secured versus unsecured), agreeing who controls operating decisions, and monitoring management — which dispersed creditors are not well placed to do. Delay while this is arranged can itself destroy value in a distressed industry.
+
+*Leaving the current owner in charge (“give it time”)* adds one distinctive cost:
+- *Value-destroying risk-taking:* with equity underwater, the owner gambles for resurrection (as shown above), lowering expected value and delaying recognition of losses — real resources burned on negative-value bets.
+
+*Conditional conclusion*
+The efficient route is whichever bundle of costs is smallest. Closing is cheapest when the rigs are generic assets with many potential buyers — so they reach a high-value use even in a downturn — and the going-concern premium is small. Where the fleet is worth materially more alive, the choice is between the two ways of continuing: handing control to creditors trades the owner’s gambling risk for the cost of coordinating and monitoring under new owners, while leaving the owner in charge does the reverse. Because the risk-shifting incentive is strong near insolvency, leaving the current owner in control is likely the least efficient option — unless that incentive is contained (few value-destroying gambles are available, or reputational and repeat-play concerns discipline the owner) and the costs of closing and of creditor control would be especially high.
+#+end_examplesolution
+#+end_examquestion

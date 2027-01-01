@@ -1,0 +1,67 @@
+# Private paths — these must NEVER be tracked in this PUBLIC repo.
+# They live only in the private satellite repo.
+# One glob per line. A trailing "/**" means the directory and everything under it.
+# BEFORE drafting the next delivery's exam, add its path here + to .gitignore,
+# and author it in the private satellite repo. Verbatim past papers stay PRIVATE (served to
+# students via Canvas, not this repo — see the past-exams block below).
+# Enforced by build/check_public_safe.py (CI + optional pre-commit hook).
+
+# Syllabus — delivery/institution-specific; lives in the private satellite repo
+# (students get it on Canvas). Not part of the open-access public repo.
+syllabus/**
+
+# Delivery config — the live schedule, exam datetime, room/section and Canvas ids.
+# Untracked; the public build uses the committed, sanitized docs/course.example.json.
+docs/course.json
+
+# Future exam question bank
+source_questions/**
+
+# Live / upcoming exams and their drafts
+exams/exam*_fall*
+exams/exam*_spring*
+exams/drafts/**
+
+# Past exam papers — per the school library's guidance: past exam papers are
+# NOT published on the public site. Students get the official
+# papers AND evaluation guidelines via Canvas (Exam → Former Exam Papers).
+# So the verbatim past exams live only in the private satellite, not here. The reskinned, syllabus-
+# aligned practice questions remain public in the book (Ch. 20 Exam Questions).
+exams/past_exams/**
+
+# Instructor-internal / student-derived (kept private, no forker value)
+docs/midterm_evaluation_2026.md
+book-server-info.txt
+feedback_summary.json
+ai/feedback/edit_log.jsonl
+
+# Idea backlogs — future exam/case material, live only in the private satellite repo.
+# NB: a file saying "repo-only, not globbed into any build" is NOT safe — that
+# only hid it from the SITE/BOOK builds, not from this public GitHub repo.
+docs/case_ideas.md
+problem_sets/ideas.org
+
+# Fetch-annotations process logs are reports/scratch (CLAUDE.md: not committed).
+.claude/annotation_responses_*.md
+
+# Instructor-internal docs — planning, slide/chapter working docs, lecture logs,
+# Canvas page source, the 2027 plan, the poll-pedagogy proposal (moved to the
+# private satellite repo; not for the public adopter repo).
+docs/administration.md
+docs/canvas/**
+docs/canvas_build_plan.md
+docs/ch14_book_language_crib.md
+docs/ch14_intervention_cases.md
+docs/ch14_leietaker_sources.md
+docs/ch14_slide_plan.md
+docs/ch14_theory_map.md
+docs/ch14_visual_plan.md
+docs/ch19_slide_plan.md
+docs/competition_101_doctrine_map.md
+docs/god_handelsskikk_case.md
+docs/lecture_plan_2026.md
+docs/lecture_progress.md
+docs/plan_2027.md
+docs/poll_pedagogy.md
+docs/slides_plan.md
+docs/hosting-compliance.md

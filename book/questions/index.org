@@ -1,0 +1,290 @@
+#+EXAM_TITLE: Question Bank Index
+#+AUTHOR: Henrik Sigstad
+#+DATE: 2026-01-11
+
+* Purpose
+
+This file indexes all questions in the question bank, making it easy for AI assistants and instructors to find relevant questions by chapter, topic, source, or type.
+
+Each question is stored as a standalone file in the appropriate chapter subdirectory and can be included in book chapters using =#+INCLUDE= directives.
+
+* Index Structure
+
+Each entry contains:
+- *File:* Path to the question file (relative to book/questions/)
+- *Chapters:* Primary and secondary chapter mappings
+- *Source:* Where the question originated (e.g., "Question bank")
+- *Topics:* Tags for searchability (e.g., Legal Incentives Model, Transaction Costs)
+- *Type:* Question type from Chapter 19 (Type 1, Type 2, Type 3)
+
+* Criminal Law
+
+** Question: why-is-theft-criminal
+- *File:* criminal_law/why_is_theft_criminal.org
+- *Chapters:* Criminal Law (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Welfare analysis, Efficiency loss, Deterrence, Criminal sanctions
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: beyond-reasonable-doubt-discontinuity
+- *File:* criminal_law/beyond_reasonable_doubt_discontinuity.org
+- *Chapters:* Criminal Law (primary)
+- *Source:* Problem Set 1
+- *Topics:* Cost-benefit analysis, Burden of proof, Optimal punishment, Deterrence, Risk neutrality
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: tax-evasion-penalty-factors
+- *File:* criminal_law/tax_evasion_penalty_factors.org
+- *Chapters:* Criminal Law (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Legal Incentives Model, Optimal sanctions, Detection probability, Deterrence, B-pS framework
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: aml-cost-benefit-analysis
+- *File:* criminal_law/aml_cost_benefit_analysis.org
+- *Chapters:* Criminal Law (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Legal Incentives Model, Deterrence, Indirect effects, Policy evaluation
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: aml-enforcement-compliance-firm-liability
+- *File:* criminal_law/aml_enforcement_compliance_firm_liability.org
+- *Chapters:* Criminal Law (primary), Corporate Governance (secondary)
+- *Source:* Problem Set 1
+- *Topics:* Firm liability, Compliance design, Monitoring, Moral hazard, Deterrence
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: aml-firm-liability
+- *File:* criminal_law/aml_firm_liability.org
+- *Chapters:* Criminal Law (primary), Corporate Governance (secondary)
+- *Source:* Problem Set 1
+- *Topics:* Firm liability, Vicarious liability, Deterrence, Compliance incentives, Judgment-proof problem
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: theft-detection-investment
+- *File:* criminal_law/theft_detection_investment.org
+- *Chapters:* Criminal Law (primary), Contracts (secondary)
+- *Source:* Question bank
+- *Topics:* Legal Incentives Model, Deterrence, Cost-benefit analysis, Detection probability, Direct vs indirect effects
+- *Type:* Type 2 (Ex ante incentive design)
+
+* Tort Law
+
+** Question: credit-card-fraud-liability-allocation
+- *File:* tort_law/credit_card_fraud_liability_allocation.org
+- *Chapters:* Tort Law (primary), Contracts (secondary)
+- *Source:* Question bank
+- *Topics:* Cost-benefit analysis, Liability rules, Least-cost avoider, Moral hazard, Risk allocation
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: auditor-wealth-judgment-proof
+- *File:* tort_law/auditor_wealth_judgment_proof.org
+- *Chapters:* Tort Law (primary), Corporate Governance (secondary)
+- *Source:* Problem Set 2
+- *Topics:* Judgment-proof problem, Liability effectiveness, Moral hazard, Market structure, Wealth constraints
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: auditor-big-four-dominance
+- *File:* tort_law/auditor_big_four_dominance.org
+- *Chapters:* Tort Law (primary), Corporate Governance (secondary)
+- *Source:* Problem Set 2
+- *Topics:* Judgment-proof problem, Liability effectiveness, Market structure, Wealth constraints
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: mcdonalds-coffee-negligence
+- *File:* tort_law/mcdonalds_coffee_negligence.org
+- *Chapters:* Tort Law (primary)
+- *Source:* Problem Set 2
+- *Topics:* Negligence standard, Strict liability, Bilateral care, Cost-benefit analysis, Hand formula, Information asymmetry
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: mcdonalds-coffee-strict-liability
+- *File:* tort_law/mcdonalds_coffee_strict_liability.org
+- *Chapters:* Tort Law (primary)
+- *Source:* Problem Set 2
+- *Topics:* Strict liability, Negligence standard, Bilateral care, Victim incentives, Cost-benefit analysis
+- *Type:* Type 1 (Legal rules and institutions)
+
+* Contracts
+
+** Question: carbon-capture-liability-clause
+- *File:* contracts/carbon_capture_liability_clause.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Cost-benefit analysis, Least-cost avoider, Asymmetric information, Moral hazard, Contract design
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: carbon-capture-performance-clauses
+- *File:* contracts/carbon_capture_performance_clauses.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Contract design, Asymmetric information, Performance incentives, Verifiability, Warranties, Performance-based payment
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: battery-supply-damages
+- *File:* contracts/battery_supply_damages.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Expectation damages, Efficient breach, Reliance investments, Contract remedies
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: workshop-payment-structure-trust
+- *File:* contracts/workshop_payment_structure_trust.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Legal Incentives Model, Contract breach, Sequential game, Commitment problems
+- *Type:* Type 3 (Private behavior under legal incentives)
+
+** Question: workshop-trust-mechanisms
+- *File:* contracts/workshop_trust_mechanisms.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Self-enforcement, Reputation, Formal contracts, Escrow, Relational contracts, Settlement bargaining
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: workshop-damages-uncertain-cost
+- *File:* contracts/workshop_damages_uncertain_cost.org
+- *Chapters:* Contracts (primary)
+- *Source:* Question bank
+- *Topics:* Expectation damages, Efficient breach, Reliance damages, Hypothetical expectation damages, Uncertainty
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: bareboat-charter-maintenance-responsibility
+- *File:* contracts/bareboat_charter_maintenance_responsibility.org
+- *Chapters:* Contracts (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Moral hazard, Least-cost provider, Efficient contracts, Transaction costs
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: bareboat-charter-accident-liability
+- *File:* contracts/bareboat_charter_accident_liability.org
+- *Chapters:* Contracts (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Risk allocation, Moral hazard, Least-cost avoider, Cost-benefit analysis, Efficient contracts, Insurance
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: ma-warranties-indemnities
+- *File:* contracts/ma_warranties_indemnities.org
+- *Chapters:* Contracts (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Asymmetric information, Risk allocation, Contract design, Warranties, Moral hazard, Cost-benefit analysis, Least-cost avoider
+- *Type:* Type 2 (Ex ante incentive design)
+
+** Question: home-insurance-mandatory
+- *File:* contracts/home_insurance_mandatory.org
+- *Chapters:* Contracts (primary), potentially Cross-cutting
+- *Source:* Norwegian course materials
+- *Topics:* Regulation, Coasean benchmark, Market failure, Adverse selection, Transaction costs
+- *Type:* Type 1 (Legal rules and institutions)
+- *Note:* Solution incomplete - to be completed
+
+** Question: insurance-fraud-detection
+- *File:* contracts/insurance_fraud_detection.org
+- *Chapters:* Contracts (primary), Criminal Law (secondary)
+- *Source:* Norwegian course materials
+- *Topics:* Moral hazard, Fraud detection, Contract enforcement, Legal Incentives Model, Deterrence
+- *Type:* Type 2 (Ex ante incentive design)
+- *Note:* Solution incomplete - to be completed
+
+** Question: insurance-security-requirement
+- *File:* contracts/insurance_security_requirement.org
+- *Chapters:* Contracts (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Contract design, Cost-benefit analysis, Moral hazard, Efficient precaution
+- *Type:* Type 2 (Ex ante incentive design)
+- *Note:* Solution incomplete - to be completed
+
+** Question: electricity-pricing-structure
+- *File:* contracts/electricity_pricing_structure.org
+- *Chapters:* Contracts (primary)
+- *Source:* Norwegian course materials
+- *Topics:* Contract design, Risk allocation, Price structure, Spot vs fixed pricing, Hybrid contracts
+- *Type:* Type 2 (Ex ante incentive design)
+- *Note:* Solution incomplete - to be completed
+
+** Question: investment-adviser-trust
+- *File:* contracts/investment_adviser_trust.org
+- *Chapters:* Contracts (primary)
+- *Source:* Problem Set 2
+- *Topics:* Settlement bargaining, American rule, Litigation costs, Credible threats, Sequential games, Deterrence
+- *Type:* Type 3 (Private behavior under legal incentives)
+
+** Question: diamond-dealers-informal-contracts
+- *File:* contracts/diamond_dealers_informal_contracts.org
+- *Chapters:* Contracts (primary)
+- *Source:* Problem Set 3
+- *Topics:* Relational contracts, Reputation mechanisms, Informal enforcement, Ethnic networks, Brokers, Self-enforcement
+- *Type:* Type 2 (Ex ante incentive design)
+
+* Corporate Governance
+
+** Question: related-party-charter-clauses
+- *File:* corporate_governance/related_party_charter_clauses.org
+- *Chapters:* Corporate Governance (primary)
+- *Source:* Corp-gov deck "The Controlling Owner" (2026)
+- *Topics:* Legal Incentives Model, Cost-benefit analysis, Deterrence vs prevention, Verifiability, Self-enforcement, Related-party transactions, Access to capital
+- *Type:* Type 2 (Ex-ante incentive/governance design)
+
+** Question: asset-transfers-before-bankruptcy
+- *File:* corporate_governance/asset_transfers_before_bankruptcy.org
+- *Chapters:* Debt and Distress (primary)
+- *Source:* Question bank
+- *Topics:* Cost-benefit analysis, Legal Incentives Model, Limited liability, Access to capital, Deterrence, Enforcement costs, Total surplus
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: asset-transfer-covenant
+- *File:* corporate_governance/asset_transfer_covenant.org
+- *Chapters:* Debt and Distress (primary)
+- *Source:* Question bank
+- *Topics:* Cost-benefit analysis, Adverse selection, Asymmetric information, Loan covenants, Signaling, Access to capital, Transaction costs
+- *Type:* Type 2 (Ex ante incentive design)
+
+* Competition
+
+* Cross-Cutting Questions
+
+These questions fit multiple chapters equally well and don't have a clear primary chapter.
+
+** Question: carbon-capture-subsidy-efficiency
+- *File:* cross_cutting/carbon_capture_subsidy_efficiency.org
+- *Chapters:* Cross-cutting (applies to multiple chapters on policy evaluation and cost-benefit analysis)
+- *Source:* Question bank
+- *Topics:* Cost-benefit analysis, Subsidy efficiency, Technology choice, Learning externalities, Industrial policy
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: breach-contract-not-crime
+- *File:* cross_cutting/breach_contract_not_crime.org
+- *Chapters:* Cross-cutting (Criminal Law, Contracts)
+- *Source:* Question bank
+- *Topics:* Legal Incentives Model, Efficient breach, Detection probability, Overdeterrence, Criminal vs civil law
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: burden-of-proof-criminal-vs-civil
+- *File:* cross_cutting/burden_of_proof_criminal_vs_civil.org
+- *Chapters:* Cross-cutting (Criminal Law)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Burden of proof, Standards of evidence, Type I vs Type II errors, Total surplus
+- *Type:* Type 1 (Legal rules and institutions)
+
+** Question: electricity-price-subsidies
+- *File:* cross_cutting/electricity_price_subsidies.org
+- *Chapters:* Cross-cutting (applies to policy evaluation and welfare analysis)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Price subsidies, Welfare analysis, Efficiency loss, Distributional effects
+- *Type:* Type 1 (Legal rules and institutions)
+- *Note:* Solution incomplete - to be completed
+
+** Question: electricity-export-cables
+- *File:* cross_cutting/electricity_export_cables.org
+- *Chapters:* Cross-cutting (applies to trade policy and welfare analysis)
+- *Source:* Norwegian course materials
+- *Topics:* Cost-benefit analysis, Trade policy, Export restrictions, Producer surplus, Consumer surplus, Total surplus
+- *Type:* Type 1 (Legal rules and institutions)
+- *Note:* Solution incomplete - to be completed
+
+** Question: mobile-payment-fraud-regulation
+- *File:* cross_cutting/mobile_payment_fraud_regulation.org
+- *Chapters:* Cross-cutting (applies to regulation and market failure analysis)
+- *Source:* Question bank
+- *Topics:* Coasean benchmark, Market failure, Information asymmetry, Transaction costs, Adverse selection, Freedom of contract
+- *Type:* Type 1 (Legal rules and institutions)

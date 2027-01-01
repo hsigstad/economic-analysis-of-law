@@ -1,0 +1,48 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Liability Clause
+#+PROPERTY: chapter 15
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+The cement company Vestkalk AS plans to install a carbon capture system at its plant in western Norway to meet increasingly strict emission targets. Vestkalk has signed a letter of intent with Karbon Teknologi AS, a Norwegian technology company specializing in CO2 capture solutions for industrial applications.
+
+The system promises to capture around 350,000 tonnes of CO2 per year—roughly 55% of Vestkalk's current emissions—using an amine-based chemical process. However, the actual capture rate depends on local operating conditions, such as kiln gas composition, temperature stability, and maintenance routines. If capture rates fall below expectations, Vestkalk risks exceeding its permitted emissions limits and will be required to purchase additional CO2 quotas under the EU Emissions Trading System (EU ETS), potentially at a high market price.
+
+Vestkalk AS is considering including a clause in the contract stating that Karbon Teknologi AS must cover any additional CO2 quota costs Vestkalk incurs if the carbon capture system underperforms.
+
+Which factors determine whether including such a liability clause is a good idea for Vestkalk AS? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Adverse selection. The key determinants are whether shifting quota-cost liability to the technology supplier improves real outcomes by moving performance incentives and risk to the party that can prevent underperformance at lowest real cost, versus creating distorted incentives if performance depends on the cement plant’s operations and maintenance. Strong answers identify how the clause screens or disciplines a supplier who may have private information about true expected capture rates, and how credibility is affected by the supplier’s willingness to accept liability. They also recognize that enforceability turns on whether “underperformance” and its causes can be verified, and that better-targeted split-liability clauses may dominate a simple blanket promise.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and Adverse selection.
+
+*Object and counterfactual*
+The object is a contract clause making Karbon Teknologi pay Vestkalk’s additional EU ETS quota costs if the capture system underperforms. The counterfactual is a contract without that clause, where Vestkalk bears quota costs from underperformance (possibly reflected in a lower contract price).
+
+*Incentives and behavioral responses*
+The clause changes who internalizes the cost of underperformance. If Karbon Teknologi expects to pay for quota costs when capture is low, it has stronger incentives to invest in design quality, installation quality, and troubleshooting that improve realized capture. If, instead, the main driver of capture is Vestkalk’s operating conditions (kiln gas composition management, temperature stability, and maintenance routines), the clause can weaken Vestkalk’s incentives to do those things, because Vestkalk is partly insured against the consequences.
+
+The clause can also address asymmetric information about expected performance. If Karbon Teknologi knows more than Vestkalk about the true reliability of the technology under realistic plant conditions, willingness to accept liability (or the price required to accept it) can act as a credibility device: a supplier expecting frequent shortfalls will demand a large price increase or refuse the clause, while a confident supplier can accept at lower added price.
+
+A simple numerical illustration: if quota price is 120 per tonne and underperformance is 50,000 tonnes in a year, the private quota bill is 6,000,000. Assigning that liability to Karbon Teknologi creates a strong incentive to avoid that shortfall—if Karbon Teknologi can prevent it cheaply—but is wasteful if the only way to reduce shortfall is costly overengineering while Vestkalk could have reduced it through low-cost maintenance.
+
+*Real costs and benefits*
+- *Precaution / performance-improvement costs (technology side):* likely increase because Karbon Teknologi will spend more on robust design, installation, and monitoring to avoid being liable. This is a real resource cost, but it can be efficient if it reduces costly shortfalls.
+- *Precaution / performance-improvement costs (operation side):* may decrease if Vestkalk becomes less careful in maintenance and operation due to reduced exposure. This is inefficient if Vestkalk is the low-cost avoider of underperformance.
+- *Abatement-cost efficiency in the ETS system:* if underperformance leads Vestkalk to buy additional quotas, the real social resource cost is the extra abatement undertaken elsewhere to free up quotas (or the production adjustments needed to reduce emissions). A clause is beneficial if it reduces expected shortfalls and therefore reduces these real abatement/adjustment costs.
+- *Risk of misallocated effort and “wrong-party” incentives:* if the clause makes Karbon Teknologi bear costs driven by Vestkalk’s behavior, Karbon Teknologi may respond by excessive engineering, costly monitoring of Vestkalk, or refusing to contract—real costs that do not improve capture efficiently.
+- *Contracting and dispute costs:* the clause can increase bargaining, monitoring, and conflict costs, especially if parties litigate over whether shortfalls were “underperformance” or caused by Vestkalk’s operation choices.
+
+Quota payments themselves are transfers (Vestkalk pays another quota holder) and are not counted as real resource costs in the CBA, but they matter for incentives and for how abatement effort is allocated across firms.
+
+*Verifiability and enforcement*
+The clause works only if underperformance and the triggering condition are verifiable. Measuring actual capture rates can be technically feasible, but attributing a shortfall to (i) technology/installation versus (ii) Vestkalk’s maintenance and operating conditions may be hard to prove to a court. If causation is hard to verify, the clause can generate high dispute costs and weak incentives (because liability becomes unpredictable). This is why a more precise clause may dominate: for example, Vestkalk pays quota costs attributable to improper maintenance or operation, while Karbon Teknologi pays costs attributable to technological failure or improper installation—provided those categories can be verified using objective indicators and documentation.
+
+*Conditional conclusion*
+Including the clause is a good idea for Vestkalk if (i) Karbon Teknologi is the party that can reduce expected quota-cost exposure at lowest real cost (through better technology, installation, and performance support), (ii) Karbon Teknologi has private information about true expected performance and the clause helps screen low-quality suppliers or makes performance claims credible, and (iii) capture performance and causation can be verified at reasonable cost. If instead underperformance is mainly driven by Vestkalk’s own operating and maintenance choices, or if attribution is hard to verify so disputes are likely, the clause can be counterproductive. In that case a tailored, split-responsibility clause that conditions liability on verifiable causes is more likely to increase welfare.
+#+end_examplesolution
+#+end_examquestion

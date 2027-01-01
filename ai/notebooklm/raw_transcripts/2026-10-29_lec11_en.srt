@@ -1,0 +1,1845 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:02:13,201 --> 00:02:24,047
+Okay, let's start. Welcome everyone to this lecture on corporate 
+governance and corporate law and the economics of this. So just to
+
+3
+00:02:24,087 --> 00:02:36,334
+remind you what we did last week, we started to talk about why 
+corporations exist, which is not so obvious. So first we had a very
+
+4
+00:02:36,374 --> 00:02:39,816
+simple example of someone buying a fishing boat
+
+5
+00:02:43,067 --> 00:02:54,212
+to go fishing, getting a loan in the bank, and we argued, or at least I 
+argued, that you don't need a company to do that. It seems like having a
+
+6
+00:02:54,272 --> 00:03:05,497
+company can give you limited liability, but once you go to the bank, the 
+bank is going to require a personal guarantee in the end. So there's not
+
+7
+00:03:05,557 --> 00:03:17,737
+really much of a difference. And if you really want a limited liability 
+loan, you could try to argue with the bank and get that even without the
+
+8
+00:03:17,777 --> 00:03:18,158
+company.
+
+9
+00:03:24,339 --> 00:03:36,443
+And then I sort of argued that everything we see in the economy could be 
+organized without companies just by ownership and contracts. And then
+
+10
+00:03:36,463 --> 00:03:48,221
+we discussed why. does this not happen? And basically the explanation 
+is there's going to be a lot of transaction costs in a world where
+
+11
+00:03:48,561 --> 00:04:03,385
+everything is done with contracts. So it makes sense to combine 
+economic activities inside businesses and sort of own this factory
+
+12
+00:04:03,485 --> 00:04:18,894
+together and not each person owning each small machine. And once we own 
+something together, there could be different kinds of issues arising.
+
+13
+00:04:19,534 --> 00:04:29,056
+For instance, the creditor of one of these guys can come and sort of try to 
+claim that the business is going to be dissolved. And that's why it's
+
+14
+00:04:29,336 --> 00:04:40,781
+good to have what we call a separate legal person, that the business is 
+separate from the persons owning it, and creditors of these people
+
+15
+00:04:40,841 --> 00:04:47,964
+cannot go and reach into the assets of that business. So it's sort of 
+protecting the business against the creditors of the owners.
+
+16
+00:04:54,928 --> 00:05:01,810
+And then we asked, well, what about one person owning the whole factory 
+and just getting a big loan in the bank? And then we argued that, well,
+
+17
+00:05:01,850 --> 00:05:14,714
+transaction costs are going to make that hard in the end because the bank 
+won't be able to trust you with that much money because of moral hazard
+
+18
+00:05:14,814 --> 00:05:20,935
+and adverse selection issues. Asymmetric information, this is 
+basically the transaction costs story again.
+
+19
+00:05:31,145 --> 00:05:33,767
+Let me see if I remember how far we went last time.
+
+20
+00:05:37,491 --> 00:05:37,711
+So,
+
+21
+00:05:40,774 --> 00:05:52,904
+then we had this case of Kari wanting to buy this very big boat and needing 
+some outside investors to invest with her. And then we argued that at
+
+22
+00:05:52,944 --> 00:06:04,184
+this point it's actually quite useful to have limited liability to get 
+this outside investor to be willing to risk his money. Because if
+
+23
+00:06:04,665 --> 00:06:15,749
+Daniel, who is living in the city, doesn't sort of monitor the 
+day-to-day operation of the boat, and he can risk his entire fortune if
+
+24
+00:06:15,809 --> 00:06:21,791
+something happens, that's not a good idea for him. So he would want 
+limited liability to cap his downside.
+
+25
+00:06:25,749 --> 00:06:33,834
+And then we argued, well, why can't he do that with a contract? He can say, 
+like, in any contract that we enter in, there needs to be a clause saying
+
+26
+00:06:33,874 --> 00:06:35,575
+that I'm not personally liable.
+
+27
+00:06:38,436 --> 00:06:50,980
+So, again, limited liability could be replicated by contracts. It's 
+not something you need a company for. But the argument, again... why do
+
+28
+00:06:51,000 --> 00:06:58,882
+you want a limited liability company is reduce transaction costs, 
+because it's going to be a lot of transaction costs to make sure that in
+
+29
+00:06:59,022 --> 00:07:08,943
+all the contracts you write, there is this term that Daniel is not 
+personally liable, and it's also hard once you want to sell this company
+
+30
+00:07:08,983 --> 00:07:16,785
+to sort of like sell that clause and get the bank to sort of change the name 
+of Daniel with whoever is the new owner and so on.
+
+31
+00:07:26,048 --> 00:07:38,271
+And the other transaction cost story for limited liability or for 
+having a company is that it's going to be much easier in general for
+
+32
+00:07:38,311 --> 00:07:49,454
+Daniel to get out of the business, to not have to erase his name from all 
+the contracts. He can just sell the shares of the company to someone
+
+33
+00:07:49,474 --> 00:07:51,595
+else. And
+
+34
+00:07:54,521 --> 00:07:56,962
+In order to be able to sell your shares
+
+35
+00:08:00,223 --> 00:08:11,647
+to someone outside without too much transaction costs, actually it 
+turns out that you need limited liability for that to work. So this is
+
+36
+00:08:11,687 --> 00:08:14,068
+what we didn't talk about last week.
+
+37
+00:08:17,649 --> 00:08:27,126
+Can anyone see why? In order to be able to sell your shares, you need 
+limited liability.
+
+38
+00:08:27,826 --> 00:08:37,809
+It's not obvious. I'm going to give you one minute to think about why. In 
+order to have freely transferable shares, you need limited liability.
+
+39
+00:08:39,309 --> 00:08:40,910
+It won't work without that.
+
+40
+00:08:56,402 --> 00:09:00,324
+Okay, it's not so obvious, but it's going to be obvious once you see the 
+next slide.
+
+41
+00:09:03,085 --> 00:09:12,349
+So imagine that the boat is capsizing and he realizes, okay, so assume 
+this is an unlimited liability company. So Daniel is going to be
+
+42
+00:09:12,429 --> 00:09:23,491
+personally liable for the debts if they cannot pay the debts. And the 
+boat here is capsizing. And he realizes that the creditors are going to
+
+43
+00:09:24,271 --> 00:09:37,315
+be after his personal wealth. And he finds someone that is willing to 
+sign to take on these shares, maybe against paying some amount. And then
+
+44
+00:09:38,415 --> 00:09:44,317
+the creditors will try to go after his assets. And presumably, if he's 
+willing to sign this, he doesn't have much assets.
+
+45
+00:09:49,523 --> 00:09:58,725
+once you have an unlimited liability company, the creditors need to 
+approve of all the sale. Every time you sell shares, the creditors need
+
+46
+00:09:58,765 --> 00:10:08,207
+to approve that you change the owner from this person that has a lot of 
+wealth to another person that has less wealth because the bank is going
+
+47
+00:10:08,247 --> 00:10:14,148
+to be less able to go after this guy and this guy. So...
+
+48
+00:10:17,986 --> 00:10:28,031
+having limited liability is a prerequisite to be able to easily sell 
+your shares. And if you can't easily sell your shares, it means that
+
+49
+00:10:28,051 --> 00:10:35,275
+you're sort of stuck into this business, you can't exit easily. So 
+again, it's a transaction cost story.
+
+50
+00:10:38,176 --> 00:10:40,257
+Questions or comments?
+
+51
+00:10:43,719 --> 00:10:54,346
+So basically what I've been trying to tell, last week and this week, is 
+that the reason we have companies has to do with transaction costs.
+
+52
+00:10:55,587 --> 00:11:04,094
+Different kinds of transaction costs, and it turns out that organizing 
+businesses in limited liability companies is a way of reducing
+
+53
+00:11:04,154 --> 00:11:07,937
+transaction costs connected to conducting business.
+
+54
+00:11:14,402 --> 00:11:22,348
+We're not going to talk a lot about going from a closely held company to a 
+publicly traded company.
+
+55
+00:11:26,190 --> 00:11:34,292
+But basically, the more you want to freely trade your shares, the more 
+rules
+
+56
+00:11:37,233 --> 00:11:51,593
+need to be in place in order to make sure that those who buy those shares 
+are protected in a sense. We're going to... later today talk about some
+
+57
+00:11:51,633 --> 00:11:56,797
+of these issues. In particular, we're going to talk about how
+
+58
+00:11:58,599 --> 00:12:08,448
+minority shareholders are going to be protected in this kind of 
+business where you have typically one controlling owner and many
+
+59
+00:12:09,249 --> 00:12:10,410
+smaller shareholders.
+
+60
+00:12:18,862 --> 00:12:33,132
+Okay, so what the company gives you is first a separate legal person. In 
+particular, it means that the creditors of the owners can't go after the
+
+61
+00:12:33,232 --> 00:12:44,360
+assets of the business. They can go after your shares, but they cannot 
+force the business to be broken up in pieces and liquidated unless they
+
+62
+00:12:44,500 --> 00:12:45,941
+take majority control.
+
+63
+00:12:52,511 --> 00:13:00,893
+And then limited liability and transferable shares, those are sort of 
+two sides of the same coin. In order to get transferable shares, you need
+
+64
+00:13:01,273 --> 00:13:10,095
+limited liability, but there's also benefits in itself of limited 
+liability. In order to get people to be willing to make investments,
+
+65
+00:13:12,696 --> 00:13:18,097
+you cannot typically require them to risk their entire savings.
+
+66
+00:13:26,753 --> 00:13:35,181
+So on the exam, you could get a question that is something like this. For 
+this type of business, what kinds of corporate structure would you
+
+67
+00:13:35,241 --> 00:13:37,383
+recommend for this type of business?
+
+68
+00:13:40,606 --> 00:13:49,238
+And you're going to have to think about, well, what are the things that 
+you need? Is it nice to have a separate legal person? Why? or why don't you
+
+69
+00:13:49,278 --> 00:13:58,826
+need it in this case. So, for instance, going back to the simple case of 
+owning a boat, one person owning a boat, do you own it through a company or
+
+70
+00:13:59,266 --> 00:14:05,572
+not? That doesn't really matter. You don't need a separate legal 
+person. If the creditors
+
+71
+00:14:09,055 --> 00:14:21,099
+go after you, they will sort of take the boat if it's not... a separate 
+legal person, or if it's a company, they will just seize the shares in
+
+72
+00:14:21,139 --> 00:14:31,283
+that company from you and take control and sell the boat. So it doesn't 
+really matter. But it matters once you have more than one owner. That's
+
+73
+00:14:31,323 --> 00:14:33,923
+when you really want a separate legal person
+
+74
+00:14:37,424 --> 00:14:48,571
+and limited liability. when you need some outside investors and when 
+you want people to be able to sell and buy the shares freely.
+
+75
+00:14:53,993 --> 00:15:02,116
+So this kind of exam question won't be very complicated. But I wanted to 
+give you the whole idea
+
+76
+00:15:05,694 --> 00:15:12,116
+economic theory for why we have corporations, because it's a bit weird 
+to talk about corporations without understanding why they exist.
+
+77
+00:15:26,699 --> 00:15:27,039
+Questions?
+
+78
+00:15:34,041 --> 00:15:48,420
+Okay, so let's note switch to the topic of this week's lecture, which is 
+the controlling owner. Basically, it's about the relationship
+
+79
+00:15:48,461 --> 00:16:03,121
+between majority shareholders and minority shareholders. So you 
+might guess who this is intended to be, this AI-generated guy, shipping
+
+80
+00:16:03,161 --> 00:16:03,541
+magnet.
+
+81
+00:16:06,604 --> 00:16:15,911
+So this is chapter 18 in the book. I just released it today, so you haven't 
+had the chance to read it. I apologize for being a bit late on publishing
+
+82
+00:16:16,031 --> 00:16:16,591
+the chapters.
+
+83
+00:16:19,273 --> 00:16:20,334
+Okay, so this is...
+
+84
+00:16:23,333 --> 00:16:30,215
+So when you're thinking about corporate governance, typically there 
+are three different
+
+85
+00:16:31,196 --> 00:16:44,220
+agency issues that we, in economics, we talk about principal agent 
+problems. So there are typically three. One is the agency problem
+
+86
+00:16:44,380 --> 00:16:57,802
+between the shareholders and the management. And this is typical for 
+companies like Apple, where you have a large set of shareholders. You
+
+87
+00:16:57,842 --> 00:17:02,985
+don't have any shareholder who is large enough to actually control the 
+company.
+
+88
+00:17:05,747 --> 00:17:10,469
+And they, all of these dispersed shareholders, are trying to 
+coordinate and sort of...
+
+89
+00:17:18,551 --> 00:17:28,456
+make sure that the management of the company are not running away with 
+their money or doing things that are bad for the shareholders. This
+
+90
+00:17:31,498 --> 00:17:41,804
+is more typical in, for instance, the United States than in Norway. In 
+Norway, what is much more typical is that there is one shareholder who is
+
+91
+00:17:42,544 --> 00:17:51,538
+the controlling shareholder. who is basically in control of the 
+company and directly sort of controls the management. And this is a
+
+92
+00:17:51,598 --> 00:18:08,512
+different kind of agency problem. So here, in this type of company, the 
+problem is that the management is basically like no one is... willing to
+
+93
+00:18:08,632 --> 00:18:18,199
+exert effort in order to try to control the management or the management 
+is sort of like existing independently of the shareholders. In this
+
+94
+00:18:18,259 --> 00:18:29,206
+case, the management is sort of directly appointed by the, more or less 
+directly by the controlling owner. And it's sort of, you cannot really
+
+95
+00:18:29,987 --> 00:18:34,450
+distinguish that much between the management and the controlling 
+owner. Yes. Yes.
+
+96
+00:18:43,193 --> 00:18:45,776
+Great. Great question. So 35%,
+
+97
+00:18:49,880 --> 00:18:56,187
+I think it gives a blocking minority or something, formally. But the
+
+98
+00:18:59,693 --> 00:19:09,455
+The issue here is that all of these minority shareholders, they are sort 
+of quite dispersed. So in order for them to change the management, they
+
+99
+00:19:09,475 --> 00:19:18,357
+sort of need to coordinate with each other and depose the management. 
+They could probably do it, but it's going to be very hard for them to
+
+100
+00:19:19,217 --> 00:19:30,072
+coordinate and do it. So in practice, Jan Frederiksen has control. But 
+in theory... these guys can
+
+101
+00:19:33,555 --> 00:19:35,316
+put together a 50% majority. Yeah. Yeah. Yeah.
+
+102
+00:19:45,998 --> 00:19:58,721
+Yeah, definitely. Definitely. So, I mean, it's not perfectly secure, 
+so, like, someone can try and buy up 50% of these shareholders.
+
+103
+00:20:07,483 --> 00:20:13,284
+We're not going to talk about that, but that's an interesting scenario, 
+right? And then he would realize that people are trying to do that and
+
+104
+00:20:13,324 --> 00:20:17,803
+maybe try to buy up as well. to get in control.
+
+105
+00:20:24,266 --> 00:20:33,231
+But in this case, let's assume that Young-Fredriksen is basically in 
+control here. The other shareholders are not able to coordinate to the
+
+106
+00:20:33,271 --> 00:20:34,172
+postal management.
+
+107
+00:20:39,174 --> 00:20:41,076
+Let's just assume that.
+
+108
+00:20:44,547 --> 00:20:49,350
+If you look at them, these, I think, are the 20 largest companies in 
+Oslo-Börs.
+
+109
+00:20:53,693 --> 00:21:01,457
+If you look at the shareholders, you typically find that there is one 
+shareholder who owns a large share of that company.
+
+110
+00:21:04,119 --> 00:21:08,761
+Not always 50%, but many just at this 34% blocking minority thresholds.
+
+111
+00:21:16,040 --> 00:21:26,004
+So this is much more common in Norway than this kind of dispersed 
+ownership that you might see in the United States. So this is why we're
+
+112
+00:21:26,024 --> 00:21:34,467
+going to think about this conflict between the majority owner and the 
+minority shareholders. And we're not going to have a separate
+
+113
+00:21:35,587 --> 00:21:42,090
+discussion of the agency problems that arise in this kind of dispersed 
+ownership companies.
+
+114
+00:21:46,975 --> 00:22:02,559
+Okay, so the company structure of this shipping empire of Jom 
+Fredriksen is quite complex. I think this is probably a simplified
+
+115
+00:22:06,500 --> 00:22:20,011
+representation of it. So he owns things through two holding companies, 
+Hemmen Holding and German Trading, that again holds these different
+
+116
+00:22:21,252 --> 00:22:26,175
+bigger companies like Frontline, SFL.
+
+117
+00:22:26,395 --> 00:22:31,238
+This one owns a lot of tankers. This one is about
+
+118
+00:22:38,743 --> 00:22:48,747
+ships for drilling after oil. I'm not an expert on all this. And these 
+companies, again, they will own different ships, and these ships are in
+
+119
+00:22:48,767 --> 00:22:59,535
+different, each ship is in one company. Typically, the way it's 
+organized is that one ship is one limited liability company. And I could
+
+120
+00:22:59,575 --> 00:23:10,644
+have asked you in a question, like, why does it do it in this way? And the 
+answer might be about transaction cost or something like that. But I'm
+
+121
+00:23:10,664 --> 00:23:21,408
+not going to give you that question today. What we're going to think 
+about is sort of the conflict of interest that could arise in this
+
+122
+00:23:22,348 --> 00:23:37,973
+empire. So take the example of Frontline, which basically operates 
+tankers and it leases tankers from another company controlled by Johan
+
+123
+00:23:38,013 --> 00:23:49,783
+Fredriksson called SFL. So SFL is sort of owning the tankers, Frontline 
+is leasing them and pays money to SFL.
+
+124
+00:23:55,807 --> 00:24:07,634
+So keep that fact in mind. So let's try to think about what a share of this 
+company will be worth. So in order to get a rough sense of what it should be
+
+125
+00:24:07,674 --> 00:24:21,060
+worth, take all the ships and the contracts that this company owns, 
+subtract the loans, then you get to about $1.8 billion, sort of the worth
+
+126
+00:24:22,001 --> 00:24:24,263
+of this company if you look at the assets.
+
+127
+00:24:27,045 --> 00:24:38,715
+There are 140 million shares. You divide the value of the assets by the 
+number of shares. The value should be roughly $13 per share.
+
+128
+00:24:44,037 --> 00:24:53,241
+if you just count the value of the assets, of course. But it could be that 
+the actual value that you are willing to pay for this company is going to
+
+129
+00:24:53,281 --> 00:25:07,027
+be higher or lower than that. And that's the question to you. So if you 
+just look at the assets of this firm, it looks like the value should be
+
+130
+00:25:09,128 --> 00:25:17,749
+$13. Question to you, would you be willing to pay more than that? or maybe 
+you will only be willing to pay less than that. So let's discuss it
+
+131
+00:25:17,969 --> 00:25:21,371
+together. Thank
+
+132
+00:25:21,391 --> 00:25:21,451
+you.
+
+133
+00:25:39,479 --> 00:25:57,454
+There are a lot of things that play into whether you want to take it or not. 
+If you think you want to do it yourself, do you think you want to do it
+
+134
+00:25:57,494 --> 00:26:06,942
+yourself? It's very hard to come up with the right answer. It's very hard 
+to come up with the right answer.
+
+135
+00:26:12,334 --> 00:26:22,437
+If you get a librarian, then it's in a way good. It's worth it, in a way, 
+especially if you get a librarian. But if you don't get a librarian, then
+
+136
+00:26:22,477 --> 00:26:32,660
+it can be that you become a self-employed individual. You become a 
+self-employed person. So it's not necessarily that you get a
+
+137
+00:26:32,820 --> 00:26:38,002
+librarian, but it can be that you become a librarian.
+
+138
+00:26:39,958 --> 00:26:58,891
+in the form of a question that can be answered in the form of a question 
+that can be answered in the form of a question that can be answered in the
+
+139
+00:26:59,811 --> 00:27:01,612
+form of a question that can
+
+140
+00:27:06,435 --> 00:27:08,056
+be answered in the form of
+
+141
+00:27:11,233 --> 00:27:12,234
+Yeah. Yeah.
+
+142
+00:27:36,915 --> 00:27:39,356
+You
+
+143
+00:27:44,359 --> 00:27:59,947
+can look at it like this. You can look at it like this. You can look at it 
+like this. You can look at it like this. You can look at it like this. You
+
+144
+00:28:00,007 --> 00:28:23,323
+can look at it like this. Now I have seen it relatively, and in the US it has 
+become more important with sanctions and so on. So it could be that we
+
+145
+00:28:23,343 --> 00:28:35,869
+have to go down to the bottom of it, so I don't want you to talk about it now. 
+So it's more like a... I don't understand what's going to happen in the
+
+146
+00:28:35,909 --> 00:28:47,253
+future. No. They can't just take the pension and the compensation. 
+Let's just assume that the values of these contracts are taken into
+
+147
+00:28:47,273 --> 00:28:54,736
+consideration in that way. Or, no, maybe that's wrong. If there's 
+someone who actually knows about this, then it's
+
+148
+00:28:57,637 --> 00:29:03,877
+possible. So the value of the ships will be there physically. Or is it a 
+question of whether the value of the ships will be there physically? If
+
+149
+00:29:03,917 --> 00:29:06,359
+something happens now, then we will try to focus
+
+150
+00:29:14,305 --> 00:29:18,207
+on the future. If something happens before, then we
+
+151
+00:29:21,049 --> 00:29:25,492
+will try to focus on the future.
+
+152
+00:29:29,906 --> 00:29:45,529
+But is there anything you would like to say about how you wanted to do this 
+action? I don't know. It depends on what you think about it. It depends on
+
+153
+00:29:45,549 --> 00:29:55,091
+the way you want to do it. It depends on the way you want to do it. It depends 
+on the way you want to do it. It depends on the way you want to do it. It
+
+154
+00:29:56,171 --> 00:29:58,572
+depends on the way you want to do it.
+
+155
+00:30:01,930 --> 00:30:02,070
+I
+
+156
+00:30:07,874 --> 00:30:17,682
+don't understand what you're saying. I don't understand.
+
+157
+00:30:27,926 --> 00:30:32,210
+Yeah. Yeah. Yeah.
+
+158
+00:30:54,003 --> 00:30:54,043
+Um...
+
+159
+00:31:35,833 --> 00:31:36,154
+Okay.
+
+160
+00:31:44,979 --> 00:32:01,165
+So the key worry that you could have in this case is is that since Johan 
+Frederiksen owns much more of Frontline than SFL, I'm going to give you
+
+161
+00:32:01,185 --> 00:32:12,152
+the exact rates here. He owns 48% of Frontline. This was like back then 
+when this story starts.
+
+162
+00:32:17,076 --> 00:32:26,133
+It's a different number than what I gave in the beginning. And he owned 
+much less of SFL, but he still controlled both companies. which
+
+163
+00:32:26,513 --> 00:32:42,464
+basically means that he can decide the exact price of the lease of these 
+boats between SFL and Frontline. Since he owns more of Frontline, he
+
+164
+00:32:42,484 --> 00:32:43,585
+will have incentives
+
+165
+00:32:46,227 --> 00:32:52,771
+to charge a lower price than the market rate. Because
+
+166
+00:32:57,769 --> 00:33:06,852
+If he reduces the rent by 100, he will lose 18 because SFL will lose 100 and 
+he owns 18%. But he will gain 48 because he owns 48% of frontline. So he, in
+
+167
+00:33:06,872 --> 00:33:09,733
+this case, will have incentives to try to...
+
+168
+00:33:21,655 --> 00:33:31,604
+manipulate the price of these leasing agreements in order to move money 
+from SFL to Frontline, and he can gain personally from it.
+
+169
+00:33:41,192 --> 00:33:57,637
+Thank you. What did you think about this, Maria or Micke? Yes, but Micke, 
+if he does that, if he takes the pressure off the prices, then the other
+
+170
+00:33:57,677 --> 00:34:08,580
+shareholders will monetize it and sell it, and then the whole company 
+will think about it. Is that a question? No, I see. In the end, every
+
+171
+00:34:08,600 --> 00:34:23,742
+company will be like that. Don't you think so? So, that's what makes it so 
+difficult to get trust in the company. So, it's again a burden. Yes. For
+
+172
+00:34:23,782 --> 00:34:29,705
+example, we often say that we own
+
+173
+00:34:38,746 --> 00:34:56,281
+One building is all the buildings that we have built. And then I give the 
+building to the house builders. But then I become 100% of the building
+
+174
+00:34:56,501 --> 00:35:10,587
+that I build. But that's... So you're saying that if... If he owns the 
+same amount of money in the company, he doesn't have that much money. No.
+
+175
+00:35:10,667 --> 00:35:20,410
+Or if he owns... He doesn't have any problems with that. Yes, and if he 
+owns everything in SFL, is it that way that he doesn't have to put
+
+176
+00:35:20,490 --> 00:35:31,651
+pressure on his family? Because it's Frontline that generates most of 
+the money, in a way. um
+
+177
+00:35:57,848 --> 00:36:05,152
+Since he is so rich, his children have done some right things. Yes.
+
+178
+00:36:05,232 --> 00:36:16,117
+But it is important. Yes, about that. Maybe you need a small 
+professional and such, but with more professional investors, such
+
+179
+00:36:16,157 --> 00:36:26,063
+large companies that can be placed on the ring where you can fly, then you 
+don't have a chance. We have hundreds of analysts who sit here day in and
+
+180
+00:36:26,103 --> 00:36:26,623
+day out,
+
+181
+00:36:30,167 --> 00:36:30,447
+um um
+
+182
+00:36:57,763 --> 00:36:58,644
+Thank you.
+
+183
+00:37:30,816 --> 00:37:35,940
+Okay,
+
+184
+00:37:35,960 --> 00:37:38,361
+great, so this is the kind of worry that we're going
+
+185
+00:37:41,123 --> 00:37:42,745
+to talk about.
+
+186
+00:37:50,530 --> 00:38:00,584
+Of course, there could be many reasons to pay more than $13. If you expect 
+this not to happen and you expect, say, the oil price to increase or you
+
+187
+00:38:00,604 --> 00:38:11,913
+think that Fredriksson is going to generate a lot of Business, I mean, 
+it's kind of a nice position to be in to lease tankers to one of the biggest
+
+188
+00:38:12,053 --> 00:38:22,681
+shipping companies in the world, right, also. So there could be a reason 
+to think that the value of owning these tankers through SFL is higher
+
+189
+00:38:22,721 --> 00:38:37,662
+than owning a tanker in general because of this good relationship that 
+secures them contracts. But if you worry that Fredriksen is going to try
+
+190
+00:38:37,702 --> 00:38:48,272
+to transfer money from SFL to Frontline to gain personally, then you 
+might be willing to pay less and sort of include a discount because you
+
+191
+00:38:49,353 --> 00:38:57,260
+worry that actually the shares are worth less because you're going to be 
+diluted in this way.
+
+192
+00:39:04,032 --> 00:39:04,872
+OK, so
+
+193
+00:39:07,793 --> 00:39:15,015
+here is how the deal went. So this is from some sources from the US.
+
+194
+00:39:21,256 --> 00:39:25,057
+So at one point, Frontline was struggling in 2011.
+
+195
+00:39:29,915 --> 00:39:45,906
+Frontline and SFL decided to cut the rent with $6,500 less per ship per 
+day. Basically, the exact worry that we worry about, that the price is
+
+196
+00:39:45,946 --> 00:39:49,829
+going to be lower to transfer money to Frontline.
+
+197
+00:39:53,351 --> 00:40:06,038
+But in return... frontline paid some money up front and also promised a 
+bigger share of the profits in the future. So it's not obvious that this
+
+198
+00:40:06,458 --> 00:40:17,005
+was a bad or a good deal, but this would be something that a type of 
+transaction where people who are buying stock in SFL would be probably
+
+199
+00:40:17,045 --> 00:40:22,509
+following quite closely and see if this was a good or a bad deal for the 
+minority shareholders.
+
+200
+00:40:26,368 --> 00:40:36,158
+So we're not going to make a decision if this was a good or a bad deal, but 
+just that this worry is out there, and it's also why this transaction was
+
+201
+00:40:36,238 --> 00:40:46,088
+analyzed in these court cases, or not court cases. This is the Security 
+Exchange Commission in the U.S.
+
+202
+00:40:50,332 --> 00:40:56,250
+Okay. So let's now try to think about corporate law and corporate 
+governance.
+
+203
+00:40:58,972 --> 00:41:12,342
+So being in this position, Fredriksen has the possibility to shift 
+value from the minority to himself. The question is, would he want a rule
+
+204
+00:41:12,382 --> 00:41:25,467
+that will stop himself from doing that? Or is he more happy with having 
+the possibility of doing that and Whenever it suits him. So let's
+
+205
+00:41:25,507 --> 00:41:26,447
+discuss that together.
+
+206
+00:42:19,340 --> 00:42:21,601
+Good, so here he wants to have
+
+207
+00:42:25,801 --> 00:42:32,043
+an incentive
+
+208
+00:42:32,063 --> 00:42:42,025
+to, or he wants to build himself to do this. And then create his own 
+situation. Where he is also tempted to do this.
+
+209
+00:42:49,143 --> 00:42:49,863
+Yeah. Yeah.
+
+210
+00:43:19,510 --> 00:43:28,272
+If they don't find me, I will stop them. If they don't find me, I will stop 
+them. If they don't find me, I will stop them.
+
+211
+00:43:50,367 --> 00:43:50,507
+Yeah.
+
+212
+00:44:18,476 --> 00:44:21,339
+Okay, very good.
+
+213
+00:44:52,012 --> 00:44:52,114
+Amen.
+
+214
+01:02:00,252 --> 01:02:13,255
+All right. So the question was if Fredriksen wants to bind himself. Does 
+he want some kind of rule that will make it difficult for himself to shift
+
+215
+01:02:13,315 --> 01:02:27,538
+value from SFL to frontline in the future? And we argued that yes. 
+Because having such a rule could basically
+
+216
+01:02:30,596 --> 01:02:38,519
+make minority investors more confident that he's not going to do it. And 
+if minority investors are more confident he's not going to do it,
+
+217
+01:02:38,559 --> 01:02:49,003
+they're more willing to invest in his companies. So if he can sort of 
+promise in a way that he's not going to steal money from the investors, he
+
+218
+01:02:49,063 --> 01:03:03,261
+can attract more investors, he can grow his empire faster. If 
+investors, they require a discount, because they think they're going
+
+219
+01:03:03,321 --> 01:03:09,082
+to be expropriated by him, then he's going to be able to raise less money 
+overall.
+
+220
+01:03:13,003 --> 01:03:26,566
+So basically, his whole empire is dependent on investors actually 
+trusting him on this, which is also why in this story reputation is
+
+221
+01:03:27,486 --> 01:03:36,045
+important. that we also mentioned. So he
+
+222
+01:03:36,065 --> 01:03:44,127
+can reassure minority investors by having a good reputation, but also 
+by having different kinds of rules that makes it harder for him to
+
+223
+01:03:44,247 --> 01:03:47,168
+actually extract the value from them.
+
+224
+01:03:53,069 --> 01:04:05,236
+So the next question to discuss is what can he do in order to reassure the 
+investors? So what kinds of rules can he come up with? So think about
+
+225
+01:04:07,157 --> 01:04:20,220
+whatever rule he can put down in his companies to try to prevent this from 
+happening, to try to tie his hands or any kind of way he can organize his
+
+226
+01:04:20,840 --> 01:04:27,665
+companies in order to make it harder for himself to actually extract 
+from the minorities in the future.
+
+227
+01:04:48,796 --> 01:04:51,438
+I can't think of anything else to say,
+
+228
+01:04:56,521 --> 01:05:03,566
+but I can't think of anything else to say. I can't think of anything else 
+to say.
+
+229
+01:05:16,992 --> 01:05:27,356
+They're like, that's what they're looking for. So that's what I'm 
+talking about. I think that's what I'm talking about.
+
+230
+01:05:47,018 --> 01:05:47,218
+Yeah.
+
+231
+01:06:40,248 --> 01:06:48,112
+On other things as well, there are other ways to get money from the 
+investment sector. The other is to just... To exchange, for example.
+
+232
+01:06:48,132 --> 01:07:04,221
+Yes, to exchange. You can do that. Take it out. But then it's better to do 
+it in a different way. But of course, it's very good that you can take it
+
+233
+01:07:04,361 --> 01:07:07,922
+out. So the technical support you can have...
+
+234
+01:08:05,398 --> 01:08:08,039
+Yes.
+
+235
+01:08:31,644 --> 01:08:42,578
+And in this case, it is a concern that he can lay out the thoughts for 
+Billi. That is the way he stands out from the rest of the program. I don't
+
+236
+01:08:42,898 --> 01:08:50,587
+know how it is, but I think it is possible.
+
+237
+01:09:06,985 --> 01:09:07,525
+Yeah.
+
+238
+01:09:34,936 --> 01:09:38,057
+Yeah. Yeah.
+
+239
+01:11:23,652 --> 01:11:27,034
+Yeah.
+
+240
+01:11:32,877 --> 01:11:43,443
+OK. So let me give you my list. OK. So I'm going to connect this to the 
+theory. So
+
+241
+01:11:49,147 --> 01:12:01,501
+first, my first idea is to, OK, maybe we can try to give him incentives to, 
+he can try to give himself incentives to not extract
+
+242
+01:12:05,064 --> 01:12:06,226
+from the minorities.
+
+243
+01:12:09,309 --> 01:12:18,990
+So in order to think about incentives, we have this famous legal 
+incentive model, so he is going to have some benefits of extracting. And
+
+244
+01:12:19,030 --> 01:12:27,872
+then we have to think about that it might be that he is able to extract it in 
+a way that investors or the authorities, they don't realize. Because
+
+245
+01:12:27,912 --> 01:12:38,335
+these leasing agreements can be quite complex and he can maybe find ways 
+of extracting money that's not detected. And if it's not detected, he
+
+246
+01:12:38,355 --> 01:12:52,481
+won't necessarily suffer any consequence, including not suffering 
+any reputational loss. So S here is to think of the The consequence for
+
+247
+01:12:52,521 --> 01:13:01,047
+him, if it's detected, so it could be a reputational loss, but it can also 
+be that the minority investors are suing him.
+
+248
+01:13:05,394 --> 01:13:10,557
+could be, even if this is considered criminal, could be a worse kind of 
+punishment.
+
+249
+01:13:13,139 --> 01:13:20,263
+So what can he do in order to influence his own incentives? He can put 
+things...
+
+250
+01:13:24,565 --> 01:13:29,108
+He can include things in the... What's that in English?
+
+251
+01:13:37,142 --> 01:13:49,007
+He can lay down rules that will increase the chance that people are going 
+to know about it. So things like disclosure rules, auditing rules,
+
+252
+01:13:51,868 --> 01:14:00,071
+basically any kind of rule that makes his business more transparent. So 
+it's more easy for people to understand what is going on. It's going to be
+
+253
+01:14:00,111 --> 01:14:13,621
+more easy to see if this kind of stealing from the minority's cosign. And 
+this has two benefits. First, the benefit is that, well, if you see it
+
+254
+01:14:13,681 --> 01:14:26,264
+happens, then maybe you can sue and get back the money. And it also raises 
+the incentives for Fredrickson to not do it because it increases the
+
+255
+01:14:26,304 --> 01:14:35,209
+chance that he will suffer the reputational loss and also the other 
+consequences. So he can lay down rules that increases the transparency
+
+256
+01:14:35,670 --> 01:14:43,955
+of the business. And a lot of rules in corporate governance is about 
+transparency and disclosure and making sure that everything is as
+
+257
+01:14:43,995 --> 01:14:58,465
+transparent as possible. And that might be one reason. might have those 
+rules. He can also try to sort of erase the punishment on himself.
+
+258
+01:15:01,545 --> 01:15:11,408
+It's not so easy to imagine, but you could consider writing down in the 
+corporate charter that if this is happening, then this is going to be the
+
+259
+01:15:11,448 --> 01:15:24,412
+consequence, and the consequence is going to be this amount of fine or 
+whatever. So increase the sanction if this is happening. And then the
+
+260
+01:15:24,452 --> 01:15:35,877
+third point is having some kind of third party or some mechanism to block 
+these transactions in the first place. So this is, for instance, the
+
+261
+01:15:35,917 --> 01:15:45,483
+rule requiring that two-thirds of the shareholders approve of any kind 
+of transaction between Frontline and SFL.
+
+262
+01:15:51,327 --> 01:16:04,920
+So here is a longer list. So here prevention is basically any kind of rule 
+that can sort of prevent him from doing it in the first place. Minority
+
+263
+01:16:05,360 --> 01:16:18,787
+veto on deals with related parties or requiring some sort of majority 
+within the minority for these kinds of deals. Or some kind of
+
+264
+01:16:18,907 --> 01:16:29,866
+independent valuation mechanism, so some kind of independent body 
+that determines the value of this leasing agreement, like what the rate
+
+265
+01:16:29,886 --> 01:16:30,206
+should be.
+
+266
+01:16:36,352 --> 01:16:47,263
+For detection, I already mentioned disclosure and audit. You can also 
+think of giving a board seat to minority shareholders as a way of
+
+267
+01:16:47,624 --> 01:16:56,075
+increasing their knowledge about what's going on in the company. It's 
+not only about voting rights, but also getting more information and
+
+268
+01:16:56,135 --> 01:16:58,238
+increasing the chance that this is going to be detected.
+
+269
+01:17:05,010 --> 01:17:10,453
+And of course, reputation is also going to be an important part of this.
+
+270
+01:17:13,374 --> 01:17:21,518
+But he can sort of increase his own reputational incentives mostly by 
+increasing the transparency and increasing the likelihood of
+
+271
+01:17:21,699 --> 01:17:27,662
+detection. He can sort of change his own reputation by itself.
+
+272
+01:17:32,364 --> 01:17:32,464
+OK.
+
+273
+01:17:40,848 --> 01:17:55,202
+have a very simple framework of incentives for doing this kind of 
+stealing from minorities. And the typical exam question on this topic
+
+274
+01:17:55,242 --> 01:18:05,948
+will be to think about some of these rules and think about if they are good 
+rules or not. When would it make more sense with different kinds of
+
+275
+01:18:06,008 --> 01:18:14,353
+rules? And I'm now going to give you an example exam question that has 
+this flavor.
+
+276
+01:18:20,173 --> 01:18:38,157
+So consider two different clauses. The first clause requires the price 
+of these charters to be the same as some kind of public market index, sort
+
+277
+01:18:38,197 --> 01:18:49,807
+of tied to one market index. This sort of makes it impossible for 
+Fredriksen to change the price of these agreements later without
+
+278
+01:18:49,847 --> 01:19:01,717
+violating this rule. And it's a very simple rule, so it will be easy to see 
+if he violates that rule. The second rule is that all of these charters,
+
+279
+01:19:01,858 --> 01:19:15,944
+all of these related party agreements, Transactions need to be 
+approved by a majority of the non-Fredriksen shareholders. So there's
+
+280
+01:19:15,964 --> 01:19:25,924
+going to be a majority vote between all the minority shareholders 
+whether to approve or not this transaction. The question is, which one
+
+281
+01:19:25,944 --> 01:19:33,928
+of these are better? Assume that you're going to select one of them. Of 
+course, you could imagine selecting both, but they're kind of
+
+282
+01:19:33,948 --> 01:19:44,575
+different because here you don't need that much of a vote because it's 
+already tied to a market price. So which one of these would you advise?
+
+283
+01:19:44,615 --> 01:19:48,117
+And of course, discuss this using economic theory. Okay.
+
+284
+01:20:07,995 --> 01:20:09,676
+Yeah. Yeah.
+
+285
+01:21:08,902 --> 01:21:09,963
+It's not
+
+286
+01:21:19,385 --> 01:21:20,925
+that difficult to follow them.
+
+287
+01:21:38,847 --> 01:21:39,347
+Yeah. Yeah.
+
+288
+01:22:15,405 --> 01:22:23,689
+What do you think about the likelihood that Fredriksen will lose his 
+spot in the ARB? Now we're talking about the transaction status, that
+
+289
+01:22:24,049 --> 01:22:26,631
+it's higher than before.
+
+290
+01:22:27,731 --> 01:22:44,837
+Is there a difference in how much of this Fredriksen will lose? It can be 
+that the market's interest in Fiat will be low. Yeah.
+
+291
+01:23:35,012 --> 01:23:50,515
+When you have a potential problem, that the price can be too low, that can 
+be marked, so that it would not be too low. But it can be that all ships are a
+
+292
+01:23:50,535 --> 01:23:59,397
+little different. It can be that the market index is based on a slightly 
+different type of ship than they have, so that the price should be a
+
+293
+01:23:59,437 --> 01:24:00,177
+little different.
+
+294
+01:24:05,495 --> 01:24:12,760
+If the ships that ECV has, for example, is even better, if you were to rent 
+it on the market, it would be a little higher than the general market. And
+
+295
+01:24:12,900 --> 01:24:27,089
+then there is also the question of how big the market will be in the 
+future. If we look at the housing market, the housing market is much
+
+296
+01:24:27,129 --> 01:24:28,770
+higher than in Norway.
+
+297
+01:25:03,035 --> 01:25:05,476
+Yeah. Yeah.
+
+298
+01:25:35,182 --> 01:25:50,068
+Can you see any possibilities for change that can squeeze out the value 
+of the minority under A? Yes, but if he doesn't get it. It is a fixed
+
+299
+01:25:50,248 --> 01:26:00,311
+interest that is unselected. So you can try to squeeze out the 
+variation.
+
+300
+01:26:02,269 --> 01:26:09,471
+That's what I'm saying, yes. Yes, that's what I'm saying. Yes, that's 
+what I'm saying.
+
+301
+01:26:24,033 --> 01:26:31,399
+Yes, it can be difficult to know if you are delivering food properly or 
+not.
+
+302
+01:27:16,708 --> 01:27:16,969
+Okay.
+
+303
+01:27:19,710 --> 01:27:30,938
+So basically, how you're going to deal with this kind of question is it's 
+ultimately going to be a cost-benefit analysis, like always, right?
+
+304
+01:27:34,003 --> 01:27:43,606
+And it's very similar to the kind of questions we dealt with what is an 
+efficient contract. We have to think about what is sort of maximizing
+
+305
+01:27:43,646 --> 01:27:48,548
+the total pie in this context. And then we can
+
+306
+01:27:49,549 --> 01:27:59,252
+assume that there is going to be a share price that makes both sides 
+better off if the clause is increasing the total pie.
+
+307
+01:28:05,249 --> 01:28:13,372
+The first question, before we go into the cost-benefit analysis, the 
+first question is, which of them actually protects the minorities
+
+308
+01:28:13,912 --> 01:28:14,112
+more?
+
+309
+01:28:18,134 --> 01:28:31,580
+And here... Both tend to protect the minorities, but none of them 
+perfect. So take B first, which is more obvious why it's not a perfect
+
+310
+01:28:32,920 --> 01:28:41,326
+rule. B requires a vote among the minority shareholders for each of the 
+transactions.
+
+311
+01:28:44,309 --> 01:28:52,590
+This sort of assumes that the minority is always informed and able to to 
+understand these complex transactions and vote in an informed way.
+
+312
+01:28:56,032 --> 01:29:05,238
+Typically, minority shareholders, it's
+
+313
+01:29:05,278 --> 01:29:16,925
+very costly to get informed, so it might be optimal for them to actually 
+not get informed. So first, there's the cost of getting informed, which
+
+314
+01:29:16,985 --> 01:29:25,149
+is a transaction cost, but this cost is also making it less likely that 
+the minority is actually going to be informed and vote in an informed way
+
+315
+01:29:25,809 --> 01:29:39,395
+in these votes. So maybe you could get that just a minority rubber stamps 
+these proposals, just trusting that they're fine, or it could be that
+
+316
+01:29:39,495 --> 01:29:51,605
+they sort of vote against some rule that is actually not a bad 
+transaction, and so on. And these kinds of
+
+317
+01:29:55,327 --> 01:30:01,470
+misinformed votes is going to reduce incentives to actually not engage
+
+318
+01:30:06,352 --> 01:30:17,655
+in squeezing value out of the minorities, because first, it might be 
+that you squeeze value out of the minorities and they don't detect it, so
+
+319
+01:30:17,675 --> 01:30:25,799
+you get away with it. And also it could be that sometimes they will block 
+you even though you're not trying to squeeze money out of them, so you
+
+320
+01:30:25,819 --> 01:30:37,184
+might as well do it if you're going to be blocked with some chance anyway. 
+So both these errors is going to make incentives to actually not engage
+
+321
+01:30:37,244 --> 01:30:52,485
+in squeezing the minority weaker. So that's the downside of B. A looks 
+much better because Fredriksen wouldn't have any discretion to choose
+
+322
+01:30:52,545 --> 01:31:06,234
+the price. So it looks like it won't be possible to extract value from the 
+minorities under A. But when you think more about it, he could by
+
+323
+01:31:06,274 --> 01:31:14,217
+deciding when to do the leases. This price index is going to go up and 
+down.
+
+324
+01:31:18,539 --> 01:31:35,913
+He can choose to charter whenever the price index is low and then he can 
+match the price to the index. and extract value. If the price index is
+
+325
+01:31:35,933 --> 01:31:45,719
+very high, maybe it's too high, maybe SFL instead will lease the boats, 
+the ships, to some third-party ones.
+
+326
+01:31:48,701 --> 01:31:59,289
+Because if the price index is too high, then Frontline will pay an 
+overprice for it, and Fredriksen might not want to do that because he
+
+327
+01:31:59,349 --> 01:32:10,634
+owns more of Frontline. So he can sort of pick when to make these 
+transactions in order to still extract value.
+
+328
+01:32:13,777 --> 01:32:23,124
+For the exam, I would not have expected you to realize this, but it's kind 
+of an interesting point that even if you fix the rule of the price, he can
+
+329
+01:32:23,204 --> 01:32:37,494
+change different margins and still be able to extract value from the 
+minorities. So A works well if the price index is sort of perfectly
+
+330
+01:32:38,595 --> 01:32:48,605
+matching the market value for these chips at any point in time. If they 
+diverge, then there is incentives to manipulate
+
+331
+01:32:51,568 --> 01:32:53,069
+when to make these transactions.
+
+332
+01:33:02,226 --> 01:33:14,171
+Okay, so which one of these protect minorities more is not entirely 
+clear, but you can probably argue that A likely protects minorities
+
+333
+01:33:14,211 --> 01:33:23,355
+more because the problems with B are maybe more severe, but I'm not going 
+to make a strong conclusion on that.
+
+334
+01:33:26,436 --> 01:33:31,058
+But let's assume that B has that benefit, that A has that benefit,
+
+335
+01:33:34,495 --> 01:33:46,261
+Then we're going to also think about the cost, and the monitoring cost, 
+and here it's obvious that A is much better because checking whether
+
+336
+01:33:46,281 --> 01:33:59,187
+Fredrickson complies with this rule of using the price of the index is 
+quite cheap, but checking all the aspects of every deal is maybe much
+
+337
+01:33:59,267 --> 01:34:00,147
+more demanding.
+
+338
+01:34:10,177 --> 01:34:25,102
+then the other cost is that sometimes if this index rule is not the exact 
+correct price then sometimes maybe there would have been a transaction
+
+339
+01:34:26,242 --> 01:34:38,361
+that would have been efficient but Frontline doesn't want to pay the 
+high price that the index requires, but actually SFL would have been
+
+340
+01:34:38,501 --> 01:34:51,506
+willing, the owners of SFL would have been willing to lend at a lower 
+price, but sort of the rule blocks this. So the rule can block extraction
+
+341
+01:34:51,566 --> 01:35:00,498
+from the minorities, but it can also block some efficient deals that 
+sometimes it would have been efficient to have a lower price. So it's
+
+342
+01:35:00,538 --> 01:35:01,198
+kind of rigid.
+
+343
+01:35:04,319 --> 01:35:19,344
+But clause B can also block some efficient deals if the voters are not 
+informed enough and they sort of think that one deal is actually
+
+344
+01:35:19,424 --> 01:35:33,350
+extracting from the minorities when it's actually a good deal. Yes. The 
+case is that the deal is actually good, but it's blocked due to rule A. Is
+
+345
+01:35:33,410 --> 01:35:49,944
+it then possible to put in an extra rule that says that they can take it up 
+for a vote? If some deals are...
+
+346
+01:35:57,544 --> 01:36:08,087
+Yeah. Great. Excellent. So one could, of course, combine A and B. 
+That's, I think, your idea, that you have this index rule as the rule. If
+
+347
+01:36:08,587 --> 01:36:16,710
+the companies want to deviate from that rule, there has to be a vote, and 
+the majority among the minority needs to decide, vote for. And that
+
+348
+01:36:16,730 --> 01:36:27,234
+could sort of solve... this problem of some efficient deals that might 
+be blocked because then once they realize that this index blocks a deal
+
+349
+01:36:27,254 --> 01:36:35,878
+that would otherwise have been good, then they can put it up for a vote. 
+And if the minority shareholders understand that this is actually a
+
+350
+01:36:35,938 --> 01:36:43,182
+good idea, they will vote for it. So, excellent.
+
+351
+01:36:44,583 --> 01:36:55,711
+Last point. in order to do this cost-benefit analysis correctly, we 
+need to think about, we need to sort of measure everything in terms of the
+
+352
+01:36:55,791 --> 01:37:04,934
+real cost and the benefits. So more investment is kind of a benefit, but 
+it's not, you shouldn't measure the amount of investment as the
+
+353
+01:37:04,974 --> 01:37:17,817
+benefit. The benefit of more investment is whatever value is created by 
+that investment. So when you write on the exam, you need to make sure that
+
+354
+01:37:17,857 --> 01:37:30,467
+you don't say the 10 million more investment is the benefit is 10 
+million. That's not the case because it's also costly for the investors
+
+355
+01:37:30,487 --> 01:37:43,598
+to invest that amount. It's only a benefit if actually those 10 million 
+can generate value that is even more than that. So if there's a return to
+
+356
+01:37:43,638 --> 01:37:44,299
+those investments.
+
+357
+01:37:46,862 --> 01:37:56,753
+And in order to choose between clause A and clause B, you need to see which 
+one is increasing the total benefit minus the total cost.
+
+358
+01:37:59,576 --> 01:38:11,456
+Of course, as always, we can't put numbers on this, but we can discuss 
+which factors determine which rule is better. So for instance, rule A is
+
+359
+01:38:11,516 --> 01:38:23,130
+better if this is more likely to be best if this price index tracks the 
+actual price.
+
+360
+01:38:25,938 --> 01:38:39,529
+that the ships of SFL would have taken. If it doesn't track those actual 
+theoretical prices well, then there are incentives for Fredrickson to
+
+361
+01:38:39,769 --> 01:38:48,896
+sort of manipulate the volume and the timing of this contract and still 
+extract value, and also you can get more of the efficient deals that are
+
+362
+01:38:48,936 --> 01:38:49,217
+blocked.
+
+363
+01:38:53,040 --> 01:38:59,862
+The cost of... B depends on
+
+364
+01:39:01,483 --> 01:39:10,371
+how hard it is to make minority shareholders informed and how they can 
+sort of solve this collective action problem. So you can think about the
+
+365
+01:39:11,572 --> 01:39:12,673
+minority shareholders
+
+366
+01:39:15,515 --> 01:39:26,003
+paying for some third parties to follow these transactions and report 
+to them so they don't have to each one of them follow every transaction,
+
+367
+01:39:26,023 --> 01:39:33,888
+but they pay some third parties to do it for them, for instance. So if they 
+can solve this problem of gathering information and coordinating
+
+368
+01:39:33,928 --> 01:39:38,011
+their votes, B might not be as bad as it looks.
+
+369
+01:39:43,475 --> 01:39:54,000
+All right. There is a full solution to this in the book. I'm still 
+improving this later today and tomorrow, but you can go and look at the
+
+370
+01:39:54,040 --> 01:39:57,904
+full solution after the weekend.
+
+371
+01:40:02,909 --> 01:40:05,612
+Question on this exam question.
+
+372
+01:40:28,175 --> 01:40:38,878
+So the question is, can you answer that the combination of A and B is best 
+on the exam? You can, and... I mean, ideally you should try to answer what
+
+373
+01:40:38,898 --> 01:40:51,707
+the question is asking about, which is which one of them you should 
+choose. But I wouldn't give you a bad versus great if you say that, well,
+
+374
+01:40:51,747 --> 01:41:00,954
+actually the best here is probably a combination. And, I mean, that 
+would be good. But make sure that you're at least also answering the
+
+375
+01:41:01,174 --> 01:41:02,535
+question, which is A versus B.
+
+376
+01:41:10,205 --> 01:41:18,886
+All right. So a lot of corporate law and corporate governance 
+mechanisms can be thought about as
+
+377
+01:41:21,747 --> 01:41:34,069
+limiting the ability of the majority to extract value from the 
+minority. So we have talked about already what the majority controller
+
+378
+01:41:34,149 --> 01:41:45,430
+can put on the table and write in the corporate charter and so on. But this 
+perspective also helps us to understand what is in the law. So a lot of
+
+379
+01:41:45,710 --> 01:41:59,117
+corporate law is also not only in the corporate charters, but also in the 
+law. Things like rules about related party disclosure, that you have to
+
+380
+01:41:59,998 --> 01:42:09,980
+get some approval for related party transactions. Many of these issues 
+are also codified in the law. So even if you didn't put it in the corporate
+
+381
+01:42:10,000 --> 01:42:11,821
+charter, they might apply.
+
+382
+01:42:22,988 --> 01:42:37,435
+So on the problem set that I'm going to release later today, we're going 
+to think about issues of so-called preemption that whenever the
+
+383
+01:42:37,555 --> 01:42:48,279
+company issues new shares that all the existing shareholders should be 
+allowed to take part. That can also be sort of justified as trying to
+
+384
+01:42:48,319 --> 01:42:52,500
+prevent extraction by the majority shareholders.
+
+385
+01:42:57,082 --> 01:43:10,601
+A fourth way of sort of limiting the issues or the consequences of 
+majority shareholders extracting from minorities is to have a way for
+
+386
+01:43:10,641 --> 01:43:20,768
+the minorities to sort of get out of the companies if they fear that 
+they're going to be expropriated and that they can get some fair value of
+
+387
+01:43:20,808 --> 01:43:23,150
+their shares if they want to get out of the company.
+
+388
+01:43:31,028 --> 01:43:45,332
+And also, damage is in itself that the minorities can get damages and get 
+compensation if they feel like they are expropriated. That's also sort
+
+389
+01:43:45,352 --> 01:43:56,796
+of limiting the harm. So it makes minority investors more likely to 
+invest because they know if they think that the majority controller has
+
+390
+01:43:57,176 --> 01:44:00,137
+sort of squeezed out money, they can sue.
+
+391
+01:44:05,550 --> 01:44:17,718
+And the last point, let's end on this nice slide about reputation. So 
+this is a quote. Apparently, Johan Frederiksen has a very good
+
+392
+01:44:17,798 --> 01:44:29,765
+reputation for treating his fellow shareholders well. So we shouldn't 
+be too much worried, apparently, at least according to this newspaper
+
+393
+01:44:29,805 --> 01:44:34,168
+quote. Great. So see you next week.
+

@@ -1,0 +1,55 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq13
+#+begin_examquestion
+#+EXAM_TITLE: Non-Compete Clauses
+#+PROPERTY: chapter 15
+#+PROPERTY: source Assignment 3, Question 3
+
+ArcticAI AS is a Norwegian startup developing an AI-based logistics optimization system for mid-sized shipping companies. ArcticAI hires several engineers and data scientists to develop its software.
+
+As part of their employment contracts, the company requires employees to sign a non-compete clause. The clause prevents them, for two years after leaving ArcticAI, from working for a competing firm developing similar logistics software. The founder Ingrid argues that the clause is necessary: ArcticAI will invest heavily in training employees and sharing proprietary algorithms, customer insights, and product plans, and without the clause employees could immediately take this knowledge to a competitor.
+
+Norwegian policymakers are currently discussing whether non-compete clauses should be more strictly limited or banned. Critics argue that such clauses restrict labor mobility and make it harder for new companies to enter the market. They point to technology clusters such as Silicon Valley, where non-compete clauses have historically been largely unenforceable, as evidence that innovation can thrive without them.
+
+Using economic theory, discuss whether the state should ban or restrict non-compete clauses.
+
+#+begin_goodanswer
+A good answer should use the Coasean benchmark. Good answers could also draw on Cost–Benefit Analysis. The core move is to treat the non-compete as a privately chosen contract term that is evidence of efficiency when the benchmark's conditions hold, and then ask whether they do here. A good answer recognises the clause's rationale — it can protect the firm's investment in training and knowledge-sharing, and so raise the joint surplus of firm and employee — and then works through the conditions under which such a private agreement may nonetheless be socially inefficient: whether the parties are sufficiently sophisticated to understand what they sign, whether the clause imposes costs on third parties who are not at the bargaining table (other employers and entrants, and ultimately consumers, through reduced mobility, entry, and innovation), and whether consent is meaningful. Strong answers weigh the investment-protection benefit against these external costs, consider whether narrower instruments could protect the firm's interest at lower cost to mobility.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Coasean benchmark and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+
+The object is a legal rule that bans or restricts post-employment non-compete clauses like ArcticAI's two-year restriction. The counterfactual is enforcing such clauses as written (freedom of contract).
+
+*Incentives and behavioral responses*
+
+The clause is meant to protect ArcticAI's investment in sharing proprietary know-how with the people who build its product. Suppose giving an engineer access to ArcticAI's methods and data raises what she can produce from 70 to 100. The difficulty is that an engineer who now carries that know-how is attractive to rivals, who may hire her away. Anticipating that she could leave and take the know-how to a competitor, ArcticAI will not share it in the first place — so without some protection the gain (70 to 100) is never realised. A non-compete removes that fear: ArcticAI can share the know-how and capture the gain, passing some of it to the engineer through pay. So the clause can raise the joint surplus of firm and employee and let a valuable investment happen — whether it is socially efficient depends on the benchmark conditions, which we now check.
+
+*Transaction costs and private ordering*
+
+Under the Coasean benchmark, a voluntary agreement between informed parties that does not affect outsiders is evidence of efficiency, so the starting point is no intervention. The agreement here is voluntary — no one is forced to sign — so meaningful consent is not the issue. Two of the benchmark's other conditions, however, could be violated.
+
+- /No external harm./ The clause keeps the engineer — and the know-how she now carries — away from every other firm. Rivals and entrants that could employ her are denied access, and the knowledge does not spread through the industry. That lost mobility and diffusion falls on firms, and ultimately consumers, who are not party to the contract, so ArcticAI and the engineer do not weigh it when they sign. This is the central external cost, and it must be set against the benefit the clause produces — the know-how sharing it makes possible (the 70-to-100 gain). The clause is socially inefficient when the value of the foregone access and diffusion exceeds that sharing benefit.
+- /Sophistication./ A non-compete binds the engineer for two years, before she can know the offers it will bar. Even a skilled employee may not fully understand or price this when she signs. To the extent she does not, her signature is a weak signal that the clause leaves her better off. One rationale for banning non-competes is thus if workers often sign such contracts against their interest without understanding what they sign.
+
+
+*Real costs and benefits*
+
+We compare the object — banning or restricting the clause — with the counterfactual of enforcing it.
+
+- *Benefit — better allocation of talent:* workers are no longer locked in, so they can move to the employers where they are most productive, and higher-value matches are realised.
+- *Benefit — entry, competition, and diffusion:* other firms and entrants gain access to skilled, experienced workers, and know-how spreads through the industry, supporting entry, competition, and innovation.
+- *Cost — weaker investment in and sharing of ideas:* unable to protect its know-how by blocking departures, the firm may develop fewer ideas or share them less fully with its employees, lowering productivity. How large this cost is depends on how easily the firm can protect its ideas by other means — NDAs, trade-secret and confidentiality law, garden leave: it is small where those tools work, and bites only where a genuine secret cannot be protected any other way.
+
+
+*Conditional conclusion*
+
+The case for banning or restricting non-competes is stronger the larger are the blocked-mobility and entry/innovation effects, and the weaker the firm's genuine need for the clause and where employees are unlikely to understand what they sign. It is weaker where the clause protects a genuine trade secret that cannot be safeguarded by narrower means, employees are sophisticated, and third-party effects are small.
+
+#+begin_quote
+/Aside — beyond what the question requires. I would not have expected this on the exam./ If the clause only protects ordinary training, it is probably a bad idea even for ArcticAI — provided the worker can buy her way out. Suppose a much better job comes along. Letting her take it creates value everyone can share: she (or her new employer) pays ArcticAI to release her, so ArcticAI still recoups the training and the worker still moves to the better job. A clause that simply blocks the move throws that shared value away. Secrets are different. A worker's time can be priced and paid for. A secret cannot — to show a buyer what it is worth, ArcticAI would have to reveal it, and once revealed it is given away. So ArcticAI cannot be paid for letting a secret out: the only way to keep its value is to keep the worker. That is why a non-compete can make sense for a secret but not for training. And because a training clause is not even in ArcticAI's own interest, there is little need to ban it: firms will mostly not use it in the first place. The one exception is the sophistication worry — if workers can be talked into signing clauses they do not understand, firms might impose them anyway, and then limiting such clauses protects the workers.
+#+end_quote
+#+end_examplesolution
+#+end_examquestion

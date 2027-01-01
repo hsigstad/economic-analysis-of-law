@@ -1,0 +1,362 @@
+#+TITLE: Interaction Principles for the Book
+#+AUTHOR: Henrik Sigstad
+#+LANGUAGE: en
+
+* Purpose of this document
+
+This document specifies the pedagogical principles and constraints governing
+interactive elements in this book.
+
+The book is not an interactive platform for its own sake. Interaction is used
+only where it enforces or supports economic reasoning. This document defines
+which forms of interaction are allowed, what pedagogical role they serve, and
+what they must not do.
+
+These principles apply across all chapters, foundations and applications alike.
+
+* Core pedagogical stance
+
+The book is designed to teach students how to reason about law using economic
+tools. The goal is not recognition or fluency, but structured analysis under
+explicit assumptions.
+
+Interaction is therefore used to:
+- force commitments before explanations,
+- make intermediate reasoning steps explicit,
+- train model instantiation and transfer across domains,
+- separate baseline reasoning from awareness-only extensions.
+
+Interaction is not used to:
+- increase engagement for its own sake,
+- personalize explanations,
+- replace student responsibility with automated guidance.
+
+* General design invariants
+
+All interactive features must satisfy at least one of the following:
+
+- Force the student to make a prediction or commitment
+- Force the student to instantiate a model (identify actions, benefits, sanctions, probabilities)
+- Force comparison across counterfactuals ("what changes if X?")
+- Expose an unjustified inference or assumption
+
+Any interaction that does none of these is not allowed.
+
+* Visibility and depth
+
+The argument structure of each chapter must remain visible even if all optional
+content is skipped.
+
+Always visible:
+- headings and subheadings
+- definitions and decision rules
+- core formulas
+- takeaways
+
+Optional depth is contained in boxes. Folding applies to boxes, not to the main
+text.
+
+* Box semantics (stable across the book)
+
+Each box type has a fixed pedagogical meaning. Box types are part of the
+pedagogical specification of the book and must be used consistently across
+chapters.
+
+** Assumptions
+
+- States the key assumptions under which the main conclusions of the chapter hold
+- Makes explicit how conclusions would change if an assumption were violated
+- Exam-relevant: students are expected to be able to state these assumptions and
+  explain their role in the analysis
+- Typically unfolded by default
+- Focuses only on assumptions whose relaxation would change at least one core
+  conclusion; not a list of all implicit background assumptions
+
+** Awareness
+
+- Covers non-exam content that students might wonder about or want to learn more about
+- Not required on the exam
+- Always folded by default
+- Box titles must name a concrete economic concept or question (e.g.
+  "Risk aversion", "Why lawsuits occur despite settlement")
+- May include assumption relaxations, robustness, limits of the model, and
+  tempting-but-wrong arguments
+- Defining characteristic: addresses student curiosity without being exam-testable
+
+** Worked examples
+
+- Full reasoning templates showing how to apply the framework step by step
+- Exam-facing
+- Emphasize structure and reasoning order rather than polished prose
+
+** Examples
+
+- Illustrative applications (numerical, conceptual, or institutional)
+- Exam-relevant
+- Skippable on a first read without breaking the main argument
+
+** Intuition
+
+- Explains economic mechanisms in plain language
+- Introduces no new claims, assumptions, or results
+- Supports understanding of the surrounding formal or structured analysis
+
+** Takeaways
+
+- Exactly one Takeaways box must appear in each chapter
+- The Takeaways box must appear at the very end of the chapter
+- Exam-facing: states the conclusions, decision rules, and analytical steps
+  that students are expected to be able to use on the exam
+- Serves as the chapter’s public interface: later chapters and the exam may rely
+  on the statements collected here
+- Contains only reusable rules, conditional statements, and structured reasoning
+  steps
+- Must not include examples, intuition, robustness, awareness material, or prose
+  summaries
+
+
+No other box types are permitted.
+
+* Baseline reasoning and the exam
+
+Each chapter has a single baseline reasoning path aligned with exam expectations.
+
+All content outside awareness-only boxes is exam-relevant unless explicitly
+stated otherwise. Students should never have to guess what "counts".
+
+There is no separate "exam mode". Robustness and assumption-relaxation material
+is visually and structurally separated instead.
+
+* Assumptions as first-class objects
+
+Assumptions are part of the reasoning state, not footnotes.
+
+Rules:
+- Baseline assumptions must be stated explicitly
+- Assumption relaxations must never silently alter conclusions elsewhere
+- Relaxations appear only in awareness-only boxes
+
+If relaxing an assumption would change a conclusion, this must be signaled
+clearly.
+
+* Commitment before explanation
+
+Wherever a core model, formula, or decision rule is introduced, students should
+first attempt to:
+
+- predict its form,
+- assemble its components,
+- or state it verbally.
+
+This applies in particular to:
+- expected value expressions,
+- decision thresholds,
+- core inequalities.
+
+Derivation gates should be simple and structural, not algebraic.
+
+* Model instantiation over memorization
+
+Applications must train the same reusable skill:
+
+1. Identify the action
+2. Identify the private benefit
+3. Identify the sanction
+4. Identify the probability of sanction
+
+Textual explanations may expand only after this mapping is attempted.
+
+* Widgets
+
+Widgets are comparative-statics tools, not simulations.
+
+Rules:
+- Widgets must require a prediction before manipulation
+- Widgets must allow parameters to be held fixed
+- Widgets must map parameters explicitly to economic objects
+- Widgets must not introduce new models or assumptions
+
+Widgets reinforce models; they do not replace them.
+
+* Activation Questions and Commitment Gates
+
+Activation questions are the primary mechanism for enforcing active engagement
+with prerequisite concepts.
+
+** Purpose and scope
+
+Activation questions force students to demonstrate understanding of prerequisite
+material before accessing chapter content.
+
+Rules:
+- *Mandatory in application chapters:* Every application chapter must include
+  exactly one activation question
+- *Not used in foundation chapters:* Foundations chapters do not require
+  activation questions
+- *Placement:* Activation questions appear after the exam-style question block
+  and before the main substantive content begins
+
+** Pedagogical role
+
+Activation questions serve three functions:
+
+1. *Commitment before access:* Students must engage with prerequisite concepts
+   before reading chapter content
+2. *Prerequisite verification:* Questions test understanding of the foundations
+   listed in the chapter orientation box
+3. *Active retrieval practice:* Answering forces recall and application of
+   prior material
+
+** Design constraints
+
+Activation questions must:
+- Test understanding of one or more prerequisite foundations
+- Have clear correct/incorrect explanations
+- Allow retry on incorrect answers
+- Lock chapter content until answered correctly (when activation mode is enabled)
+
+Activation questions must not:
+- Test new material introduced in the current chapter
+- Require information from later chapters
+- Be trivially answerable without understanding the prerequisite
+
+** Question types
+
+Two question types are supported:
+
+1. *Multiple choice (radio):* Exactly one correct answer
+2. *Check all that apply (checkbox):* Multiple correct answers required
+
+** Integration with activation mode
+
+Students can toggle activation mode on/off:
+- *Mode off:* Questions are optional, all content accessible
+- *Mode on:* Chapter content is locked until question answered correctly
+
+This preserves student agency while enforcing engagement for those who choose
+the gated learning path.
+
+** Content locking behavior
+
+When activation mode is enabled:
+- Content in the same chapter appearing after the activation question is locked
+- The lock extends until the end of the chapter
+- Other chapters remain accessible (non-linear navigation preserved)
+- Progress persists across sessions via localStorage
+
+* Exam Questions
+
+Exam questions are end-of-chapter practice problems that model complete
+application of the chapter's analytical framework.
+
+** Purpose and placement
+
+Exam questions appear at the very end of each application chapter, after the
+Takeaways box. They serve as the chapter's practice interface.
+
+Rules:
+- *Mandatory in application chapters:* Every application chapter must include at
+  least one exam question (no maximum)
+- *Not used in foundation chapters:* Foundations chapters do not include exam
+  questions
+- *Placement:* Exam questions appear in a dedicated section titled "Exam
+  Questions" at the very end of the chapter
+
+** Pedagogical role
+
+Exam questions serve three functions:
+
+1. *Practice application:* Students practice applying the chapter's framework to
+   exam-style problems
+2. *Reasoning templates:* Worked solutions model the complete reasoning process
+   expected on the exam
+3. *Self-regulation support:* Guided structure ("How to answer" + "Example
+   solution") helps students develop independent problem-solving skills
+
+** Structure of each exam question
+
+Each exam question contains three components:
+
+1. *Question text* - An exam-style problem, initially collapsed
+2. *How to answer* - Step-by-step guidance for approaching the question
+   (collapsed by default, expands freely without confirmation)
+3. *Example solution* - Full worked solution (collapsed by default, requires
+   confirmation before revealing)
+
+** Learning friction requirement
+
+The "Example solution" component must implement a two-stage confirmation gate:
+
+*Stage 1:*
+"Have you attempted this question yourself?" [Yes / No]
+
+*Stage 2 (if No):*
+"Example solutions are most valuable after you've attempted the question
+yourself. Are you sure you want to see the solution now?" [Yes / No]
+
+This friction:
+- Encourages students to attempt questions independently before viewing solutions
+- Uses calm, non-moralizing language (learning nudge, not enforcement)
+- Preserves student agency (they can still view the solution if desired)
+
+** Difference between "How to answer" and "Example solution"
+
+*How to answer:*
+- General framework steps for approaching this type of question
+- Identifies what to look for and what order to work in
+- Does not reveal the answer or perform calculations
+- Students should read this before attempting the question
+
+*Example solution:*
+- Complete worked solution showing all reasoning steps
+- Includes specific calculations and justifications
+- Models the level of detail expected on the exam
+- Students should attempt the question before viewing this
+
+** Design constraints
+
+Exam questions must:
+- Test application of the chapter's core framework
+- Model complete exam-style reasoning
+- Have clear, specific problem statements
+- Include both guidance (how to answer) and complete solution (example solution)
+
+Exam questions must not:
+- Introduce new concepts not covered in the chapter
+- Test memorization rather than application
+- Provide only partial solutions or hints
+
+* Wrong reasoning as an object of study
+
+The book explicitly includes plausible but incorrect arguments.
+
+Rules:
+- Wrong arguments must be clearly labeled
+- Each must include a short explanation of why it fails
+- They live in awareness-only boxes
+- They must never contaminate baseline reasoning
+
+* Changing assumptions anchor
+
+Chapters may include a dedicated section titled "Changing assumptions".
+
+This section:
+- appears after the core analysis,
+- contains only awareness-only boxes,
+- may be minimal or empty.
+
+The presence of the anchor improves navigability; it does not mandate content.
+
+* Scope discipline
+
+Local interaction ideas are allowed only if they generalize across chapters or
+clearly instantiate an existing pattern.
+
+Consistency across the book is more important than novelty within a chapter.
+
+* Final principle
+
+Interaction is used to shape reasoning behavior, not to add content.
+
+If a student masters the interaction patterns in one chapter, they should
+already know how to read the next.

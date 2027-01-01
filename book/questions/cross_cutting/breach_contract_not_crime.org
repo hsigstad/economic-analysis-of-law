@@ -1,0 +1,53 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq5
+#+begin_examquestion
+#+EXAM_TITLE: Breach of Contract Not a Crime
+#+PROPERTY: chapter 11
+#+PROPERTY: source Question bank
+#+PROPERTY: points 20
+
+You advise VoltCell AS, a company that develops and manufactures advanced batteries for electric vehicles. It has just developed a new high-performance battery cell, the "VX-900." The specialized cathode material required for the VX-900 is exclusively supplied by Nordic Cathode Materials AS. VoltCell is about to sign a long-term supply agreement with Nordic Cathode Materials. But it is worried that the supplier might fail to consistently supply the amount of cathode material necessary for large-scale production.
+
+If Nordic Cathode Materials does not supply the cathode material as promised, nobody can be held criminally liable. Why is breach of contract not a crime? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Cost–Benefit Analysis. The answer identifies that criminal law is mainly used where ordinary civil liability is unlikely to deter because the probability of detection and successful enforcement \(p\) is substantially below 1, so expected sanctions \(pS\) may be too small unless sanctions are made very large. It then contrasts contract breach, which is typically observable to the promisee and therefore often has a much higher \(p\), making compensatory (expectation) damages a sufficient incentive device and allowing “efficient breach” (breach only when performance would destroy surplus). Stronger sanctions like imprisonment or punitive damages are discussed as creating real social costs and chilling valuable contracting, with a caveat that hidden or hard-to-prove breaches weaken the case for relying only on civil remedies.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is the legal choice to treat non-performance of a supply contract (Nordic Cathode Materials failing to deliver the cathode material) as a matter for contract law (civil liability, typically compensatory damages), rather than as a crime (criminal liability with harsher sanctions such as fines or imprisonment). The counterfactual is a regime in which breach of contract is criminalized.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, a party’s choice to breach depends on the private benefit from breaching \(B\) (e.g., saving production costs, selling the cathode material elsewhere) versus the expected sanction \(pS\), where \(p\) is the probability the sanction is imposed and \(S\) is its magnitude.
+
+Crimes like theft share a key feature: \(p\) is often well below 1 because conduct can be hidden and offenders may “get away with it.” If theft yields \(B=100\) and \(p=0.2\), then to deter it you would need \(S\) large enough that \(pS \ge B\), i.e. \(S \ge 500\). That logic helps explain why criminal law relies on harsh sanctions: civil damages alone may not deter when \(p\) is low.
+
+By contrast, many contract breaches—especially failure to deliver a promised input under a long-term supply agreement—are hard to conceal from the buyer. If Nordic Cathode Materials does not deliver, VoltCell likely observes the shortfall quickly and can sue or invoke contract remedies, so \(p\) is often close to 1. Then compensatory (expectation) damages can create adequate deterrence: Nordic Cathode Materials anticipates it will have to pay for the buyer’s loss, and so it will not breach when breach is inefficient.
+
+This connects to “efficient breach.” If expectation damages require the breacher to internalize the promisee’s loss, Nordic Cathode Materials will breach if and only if the private gains from reallocating the cathode material exceed the buyer’s loss—i.e., when the breach is efficient (in the sense that the breacher could compensate the promisee and still be better off). If instead breach were treated like a crime with additional punishment (prison, punitive damages, extra fines), Nordic Cathode Materials might perform even when performance destroys surplus, because the expected sanction \(pS\) becomes too large relative to the real social cost of non-performance.
+
+Finally, criminalization can change behavior on an earlier margin: willingness to contract. If breach is criminal, parties may avoid long-term contracts, draft overly rigid agreements, or invest less, because the downside risk of inadvertent or opportunistic non-performance becomes much more severe. That reduction in contracting and investment is typically inefficient relative to the Coasean benchmark in which parties are free to allocate risks and remedies by agreement.
+
+*Real costs and benefits*
+- *Expected production disruption and expected harm from non-delivery:* Civil liability with expectation damages already pushes Nordic Cathode Materials to internalize the buyer’s loss when \(p\) is high. Additional criminal sanctions reduce breaches further, but mainly by deterring breaches that would have increased total surplus (deterring efficient breach).
+- *Precaution/compliance and over-performance costs:* Criminalization induces excessive “over-compliance” (e.g., costly precaution to avoid any risk of shortfall, inefficiently rigid allocation of inventory) and may force performance even when switching uses of the cathode material would save real resources.
+- *Enforcement and adjudication costs:* A criminal regime requires public investigation, prosecution, and adjudication resources in addition to (or instead of) private civil litigation. These are real resource costs, not just transfers.
+- *Chilling of contracting and investment:* If breach exposes managers to criminal liability, firms may contract less, choose shorter terms, or avoid specialized reliance investments, reducing gains from trade in settings like long-term supply for battery production.
+- *Cost of imprisonment (if used):* Incarceration is a large real resource cost (and removes productive capacity), which is hard to justify when civil remedies already provide strong incentives.
+
+Damages and fines themselves are transfers (from Nordic Cathode Materials to VoltCell or the state) and are not counted as real social costs in the cost–benefit accounting, though they matter for incentives through \(S\).
+
+*Verifiability and enforcement*
+The core difference is typically \(p\). For many crimes \(p\) is low because detection and proof are difficult. For many contract breaches (like not delivering an input under an ongoing agreement), non-performance is quickly observed and documented, so \(p\) is often high. When \(p\) is high, raising \(S\) through criminal sanctions is less necessary for deterrence and more likely to create over-deterrence and other real costs.
+
+A complication is that not all breaches are easy to detect or prove (e.g., hidden quality shading, subtle under-delivery, or breaches masked by complex supply chains). In those cases \(p\) may be meaningfully below 1, so expectation damages may under-deter unless coupled with stronger enforcement tools or sanctions.
+
+*Transaction costs and private ordering*
+Under the Coasean benchmark/Coasean logic, voluntary contracting is generally evidence of efficiency when parties are informed and third-party effects are limited. A contract-law regime lets parties choose terms, monitoring, and remedies (including liquidated damages, auditing, and termination clauses) to address foreseeable supply risk. Criminalization limits this private ordering by imposing non-waivable public sanctions, and the resulting fear of criminal exposure can discourage efficient contracting even when parties could have priced and allocated the risk contractually.
+
+*Conditional conclusion*
+Breach of contract is typically not a crime because, in many contract settings, breach is readily detected and enforced (high \(p\)), so compensatory remedies can deter inefficient breach while still allowing efficient breach. Criminal sanctions would add substantial real costs (public enforcement, over-compliance, imprisonment) and would likely deter valuable contracting and relationship-specific investment. If, however, the relevant breach is systematically hard to detect or prove (low \(p\))—for example, hidden quality reduction—then the case for stronger sanctions (or stronger enforcement mechanisms) becomes relatively stronger than in the standard “missed delivery is obvious” scenario.
+#+end_examplesolution
+#+end_examquestion

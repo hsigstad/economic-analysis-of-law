@@ -1,0 +1,167 @@
+** Information and Verifiability
+:PROPERTIES:
+:CUSTOM_ID: information-verifiability
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- Asymmetric information
+- Adverse selection problem
+- Moral hazard problem
+- Observable versus verifiable (distinction)
+- Disclosure, screening, signaling (standard responses)
+
+*Used in:*
+- [[#limits-private-order][Limits of Private Ordering]]
+- [[#designing-contracts][Designing Good Contracts]]
+- [[#corporate-governance][The Controlling Owner]]
+
+#+end_foundationorientationbox
+
+
+Legal rules operate in environments where information is incomplete and unevenly
+distributed. Parties differ in what they know about relevant facts, and courts face
+institutional limits in determining what actually occurred. These informational
+constraints are a central reason why private ordering may fail and why legal
+institutions matter.
+
+Information problems shape incentives, contract design, enforcement, and
+institutional structure across all areas of law. They influence what parties can
+credibly promise, what behavior can be verified, and which disputes can be resolved
+through legal processes.
+
+This chapter introduces a small set of information-related concepts that recur
+throughout the book. The goal is not to model information in detail, but to identify
+the core distinctions that legal institutions must work with in practice.
+
+*** Asymmetric Information
+:PROPERTIES:
+:CUSTOM_ID: asymmetric-information
+:END:
+
+Information may be *symmetric* or *asymmetric*. Information is symmetric when all
+relevant parties share the same knowledge about characteristics, actions, or states of
+the world. It is *asymmetric* (/asymmetrisk/) when one party knows something that another party does not.
+
+Asymmetric information is pervasive in legal and economic settings. Sellers often know
+more about product quality than buyers, borrowers know more about their risk than
+lenders, and agents know more about their effort than principals.
+
+Information matters because it affects incentives. When relevant characteristics or
+actions are hidden, individuals may behave differently than they would under full
+information. Anticipating this, other parties adjust their behavior, prices, or willingness
+to contract. Efficient exchange or cooperation may fail even when it would be mutually
+beneficial under full information.
+
+Throughout the book, information asymmetry is treated as a background constraint on
+legal and institutional design rather than as an exception.
+
+*** Adverse Selection and Moral Hazard
+:PROPERTIES:
+:CUSTOM_ID: adverse-selection-moral-hazard
+:END:
+
+Asymmetric information gives rise to two canonical problems that differ by *timing*.
+
+*Adverse selection* (/ugunstig utvalg/) arises when one party has private information about relevant
+characteristics *before* a transaction or relationship begins. Because uninformed
+parties cannot distinguish types, contracts or prices may be distorted, and mutually
+beneficial transactions may not occur.
+
+Examples include hidden product quality, private information about risk in insurance,
+or private information about ability in labor markets.
+
+*Moral hazard* (/moralsk risiko/) arises when one party's *actions* after a transaction are imperfectly
+observed. When effort, care, or compliance cannot be monitored or verified, parties may
+take actions that benefit themselves while imposing costs on others.
+
+Examples include hidden effort by employees, hidden precaution by injurers, excessive
+risk-taking by borrowers, or opportunistic behavior by managers.
+
+The distinction matters because the two problems call for different institutional
+responses. Adverse selection primarily motivates *ex ante* mechanisms such as screening
+and disclosure, while moral hazard motivates *ex post* incentives, monitoring, and
+sanctions.
+
+Many legal rules can be understood as responses to one or both of these problems.
+
+*** Observability vs. Verifiability
+
+A central constraint in law and economics is the distinction between *observability* and
+*verifiability*.
+
+An action or outcome is *observable* (/observerbar/) if relevant parties can see or infer that it
+occurred. It is *verifiable* (/verifiserbar/) if it can be demonstrated to a court using admissible evidence
+and applicable legal standards.
+
+Verifiability is therefore an institutional concept, not a purely factual one. It depends
+on evidentiary rules, procedural constraints, and the capacity of courts and enforcement
+agencies.
+
+Many promises, actions, or states of the world may be observable to the parties involved
+yet difficult or impossible to verify legally. Anticipating this, rational parties adjust
+contract design, documentation, and governance structures.
+
+Verifiability constraints help explain why legal agreements rely heavily on objective,
+documentable events rather than subjective assessments of effort, intent, or quality.
+They also explain why legal systems emphasize formality, records, and standardized
+procedures.
+
+Across the book, limits of verifiability play a central role in explaining contract
+incompleteness, enforcement design, and institutional choice.
+
+*** Standard Responses to Asymmetric Information
+
+When information is asymmetric, parties and legal systems rely on a small set of
+standard mechanisms to mitigate or manage informational gaps.
+
+*Disclosure* (/opplysningsplikt/) requires one party to reveal information to another. Mandatory disclosure
+is common when one party systematically holds superior information. Disclosure can
+reduce adverse selection but is costly and imperfect, especially when information is
+complex or strategically framed.
+
+**** Screening
+:PROPERTIES:
+:CUSTOM_ID: screening
+:END:
+
+*Screening* occurs when the less informed party designs choices that induce the informed
+party to reveal information through behavior. Contract menus, procedural requirements,
+and eligibility criteria often serve screening functions.
+
+**** Signaling
+:PROPERTIES:
+:CUSTOM_ID: signaling
+:END:
+
+*Signaling* (/signalisering/) occurs when the informed party voluntarily undertakes a costly action to
+convey information about itself. For signals to be credible, they must be less costly for
+high-quality or compliant types than for others.
+
+Legal rules interact with all three mechanisms by mandating disclosure, shaping which
+signals are legally meaningful, and constraining the design of screening devices.
+
+*** Second-Best Enforcement and Institutional Design
+
+Because information is imperfect and verifiability is limited, legal rules operate in a
+second-best world. Perfect accuracy is unattainable, and enforcement is costly.
+
+As a result, legal institutions trade off accuracy, enforcement costs, and behavioral
+responses. Formal requirements, evidentiary thresholds, and procedural rules are not
+designed to uncover the truth in every case, but to create workable incentives under
+informational constraints.
+
+The concepts in this chapter provide a common language for understanding how law
+responds to hidden information across contracts, corporate governance, torts, criminal law, and civil
+procedure. Later chapters reuse these ideas rather than reintroducing them
+in isolation.
+
+*** Sources
+
+- Adverse selection — how hidden information about quality can unravel a market — is due to Akerlof (1970).
+- The analysis of hidden action (moral hazard) is due to Holmström (1979), and the distinction between what parties observe and what a court can verify to Hart and Moore (1988).
+- The two standard responses to hidden information were originated separately: signaling by Spence (1973) and screening by Rothschild and Stiglitz (1976).
+
+Full citations are in the [[#references][References]].
+

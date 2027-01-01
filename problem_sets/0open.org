@@ -1,0 +1,232 @@
+#+TITLE: Assignment
+#+SUBTITLE: Open Assignment
+#+DATE: Deadline: Nov 18 2026
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+Select any legal rule that you are interested in (see examples below)
+and answer the following questions:
+
+1. How does the legal rule affect the incentives and behavior of the
+   agents involved?
+2. Can you think of any economic explanation for why this legal rule
+   exists? (I.e., are there reasons to believe that the rule leads to
+   economically efficient outcomes?)
+3. How should the rule be interpreted if we want efficient outcomes?
+   For instance, in tort law, "negligence" should be interpreted as a
+   level of precaution so low that the cost of increasing precaution
+   is lower than the benefit in terms of reduced expected accident
+   costs. Are there terms
+   related to the legal rule you selected that could be similarly
+   interpreted? (You can skip this question if your legal rule does
+   not allow for different interpretations).
+4. Can you think of any examples where the legal rule could lead to
+   *inefficient* outcomes? Explain using economic theory. How could
+   the legal rule be adapted or reinterpreted to avoid this
+   inefficiency?
+5. In general, how could the rule be designed to make it most
+   efficient?
+
+You might not be able to answer all these questions, but try as best
+as you can. Use of external resources is encouraged as long as they
+are appropriately cited. You should work on this open assignment
+throughout the semester. Feel free to select a topic that you think
+might be relevant for your master's thesis or future career.
+
+* Example Legal Rules
+
+These example rules are just to get your imagination going. You are by
+no means restricted to select any of these rules. You can select any
+legal rule from any country you wish. If you select a rule that we
+discuss in class, your analysis is expected to go beyond what we have
+done in the lectures. \bigskip
+
+*Suggestion:* Review your past law courses and look for legal rules
+that you find particularly puzzling or that you are interested in
+learning more about.
+
+** Civil procedure (sivilprosess)
+
+  - Rules on who pays for lawsuits
+  - Burden of evidence rules (bevisbyrde)
+  - Class action (gruppesøksmål)
+  - Incentive contracts for lawyers (e.g., why not allowed in Norway)
+  - Generalist versus specialist judges (tilfeldighetsprinsippet)
+  - The adversary principle (kontradiktorisk prinsipp)
+  - Appeals
+    - Rules about which decisions can be appealed and which are final
+    - Rules about who pays for appeals
+    - Appeal "filtering" (ankesiling)
+  - ...
+    
+  #  - Appeal deposits (
+  #  - Why exactly three levels (trial court, appeal court, supreme
+  #    court / tingrett, lagmannsrett, høyesterett)?
+
+
+
+#   - Common in many countries but not allowed in Norway: ("En advokat må
+#     ikke inngå avtale med klienter eller andre om at han skal motta et
+#     salær på prosent- eller andelsbasis i forhold til sakens resultat
+#     eller gjenstand"; Regler for god advokatskikk, 3.3)
+
+** Criminal procedure (straffeprosess)
+
+  - Inadmissible evidence (hearsay, character evidence, ...)
+  - Beyond reasonable doubt (utenfor enhver rimelig tvil)
+  - Requiring proof of "intent" (forsett)
+  - Dolus eventualis (eventualitetsforsett)
+  - Statute of limitations (foreldelse)
+  - Jury and lay judges (lekdommere)
+  - Double jeopardy/Non bis in idem (forbud mot dobbeltstraff)
+  - Faktisk uvitenhet 
+  - Corporate crime (foretaksstraff)
+  - ...
+    
+** Tax law (skatterett)
+
+  - Corporate taxation (selskapsskatt)  
+  - Value added tax (merverdiavgift)
+  - Inheritance tax (arveavgift)
+  - Property taxation (eiendomsskatt, grunnrenteskatt)
+  - Wealth tax (formuesskatt)
+  - ...
+
+** Contract law (kjøpsrett, avtalerett)
+
+- Default rules of law (deklaratorisk lovgivning)
+- Implication of terms of contract (utfylling)
+- Acceleration clauses (forfallsklausuler)
+- Heving
+- Rule of ambiguity (uklarhetsregelen)
+- Right of pre-emption (forkjøpsrett)
+- Disclaimer clauses (fraskrivelsesklausuler)
+- Guarantee (garanti)
+- Lemping
+- Reliance/expectation damages (negativ/positiv kontraktsinteresse)
+- Principle of simultaneous exchange of performance (samtidighetsprinsippet)
+- Stoppage in transitu (stansningsrett)
+- Loss guarantees (tapsgarantier)
+- Duty to inspect (undersøkelsesplikt)
+- Replacement vs repair of defective goods (omlevering vs retting)
+- Right to cancel (avbestillingsrett)
+- Right to withdraw (angrerett)
+- Offer and acceptance (offer og aksept)
+# - Consent (samtykke)
+# - Valid Contract (Gyldig kontrakt)
+- Duty of loyalty (lojalitetsplikt)
+# - Duty to Negotiate (Forhandlingsplikt)
+- Powers of attorney (fullmakter)
+- Unreasonable terms (urimelige vilkår)
+- Force majeure
+
+  #  (konkret uftylling) (im)perfekt oppfyllelsesinteresse, kontraktshull, 
+
+** Tort law (erstatningsrett)
+
+- Rules for calculating damages (regler for erstatningsutmåling)
+- Apportionment of liability (skadefordelingsprinsippet)
+- Causation (årsakssammenheng)
+- Contributory negligence
+- Comparative negligence
+# - Intentional torts (forsettlig skade)
+- Duty to mitigate damages (plikt til å begrense skader)
+- Vicarious liability
+- Insurance coverage (forsikringsdekning)
+- Subrogation (subrogasjon)
+- ...
+
+** Labor law (arbeidsrett)
+
+  - Job security (oppsigelsesvern)
+  - Freedom of contract (avtalefrihet)
+  - Minimum wage (minstelønn)
+  - Equal pay principle (likelønnsprinsippet)
+  - Mass layoff (masseoppsigelse)
+  - Overtime pay (overtidsbetaling)
+  - Collective bargaining agreement (tariffavtale)
+  - Tvungen lønnsnemnd
+  - ...
+
+# unemployment benefit (arbeidsløshetstrygd)
+
+** Corporate governance (selskapsrett)
+
+  - Limited liability (begrenset ansvar)
+  - Piercing the coroporate veil (personlig ansvar)
+  - Equal treatment of shareholders (likebehandling av aksjonærer)
+  - Accounting obligation (regnskapsplikt)
+  - Separation of ownership and control (separasjon mellom eierne og ledelse)
+  - Duty of loyalty (lojalitetsplikten)
+  # Corporate Social Responsibility (Selskapssosialt ansvar)
+  - Compliance
+  - ...
+    
+** Environmental law (miljørett)
+
+  - Fines versus injunctions
+  - Precautionary principle (forsiktighetsprinsippet)
+  - Polluter pays (forurenseren betaler)
+  - ...
+
+** Financial law (panterett, finansmarkedsrett, pengekravsrett)
+
+  - Rules against insider trading (regler mot innsidehandel)
+  - Reporting obligation for insiders (primærinnsideres meldeplikt)
+  - Securities regulation (regulering av verdipapirer)
+  - Public offering (offentlig emisjon)
+#  - Securities Registration (Registrering av verdipapirer)
+#  - Market Manipulation (Markedsmanipulasjon)
+#  - Investor Protection (Investorbeskyttelse)
+#  - Disclosure requirements (krav til åpenhet)
+#  - Proxy Voting (Fullmaktstemming)
+  - Rules on financial reporting (regler om finansiell rapportering)
+  - Anti-Money Laundering regulations (regler mot hvitvasking)
+  - Security interest (panterett)
+  # - Security Agreement (sikkerhetsavtale)
+#  - Priority of Security Interests (Prioritet for panteretter)
+#  - Repossession (Inndragning)
+  - Foreclosure (tvangsauksjon)
+  - Right of seizure (beslagsrett)
+  - Debt validation (gjeldsvalidering)
+  - Debt settlement (gjeldsforlik)
+  - Garnishment (lønnstrekk)
+  - ...
+
+** Bankruptcy law (konkursrett)
+
+  - Priority claims/preferential debt (prioriterte krav)
+  - Konkurskarantene
+  - Creditor preference (kreditorbegunstigelse)
+  # - Automatic Stay (Automatisk opphold)
+  - ...
+
+** Property law (tingsrett)
+
+ - Eminent domain (ekspropriasjon)   
+ - Adverse possession (hevd)
+ - Common ownership (sameie)
+ - Zoning (reguleringer av arealbruk)
+ - Trespass and nuisance
+ - ...
+
+** Antitrust (konkurranserett)
+
+- Prohibition against unreasonable prices (forbud mot urimelige priser)
+- De minimis agreements (bagatellavtaler)
+- ...
+
+** Intellectual property (immaterialrett)
+
+  - Copyright (opphavsrett)
+  - Patents (patenter)
+  - Fair use
+  - ...
+
+** Insurance law (forsikringsrett)
+
+  - ...
+

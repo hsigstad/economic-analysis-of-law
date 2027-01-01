@@ -1,0 +1,1730 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:05:53,342 --> 00:06:05,091
+Okay, welcome to the last lecture of topics in economic analysis of law. 
+We're going to go over the solution to problem set four, and then we're
+
+3
+00:06:05,131 --> 00:06:10,354
+going to have a session about using notebook LL for exam preparation.
+
+4
+00:06:14,137 --> 00:06:24,424
+So question one was the question about the hotel recommendation 
+platform. The real case is bookings.com
+
+5
+00:06:26,585 --> 00:06:28,245
+with these two clauses.
+
+6
+00:06:30,946 --> 00:06:44,050
+Here you see the actual booking.com which was the actual platform in the 
+case. You can see here this hotel listed here. The hotel might have their
+
+7
+00:06:44,110 --> 00:06:57,911
+own website where they also have a price. The first clause was a rule that 
+said the hotel cannot have a lower price here than they pose on the
+
+8
+00:06:57,931 --> 00:06:58,312
+platform.
+
+9
+00:07:04,053 --> 00:07:05,293
+So in my solution,
+
+10
+00:07:08,074 --> 00:07:22,454
+and I think we already discussed this last week as well, the one 
+incentive issue here is that the hotel will have incentives to post a
+
+11
+00:07:22,474 --> 00:07:36,583
+lower price on their own site because if the travelers they book through 
+booking.com then 20 euros say will go to booking.com I mean maybe it's
+
+12
+00:07:36,983 --> 00:07:48,390
+more than that but there is a share that goes to booking.com and the hotel 
+keeps less so the hotel here can post on their own website at 90 and they
+
+13
+00:07:48,430 --> 00:08:01,112
+can hope the travelers searching booking.com can find them there and 
+then go to their site and book at their site and the traveler will gain in
+
+14
+00:08:01,132 --> 00:08:09,554
+this case 10 euros, the hotel will gain 10 euros and the platform will not 
+get any payment.
+
+15
+00:08:13,856 --> 00:08:23,376
+So this could potentially be a problem and that's sort of the 
+justification for having this clause A. for Clause B in the first place.
+
+16
+00:08:24,536 --> 00:08:33,699
+Because if the travelers are just going to do that, Booking.com is not 
+going to be paid for the services they provide. And arguably they
+
+17
+00:08:33,739 --> 00:08:46,943
+provide the service that is useful. They help travelers find hotels. 
+Also, if we're thinking about competition, they probably also, these
+
+18
+00:08:46,983 --> 00:08:47,703
+kinds of platforms,
+
+19
+00:08:53,990 --> 00:09:08,395
+hotels and so it's a could be many benefits of having this type of 
+platforms and if travelers can just skip the fee maybe this kind of
+
+20
+00:09:08,415 --> 00:09:18,919
+platform will not be able to to run so that is sort of the the one incentive 
+setup here
+
+21
+00:09:23,409 --> 00:09:32,634
+The other, so in my answers I usually start with the discussion of the 
+incentives and the behavior, and then after that we talk about the costs
+
+22
+00:09:32,694 --> 00:09:39,197
+and the benefits. So here is the second type
+
+23
+00:09:39,278 --> 00:09:54,907
+of behavior that I discuss in my answer, which is sort of the competition 
+between the platform and other platforms. And this is sort of, mostly
+
+24
+00:09:54,987 --> 00:10:06,751
+relevant for clause B, which was the rule that the hotel can also not post 
+a lower price on hotels.com.
+
+25
+00:10:07,632 --> 00:10:19,756
+So assume we start in a situation where the hotel posts for 100 euros in 
+both bookings.com and hotels.com, they both charge
+
+26
+00:10:41,804 --> 00:10:44,344
+I assume
+
+27
+00:10:46,165 --> 00:10:51,446
+that people will
+
+28
+00:10:54,186 --> 00:11:04,008
+behave differently, that it would be good for the motel to have a lower 
+price, that they would probably have that either way on booking them
+
+29
+00:11:04,028 --> 00:11:08,309
+home. If that is like army work, would that still be right, or is it still a 
+lie? Yeah, so here is a bit, this is sort of a bit of a trick question,
+
+30
+00:11:08,329 --> 00:11:16,554
+because either you see this point or not. Yeah. So maybe for an exam 
+question, it's not so ideal because you're so punished for not seeing
+
+31
+00:11:16,574 --> 00:11:19,438
+this idea. So maybe...
+
+32
+00:11:25,026 --> 00:11:28,170
+Okay, so can you explain that point a bit more?
+
+33
+00:12:24,413 --> 00:12:34,196
+Yes. Okay. I think so. Certainly it's important to an important part 
+here is that on booking.com you have many different hotels and by
+
+34
+00:12:34,276 --> 00:12:39,538
+posting there, the travelers will see all the prices or they have 
+incentives to lower the price.
+
+35
+00:12:56,138 --> 00:13:02,963
+Yeah, but the smartest travelers will go into booking.com and choose 
+the cheapest one at booking.com, and then they will go on the site of the
+
+36
+00:13:03,003 --> 00:13:11,830
+hotel and get a discount on that. But then we would assume that every 
+traveler is the smartest traveler. Yeah, which is something that is
+
+37
+00:13:11,850 --> 00:13:20,897
+going to be potentially an important factor, like how many travelers 
+are really that smart and skip booking.com. Yeah.
+
+38
+00:13:42,274 --> 00:13:47,399
+Okay, so the other thing, or if there's more.
+
+39
+00:13:51,583 --> 00:13:57,409
+The other type of behavior is the sort of interaction between these 
+different portals.
+
+40
+00:13:59,692 --> 00:14:04,517
+The question here is, would these,
+
+41
+00:14:13,860 --> 00:14:17,782
+in the level of commissions they charge and
+
+42
+00:14:21,325 --> 00:14:31,811
+if there is no such clause that as clause b then they have hotels.com have 
+incentives to charge a lower commission if so if that is sufficient to
+
+43
+00:14:31,851 --> 00:14:41,477
+cover their costs and and they can steal travelers from booking.com 
+because travelers because if they charge a lower commission then
+
+44
+00:14:41,497 --> 00:14:52,097
+scandic can post at the lower price there. If Scandic posts at 95 in 
+hotels.com, they keep 85
+
+45
+00:14:52,757 --> 00:15:02,882
+after paying the commission. So they gain more than posting 100 at 
+booking.com. So the hotel has incentive to
+
+46
+00:15:05,904 --> 00:15:15,618
+post a lower price here. And that means that travelers are going to go to 
+hotels.com because they will realize that the prices tend to be cheaper
+
+47
+00:15:15,638 --> 00:15:23,543
+there. And that puts competitive pressure on booking.com to also lower 
+their commission. So in this way,
+
+48
+00:15:27,666 --> 00:15:35,811
+without such a thing as clause B, the portals can compete on the 
+commission in order to attract customers to there.
+
+49
+00:15:39,998 --> 00:15:53,681
+But if there is something like clause B, then hotels.com cannot, then 
+Scandic cannot post a lower price at hotels.com. Hotels.com, they can
+
+50
+00:15:53,721 --> 00:16:05,004
+charge a lower commission and that would be good for Scandic. So maybe it 
+could sort of help attract hotels to list on hotels.com, but it's
+
+51
+00:16:05,044 --> 00:16:15,306
+possible that they would have listed there anyway, even if the price is 
+20 because some travelers they use this portal so it's better to be there
+
+52
+00:16:15,326 --> 00:16:24,012
+than to not be there so it's it's not clear that charging a lower 
+commission is going to help that much for attracting hotels to post
+
+53
+00:16:24,052 --> 00:16:28,695
+there and it's certainly not going to help getting the travelers 
+because
+
+54
+00:16:45,112 --> 00:17:00,401
+weekend this weekend they would put them on so they can attract like the 
+spontaneous travelers and if they have this cost they cannot give a very
+
+55
+00:17:00,481 --> 00:17:03,443
+cheap price on this site
+
+56
+00:17:17,222 --> 00:17:18,034
+and these sites work.
+
+57
+00:17:46,237 --> 00:17:49,579
+Okay, so the point here is that there is really no reason to cut the 
+commission
+
+58
+00:17:52,201 --> 00:18:02,528
+once booking.com has this clause, which means that the commission is 
+going to be high, they're not competing on the commission, and in the
+
+59
+00:18:02,628 --> 00:18:13,175
+end, customers are going to pay more for the hotels because they have to 
+pay this commission, which sort of the hotel needs to factor in when they
+
+60
+00:18:13,336 --> 00:18:25,334
+set the price. So the higher the commission, the higher will the price 
+be. And the eventual cost is that people who would otherwise get a hotel
+
+61
+00:18:25,374 --> 00:18:31,135
+room would think it's too expensive. They're not going to do it, and it's 
+a real cost for society.
+
+62
+00:18:37,376 --> 00:18:47,458
+The third thing that I'm discussing in my answer is also thinking about 
+the competitive picture. the market power of bookings.com and similar
+
+63
+00:18:48,338 --> 00:19:01,469
+portals and you can argue that if bookings.com was a very small portal 
+then the hotels are just going to not post on bookings.com and post on
+
+64
+00:19:01,489 --> 00:19:13,829
+some portals where they don't have this type of clause because if they 
+just post on these three portals or here there's not that many without
+
+65
+00:19:13,849 --> 00:19:23,695
+this clause, but if there are sufficiently many platforms without the 
+clause, they can just post there and post cheaply and they can sort of pay
+
+66
+00:19:23,735 --> 00:19:35,122
+a lower commission because these are going to compete on the 
+commission. So you get rid of the problem. So really it depends on how,
+
+67
+00:19:35,822 --> 00:19:47,124
+what is the market power of booking.com and maybe the joint market power 
+of all the portals that have this kind of clause. So this clause won't
+
+68
+00:19:47,164 --> 00:19:55,827
+necessarily eliminate competition for commission unless hotels have 
+to be on one of these portals.
+
+69
+00:20:01,009 --> 00:20:03,290
+So that's where market power comes in.
+
+70
+00:20:07,051 --> 00:20:07,311
+OK.
+
+71
+00:20:10,668 --> 00:20:18,294
+so now let's talk about the real cost and the benefits actually
+
+72
+00:20:21,236 --> 00:20:31,364
+you could set this up differently you could first sort of argue whether 
+this is these clauses are anti-competitive or not and if you conclude
+
+73
+00:20:32,004 --> 00:20:40,347
+say clause b is not anti-competitive then you don't have to do the cost 
+benefit analysis because the rule is that anti-competitive
+
+74
+00:20:40,367 --> 00:20:51,150
+behaviorist agreements are illegal unless the benefits are higher 
+than the cost and those benefits are shared with the customers. In this
+
+75
+00:20:51,230 --> 00:20:59,673
+case, you can argue that actually both clause A and clause B has 
+potentially negative consequences on competition.
+
+76
+00:21:06,215 --> 00:21:06,575
+Because
+
+77
+00:21:09,623 --> 00:21:18,905
+Even in this case, there is some potential efficiency problem here 
+because the platform is not going to get paid. But the fact that the hotel
+
+78
+00:21:18,925 --> 00:21:29,447
+can post a lower price on its own site puts some pressure on Booking.com 
+to not have a very high commission. So this kind of rewriting problem is
+
+79
+00:21:29,527 --> 00:21:35,468
+also one force that is putting a check on how high the commission can be.
+
+80
+00:21:38,426 --> 00:21:42,330
+so even clause a has some potentially anti-competitive force
+
+81
+00:21:46,093 --> 00:21:55,742
+and also for people who would order would anyway just go straight to the 
+to the hotel website there's no reason why they should have to pay the
+
+82
+00:21:56,042 --> 00:22:09,292
+commission i mean implicitly they would have to pay higher for the hotel 
+than the cost of providing that room. Scanic is willing to offer it for
+
+83
+00:22:10,413 --> 00:22:21,143
+90. If they're forced to charge 100, even for people who didn't find it 
+through booking.com, then that would also lead to fewer people
+
+84
+00:22:21,544 --> 00:22:24,867
+actually going to the hotel. We sort of lose those
+
+85
+00:22:39,342 --> 00:22:49,212
+So I argue that both clause A and clause B can have potentially 
+anti-competitive effects. And then we have to talk about the costs and
+
+86
+00:22:49,272 --> 00:22:56,900
+benefits. Is the benefit, particularly of clause A, high enough that 
+they can sort of
+
+87
+00:23:22,555 --> 00:23:33,685
+So the benefit of both the clauses is that it makes the business model of 
+this platform more viable because they will get paid. There's not going
+
+88
+00:23:33,725 --> 00:23:35,346
+to be this free-riding problem that
+
+89
+00:23:40,351 --> 00:23:46,076
+travelers are going to go directly to the hotel and not pay the 
+commission.
+
+90
+00:23:49,879 --> 00:23:58,723
+It could be, in the worst case, if these clauses were not allowed, that 
+basically there's going to be no platform
+
+91
+00:24:22,973 --> 00:24:33,035
+Yeah. Yeah, foregone trades, where is that? Here, yeah. So foregone 
+trades,
+
+92
+00:24:34,715 --> 00:24:44,597
+these are trades of customers who would have booked a hotel if the price 
+was low, but they're not going to do it when the price is high. But isn't
+
+93
+00:24:44,757 --> 00:24:58,718
+that just a transaction because they don't book there, but they book on 
+another hotel? Because they're probably going on vacation anyway.
+
+94
+00:24:58,738 --> 00:25:08,062
+Maybe they decide not to go on vacation because the hotels are too 
+expensive. So yeah, it must be that there actually are foregone trades.
+
+95
+00:25:09,843 --> 00:25:20,168
+So it depends on the elasticity of this demand. If people are going 
+anyway, no matter the price, then this efficiency loss is not going to be
+
+96
+00:25:20,208 --> 00:25:26,653
+there. But there is a redistribution cost that's taken from the 
+travelers
+
+97
+00:25:29,494 --> 00:25:36,417
+to the hotel, but there's not going to be any efficiency loss if people 
+are just going anyway. Because there are a lot of low-price hotels, I
+
+98
+00:25:36,497 --> 00:25:46,701
+would just think that people maybe, it's the same as when all of the food 
+prices went up in the store, people started to buy more first-price
+
+99
+00:25:47,241 --> 00:25:47,722
+products.
+
+100
+00:25:53,530 --> 00:26:06,636
+Yes, but if they would have gotten a better hotel if the price was equal to 
+the cost, then that would also be the cost because they are worse off than
+
+101
+00:26:06,656 --> 00:26:08,017
+they would have been under low prices.
+
+102
+00:26:44,169 --> 00:26:46,418
+I can maybe set this up with some numbers.
+
+103
+00:27:40,523 --> 00:27:53,887
+Okay, so assume that there's a cheap hotel and a good hotel. This is the 
+cost of producing the hotel room for those who provide the room. It's 80
+
+104
+00:27:54,288 --> 00:28:07,952
+for the cheap and 100 for the expensive one. And then the benefit that the 
+traveler gets from this room is 90 for the cheap one and 120 for the good
+
+105
+00:28:08,052 --> 00:28:10,153
+one. So here you see that
+
+106
+00:28:13,852 --> 00:28:26,678
+the value that the customer gets in the good hotel, the value created by 
+the customer staying in the good hotel is 20 because the cost of
+
+107
+00:28:26,698 --> 00:28:38,996
+providing it is 100 and the value for the customer is 120. It could have 
+been the opposite, but let's assume that, without the increase in the
+
+108
+00:28:39,036 --> 00:28:44,299
+price, the customer would have stayed at the good hotel. Yes? Yeah, I 
+think I'm just missing out because
+
+109
+00:28:49,623 --> 00:28:56,167
+I don't know if you came here before, so I should think this is just not, I 
+see that it's not relevant. You see it now. You see it now. So if the price
+
+110
+00:28:56,187 --> 00:29:04,669
+of the good hotel goes to 130, the customer is going to choose the bad 
+hotel, and the value is going to be 10, basically. Okay. But it's good to
+
+111
+00:29:04,709 --> 00:29:13,996
+get this right. So basically increasing the price due to sort of... I 
+mean, if the price is increasing because the cost is increasing, then
+
+112
+00:29:14,797 --> 00:29:20,581
+that's a different thing. But if it's just increasing because of market 
+power, then it's usually a bad thing.
+
+113
+00:29:31,169 --> 00:29:44,007
+Okay. So the whole benefit of this clause is the benefit of this service, 
+but only if without the clause that this service would not exist. So
+
+114
+00:29:44,087 --> 00:29:56,995
+here, the amount of these free riders matter. If everyone is going to 
+just free ride and understand that they can go on the hotel's site after
+
+115
+00:29:57,416 --> 00:30:09,337
+searching on booking.com, then booking.com cannot get any revenue at 
+all and they would not be able to provide the service. But if only 50% of
+
+116
+00:30:09,357 --> 00:30:18,761
+the travelers do this, the rest are stupid and they don't realize that 
+they can go to the hotel's site and get the cheap price, then Booking.com
+
+117
+00:30:19,201 --> 00:30:32,335
+can still survive and provide the service and the value that's created. 
+So really one factor is how many travelers are that sophisticated and
+
+118
+00:30:32,375 --> 00:30:41,017
+they go to the hotel website.
+
+119
+00:30:41,057 --> 00:30:44,478
+Then you
+
+120
+00:30:45,438 --> 00:30:54,421
+have to trade this benefit if there is a benefit like that against the 
+cost.
+
+121
+00:30:54,461 --> 00:31:06,601
+The cost basically goes through higher hotel prices. mostly and this 
+can happen for both of the clauses arguably clause B is much worse here
+
+122
+00:31:07,502 --> 00:31:10,523
+because it also limits competition between the different portals
+
+123
+00:31:16,125 --> 00:31:23,407
+and there can also be less likely that there is going to come in a more 
+cost-effective
+
+124
+00:31:32,489 --> 00:31:45,639
+So that could be another real cost that could be potentially more 
+efficient ways of providing a service like Booking.com. And with this
+
+125
+00:31:45,700 --> 00:31:50,483
+cost, there's no incentive for these people with this great idea to 
+enter into this market.
+
+126
+00:31:57,229 --> 00:32:10,290
+Okay, so my conclusion is that B clause is certainly likely not legal. 
+Why? Because it doesn't really give much more efficiency gain about
+
+127
+00:32:10,390 --> 00:32:26,273
+clause A. The whole efficiency gain that at least I identified is this 
+free-riding incentive, and already clause A gets that. So there's no
+
+128
+00:32:26,313 --> 00:32:38,953
+really good reason to do clause B. It's not indispensable to the 
+attainment of this efficiency improvement in the language of the law.
+
+129
+00:32:42,294 --> 00:32:55,776
+Clause A could or could not be legal depending on whether the benefit 
+here is higher than the cost. So it really depends on whether
+
+130
+00:32:56,997 --> 00:32:58,497
+bookings.com can survive
+
+131
+00:33:04,355 --> 00:33:13,121
+Because the clause has clause, and if bookings.com can survive without 
+this clause, it should be illegal because there is no really efficiency
+
+132
+00:33:13,181 --> 00:33:15,123
+benefit of it in the
+
+133
+00:33:21,647 --> 00:33:25,510
+end. And this is the EU court.
+
+134
+00:33:40,762 --> 00:33:47,423
+First they argued that this platform can have even a positive effect on 
+competition.
+
+135
+00:33:48,604 --> 00:33:50,224
+So they provide some value.
+
+136
+00:33:59,026 --> 00:34:06,647
+And then they said that these wide clauses, clause B, impedes the 
+competition between different platforms, exactly the arguments that
+
+137
+00:34:06,707 --> 00:34:18,487
+we had. And then they argued that Also, these narrow clauses, clause A, 
+have potential problems for competition.
+
+138
+00:34:21,468 --> 00:34:28,411
+And they argue that they do not appear to be objectively necessary to 
+ensure the economic viability of the hotel reservation platform. So
+
+139
+00:34:28,451 --> 00:34:38,914
+they take the stance that these efficiency gains here, they are not 
+really present. So it's only a cost. So even clause A should be illegal.
+
+140
+00:34:40,688 --> 00:34:50,631
+But you can, of course, have a different opinion on that. And in your 
+answers, what matters is that you identify the factors, not the
+
+141
+00:34:50,651 --> 00:34:59,773
+conclusion. But this was the conclusion of the EU court. And the German 
+courts did the full
+
+142
+00:35:10,764 --> 00:35:13,425
+And they also show that empirically,
+
+143
+00:35:16,426 --> 00:35:24,788
+after this clause was not used anymore, they still survived, 
+basically. So apparently, in some countries, the clause was banned,
+
+144
+00:35:24,888 --> 00:35:31,130
+and Bookings.com still collected information about hotels and helped 
+travelers find hotels.
+
+145
+00:35:35,832 --> 00:35:36,132
+Questions?
+
+146
+00:35:50,873 --> 00:36:04,497
+Okay, so let's do question two. So the setup of this question was that 
+Tine was paying Rema Thyssen for the best shelf space. In the real case,
+
+147
+00:36:04,537 --> 00:36:18,302
+what they did was they paid to get rid of Synerv entirely. So it's a bit 
+inaccurate with respect to the actual case, but I think next year I'm
+
+148
+00:36:18,322 --> 00:36:18,882
+going to make it
+
+149
+00:36:34,232 --> 00:36:35,012
+So first,
+
+150
+00:36:39,035 --> 00:36:46,120
+in my answer, first I tried to identify, could there be any good reason to 
+have this kind of clause at all?
+
+151
+00:36:52,365 --> 00:36:59,430
+And then, of course, maybe the first question should be, is it 
+anti-competitive? And then you look for whether there's a good reason
+
+152
+00:36:59,490 --> 00:37:10,092
+or not. But in this case, I start with, thinking about could there be any 
+good reason for having this kind of clause in the first place. I don't
+
+153
+00:37:10,132 --> 00:37:13,253
+think I would have expected you to come up with this, but
+
+154
+00:37:16,294 --> 00:37:22,135
+this is my sort of best explanation for why this clause might actually be 
+good.
+
+155
+00:37:25,196 --> 00:37:28,277
+So here, these are totally invented numbers, but
+
+156
+00:37:31,165 --> 00:37:40,630
+What we have to think about is what would Rema Thyssen do in the absence of 
+this clause? They would put the cheese where they earn the most,
+
+157
+00:37:41,670 --> 00:37:45,752
+themselves, on the best shelf.
+
+158
+00:37:48,013 --> 00:38:01,496
+That might not necessarily be the cheese that generates the most social 
+surplus. So in this case, the cost of producing sineve is five. The price
+
+159
+00:38:01,936 --> 00:38:04,997
+in the store is 8, and
+
+160
+00:38:07,377 --> 00:38:20,120
+Rema pays 6 to Synover, so they gain 2 euros per Synover they sell. With 
+Tine, Tine maybe have more bargaining power or something like that, so
+
+161
+00:38:20,140 --> 00:38:34,755
+they're able to sell at 8 to Rema, and Rema charges 9. So actually, Rema 
+gains little from selling Tina, but much more from selling Synöve. So if
+
+162
+00:38:34,795 --> 00:38:44,797
+you leave the choice to Rema, they would put Synöve in the best shelf. But 
+with these numbers, you see that customers, they value Tina at 12,
+
+163
+00:38:44,837 --> 00:38:45,137
+Synöve at 10.
+
+164
+00:38:51,394 --> 00:39:05,108
+And tine is also cheaper to produce, so the social value of tine cheese is 
+eight compared to five for Sunele. So the cheese that creates more value
+
+165
+00:39:05,148 --> 00:39:13,616
+in society is actually tine, and it should have the best shelf space. 
+With these numbers, of course.
+
+166
+00:39:16,680 --> 00:39:21,421
+So if we let Tina pay for the shelf space, they have incentives to pay for 
+it,
+
+167
+00:39:24,402 --> 00:39:34,384
+because they earn a lot of profits from it themselves. So they have 
+incentives to pay for it, and they're probably willing to pay more than
+
+168
+00:39:34,404 --> 00:39:48,422
+Synnöve for that space. And it's going to be good for Rema and for Tina and 
+for the consumers. It's going to be bad for Synnöve, the gains for the
+
+169
+00:39:48,462 --> 00:39:51,724
+rest of society is going to be higher than the losses for Sinema.
+
+170
+00:39:54,847 --> 00:40:06,615
+So this is sort of one justification for why this kind of clause could be 
+good and why it could be a good idea that Tina actually pays for getting
+
+171
+00:40:06,635 --> 00:40:08,117
+the best shelf.
+
+172
+00:40:12,340 --> 00:40:25,400
+But of course Tina can pay for this shelf out of reasons that might not be 
+very good. So they can also pay for excluding Synova because they want to
+
+173
+00:40:25,520 --> 00:40:37,986
+weaken Synova and make Synova a worse competitor. So for instance, if 
+the cost of producing Synova depends on some economies of scale, if they
+
+174
+00:40:39,486 --> 00:40:47,834
+make sure that Synova is smaller, then the cost of producing Synerve is 
+going to be high and the competition between Synerve and TIN is going to
+
+175
+00:40:47,874 --> 00:40:59,517
+be weakened and TIN can charge a higher price and they can gain from it. So 
+that's the competition story and the question is really about whether
+
+176
+00:41:02,278 --> 00:41:07,139
+this is the right story or is this really efficient competition for the 
+shelf space.
+
+177
+00:41:13,108 --> 00:41:22,794
+the fact that the competitor of Tina is hurt in this case is not about 
+competition necessarily being affected negatively. So the big
+
+178
+00:41:22,814 --> 00:41:31,760
+question is whether really competition in the market for cheese is 
+weakened by making Tina more dominant.
+
+179
+00:41:39,045 --> 00:41:49,887
+So here there could be a potential benefit if It's this nice story of Tina 
+actually being the best cheese, and they pay for putting it in the best
+
+180
+00:41:50,007 --> 00:41:58,588
+shelf, and it's good for society. But it could also be a cost, because it 
+could be that Sinewe is actually the best cheese, and the one that
+
+181
+00:41:58,608 --> 00:42:09,631
+produces more value. And it should have been Sinewe, but Tina pays in 
+order to weaken Sinewe. And then there is this additional cost of
+
+182
+00:42:13,326 --> 00:42:20,730
+leading Tina to charge higher prices, which, and the real cost of higher 
+prices, again, is these foregone sales, people who would have bought a
+
+183
+00:42:20,770 --> 00:42:23,832
+cheese but would not buy it because it's too expensive.
+
+184
+00:42:34,057 --> 00:42:38,019
+Okay, so what are the factors that determine whether this is
+
+185
+00:42:41,861 --> 00:42:42,642
+efficient or not?
+
+186
+00:42:45,820 --> 00:42:52,524
+So the argument for this kind of cloth being efficient depends on Rema 
+having done something else.
+
+187
+00:42:55,866 --> 00:43:02,550
+Instead, they would have put Sinevel in the best spot, even though 
+Sinevel was the worst cheese.
+
+188
+00:43:16,782 --> 00:43:29,949
+And the cost, the competitive cost, is going to be higher depending on 
+how weakened Synero is going to be by being excluded from Vema. If there
+
+189
+00:43:29,989 --> 00:43:39,574
+are many other opportunities for Synero to sell their cheese, they're 
+not going to be very much affected in terms of their scale. Then it's not
+
+190
+00:43:39,594 --> 00:43:52,119
+going to be a big problem. Also, it depends on the extent to which lower 
+sales is going to make it more expensive for Sunerv to produce each unit
+
+191
+00:43:52,159 --> 00:44:02,447
+of cheese, so whether it actually lowers their average cost of 
+production. And it also depends on how many other competitors there are
+
+192
+00:44:02,667 --> 00:44:09,872
+in the cheese market. If Sunerv is just one out of many competitors, it's 
+not going to affect competition much.
+
+193
+00:44:16,824 --> 00:44:22,406
+So in the real case, Kine was acquitted eventually in the Supreme Court.
+
+194
+00:44:25,366 --> 00:44:30,648
+But it was a tight, it was 3 to 1, so there was also a dissent.
+
+195
+00:44:34,669 --> 00:44:38,730
+I'm not going to read out all this, but
+
+196
+00:44:45,801 --> 00:44:56,043
+The majority argued that this was actually benign competition for 
+shelf space and not really about, and that
+
+197
+00:44:57,904 --> 00:45:01,644
+apparently Sineva was not weakened sufficiently by this.
+
+198
+00:45:04,785 --> 00:45:15,248
+I guess we should read the entire ruling to see if we agree or not. Right, 
+so let's take a break, and then after the break, we're going to do some
+
+199
+00:45:15,429 --> 00:45:16,071
+exam practice.
+
+200
+01:07:38,785 --> 01:07:40,566
+Yeah, okay.
+
+201
+01:07:42,567 --> 01:07:47,549
+Let's talk a little bit about use of Notebook LM for exam preparation.
+
+202
+01:07:50,151 --> 01:08:02,016
+First, I'm going to demonstrate a little bit, or not demonstrate, I'm 
+going to generate some exam questions with the Notebook, and I'm going
+
+203
+01:08:02,056 --> 01:08:14,022
+to comment on them, and so you sort of see my opinion about the AI 
+generated questions. And then we're going to work on one question and
+
+204
+01:08:16,224 --> 01:08:28,415
+I'm going to provide some synthetic answer to that question and 
+generate feedback and comment on the feedback that we get. So you sort of
+
+205
+01:08:28,815 --> 01:08:32,839
+see my opinion about the quality of the AI generated.
+
+206
+01:08:39,029 --> 01:08:45,403
+Okay, I'm going to have to connect my laptop.
+
+207
+01:10:04,582 --> 01:10:04,782
+Okay.
+
+208
+01:10:13,025 --> 01:10:18,226
+Okay, so first, here is a question about a contract.
+
+209
+01:10:22,748 --> 01:10:31,731
+So this firm has entered into a contract to lay a subsea power cable, 
+connecting an offshore wind farm to the onshore grid.
+
+210
+01:10:38,280 --> 01:10:46,545
+The contract incorporates a clause stipulating that Nordic Marine 
+Services must pay a fixed daily penalty of 500,000 for every day
+
+211
+01:10:46,605 --> 01:10:47,645
+completion is delayed.
+
+212
+01:10:52,388 --> 01:10:55,951
+However, CEPC cable laying is subject to unpredictable weather 
+conditions.
+
+213
+01:11:04,002 --> 01:11:10,407
+Yeah, so this clause is quite similar to the delay clause that we saw in 
+the lecture.
+
+214
+01:11:13,990 --> 01:11:23,437
+It's good practice, but it's a bit too close to what we saw in the lecture. 
+It is basically the same question, just changing the...
+
+215
+01:11:28,598 --> 01:11:41,809
+the highway with CEP-C cable. So it's really the same kind of question. 
+So it's a bit dissimilar. And this is something that we might, this is a
+
+216
+01:11:41,869 --> 01:11:51,417
+potential problem with the AI-generated exam questions, that they 
+tend to be a bit too close to what we see in the lecture than what would be on
+
+217
+01:11:51,437 --> 01:11:54,860
+the exam. But let me give it another shot.
+
+218
+01:12:00,523 --> 01:12:14,268
+So
+
+219
+01:12:17,449 --> 01:12:19,850
+it's a bit hard to get AI to be very creative.
+
+220
+01:12:29,375 --> 01:12:39,645
+Okay, initial public offering to protect the founder's long-term 
+strategic vision from short-term stock market pressure. The founders
+
+221
+01:12:39,685 --> 01:12:41,687
+propose a dual class shared structure.
+
+222
+01:12:44,310 --> 01:12:50,956
+Class A, one vote per share. Class B, 10 votes per share. Gives the 
+founders 70% of total voting power.
+
+223
+01:12:55,955 --> 01:13:04,221
+What factors determine whether allowing a dual class shared structure 
+is a good legal rule for cooperative governance? This one is certainly
+
+224
+01:13:06,663 --> 01:13:08,544
+very different from what we've seen in the lecture.
+
+225
+01:13:11,266 --> 01:13:13,988
+It's not immediately obvious to me how to answer it.
+
+226
+01:13:18,971 --> 01:13:27,673
+I think it's a good candidate for an exam question, but I have to make sure 
+that there's actually a reasonable solution, a good solution to this.
+
+227
+01:13:31,534 --> 01:13:47,094
+Because this is certainly difficult enough. And it's not just about 
+copying something you've seen from an exam question in the... during
+
+228
+01:13:47,114 --> 01:13:50,665
+the lectures and translate it into this. It's a very different kind of 
+question.
+
+229
+01:14:12,650 --> 01:14:19,225
+Yeah, it's a bit hard for me to say if this is too difficult or just the 
+right level, but certainly not too easy.
+
+230
+01:14:59,687 --> 01:15:15,960
+Okay. This question is basically a team case in a new dressing. It's a bit 
+too similar for me to put it on the exam. It's still a good practice
+
+231
+01:15:16,140 --> 01:15:19,343
+question. Maybe I could have put it on the exam.
+
+232
+01:15:22,905 --> 01:15:23,526
+But I think it's
+
+233
+01:15:27,373 --> 01:15:28,294
+It's a bit too similar.
+
+234
+01:15:32,217 --> 01:15:32,477
+Okay.
+
+235
+01:15:36,400 --> 01:15:46,627
+We can generate more and more, but you see that there is a lot of variation 
+in the difficulty of the questions that you get. Some are easy, some
+
+236
+01:15:46,667 --> 01:15:47,548
+might be too difficult.
+
+237
+01:15:50,450 --> 01:16:02,882
+All of them are good practice. It's just that if you do good or bad on them, 
+it doesn't necessarily indicate that you will do good or bad on the exam.
+
+238
+01:16:03,503 --> 01:16:14,073
+Maybe you do very good on the question, but it was an easy question and it 
+sort of gives you a false safety. Or you could have done badly, but it was a
+
+239
+01:16:14,093 --> 01:16:25,563
+very difficult question and you will do good on the exam. So the best way 
+of of knowing how you're doing is to practice on the past exams and
+
+240
+01:16:25,603 --> 01:16:36,611
+compare your solution to, and you can generate feedback, and also 
+compare your solution to the real solution that's written by me on those
+
+241
+01:16:36,671 --> 01:16:37,251
+past exams.
+
+242
+01:16:40,554 --> 01:16:53,622
+For using the notebook, it's very good to get a lot of practice, but not 
+And solving an easy question gives you practice. It's not bad. And
+
+243
+01:16:53,942 --> 01:17:05,588
+trying to tackle a very hard question is also good practice. So all of 
+these questions help you Understand and apply the course material. So
+
+244
+01:17:05,608 --> 01:17:15,210
+they're very useful in preparing for the exam. It's just that the exact 
+level It's very hard To tell the AI to give a prompt to sort of generate
+
+245
+01:17:15,751 --> 01:17:17,731
+questions at the exact correct level
+
+246
+01:17:30,334 --> 01:17:43,616
+Okay So let's now discuss this question. I'm going to give you a little 
+time to think about this and discuss this question together. And after
+
+247
+01:17:43,656 --> 01:17:45,417
+that, I'm going to show you some
+
+248
+01:17:49,511 --> 01:18:00,755
+different levels of responses a b and c level and d and so on level 
+responses but both so you see the what is more or less the how i'm going to
+
+249
+01:18:00,795 --> 01:18:10,359
+grade things and also because then we're going to feed those answers 
+into the notebook and see the quality of the feedback that we get okay so
+
+250
+01:18:10,599 --> 01:18:16,842
+read this and discuss together and this question this is a i think this is
+
+251
+01:18:20,369 --> 01:18:28,482
+It's a question a bit on the easy end of what would be a, but it's sort of a 
+self-contained and it's a relatively short question,
+
+252
+01:18:31,747 --> 01:18:35,293
+but definitely an exam relevant question.
+
+253
+01:20:31,119 --> 01:20:31,307
+you
+
+254
+01:21:03,429 --> 01:21:03,672
+Thank you.
+
+255
+01:22:16,855 --> 01:22:17,035
+Thank you.
+
+256
+01:23:05,446 --> 01:23:05,790
+Good night.
+
+257
+01:23:26,468 --> 01:23:36,835
+Okay. So you have talked a little bit, you understand the question. And 
+instead of hearing your thoughts, I'm going to just go to my
+
+258
+01:23:40,817 --> 01:23:43,079
+show you the different levels of the answers.
+
+259
+01:23:46,221 --> 01:23:47,642
+So first, the answer is
+
+260
+01:23:51,784 --> 01:23:52,305
+setting this
+
+261
+01:23:55,869 --> 01:24:03,133
+which is what you're expected to do in these kind of questions. And it 
+sort of identifies the key benefit is sort of the,
+
+262
+01:24:07,015 --> 01:24:15,920
+the key benefits goes through the ability to get a loan in the first 
+place, because if they could do it this way, then no one would be willing
+
+263
+01:24:15,960 --> 01:24:30,243
+to lend. And the real benefit having the rule is the possibility to lend 
+and basically the value created by that those investments so it's a it
+
+264
+01:24:30,283 --> 01:24:38,746
+should tie it to the real benefit which is the value created by the 
+investment that is then enabled and
+
+265
+01:24:40,106 --> 01:24:51,689
+here there are two costs you could think of more costs but it's so one cost 
+is the enforcement like enforcing the rule which is often always a cost
+
+266
+01:24:54,372 --> 01:25:03,641
+and also the cost of trying to sort of the owners with this rule would try 
+to solve all kinds of arrangements to try to hide what they're doing and
+
+267
+01:25:03,721 --> 01:25:17,762
+it's a waste to society and So really, if it's very hard to enforce and 
+they can just kind of find ways around it, maybe on that it could be more
+
+268
+01:25:17,782 --> 01:25:27,530
+cost than benefit. But most likely, the benefits are much higher than 
+the cost. And then it also discusses what determines the cost of
+
+269
+01:25:27,570 --> 01:25:47,485
+enforcement using this standard model and so on. So this should get an A. 
+Let's see how, what the feedback is by the notebook. So here actually you
+
+270
+01:25:47,505 --> 01:25:55,731
+get strong on all of them, which is good, which means that the notebook 
+seems to work and sort of recognize an A answer.
+
+271
+01:25:58,893 --> 01:26:03,617
+Actually here, okay, here is something that could be improved. Let me 
+see if this makes sense.
+
+272
+01:26:16,025 --> 01:26:27,511
+I don't know. I wouldn't count this as a weakness.
+
+273
+01:26:27,551 --> 01:26:40,235
+Some creditors to the firm would be employees who are expecting to get 
+their wages or things like that. So I mean, it's a valid point. It's just
+
+274
+01:26:40,275 --> 01:26:44,078
+that on the exam, I wouldn't have even thought of this as a problem.
+
+275
+01:26:51,524 --> 01:27:02,173
+It could be more connected to the case, in this case, the value that what 
+kind of investment would create value in the hotel sector. I don't know.
+
+276
+01:27:04,895 --> 01:27:05,055
+Yeah.
+
+277
+01:27:08,320 --> 01:27:18,345
+It could be that some of the feedback you get is like, it's valid 
+feedback, but it's not necessarily something that I would think of when
+
+278
+01:27:18,365 --> 01:27:27,810
+grading an exam, that this is bad. But of course, the notebook will try to 
+find something, even in a strong answer, to find something to improve.
+
+279
+01:27:28,450 --> 01:27:37,517
+But in this case, it's already an A, so further improvements is not going 
+to give a better grade. So you will always get these feedforward
+
+280
+01:27:39,878 --> 01:27:46,580
+comments, even if it's . Which means there's always scope for 
+improving.
+
+281
+01:27:52,923 --> 01:28:03,346
+Let's look at the B. Let me tell you, so this is a very good answer as well. B 
+is the top grade.
+
+282
+01:28:06,248 --> 01:28:17,673
+I've planted a couple of errors. So the first is the benefit is it's 
+cheaper borrowing for first. So it's true, but it's not sort of the real
+
+283
+01:28:17,733 --> 01:28:27,798
+benefit. This is only a benefit if actually that borrowing will create 
+some value. So it's not connecting it to the real benefit.
+
+284
+01:28:32,172 --> 01:28:47,035
+It's also not realizing this, it's a minor thing, but it's only picking 
+up this, but not the potential cost of trying to evade the rule, which is
+
+285
+01:28:47,375 --> 01:28:51,155
+minor. It's also a bit less
+
+286
+01:28:54,976 --> 01:29:09,906
+elaborate, I think. I think there are some, more things it's not 
+mentioning inequality this is more minor things where the a answer is
+
+287
+01:29:09,946 --> 01:29:20,957
+better this is certainly a very good answer so let's see here um yeah
+
+288
+01:29:35,056 --> 01:29:39,860
+Yeah, so it's here on enforcement. Yeah, yeah.
+
+289
+01:29:49,428 --> 01:29:57,434
+Okay, so let's see where... First, let's see if the feedback catches the 
+errors that we've planted.
+
+290
+01:30:03,865 --> 01:30:11,691
+with the prohibition they don't need that premium, so first borrow more 
+and not cheat with. The easier access to credit is the benefit of the
+
+291
+01:30:11,731 --> 01:30:22,920
+rule. Then it actually catches that error. It treats the lower interest 
+rate and the higher borrowing as the social benefit. I'm not talking
+
+292
+01:30:22,960 --> 01:30:30,186
+about the real benefits, which is whatever value that the borrowing can 
+create. I mean, in a way, it's a minor thing.
+
+293
+01:30:33,918 --> 01:30:45,693
+I always want you on the exam to connect things to real benefits. Maybe 
+it's implicit that this is the real benefit, but it's important to
+
+294
+01:30:45,714 --> 01:30:51,962
+mention because maybe more borrowing might not be better unless that 
+borrowing actually creates some value.
+
+295
+01:31:03,838 --> 01:31:10,984
+Connection to the case. Does not reference any facts from the case. 
+Let's see.
+
+296
+01:31:14,506 --> 01:31:17,128
+Yeah, so there's nothing really about the hotel sector here.
+
+297
+01:31:19,990 --> 01:31:22,512
+It's just talking about it more in the abstract way. So
+
+298
+01:31:27,676 --> 01:31:38,872
+it sort of leaves the suspicion a bit that this was sort of something that 
+was already drafted in advance or maybe it's, but it's not, I don't think
+
+299
+01:31:38,932 --> 01:31:48,719
+it's too similar to anything we've seen in the lecture, so it wouldn't be 
+that easy to write it up like this without having seen the case, but it
+
+300
+01:31:48,759 --> 01:31:57,826
+should ideally be more connected to hotel sector. Yeah. Is this the link 
+of the answer we're supposed
+
+301
+01:31:58,926 --> 01:32:07,850
+to have? Yeah, I mean, this would be a B. yeah right so i feel like that 
+that's a bit short short of an answer yeah we're going to discuss
+
+302
+01:32:07,870 --> 01:32:19,740
+different theories yeah so i mean it is and it also gets a b because it 
+doesn't mention everything it should so it should be longer i think to
+
+303
+01:32:19,800 --> 01:32:31,439
+get an a it needs to be a bit longer than this because there's so many 
+things that you should ideally discuss but It's also, you can get an A
+
+304
+01:32:31,519 --> 01:32:40,562
+with a short answer as long as everything you say is correct and to the 
+point and covers everything. So it's not like more text is better.
+
+305
+01:32:43,603 --> 01:32:43,943
+But yeah.
+
+306
+01:32:46,944 --> 01:32:58,100
+You should use the entire three hours and produce as much high quality 
+text as possible, but I think, better to maximize the quality than the
+
+307
+01:32:58,320 --> 01:33:00,662
+quantity of what you write.
+
+308
+01:33:03,364 --> 01:33:10,711
+If you write more, but that more that you add contains an error, that will 
+probably be bad for you.
+
+309
+01:33:17,937 --> 01:33:31,610
+Okay, here is the C answer. Here is sort of the most serious error, 
+discussing the benefit as creditors being getting repaid. So this is
+
+310
+01:33:31,630 --> 01:33:43,453
+sort of the classical error of treating a transfer as a benefit, because 
+the creditors getting repaid, that is just a benefit for the owners who
+
+311
+01:33:43,493 --> 01:33:56,033
+don't have to pay. They get to keep the whatever flagship thing that they 
+keep so they sort of get to keep the asset so that's a benefit to them and
+
+312
+01:33:56,393 --> 01:34:03,215
+bad for the creditors and it shouldn't be in a cost benefit analysis
+
+313
+01:34:10,917 --> 01:34:18,259
+and there's another error as well because the prohibition makes the 
+transfer illegal the owners will not do it so in practice the
+
+314
+01:34:18,279 --> 01:34:19,339
+enforcement costs are small
+
+315
+01:34:22,841 --> 01:34:33,850
+So this sort of assumes that you don't need any enforcement to make sure 
+that people don't do it. In reality, even if people are not doing it, you
+
+316
+01:34:33,890 --> 01:34:40,375
+need to make sure that there's the probability that it will get caught.
+
+317
+01:34:55,532 --> 01:35:03,435
+Yeah, so here it gets medium when responding to the question. It doesn't 
+really discuss the factors. It's just saying it's a good or it's a bad,
+
+318
+01:35:03,535 --> 01:35:06,156
+good rule or bad rule.
+
+319
+01:35:07,876 --> 01:35:13,859
+So make sure that you actually answer the question. This is a good 
+comment.
+
+320
+01:35:16,520 --> 01:35:17,860
+And it catches this error.
+
+321
+01:35:21,701 --> 01:35:22,882
+And also the other error.
+
+322
+01:35:28,957 --> 01:35:36,182
+And it's not explaining why access to capital improves and also not 
+connecting that to the real benefit.
+
+323
+01:35:40,025 --> 01:35:43,007
+All of these are good comments.
+
+324
+01:35:46,210 --> 01:35:49,392
+This is much worse than the B. So maybe this is a weak C.
+
+325
+01:35:52,254 --> 01:35:55,557
+Depending on how lenient, how good I feel when I grade.
+
+326
+01:36:06,903 --> 01:36:16,485
+Yeah, so it's not connecting it too much to the case. Whether you connect 
+it to the case or not, it's not that I'm going to punish you only because of
+
+327
+01:36:16,505 --> 01:36:24,387
+that. But if I feel like this is something you just remember from the 
+book, like a general thing from the book, and you're not applying it to
+
+328
+01:36:24,427 --> 01:36:32,509
+the case, it's not sort of connected to the case. You're just sort of 
+saying the definition of the least cost avoider principle, and you
+
+329
+01:36:32,549 --> 01:36:36,090
+don't sort of apply it to the case. That's when it's going to...
+
+330
+01:36:39,107 --> 01:36:43,008
+It's not that you have to mention a lot of the hotel sector things.
+
+331
+01:36:48,469 --> 01:36:56,191
+Whatever you put up doesn't seem to sort of fit the case or is not 
+connected to the case. It just seems like something you have noted down
+
+332
+01:36:56,231 --> 01:37:06,493
+on your sheet. Then I will grade you down. So you make sure that it's 
+connected because then I won't get that suspicion.
+
+333
+01:37:13,255 --> 01:37:25,945
+Yeah, this is the same question. So really the feedback here are very 
+good, in my opinion. This feedback catches all the errors. Sometimes it
+
+334
+01:37:25,985 --> 01:37:36,687
+will go a bit beyond what I would consider to be an error on the exam. that 
+none of these comments are wrong. If you follow the feedback you get,
+
+335
+01:37:37,408 --> 01:37:48,556
+you're led in the right direction of improving your answers. So from 
+what we've seen so far, the feedback you get from the AI is actually very
+
+336
+01:37:48,576 --> 01:38:03,923
+good. But if you have examples where it's not good, let me know. And maybe 
+we got lucky with this demonstration. I'm not sure. Okay, so there's
+
+337
+01:38:03,963 --> 01:38:06,144
+also a D and a E and a F.
+
+338
+01:38:10,447 --> 01:38:16,270
+You're not aiming for those grades, so let's skip that.
+
+339
+01:38:21,717 --> 01:38:36,791
+Okay, the last thing is to look at the example solution. You can also get 
+the notebook to generate a full example solution. So let's look at it and
+
+340
+01:38:36,891 --> 01:38:40,395
+see if it's any good. Okay.
+
+341
+01:38:42,977 --> 01:38:45,840
+So it uses conservation analysis and legal essential models. Okay, 
+perfect.
+
+342
+01:38:49,662 --> 01:39:00,708
+You see it's always structured in this way, all the generated 
+solutions, and also in the book, it's in this way. I find this as a nice way
+
+343
+01:39:00,728 --> 01:39:10,934
+of organizing my responses, talking about incentives separately from 
+costs and benefits. You don't have to follow that, but this is just what
+
+344
+01:39:10,974 --> 01:39:11,615
+makes sense to me.
+
+345
+01:39:15,677 --> 01:39:17,018
+If you look at the real cost and benefit,
+
+346
+01:39:20,272 --> 01:39:23,695
+access to capital and lower borrowing costs um
+
+347
+01:39:29,259 --> 01:39:40,755
+to fund productivity yeah so it's i think it should be more directly 
+saying that it's the The benefit is not the access to capital and the
+
+348
+01:39:40,815 --> 01:39:48,501
+lower borrowing cost, it's the value created by those. But it's sort of 
+implicit here. Better term to fund productive operation than capital,
+
+349
+01:39:48,521 --> 01:39:53,485
+I guess. It should have been a bit more directly on that, but otherwise 
+fine.
+
+350
+01:39:56,588 --> 01:39:59,490
+Here is something that I didn't think of.
+
+351
+01:40:04,458 --> 01:40:15,639
+at all, but it's a good point that it's not in my solution at all. 
+preservation of going concern value it's better to sort of keep the
+
+352
+01:40:15,679 --> 01:40:26,707
+hotel assets together as a business and sort of get the bankruptcy 
+administrator to sort of reorganize it like that and not having the
+
+353
+01:40:26,807 --> 01:40:28,848
+owners sort of sell off pieces
+
+354
+01:40:31,590 --> 01:40:33,672
+to their other firms
+
+355
+01:40:38,715 --> 01:40:43,518
+it also gets this evasion Okay,
+
+356
+01:40:50,231 --> 01:40:50,812
+so this goes in
+
+357
+01:40:54,178 --> 01:41:04,221
+in the opposite direction of me. So in my answer, in the A answer, I say 
+that a cost of the rule is that the owners will try to setting up this
+
+358
+01:41:04,281 --> 01:41:13,024
+complex arrangement and to try to avoid it. But you can also say it's the 
+benefit of the rule that if they're deterred and they're not going to do
+
+359
+01:41:13,084 --> 01:41:21,467
+anything, they don't have to sort of set up this arrangement at all. So 
+this is also a good point, but it's a different point than what I meant.
+
+360
+01:41:28,020 --> 01:41:29,641
+And it also gets the enforcement calls.
+
+361
+01:41:47,798 --> 01:41:55,078
+There's also a nice thing here. blocked or delay legitimate railroad 
+stations. So if there is something that the owners can do, sort of
+
+362
+01:41:55,198 --> 01:42:04,861
+restructure things to get it work, the rule can sort of block, maybe 
+block this somehow, which is also a nice point.
+
+363
+01:42:08,282 --> 01:42:17,164
+In general, I think the quality of this solution is very good. It's not, I 
+mean, I think it's unavoidable that I would have some comments on it
+
+364
+01:42:17,204 --> 01:42:18,285
+because it's not written by me.
+
+365
+01:42:22,519 --> 01:42:34,563
+I think it's much better to get feedback on your own questions than to 
+generate a solution. First, because you don't learn much by generating
+
+366
+01:42:34,603 --> 01:42:42,605
+a solution and reading it. You learn much more by getting feedback on 
+your own solutions and react to them. And you can discuss with the
+
+367
+01:42:42,645 --> 01:42:51,148
+notebook if you disagree or you don't understand the feedback you get. I 
+think it's a much better use of your time than to generate a full solution
+
+368
+01:42:51,208 --> 01:43:01,220
+like this. But if you do it, it's not very bad. It's quite good. All
+
+369
+01:43:01,240 --> 01:43:15,724
+right. So any questions before we close up? What do you think about the 
+scope
+
+370
+01:43:16,024 --> 01:43:17,785
+of the questions?
+

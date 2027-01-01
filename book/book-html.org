@@ -1,0 +1,33 @@
+#+TITLE: Economic Analysis of Law for Business Students
+#+LANGUAGE: en
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="style.css" />
+
+#+OPTIONS: H:4 num:nil toc:nil ^:nil tags:nil
+#+OPTIONS: title:nil author:nil date:nil
+
+# Per-part sidebar labels (runtime-only). The shared TOC renders each part as a
+# vertical label on a coloured spine, using the full part name where it fits the
+# block height. Map a part's full name to a short label (e.g. "INTRO") or to ""
+# to show colour only. Parts not listed here use their full name / auto-blank.
+#+HTML_HEAD_EXTRA: <script>window.bookPartLabels={"Introduction and Orientation":"INTRO","Firms and Markets":"FIRMS","Exam":""};</script>
+
+# Shared inline JS (folding, activation-mode, exam gates) + page layout live in
+# the vendored toolkit; see lib/ and teach/book/. Do not hand-edit lib/*.
+#+INCLUDE: "lib/book-scripts.org"
+
+#+INCLUDE: "lib/book-open.org"
+
+#+BEGIN_EXPORT html
+  </aside>
+
+  <main class="book-main">
+    <div class="book-frontmatter">
+      <h1 class="book-title">Economic Analysis of Law for Business Students</h1>
+      <p class="book-subtitle">Course Book</p>
+      <p class="book-author">Henrik Sigstad</p>
+    </div>
+#+END_EXPORT
+
+#+INCLUDE: "book.org"
+
+#+INCLUDE: "lib/book-close.org"

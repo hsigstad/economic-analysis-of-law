@@ -1,0 +1,57 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq12
+#+begin_examquestion
+#+EXAM_TITLE: Board Control in Venture Capital
+#+PROPERTY: chapter 15
+#+PROPERTY: source Assignment 3, Question 2
+
+ArcticAI AS is a Norwegian startup developing an AI-based logistics optimization system for mid-sized shipping companies. The founder, Ingrid, has developed a working prototype with two pilot customers.
+
+The venture capital fund NordVentures is considering investing in ArcticAI. The product still requires further engineering development, expansion of the sales team, and regulatory compliance work for international markets. Ingrid estimates that with NOK 60 million, the company can scale aggressively across Europe. NordVentures indicates that a larger investment would require a lower valuation — meaning Ingrid must give up more ownership per krone invested.
+
+Ingrid will remain CEO after investment. Her effort, strategic focus, and long-term commitment are critical to the company's success.
+
+Assume NordVentures invests NOK 60 million in ArcticAI. As part of the investment contract, NordVentures demands majority control of ArcticAI's board of directors. This means NordVentures can outvote Ingrid on major company decisions, such as approving the annual budget and deciding whether to sell the company. The board can also replace Ingrid as CEO.
+
+Should Ingrid accept this clause? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The central move is to treat board majority control as a governance instrument that changes Ingrid's incentives and NordVentures' ability to intervene, and then compare the resulting change in expected firm value to the real resource costs of oversight and slower decision-making. Strong answers highlight that the main benefit is mitigating hidden-action problems when founder effort and focus are hard to contract on, while the main cost is time and resources spent on monitoring, reporting, and potential delays. A good answer also notes the signaling role of accepting oversight and the separability of efficiency and distribution: if the clause increases total surplus, Ingrid can seek compensation through valuation or other terms.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, informed by Moral hazard.
+
+*Object and counterfactual*
+
+Object: a venture capital investment term giving NordVentures majority control of ArcticAI's board, letting it outvote Ingrid on major decisions (including CEO replacement, budgets, and sale).
+Counterfactual: Ingrid retains board control (or at least does not face an investor majority), so NordVentures cannot unilaterally impose those decisions.
+
+*Actors and decision margin*
+
+The key actor is Ingrid as CEO. The relevant margin is her effort, strategic focus, and long-term commitment, which are critical to success but difficult to specify and verify in a contract. NordVentures' relevant margin is how intensively it monitors and how credibly it can intervene (including replacing Ingrid) if performance is poor.
+
+*Incentives and behavioral responses*
+
+Board majority control addresses a moral hazard problem: Ingrid's effort and focus are partly "hidden actions," so without strong governance she may capture private benefits (e.g., choosing projects she prefers, conserving effort, delaying hard decisions) while investors bear much of the downside. If NordVentures can monitor and—importantly—can credibly replace the CEO, Ingrid's expected personal cost of underperformance rises. That tends to increase her incentive to exert effort and to align decisions with firm value.
+
+The clause can also have a signaling function. A founder who expects to work hard has less to fear from oversight and may accept investor control to demonstrate confidence and commitment. Conversely, refusing the clause can itself signal that Ingrid places a high value on retaining unchecked discretion — which is exactly what a founder who intends to shirk or extract private benefits would want to protect — so the signaling pressure runs toward accepting. (Unlike the round-size signal in Question 1, this one points in a fairly definite direction, because accepting monitoring is cheap for a founder who intends to perform and costly mainly for one who does not.) That can make the deal more likely to happen (a real surplus effect if funding enables scaling that otherwise would not occur) and can also improve Ingrid's contractual terms (e.g., higher valuation), which is mainly distributional.
+
+*Verifiability and enforcement*
+
+Ingrid's effort and many strategic choices are not verifiable to a court, so they cannot be reliably enforced through a simple performance clause. Board control is a substitute enforcement mechanism inside the firm: the board uses observable proxies (milestones, budgets, customer traction) and the threat of intervention to discipline behavior. This enforcement is itself costly, because monitoring requires time, information production (reports), and deliberation, and may slow decisions in fast-moving markets.
+
+*Real costs and benefits*
+
+- Reduced expected value loss from moral hazard (benefit): stronger monitoring and a credible replacement threat can increase Ingrid's effort and reduce value-destroying choices, raising expected firm value relative to the counterfactual.
+- Higher likelihood and quality of financing and scaling decisions (benefit): accepting oversight can make NordVentures more willing to invest and can improve coordination on budgets and hiring, which can be a real surplus gain if the NOK 60 million enables growth that otherwise would not happen.
+- Monitoring, reporting, and delay costs (cost): board oversight uses real resources (time in meetings, preparation of materials, management distraction) and may delay high-speed decisions (hiring, product pivots, market entry), which can reduce value in a startup setting.
+
+Whether the clause is efficient turns on magnitudes. If the incremental increase in expected firm value from better incentives is large, the monitoring and delay costs are worth paying. For example, if stronger governance raises expected firm value by NOK 20 million through higher effort and better discipline, while the real monitoring and delay burden is NOK 5 million, total surplus rises and the clause is efficient. If instead monitoring and loss of agility are large relative to the incentive benefit, the clause can lower surplus.
+
+Any valuation change or ownership dilution used to "pay" Ingrid for accepting the clause is a transfer, not a real resource effect. It matters for Ingrid's private payoff and bargaining position, but not for the cost–benefit accounting of total surplus.
+
+*Conditional conclusion*
+
+Ingrid should accept the board-majority clause if (i) her effort and commitment are indeed hard to contract on, (ii) investor control materially improves incentives and decision quality (large moral hazard reduction), and (iii) the resulting gain in expected firm value exceeds the real monitoring and delay costs. If those conditions hold, efficiency and distribution are separable: Ingrid can rationally accept the efficient governance structure and negotiate compensation through other terms (for example, a higher valuation or other founder-protective provisions). If, however, the expected monitoring and loss-of-speed costs are high and the incremental incentive benefit is small (for instance because Ingrid is already strongly motivated and aligned), then the clause may reduce total surplus and Ingrid should resist it.
+#+end_examplesolution
+#+end_examquestion

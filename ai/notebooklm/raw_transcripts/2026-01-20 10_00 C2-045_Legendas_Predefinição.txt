@@ -1,0 +1,1834 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:31,458 --> 00:01:38,800
+So today we're going to start talking about the first assignment. I'm 
+not going to, of course, give you the solutions, but we're going to
+
+3
+00:01:38,840 --> 00:01:49,384
+discuss it a bit, and I'm going to give you maybe a little bit help on the 
+way. And then we're going to start comparing tort law and criminal law,
+
+4
+00:01:51,264 --> 00:02:03,025
+the second part of the lecture. So first, just to remind you, the 
+assignments are... sort of practice exam questions. So the questions
+
+5
+00:02:03,045 --> 00:02:11,407
+that you see on this assignment could have been on the exam. And of 
+course, the assignments are mandatory, so you have to do them. But
+
+6
+00:02:11,947 --> 00:02:21,970
+there's the second motivation that this is sort of the way of practicing 
+for the exam. So make sure that you use those and those opportunities to
+
+7
+00:02:22,410 --> 00:02:35,813
+practice and you actually try to attempt this. So as I said in the last 
+lecture, what I'm trying to teach you in this course is a skill, and the
+
+8
+00:02:35,873 --> 00:02:46,455
+only way to learn a skill is to practice. So there's no way of learning 
+what I want you to learn in this course without doing these kinds of
+
+9
+00:02:46,856 --> 00:02:51,917
+assignments. And there's no way you're going to do good on the exam 
+without actually practicing for the exam.
+
+10
+00:02:56,977 --> 00:03:09,360
+I'm going to always have these guidelines like this to remind you how to 
+answer this. I'm going to give you example solutions so you see how it
+
+11
+00:03:09,400 --> 00:03:20,342
+could look like. The point is that you have to show that you understand 
+the theories and the material in your answer. So if you say something
+
+12
+00:03:20,382 --> 00:03:32,018
+very vague or very general, I'm not going to be convinced that you 
+understand the material because this is an open book exam. You could
+
+13
+00:03:32,038 --> 00:03:39,824
+just copy something from the book or some general notes that you made. So 
+if you have just general language, you're not connecting it to that
+
+14
+00:03:39,904 --> 00:03:48,391
+specific case, I'm not going to be convinced that you actually 
+understand it. Question? Yeah.
+
+15
+00:03:54,835 --> 00:04:03,159
+Yeah, so whether you have to cite sources on the exam, you don't have to 
+worry about citing sources. But of course, if you cite something
+
+16
+00:04:04,700 --> 00:04:16,266
+exactly from the book, like you want to print a statement from the book or 
+from the slides exactly as it's written, then you should cite that. But
+
+17
+00:04:16,386 --> 00:04:28,577
+you don't have to sort of say like, okay, this theory comes from this part 
+of the book or something. Yeah. Is that clear? So don't worry about
+
+18
+00:04:28,617 --> 00:04:37,360
+citation. I wouldn't recommend to write something, just quote 
+something from the book. It wouldn't give you any points just quoting
+
+19
+00:04:37,400 --> 00:04:45,083
+something from the book. So you shouldn't do that. You should use the 
+theory and apply it to the case. And there's no way you can find something
+
+20
+00:04:45,223 --> 00:04:50,844
+in the book about the case that you see on the exam. So there is no reason to 
+copy something from the book.
+
+21
+00:04:54,474 --> 00:05:03,440
+And well, back to my point, you have to sort of demonstrate that you can 
+apply these theories in a new setting. So you have to show like how this
+
+22
+00:05:03,480 --> 00:05:11,806
+theory fits in that setting. You have to use examples connected to that 
+case to see like, so you understand like how it fits.
+
+23
+00:05:15,868 --> 00:05:25,035
+Often it might be a good idea to use some concrete numerical example to 
+show exactly how you're thinking. If you have a lot of vague words, it's
+
+24
+00:05:25,075 --> 00:05:32,020
+not entirely clear how you're thinking. If you put up a very concrete 
+numerical example, it's going to be very clear how you're thinking.
+
+25
+00:05:33,561 --> 00:05:41,667
+your thinking might be wrong. So using a numerical example is not a 
+guarantee of getting a good grade. But if you use a numerical example and
+
+26
+00:05:42,988 --> 00:05:48,131
+that shows that you've understood it, then that's going to be a good 
+grade.
+
+27
+00:05:50,973 --> 00:05:59,399
+I also want you to explicitly say what the theories you're using are. So 
+if you're using cost-benefit analysis, you should say, I'm using
+
+28
+00:05:59,439 --> 00:06:00,660
+cost-benefit analysis here.
+
+29
+00:06:04,381 --> 00:06:15,326
+And often you have to make assumptions. The questions on the exam and on 
+the assignments are very open-ended. I don't give you all of the
+
+30
+00:06:15,406 --> 00:06:24,311
+possible assumptions that you have to, all of the assumptions you have 
+to make. So maybe you will have, typically you will say like, we assume
+
+31
+00:06:24,351 --> 00:06:36,536
+that the persons are risk neutral or we assume whatever. I'm going to 
+show you examples. later how to do that, but you always have to have some
+
+32
+00:06:36,596 --> 00:06:45,578
+assumptions to solve this. It's nice if you set that up clearly, so these 
+are my assumptions, and also if you want a very good grade, you can say
+
+33
+00:06:45,618 --> 00:06:49,799
+something about, well, if these assumptions change, what happens?
+
+34
+00:06:55,141 --> 00:07:00,382
+It's going to be more clear once you see the example solutions that I'm 
+going to post, and so on.
+
+35
+00:07:03,853 --> 00:07:05,094
+All right, any questions?
+
+36
+00:07:11,477 --> 00:07:23,242
+Okay, so I suggest we do the following. So hopefully you have already 
+started thinking, or maybe even some of you have answered these
+
+37
+00:07:23,282 --> 00:07:36,745
+questions, but probably many of you have not. So let's... I want you to 
+sit together in a group and sort of discuss this first question. I'm
+
+38
+00:07:36,765 --> 00:07:44,647
+going to be walking around and hear what you're thinking. Then after 
+that, we're going to do a discussion together about what is a good way of
+
+39
+00:07:44,707 --> 00:07:53,090
+approaching this question. And I'm going to clear up maybe some 
+misunderstandings or some confusions and so on. So you can sit together
+
+40
+00:07:53,130 --> 00:08:04,674
+in groups of two to four. you could sit in the groups that you're going... 
+So you can submit answers in a group, so you can sit in those groups, or you
+
+41
+00:08:04,694 --> 00:08:18,697
+can sit in any kind of group that you want. All right, so we're probably 
+spending some time on this discussion. Thank
+
+42
+00:08:21,058 --> 00:08:24,439
+you.
+
+43
+00:08:30,201 --> 00:08:30,481
+Thank you.
+
+44
+00:08:59,591 --> 00:09:00,012
+Thank you.
+
+45
+00:09:16,897 --> 00:09:17,377
+Thank you.
+
+46
+00:09:47,335 --> 00:09:54,297
+Okay, excellent. So that's right. Thank you. I mean, that's basically 
+coming through. It's kind of obvious that you have to use them. Yeah.
+
+47
+00:10:07,197 --> 00:10:10,099
+Thank you very much.
+
+48
+00:10:39,680 --> 00:10:40,520
+That's what I mean.
+
+49
+00:10:52,684 --> 00:10:53,004
+Thank you.
+
+50
+00:11:31,248 --> 00:11:31,508
+Thank you.
+
+51
+00:11:47,617 --> 00:11:48,217
+Thank you.
+
+52
+00:12:20,538 --> 00:12:20,898
+Thank you.
+
+53
+00:12:47,713 --> 00:12:48,334
+Thank you.
+
+54
+00:13:35,482 --> 00:13:44,448
+All right. So I think from talking to some of the groups, it looks like 
+you're all on the right track here. So
+
+55
+00:13:48,350 --> 00:13:58,418
+I'm going to, for those who didn't see this, the theories that you're 
+going to have to use in this question is first this theory of the rational
+
+56
+00:13:58,478 --> 00:14:06,884
+criminal or the economic theory of crime or the Gary Becker model, 
+whatever you call it, about people would
+
+57
+00:14:10,327 --> 00:14:21,897
+pay their taxes if the probability of detection is high enough and the 
+fine for not paying is high enough. And the second theory to use is
+
+58
+00:14:21,937 --> 00:14:35,408
+cost-benefit analysis to figure out what is the best way of doing that. 
+So I think all of you have, the groups that I talked to already saw that,
+
+59
+00:14:35,468 --> 00:14:49,010
+which is great. And then the task is to sort of be able to write this up in a 
+way way that you figure out which of the factors are important. So look at
+
+60
+00:14:49,030 --> 00:14:57,116
+the wording of this question, which factors would affect the design of 
+the system? So you have to list factors. Okay, this factor, if this
+
+61
+00:14:57,176 --> 00:15:13,511
+factor is high, then you will do this. So say, without revealing the 
+answer too much, let's say, if the cost of checking,
+
+62
+00:15:16,555 --> 00:15:26,927
+of auditing is very high, then maybe you should have a lower probability 
+of detection or something. So I'm not saying that is right or not, but
+
+63
+00:15:27,227 --> 00:15:36,444
+your answer to this question must lead up to some factors. that would 
+affect the design, and you should say, like, okay, this factor, if the
+
+64
+00:15:36,484 --> 00:15:48,069
+cost, for instance, the cost of auditing could be one factor, if that is 
+high, then maybe you should do, like, rely more on higher fines and high
+
+65
+00:15:48,089 --> 00:15:49,969
+probability detection or something like that.
+
+66
+00:15:55,492 --> 00:15:58,733
+Great, so any questions on this?
+
+67
+00:16:08,280 --> 00:16:18,765
+So I think it's very nice that many of you already see how to do this. So 
+this is, we didn't do anything about tax auditing in the course so far in
+
+68
+00:16:18,785 --> 00:16:28,610
+the lectures, but you all realize that this is like very similar to the 
+fraud setting. I mean, it's not fraud. It's a different kind of crime or
+
+69
+00:16:33,653 --> 00:16:43,150
+bad behavior, but the same kind of theory applies. And your grade on the 
+exam is going to depend on whether you actually see which theories to use
+
+70
+00:16:43,971 --> 00:16:52,716
+and whether you use those theories in a good way to actually identify the 
+factors in these specific settings that are relevant.
+
+71
+00:16:55,578 --> 00:16:56,778
+So, any questions?
+
+72
+00:17:00,700 --> 00:17:10,196
+Okay, so I'm going to read a random sample of your responses. You're not 
+going to... get individual feedback, but I'm going to read some random
+
+73
+00:17:10,216 --> 00:17:16,100
+samples of your responses and give you some general feedback on how you 
+did.
+
+74
+00:17:20,803 --> 00:17:35,232
+Okay. I think we should spend some time on this second question as well. 
+You can discuss both A and B together. I think B is more tricky. If you
+
+75
+00:17:35,252 --> 00:17:39,111
+think that A is... Easy. You can just move on to B.
+
+76
+00:17:42,633 --> 00:17:45,134
+But if you have time, you can discuss both.
+
+77
+00:17:51,077 --> 00:18:01,142
+Let me just... Okay, read this first, and then after that, I'm going to 
+slide down so you can see A and B. Okay, so you can continue discussing
+
+78
+00:18:01,542 --> 00:18:01,882
+question two.
+
+79
+00:18:22,782 --> 00:18:23,602
+Thank you.
+
+80
+00:18:53,667 --> 00:18:55,567
+Thank you.
+
+81
+00:19:12,492 --> 00:19:12,792
+Thank you.
+
+82
+00:19:31,017 --> 00:19:31,878
+Thank you.
+
+83
+00:20:08,242 --> 00:20:08,843
+Thank you.
+
+84
+00:20:22,685 --> 00:20:24,627
+Thank you.
+
+85
+00:20:46,843 --> 00:20:49,685
+Thank you.
+
+86
+00:21:17,475 --> 00:21:19,376
+Thank you.
+
+87
+00:21:47,968 --> 00:21:52,630
+Yeah.
+
+88
+00:21:52,710 --> 00:21:53,231
+Yeah.
+
+89
+00:22:15,257 --> 00:22:17,918
+Thank you.
+
+90
+00:22:45,702 --> 00:22:47,564
+Thank you.
+
+91
+00:23:21,256 --> 00:23:21,877
+Thank you.
+
+92
+00:23:45,312 --> 00:23:46,232
+Thank you.
+
+93
+00:24:11,214 --> 00:24:12,755
+Thank you.
+
+94
+00:24:40,924 --> 00:24:41,825
+Thank you.
+
+95
+00:25:04,691 --> 00:25:08,293
+Yeah. Yeah.
+
+96
+00:25:35,661 --> 00:25:44,548
+But there is a bit different because you have a bit more
+
+97
+00:25:45,810 --> 00:26:00,041
+time. You can also change, like, ignore the bias.
+
+98
+00:26:01,300 --> 00:26:02,261
+Thank you.
+
+99
+00:26:12,237 --> 00:26:13,758
+Thank you.
+
+100
+00:26:34,932 --> 00:26:35,233
+Thank you
+
+101
+00:26:46,722 --> 00:26:47,022
+Okay.
+
+102
+00:27:14,811 --> 00:27:15,131
+Thank you.
+
+103
+00:27:53,909 --> 00:28:12,164
+All right. Let's talk a little bit together. I think for 2A, you were 
+people I was talking to had the same idea of using a similar theory to...
+
+104
+00:28:13,042 --> 00:28:15,503
+theories to, as in question one.
+
+105
+00:28:19,984 --> 00:28:31,147
+So think about the incentives for the employees to engage, to not comply 
+with AML. They might have incentives to do so, to attract customers and
+
+106
+00:28:31,187 --> 00:28:40,530
+get bonuses and so on. And then that the management will have some 
+monitoring of their employees to check that they're actually
+
+107
+00:28:40,570 --> 00:28:50,695
+complying and some They would spend some money on that monitoring, and 
+they have some punishment for their employees if they don't follow. And
+
+108
+00:28:52,316 --> 00:29:01,125
+then, of course, there are many things you can change in this system. You 
+can increase the monitoring, or you can increase whatever punishment
+
+109
+00:29:01,365 --> 00:29:01,785
+you can make.
+
+110
+00:29:05,822 --> 00:29:18,170
+though probably some regulations that says what you can and cannot do. 
+If you can fire people or not, maybe
+
+111
+00:29:18,190 --> 00:29:24,433
+you cannot impose a fine on your employees. So it's a bit different 
+setting, but you can think of different sanctions.
+
+112
+00:29:27,155 --> 00:29:39,913
+And in this setting, there's also the possibility to change the... 
+profit from this crime or whatever the incentives are for the employees
+
+113
+00:29:39,953 --> 00:29:50,138
+to not comply in the first place. So if you give them a lot of bonuses for 
+getting new customers, you give them also incentives to not comply with
+
+114
+00:29:50,238 --> 00:30:01,859
+AML if they can get a very big customer that may be doing some shady 
+things, like in the Estonia case. The Estonian branch of Danske Bank was
+
+115
+00:30:02,119 --> 00:30:09,060
+extremely profitable because they had all these Russian oligarchs 
+using that bank to enter their money into Europe.
+
+116
+00:30:18,923 --> 00:30:25,864
+So here again, it's about the factors. So make sure that your answer 
+contains some factors that matter.
+
+117
+00:30:28,642 --> 00:30:39,605
+So it's not like for this kind of compliance system that there is one 
+system that always is the best. Maybe it depends on some factors, like
+
+118
+00:30:40,705 --> 00:30:54,569
+how difficult is it to monitor the employees, what kind of punishments 
+can you legally do, like can you fire them if they don't comply, or you
+
+119
+00:30:54,589 --> 00:31:05,453
+just don't give them bonuses, or like what... What kinds of punishment 
+can you do? And also what can you do for their incentives? And what are the
+
+120
+00:31:05,493 --> 00:31:17,442
+incentives? So how many people actually want to launder their money and 
+how really big of an issue is this? Just some examples of some factors
+
+121
+00:31:17,502 --> 00:31:21,065
+that might determine the optimal design of this system.
+
+122
+00:31:24,892 --> 00:31:36,235
+And one interesting thing about this question is that it turns out you 
+can use cost-benefit analysis even in this setting. This is not... I
+
+123
+00:31:36,995 --> 00:31:43,617
+mean, it's kind of a limited cost-benefit analysis. You can take into 
+account the cost and benefits of the firm only, of the bank.
+
+124
+00:31:47,518 --> 00:31:57,086
+But we can apply that same idea to the bank, looking at the cost and the 
+benefit for the bank. where the cost for the bank maybe are these fines
+
+125
+00:31:57,767 --> 00:32:04,090
+that they have to pay if they don't comply. The
+
+126
+00:32:04,130 --> 00:32:12,174
+benefit is that they don't have to pay those fines. The cost is the 
+monitoring and so on. So you can apply this same idea within the firm to
+
+127
+00:32:12,214 --> 00:32:22,420
+think about this incentives in the same way that we used, that we in 
+question one talked about the whole society, cost benefits in the whole
+
+128
+00:32:22,460 --> 00:32:22,840
+society.
+
+129
+00:32:27,165 --> 00:32:31,227
+So this 2A is a quite different setting
+
+130
+00:32:34,789 --> 00:32:42,073
+that maybe it's harder to see that you can use this same theory here than 
+in question 1. All
+
+131
+00:32:45,835 --> 00:32:52,039
+right. Question 2B is the most interesting question.
+
+132
+00:32:54,897 --> 00:33:04,879
+why might policymakers impose large fines on the firm for failures to 
+comply with obligations, even if this is only done by sort of one branch
+
+133
+00:33:04,899 --> 00:33:20,882
+or certain individuals? Why not just fine those or enter with sanction 
+against those employees? So anyone having any ideas on how to tackle
+
+134
+00:33:20,902 --> 00:33:27,760
+this question or how to think about that? if you got the chance to 
+discuss.
+
+135
+00:33:34,544 --> 00:33:43,710
+This is not obvious. Typically, you think about the one who is doing a 
+misconduct is going to be held responsible for that, and not the top
+
+136
+00:33:43,770 --> 00:33:52,276
+management who are not part of this, or the firm, the owners of the firm. 
+Why should they be held accountable for something that some employee
+
+137
+00:33:52,296 --> 00:33:52,416
+did?
+
+138
+00:34:02,767 --> 00:34:12,730
+You could think of a scenario where firms are not liable for what their 
+employees are doing. I mean, if the employee is violating the law,
+
+139
+00:34:12,750 --> 00:34:21,992
+that's their problem, they're going to face the consequences. That's a 
+possible way of designing the law. That's not how the law is designed.
+
+140
+00:34:22,012 --> 00:34:38,678
+Typically, what we see is if an employee violates the law when they act as 
+an employee of the firm, then the firm in itself can be held liable, which
+
+141
+00:34:38,698 --> 00:34:45,340
+is kind of a bit strange. And the question is about using economic theory 
+to explain that.
+
+142
+00:34:48,822 --> 00:34:49,762
+So any ideas?
+
+143
+00:34:58,844 --> 00:35:00,667
+any kind of intuition of why
+
+144
+00:35:03,832 --> 00:35:05,495
+this kind of rule exists.
+
+145
+00:35:08,540 --> 00:35:11,845
+Or an idea of what kind of economic theory we can use here.
+
+146
+00:36:01,154 --> 00:36:01,838
+Yes, Anir.
+
+147
+00:36:21,333 --> 00:36:33,200
+Great. Yeah, so very good point. So let me repeat in English. So the idea 
+is that if you make the firm liable for this misconduct, then they have
+
+148
+00:36:33,260 --> 00:36:43,365
+incentive to actually monitor their employees and make sure that 
+employees are not engaging in misconduct. So it's kind of a way to
+
+149
+00:36:44,106 --> 00:36:54,658
+indirectly hold the employee responsible. And you can think of it as a 
+way of the state is delegating this task of monitoring and following up
+
+150
+00:36:54,678 --> 00:37:05,443
+the employees to the firm. Instead of the state directly trying to check 
+if all the employees in Danske Bank is following the law, they just say,
+
+151
+00:37:05,483 --> 00:37:12,966
+well, if there's any problem, then Danske Bank is going to have to pay. 
+And that gives Danske Bank incentives to monitor their employees.
+
+152
+00:37:15,763 --> 00:37:25,448
+So that is kind of the idea. And the question is, well, why is that better? 
+Why is that system better, that kind of indirect monitoring system
+
+153
+00:37:25,528 --> 00:37:32,892
+better than just the state directly fining or punishing the employees?
+
+154
+00:37:36,894 --> 00:37:41,716
+Any thoughts on why that might be a better system?
+
+155
+00:37:57,564 --> 00:38:08,707
+Excellent. So probably part of the story here is that it might be 
+costlier for the state to do the monitoring than it is for the firm to do
+
+156
+00:38:08,727 --> 00:38:20,187
+the monitoring. So the fact of making the firm liable and then let the 
+firm do the monitoring of the employees might be cheaper than for the
+
+157
+00:38:20,227 --> 00:38:33,016
+state to directly monitor the employees. So it's basically a cost 
+argument or a cost-benefit argument. So in this question, what you have
+
+158
+00:38:33,036 --> 00:38:43,244
+to use is cost-benefit analysis, of course, and argue that this system 
+of firm liability is in a way cheaper than direct liability of the
+
+159
+00:38:43,264 --> 00:38:56,045
+employees. But let me, without giving you the full answer to B, let me 
+give you one complication of that. Of course, firm liability will only
+
+160
+00:38:56,105 --> 00:39:08,848
+work if the state or someone ever detects that there is a problem in the 
+bank. So if the state is never going to observe that some employees in
+
+161
+00:39:10,048 --> 00:39:21,485
+Danske Bank is not abiding by the law, Well, Danske Bank is never going to 
+pay that fine for their employee not following the law, so they won't
+
+162
+00:39:21,505 --> 00:39:32,695
+have incentives to actually monitor the employees. So in this system of 
+firm liability, the state must, in a way, also monitor the employee,
+
+163
+00:39:34,137 --> 00:39:44,460
+because otherwise it will break down, at least in my head. Because if 
+this is never detected, then the firm, Donsky Bank, is never going to
+
+164
+00:39:45,040 --> 00:39:57,885
+have to pay a fine, and they don't have incentive to monitor. So it's good 
+thinking, but it's maybe not the complete answer, because it's maybe
+
+165
+00:39:57,925 --> 00:40:06,329
+not the case that by doing this firm monitoring that you can avoid doing 
+any state monitoring at the same time. Henrique?
+
+166
+00:40:15,384 --> 00:40:25,108
+Great. So it could be that the firm thinks that they might be detected, 
+but the state is actually not doing much to detect. Or it could be that...
+
+167
+00:40:26,769 --> 00:40:36,033
+I mean, I'm almost giving you... I'm maybe giving you too much, but this 
+is a hard question, so I think it's fine. But one can think of the state as
+
+168
+00:40:36,153 --> 00:40:47,461
+monitoring with maybe a very low probability of detecting... and then 
+having a very high fine if they detect or something. And that could give
+
+169
+00:40:48,221 --> 00:41:00,987
+Danske Bank the incentives to actually do the monitoring. So maybe by 
+outsourcing the monitoring of the employees to the firm, the state can
+
+170
+00:41:01,047 --> 00:41:10,518
+save by paying, by sort of monitoring at the lower intensity, in a sense. 
+And then, of course, you have to explain, like, why can't they just
+
+171
+00:41:10,558 --> 00:41:17,142
+monitor the employees with very low intensity and then issue a very high 
+fine on them if they're caught?
+
+172
+00:41:22,166 --> 00:41:32,455
+Okay. I think that's it for the hints on this. I think this is a very 
+interesting question, and it shows... And this is a much more
+
+173
+00:41:32,515 --> 00:41:41,238
+complicated question, and this would be the kind of question I will put 
+on the exam to distinguish the best from the next best of the students.
+
+174
+00:41:42,178 --> 00:41:55,601
+This is a hard question. Question 2A and 2B, these are like the questions 
+I'm going to use to figure out who are, like, These are easier questions,
+
+175
+00:41:56,041 --> 00:42:01,023
+and I'm going to have a question like that on the exam to make sure that I 
+know
+
+176
+00:42:04,644 --> 00:42:15,929
+who learned something or which one is going to get at least one of the 
+middle grades. For the very top grade, there's going to be some question
+
+177
+00:42:15,969 --> 00:42:18,930
+like this that requires a bit of creativity.
+
+178
+00:42:22,090 --> 00:42:24,272
+All right, any questions on 2B?
+
+179
+00:42:36,802 --> 00:42:47,010
+No? Okay, so let me stop here about assignment one and then just briefly 
+mention what we're going to look at after the break. Okay.
+
+180
+00:42:57,404 --> 00:43:06,590
+Okay, let me find out how to full screen this in a break. So after the 
+break, we're going to talk about tort law versus criminal law.
+
+181
+00:43:06,970 --> 00:43:16,096
+Basically, we're going to ask the question, why do we need criminal law 
+at all when we have tort law? So what is sort of the role of criminal law
+
+182
+00:43:16,836 --> 00:43:27,125
+with respect to tort law? And tort law is a statniksrett in Norwegian. 
+All right, so let's take a break, and we'll see each other at 11.
+
+183
+01:00:21,477 --> 01:00:22,257
+So
+
+184
+01:00:25,199 --> 01:00:32,443
+we're going to talk about tort law versus criminal law. And 
+specifically, we're going to talk about why do we need criminal law.
+
+185
+01:00:34,344 --> 01:00:44,370
+Maybe that's a question you never thought about. It kind of feels 
+obvious that we have criminal law that we needed, but it's not going to be
+
+186
+01:00:44,390 --> 01:00:55,615
+that clear why. But probably once we think about this from an 
+economist's point of view. Okay. So this is sort of the second way of
+
+187
+01:00:55,876 --> 01:00:56,836
+preventing fraud.
+
+188
+01:00:59,979 --> 01:01:10,528
+You could have criminal punishment. We can also have tort law. So in the 
+case of the wire card case, you could have the investor can just sue the
+
+189
+01:01:10,748 --> 01:01:24,111
+CEO for stealing the money. That's tort law. So tort, we don't have a 
+Norwegian translation for tort, but it means any kind of harmful
+
+190
+01:01:24,171 --> 01:01:30,694
+behavior. But it could be an accident. It doesn't have to be 
+intentional.
+
+191
+01:01:36,257 --> 01:01:48,674
+Well, these are sort of like the... definitions of torts versus crimes 
+according to law. Tort is harm to individual, crime is harm to the social
+
+192
+01:01:48,834 --> 01:02:02,397
+order. We're going to see how that connects to economics later. Tort law 
+is in Norwegian, aims to compensate the plaintiff. Criminal law aims to
+
+193
+01:02:02,457 --> 01:02:03,358
+punish the defendant.
+
+194
+01:02:06,729 --> 01:02:18,955
+Tort law lawsuits are filed by individuals in criminal law, typically 
+by the state, so by prosecutors. But we can also have private criminal
+
+195
+01:02:18,995 --> 01:02:27,139
+lawsuits, but they are very rare. There are different standards of 
+evidence
+
+196
+01:02:30,040 --> 01:02:45,111
+also. We're not going to talk about that, but... you can use economic 
+theory to explain why we have different evidence standards across tort
+
+197
+01:02:45,131 --> 01:02:53,500
+law versus criminal law. All right, so these are the legal definitions, 
+if you will.
+
+198
+01:02:57,460 --> 01:03:04,345
+Well, why the question of like, why do you have criminal law? Why that's 
+an interesting question is like, well, if you go back in time, there
+
+199
+01:03:04,365 --> 01:03:17,394
+weren't a distinction between tort law and criminal law. So back to the 
+medieval ages, the only kind of lawsuits were private lawsuits. The aim
+
+200
+01:03:17,454 --> 01:03:22,277
+was both to compensate and to punish. Right.
+
+201
+01:03:23,882 --> 01:03:28,204
+There were no state who entered with a criminal lawsuit.
+
+202
+01:03:31,106 --> 01:03:42,571
+There were individuals entering with a lawsuit and there could be some 
+punishment in those lawsuits, but also compensation. Okay, so let's
+
+203
+01:03:42,692 --> 01:03:43,952
+think about tort law.
+
+204
+01:03:48,094 --> 01:03:53,157
+Let's think about the investor in the Wirecard case suing the CEO for 
+fraud.
+
+205
+01:03:56,403 --> 01:04:07,208
+And why, given that possibility, why do we need that fraud is also a 
+criminal offense? So there's already a solution to this problem of
+
+206
+01:04:07,248 --> 01:04:14,432
+fraud. In tort law, you can just sue the CEO and you can get compensated. 
+So why do we need criminal law?
+
+207
+01:04:17,314 --> 01:04:28,227
+And this is chapter 12 to A. We're doing this a little bit backwards. So 
+this is like... a bit deep into the book, but we're doing this now.
+
+208
+01:04:31,748 --> 01:04:42,930
+Okay, so let's consider this very simple model. The investor lends 100 
+to the company. The CEO will choose whether to steal the money or not, and
+
+209
+01:04:42,950 --> 01:04:53,602
+then after seeing what the CEO does, the investor can choose whether to 
+sue or not. If the investor sues, the court will order the CEO to pay back
+
+210
+01:04:53,682 --> 01:05:07,689
+any stolen money in damages to the investor. Damages is in Norwegian. 
+Assume that litigation costs are 20 and the loser of the lawsuit pays for
+
+211
+01:05:07,990 --> 01:05:08,670
+those expenses.
+
+212
+01:05:13,069 --> 01:05:29,620
+Okay, so go to menti.com and answer this question. Do you think in this 
+model that the CEO will steal the 100? Will the CEO engage in fraud or not
+
+213
+01:05:30,461 --> 01:05:34,824
+given this setting, given this possibility of lawsuit?
+
+214
+01:05:37,986 --> 01:05:41,108
+I'll give you one minute to respond. You can talk to your neighbor if you 
+want.
+
+215
+01:06:30,807 --> 01:06:33,850
+All right. The answer, everyone says yes.
+
+216
+01:06:36,978 --> 01:06:37,838
+OK, that's wrong.
+
+217
+01:06:41,079 --> 01:06:43,200
+Why is the answer no?
+
+218
+01:06:47,481 --> 01:06:48,221
+Let me explain
+
+219
+01:06:50,862 --> 01:07:01,085
+here. OK, so look at this. But maybe you had different assumptions than 
+what I listed here, or you added some assumptions.
+
+220
+01:07:05,938 --> 01:07:18,566
+If the CEO steals the money, first question is, will the investor sue or 
+not? Well, the investor will sue because here it says that the court will
+
+221
+01:07:18,726 --> 01:07:29,673
+order the CEO to pay back any stolen money. So if the investor sues, the 
+CEO will have to pay back those 100 to the investor. So the investor is
+
+222
+01:07:29,713 --> 01:07:39,893
+going to sue, and who's going to pay for the cost of the lawsuit? The 
+loser, which is going to be the CEO. So the CEO will have to pay back 100 and
+
+223
+01:07:39,933 --> 01:07:53,739
+to pay those 20 for the lawsuit. So is it worth it for the CEO to embezzle 
+these 100? No, because the investor is going to sue, they're going to
+
+224
+01:07:53,799 --> 01:07:56,260
+have to pay it back, and they have to pay for the lawsuit.
+
+225
+01:08:01,030 --> 01:08:09,753
+Okay, so that's why my answer is no, but maybe someone would want to 
+explain to me why they thought the answer was yes.
+
+226
+01:08:24,037 --> 01:08:27,378
+Maybe you had in mind a slightly different model or something like that.
+
+227
+01:08:44,119 --> 01:08:52,723
+Yeah, so here it's kind of like, well, if the investor sues, the court 
+will order the sale to pay back and install money. So it's kind of
+
+228
+01:08:53,763 --> 01:09:05,311
+certain. The outcome of the lawsuit is very certain in this case. Yeah. 
+Yeah. Yeah. So maybe that was why you thought it was no, because maybe you
+
+229
+01:09:05,331 --> 01:09:14,477
+thought, well, it wasn't. Maybe there was some uncertainty in the 
+lawsuit or something like that. In which case, the answer could have
+
+230
+01:09:14,497 --> 01:09:16,099
+been yes.
+
+231
+01:09:23,444 --> 01:09:36,318
+OK. Well, I'm going to explain this using game theory. So I gave you the 
+verbal explanation, but let's use game theory that is introduced in
+
+232
+01:09:36,358 --> 01:09:48,781
+Chapter 3. It's not going to be a very complicated game theory. How we're 
+thinking about game theory, for the most, is to set them up as these game
+
+233
+01:09:48,821 --> 01:09:51,982
+trees. And the way to read those trees is...
+
+234
+01:09:55,340 --> 01:10:06,230
+And each of these nodes, there's someone going to make a decision. Here, 
+the CEO will choose to steal or not steal the 100. And then, depending on
+
+235
+01:10:06,270 --> 01:10:11,515
+where you go here, the investor will have to make a choice whether to sue 
+or not to sue.
+
+236
+01:10:14,778 --> 01:10:27,352
+And, well, if the CEO steals and the investor sues, what is going to 
+happen is the CEO will end up with minus 20. Why? Because the 100 that was
+
+237
+01:10:27,392 --> 01:10:38,557
+stolen will have to be paid back to the investor in damages, and the CEO 
+will need to pay 20 for the lawsuit. And the investor is going to break
+
+238
+01:10:38,638 --> 01:10:46,922
+even, because the investor is going to get back the 100, and the investor 
+doesn't have to pay for the lawsuit, because the investor will win the
+
+239
+01:10:46,962 --> 01:10:47,262
+lawsuit.
+
+240
+01:10:50,279 --> 01:11:02,063
+If the CEO does not steal and the investor sues, well, the investor is 
+going to lose the lawsuit and pay the 20 for the lawsuit. Obviously, if
+
+241
+01:11:02,103 --> 01:11:11,666
+the CEO does not steal, the investor does not have incentive to sue. So 
+here, the investor is going to choose not to sue. Up here, the investor is
+
+242
+01:11:11,706 --> 01:11:18,528
+going to choose to sue because the investor is going to get back the 100 
+and not get minus 100, like here.
+
+243
+01:11:21,747 --> 01:11:32,412
+So this is how we're going to deal with games like this. Typically, they 
+have this sequential nature. Someone makes the move first, and then
+
+244
+01:11:32,992 --> 01:11:41,837
+there's someone else making a move later. The way to solve these games is 
+to first look at the last stage and figure out what is the investor going
+
+245
+01:11:41,857 --> 01:11:52,560
+to do here. We already did that. And then we can solve it from the CEO's 
+perspective, knowing what the investor is going to do. The investor is
+
+246
+01:11:52,580 --> 01:12:03,646
+going to sue in this case, but not in this case. It's actually optimal for 
+the CEO not to steal. The CEO will get zero instead of minus 20.
+
+247
+01:12:08,589 --> 01:12:20,681
+So this is just restating what I said with words using this game tree. 
+It's a useful way of setting things up. It makes clear what the
+
+248
+01:12:20,701 --> 01:12:24,044
+assumptions are and so on.
+
+249
+01:12:27,046 --> 01:12:29,307
+Any questions about this representation?
+
+250
+01:12:32,330 --> 01:12:40,456
+So on the exam, you're going to be allowed to draw these game trees. You 
+cannot do that directly in WiseFlow, but you can draw it on a separate
+
+251
+01:12:40,656 --> 01:12:52,101
+piece of paper and... take a photo with your webcam, and you can add it to 
+your answers. You don't have to. But in some questions, it might be
+
+252
+01:12:52,261 --> 01:12:55,544
+useful to add a game tree to show how you're thinking.
+
+253
+01:12:59,547 --> 01:13:05,071
+All right. Okay.
+
+254
+01:13:05,091 --> 01:13:20,556
+Okay. So in this example, we saw that the possibility of the investor 
+suing is actually sufficient to avoid fraud from happening. So that
+
+255
+01:13:20,576 --> 01:13:32,699
+sort of leads us to a puzzle, why is fraud also a crime? It seems to be 
+sufficient that it's a tort and that the investor can sue, so why do we
+
+256
+01:13:32,779 --> 01:13:49,622
+actually need the whole criminal thing here. Why do we need fraud to be a 
+crime also? So talk to your neighbor and then I want to see some hands with
+
+257
+01:13:49,682 --> 01:13:53,648
+some thoughts of why fraud is actually a crime.
+
+258
+01:14:11,146 --> 01:14:12,707
+Thank you.
+
+259
+01:15:07,570 --> 01:15:08,932
+Thank you.
+
+260
+01:15:40,568 --> 01:15:40,808
+Thank you.
+
+261
+01:16:16,532 --> 01:16:25,235
+Okay, so anyone who wants to share their thoughts on why fraud is a crime.
+
+262
+01:16:29,896 --> 01:16:36,578
+A lot of bad behavior are not crimes. So it's not clear that any kind of bad 
+behavior should be a crime.
+
+263
+01:16:39,336 --> 01:16:47,922
+Fraud is a crime, but why? And can we use economic theory to explain why 
+fraud in particular is a crime? So any thoughts?
+
+264
+01:16:55,747 --> 01:16:58,429
+Yeah, don't write it because responding is up.
+
+265
+01:17:09,943 --> 01:17:22,087
+When, say, someone is a fraud and they have to repay what they stole and 
+maybe the litigation costs if they don't just went into a settlement,
+
+266
+01:17:22,367 --> 01:17:37,632
+they have an increased risk that they may have to go to jail or pay a fine to 
+the state with something in deterrence. And also that it's a cost to the
+
+267
+01:17:37,672 --> 01:17:39,493
+society if we have people that we
+
+268
+01:17:46,396 --> 01:17:57,589
+Great, okay, great. So I think those were two different ideas. Let me 
+start with the last idea so that It's kind of like, if you go back to the
+
+269
+01:17:57,629 --> 01:18:06,038
+definition of crime, the legal definition, it says, like, okay, 
+something that causes cost to society is a crime. Typically, crimes
+
+270
+01:18:06,638 --> 01:18:15,367
+generate cost to society, and fraud, in particular, we know that it 
+generates cost to society because it decreases trust in capital
+
+271
+01:18:15,427 --> 01:18:25,213
+markets. So it has this flavor of generating costs for the whole of 
+society, which according to the legal theory should mean that it should
+
+272
+01:18:25,253 --> 01:18:25,653
+be a crime.
+
+273
+01:18:30,194 --> 01:18:39,397
+But as an economist, I don't sort of, I mean, that's sort of the legal 
+argument, but you need to explain to me why...
+
+274
+01:18:45,508 --> 01:18:52,693
+why that must be the case using economic theory. And using economic 
+theory is not completely clear to me why that's a valid argument,
+
+275
+01:18:53,074 --> 01:19:01,680
+because you can think that, well, this behavior of fraud has bad 
+consequences for society, but if in this simple theory that
+
+276
+01:19:01,780 --> 01:19:11,085
+actually... tort law is sufficient to avoid fraud, then we don't have to 
+worry about those consequences. So if actually the investor is going to
+
+277
+01:19:11,125 --> 01:19:25,999
+sue and that's going to be sufficient for the CEO not to engage in the 
+fraud, then well, that's That's good, we don't need to have to make this a
+
+278
+01:19:26,039 --> 01:19:37,654
+crime because we can avoid these bad social consequences. So take, for 
+example, contract. Violating, breaching a contract is not a crime. But
+
+279
+01:19:37,834 --> 01:19:47,319
+if people are breaching contracts a lot, it would generate less trust in 
+contracts in society, so it would have very bad consequences for the
+
+280
+01:19:47,339 --> 01:19:57,183
+whole society. So according to this legal theory of crime, it should be a 
+crime because it has these bad consequences for the whole society. But
+
+281
+01:19:57,504 --> 01:20:03,747
+breaching a contract is not a crime. So it's not a complete theory of why 
+certain things are a crime or not.
+
+282
+01:20:08,439 --> 01:20:21,525
+But it's a very good intuition. The first point was about deterrence. So 
+I think your argument was that tort law doesn't give enough deterrence.
+
+283
+01:20:21,645 --> 01:20:33,010
+We need extra punishment or something like that. Is that your idea? Hmm. 
+Hmm.
+
+284
+01:20:37,816 --> 01:20:37,956
+Yeah.
+
+285
+01:20:41,058 --> 01:20:52,505
+OK, excellent. So this very simple example, assume that, well, they 
+actually have to pay this minus 20 for the lawsuit. But actually, most
+
+286
+01:20:53,985 --> 01:21:03,511
+disputes don't really go all the way to court, but they are settled 
+somehow. And if you settle, you don't have to pay all those lawyer costs
+
+287
+01:21:04,432 --> 01:21:18,773
+to take the case all the way. So maybe the CEO can just say, okay, sorry, I 
+give you back the 100, and that's it. And then there's no punishment. But
+
+288
+01:21:18,813 --> 01:21:23,034
+still, there's no reason to engage in fraud if you have to just give it 
+back.
+
+289
+01:21:31,015 --> 01:21:31,735
+Excellent. So...
+
+290
+01:21:36,547 --> 01:21:47,218
+a key issue with fraud is that it's not 100% sure that you're going to get 
+caught. If it's 100% sure that you're going to get caught, like, if
+
+291
+01:21:47,238 --> 01:21:56,406
+you're breaching a contract, that's, like, very easy to prove, and it's 
+very easy to see, I mean, at least if it's very blatant. So...
+
+292
+01:22:01,148 --> 01:22:08,995
+So kind of tort law works in the case of breach of a contract, but not 
+necessarily with fraud because there's a chance that you are not
+
+293
+01:22:09,075 --> 01:22:15,101
+caught. So say if there is a 50% chance that you're caught and you have to 
+pay back those 100, then...
+
+294
+01:22:18,504 --> 01:22:27,768
+you're going to engage in that fraud because in expectation you're 
+going to gain 50, like 100 minus 50% times 100. So let's develop this
+
+295
+01:22:27,808 --> 01:22:28,628
+argument a bit further.
+
+296
+01:22:45,363 --> 01:22:54,572
+Okay, so fraud is not always detected, and then tort law is not 
+sufficient to deter fraud. Okay, sorry about this complicated game
+
+297
+01:22:54,672 --> 01:23:04,922
+tree. This is how you could set it up. The CEO will steal, and there's a 20% 
+probability that it's detected, and an 80% probability that it's not
+
+298
+01:23:04,942 --> 01:23:16,010
+detected. and then the investor can sue and not sue. If it's not detected 
+and the investor tries to sue, you cannot convince the judge that there
+
+299
+01:23:16,050 --> 01:23:25,460
+was fraud. Maybe you don't have the evidence. You lost a lot of money, but 
+the CEO will say, well, there was like some bad business decisions. We
+
+300
+01:23:25,500 --> 01:23:34,653
+just lost the money. There's no evidence. proof of fraud, you're not 
+going to win the lawsuit, so the investor is not going to sue in that case.
+
+301
+01:23:35,514 --> 01:23:52,680
+Only if it's detected and you have proof of the fraud can you sue and you 
+can win. So given this 20% probability of having to pay minus 20%, and an
+
+302
+01:23:53,020 --> 01:24:00,385
+80% probability of gaining 100, the CEO is going to take the chance and 
+engage in the fraud.
+
+303
+01:24:04,108 --> 01:24:17,316
+If this probability is very high, it's not worth it for the CEO. But if 
+it's low, then tort law doesn't give sufficient incentives to abstain
+
+304
+01:24:17,376 --> 01:24:19,958
+from fraud. So you need extra punishment somehow.
+
+305
+01:24:24,207 --> 01:24:25,628
+Any questions or comments?
+
+306
+01:24:33,055 --> 01:24:34,116
+Okay. So
+
+307
+01:24:38,020 --> 01:24:46,434
+I think this is the quote I made up. I don't think it's from the book. So in 
+general, thieves cannot be deterred by the requirement that they
+
+308
+01:24:46,454 --> 01:24:57,023
+return what they have stolen whenever they happen to get caught. So 
+think about someone stealing a car. If you can just sue the thief and you
+
+309
+01:24:57,043 --> 01:25:05,891
+get back the car if you figure out who it is, that's not going to be 
+sufficient punishment for thieves to abstain from stealing cars. So
+
+310
+01:25:05,931 --> 01:25:17,291
+you have to make... you have to have a worse punishment, which is where 
+criminal law will enter. So the punishment of compensating the victim
+
+311
+01:25:17,711 --> 01:25:32,515
+is not sufficient to deter bad behavior that is not discovered with 100% 
+certainty. So bad behavior that is discovered with 100% certainty, to
+
+312
+01:25:32,575 --> 01:25:42,116
+avoid those bad behaviors, you could use tort law. But for behaviors 
+that are not
+
+313
+01:25:42,196 --> 01:25:46,899
+discovered with 100% certainty, you need some worse punishment.
+
+314
+01:25:51,401 --> 01:26:00,866
+Okay. But in tort law, you can think about a different solution. We don't 
+have this in Norway, but in the U.S., they have what's called punitive
+
+315
+01:26:00,907 --> 01:26:16,182
+damages. So in a tort system, you can sort of sue and you get back not only 
+the full compensation, but you get back something more, and that more is
+
+316
+01:26:16,222 --> 01:26:25,183
+there to sort of provide that extra punishment. So it's not necessarily 
+clear that you need criminal law to get that extra punishment. Maybe you
+
+317
+01:26:25,203 --> 01:26:34,576
+can just say, like, well, for these... bad behaviors that are not 
+detected with 100% probability, you need to sort of double the damages
+
+318
+01:26:35,616 --> 01:26:38,497
+to the victim.
+
+319
+01:26:41,418 --> 01:26:56,519
+Okay. So, say in this case, you have like 1,000 in damages. I mean, the 
+actual amount stolen was 100, but because the detection probability
+
+320
+01:26:56,559 --> 01:27:06,781
+was so low, you have just an extremely high level of damages here. And you 
+can see that in this case, even if the probability of detection is low,
+
+321
+01:27:07,141 --> 01:27:11,642
+the CEO is not going to steal. And tort law works
+
+322
+01:27:13,442 --> 01:27:24,314
+in the sense that it prevents fraud in this model. So, We still don't have 
+a perfect theory of why we need criminal law. It seems like tort law with
+
+323
+01:27:24,354 --> 01:27:31,698
+some extra punitive damages could do it, even in this case. Question or 
+comment?
+
+324
+01:27:39,063 --> 01:27:50,812
+Yeah, good point. So maybe some issue, I mean, a bit strange that the 
+victim is going to get this very high compensation, and it might
+
+325
+01:27:51,232 --> 01:27:59,779
+encourage too many lawsuits by plaintiffs because they can get these 
+extremely high values, which could be one downside of this kind of
+
+326
+01:27:59,799 --> 01:28:09,544
+system. We're not going to talk about that in... how to think about that 
+using economic theories, but that could at least intuitively be one
+
+327
+01:28:09,604 --> 01:28:10,505
+problem with this.
+
+328
+01:28:18,288 --> 01:28:33,575
+Okay, let me... Okay, let's try... If you look in MetaMeter, can you see 
+the game tree? Okay, so let's... Let's try, this is sort of a calculation
+
+329
+01:28:33,635 --> 01:28:45,088
+exercise. So try to figure out how high the punitive damages must be to 
+stop the CEO from stealing. So what is the exact level? Of course, if it's
+
+330
+01:28:45,128 --> 01:28:55,896
+high enough, then the CEO won't engage in the fraud. If it's low enough, 
+the CEO will engage in the fraud. So what is the cutoff? What is the lowest
+
+331
+01:28:55,936 --> 01:29:04,883
+possible level of the damages that is sufficient to deter the conduct? 
+So this is kind of like a calculation exercise, but it helps you to think
+
+332
+01:29:04,924 --> 01:29:12,610
+about this. So spend some time, try to calculate this, and then I want you 
+to answer on Mentimeter.
+
+333
+01:29:40,355 --> 01:29:41,636
+Thank
+
+334
+01:29:43,416 --> 01:29:43,556
+you.
+
+335
+01:30:29,536 --> 01:30:36,982
+OK, so this answer here up here is correct in the sense, but I want a 
+number. I want the exact number.
+
+336
+01:31:10,058 --> 01:31:14,380
+So to solve this, you need to remember how to solve an equation with one 
+unknown.
+
+337
+01:31:27,925 --> 01:31:30,186
+OK, so there are no correct answers so far.
+
+338
+01:31:33,947 --> 01:31:39,409
+I'll give you some seconds to try. There are no, you're not correct so 
+far.
+
+339
+01:32:21,267 --> 01:32:33,433
+OK, I'm going to give you my answer. But at least I activated you, even 
+though you didn't solve this yet. So you need, as I said, you need to solve
+
+340
+01:32:33,453 --> 01:32:46,275
+this as an equation with one unknown. So for the CEO to prefer not 
+stealing, we need that 80%, which is the chance that, probability that
+
+341
+01:32:46,575 --> 01:32:54,778
+the CEO will keep the 100, times 100, is higher than 20% plus 20,
+
+342
+01:32:55,398 --> 01:33:05,361
+which is the lawsuit cost, and X, which is the damages. And you just solve 
+this for X. And you get the answer, which is 380.
+
+343
+01:33:09,735 --> 01:33:17,817
+So you don't need that much. 380 is sufficient. If this is 380, then 
+damages plus the cost of the losses is 400. 400 times 20% is 20, wait, is
+
+344
+01:33:18,817 --> 01:33:20,538
+80, which is exactly the same as the benefit.
+
+345
+01:33:35,398 --> 01:33:48,849
+of the fraud, so that's the value at which the CEO is indifferent. If the 
+damages is higher than 380, the CEO has
+
+346
+01:33:49,029 --> 01:33:51,571
+strict incentives to not engage in the fraud.
+
+347
+01:33:58,857 --> 01:34:10,743
+You don't have to answer on the exam using I mean, I'm not going to write 
+exam questions that forces you to solve equations like this, but this is
+
+348
+01:34:10,763 --> 01:34:16,186
+very simple math. This is like secondary school.
+
+349
+01:34:19,268 --> 01:34:24,612
+So it would be useful. Maybe it could be useful to be able to do this.
+
+350
+01:34:31,866 --> 01:34:44,111
+OK, so let's go back and sort of think about why fraud is a crime again. So 
+as we said that, well, fraud is a crime because detection probability is
+
+351
+01:34:44,171 --> 01:34:56,495
+low. But now I said that, well, you can actually have these punitive 
+damages. and you can get sufficient deterrence just with tort law. So
+
+352
+01:34:56,535 --> 01:35:05,278
+why do we need fraud to be a crime? Of course, in Norway, we don't have 
+punitive damages, but there's no reason why we couldn't have that in
+
+353
+01:35:05,318 --> 01:35:15,061
+Norway. And in the U.S., where you have punitive damages, you still have 
+criminal law. So there seems to be a place for criminal law, but we still
+
+354
+01:35:15,101 --> 01:35:25,224
+have... we still don't have the justification in terms of economic 
+theory why we actually need it. So discuss a bit with your neighbors and
+
+355
+01:35:25,465 --> 01:35:30,188
+think about what might be the problems with punitive damages.
+
+356
+01:35:48,233 --> 01:35:48,653
+Thank you.
+
+357
+01:36:21,147 --> 01:36:21,487
+Thank you.
+
+358
+01:36:37,572 --> 01:36:37,812
+Thank you.
+
+359
+01:36:58,108 --> 01:36:59,329
+So any thoughts so far?
+
+360
+01:38:01,053 --> 01:38:01,437
+Thank you.
+
+361
+01:38:30,009 --> 01:38:45,286
+Okay, so I need some ideas here. So any ideas on why fraud is a crime and why 
+punitive damages is not enough or like why can't we just have punitive
+
+362
+01:38:45,306 --> 01:38:46,968
+damages instead of criminal law?
+
+363
+01:38:59,881 --> 01:39:13,733
+So one issue was already read by Henrik, which was that maybe there's a 
+problem with the plaintiff getting so extremely high damages and maybe
+
+364
+01:39:13,773 --> 01:39:22,541
+it increases too much incentives to litigate, even though the chance of 
+winning is low or something like that. We're not going to talk about that
+
+365
+01:39:23,282 --> 01:39:32,019
+here. I mean, that could be one potential explanation, but there's a 
+different... explanation as well, like why punitive damages won't
+
+366
+01:39:32,079 --> 01:39:33,900
+work in many cases.
+
+367
+01:39:47,065 --> 01:39:53,668
+There's a very simple reason when you hear me saying it. It's going to be
+
+368
+01:40:19,593 --> 01:40:29,937
+Great, yeah. But I mean, the punitive damage, it could be extremely 
+high. So it could set them sufficiently high to make it equally scary.
+
+369
+01:40:40,269 --> 01:40:51,037
+Excellent. So one potential issue is that maybe some potential 
+plaintiffs are not going to sue. That's one explanation that we're
+
+370
+01:40:51,057 --> 01:40:51,578
+going to talk about.
+
+371
+01:41:03,160 --> 01:41:16,768
+Perfect. So a problem with punitive damages is that the criminal many 
+times won't be able to pay them. So take the Wirecard case, for example.
+
+372
+01:41:18,649 --> 01:41:31,213
+The money lost was like billions. There's no way that the CEO of Wirecard 
+can pay back even those billions, but let alone a punitive damage like 10
+
+373
+01:41:31,273 --> 01:41:43,218
+times that amount. There's no way the CEO can pay back. And of course, in 
+many cases, the fraudster might be even poorer than the CEO of Wirecard.
+
+374
+01:41:44,718 --> 01:41:49,060
+So those are the two issues with this system.
+
+375
+01:41:52,382 --> 01:41:58,368
+The first is that the CEO might not have the 400 necessary to pay in 
+damages.
+
+376
+01:42:01,752 --> 01:42:05,236
+And you need some kind of other punishment, like imprisonment.
+
+377
+01:42:07,730 --> 01:42:19,954
+And, well, you could think of a private lawsuit. I mean, you have private 
+criminal lawsuits, so you can enter with that against the CEO to get the
+
+378
+01:42:19,994 --> 01:42:28,298
+CEO imprisoned or something. Or maybe you don't have imprisonment in 
+those kinds of private lawsuits. But you could think of a system where
+
+379
+01:42:29,475 --> 01:42:41,782
+where plaintiffs are entering with these criminal cases to get people 
+into prison. In practice, it's the state that does that, which is maybe
+
+380
+01:42:41,822 --> 01:42:52,688
+because of the second issue, is that lawsuits are risky. So in the 
+Wirecard case, maybe there could be many small investors, each
+
+381
+01:42:52,768 --> 01:43:02,913
+suffering a little bit, but they don't... really have enough money to 
+pay for lawyers in a complex fraud case like that. Of course, they can
+
+382
+01:43:02,933 --> 01:43:11,720
+pull together researchers and enter with a class action lawsuit 
+together to try to overcome those issues, but you can think of many cases
+
+383
+01:43:11,780 --> 01:43:24,060
+where that might not happen in practice, and also lawsuits are risky. 
+Some people might not want to enter with a lawsuit. which is a different
+
+384
+01:43:24,100 --> 01:43:34,463
+reason why the state sometimes need to take on that responsibility and 
+actually pursue this case. And then we go back to the problem of this
+
+385
+01:43:34,723 --> 01:43:45,226
+fraud having cost to society, because if this fraud only generated cost 
+to investors, then the fact that some of them are not entering with the
+
+386
+01:43:45,266 --> 01:43:55,504
+lawsuit, that's only a problem for them. not for the entire society. But 
+since fraud has this social cost of less trust in capital markets and so
+
+387
+01:43:55,584 --> 01:44:07,847
+on, we need some way of dealing with situations where the plaintiffs are 
+not willing or able to enter with the lawsuit. So that's where I think the
+
+388
+01:44:07,867 --> 01:44:21,793
+story about crimes being things that are costly to the wider society 
+comes in. But I think that's not the only explanation for crimes because
+
+389
+01:44:22,334 --> 01:44:31,102
+things like breach of contracts is not a crime, even though it has bad 
+consequences for society. But the combination of bad consequences for
+
+390
+01:44:31,162 --> 01:44:41,993
+society and low probability of detection is sort of, at least for me, a 
+sufficient explanation for why we have criminal law. All right, so
+
+391
+01:44:42,354 --> 01:44:50,988
+that's it for today. I think we're going to sum up this next week, and then 
+we're going to move on to a new topic. So see you next week.
+

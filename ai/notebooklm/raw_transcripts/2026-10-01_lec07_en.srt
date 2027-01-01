@@ -1,0 +1,2052 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:25,919 --> 00:00:37,942
+So to remind you where we are, we are talking about contract law and 
+particularly when should we have complete freedom of contracting or
+
+3
+00:00:39,182 --> 00:00:48,444
+when should the state or the law prevent certain types of contract or say 
+you have to have this clause in this contract or you can't have this
+
+4
+00:00:48,484 --> 00:00:57,045
+contract or things like that. And we're using the... the rental market 
+as our case.
+
+5
+00:01:01,108 --> 00:01:07,394
+So you were talking about potential problems in the rental market, rent 
+increases.
+
+6
+00:01:10,837 --> 00:01:22,384
+Should there be a cap on rents or not? And our conclusion was that 
+probably that's not a good idea because it can lead to shortage of flats.
+
+7
+00:01:25,245 --> 00:01:29,886
+And it's better to target sort of the inequality problem in a different 
+way.
+
+8
+00:01:34,487 --> 00:01:46,351
+And then we talked about a more interesting policy, which is about 
+capping rent increases inside a tenancy relationship. And here... So
+
+9
+00:01:46,371 --> 00:01:57,292
+the main justification for this was that well after you have moved in you 
+have spent a lot of money moving in, the kids are in the daycare and you
+
+10
+00:01:57,312 --> 00:02:08,016
+have set up everything, and then the landlord can sort of increase the 
+rent and squeeze you. And this can create potentially all sorts of
+
+11
+00:02:08,076 --> 00:02:16,099
+problems, like people are not willing to maybe make those investments 
+in settling in because they know if they do that, then they are
+
+12
+00:02:16,139 --> 00:02:25,721
+vulnerable. Or you can think of many sort of economic inefficiencies 
+that this kind of problem can lead to. So we sort of have a better
+
+13
+00:02:25,761 --> 00:02:30,682
+justification for intervening, for the state intervening in the 
+contracts in this case.
+
+14
+00:02:36,303 --> 00:02:36,564
+But
+
+15
+00:02:39,924 --> 00:02:52,127
+one can argue that, well, if they, if this is a problem, then the tenant 
+should understand this and they will ask the landlord to put that into
+
+16
+00:02:52,167 --> 00:02:56,990
+the contract that you can't have rent increases like that. And you can 
+just solve it.
+
+17
+00:03:00,693 --> 00:03:17,051
+And we were discussing, well, why do we still want to intervene in this 
+market and say that you must have this clause in the contract? Our
+
+18
+00:03:17,853 --> 00:03:27,273
+thinking so far is that it's about the tenants who are signing these 
+contracts not being sophisticated enough, not understanding this. So
+
+19
+00:03:27,333 --> 00:03:41,584
+if they saw a contract where it didn't have the clause that the landlord 
+can only increase the rent with the consumer price index, then they
+
+20
+00:03:41,624 --> 00:03:48,508
+wouldn't understand that that would mean that the landlord can squeeze 
+them later. So they're not sophisticated enough to understand this
+
+21
+00:03:48,628 --> 00:03:57,613
+problem, so they would maybe sign a seemingly good contract and then get 
+in trouble later once they realize what they have signed.
+
+22
+00:04:02,195 --> 00:04:11,980
+So this is one of the justification for the state intervening or the law 
+intervening in private contracting, where one of the parties might not
+
+23
+00:04:12,060 --> 00:04:13,261
+understand what they're signing.
+
+24
+00:04:16,339 --> 00:04:25,726
+We're also going to talk about some kinds of contracts that harms third 
+parties who are not part of the transaction. That's another
+
+25
+00:04:26,126 --> 00:04:33,771
+justification for the state intervening in private contracting and 
+say you can't have this contract because there's some third party who is
+
+26
+00:04:33,831 --> 00:04:48,534
+harmed by this. The third one we're not going to talk about but important 
+to mention that in order for contracts to be, in order for a signature on a
+
+27
+00:04:48,594 --> 00:04:50,034
+contract to actually mean that you
+
+28
+00:04:53,036 --> 00:05:03,542
+think you're becoming better off, you need not only to be informed but 
+also to have sort of a meaningful consent. So not something like this
+
+29
+00:05:03,562 --> 00:05:14,158
+where you're coerced into signing. But as long as people are informed 
+and sign voluntarily and there are no harms to third parties, in
+
+30
+00:05:14,218 --> 00:05:23,162
+general, contracts are good and the law should not restrict 
+contracting. That's sort of the economic theory and the economic
+
+31
+00:05:23,202 --> 00:05:29,825
+justification for the general freedom of contracting that we have. So 
+in Norwegian, avtale frihet.
+
+32
+00:05:37,108 --> 00:05:38,129
+Okay, so
+
+33
+00:05:42,411 --> 00:05:52,636
+I don't think we did this yet. Does anyone remember if we did this last 
+week? No, okay, so this is very picking up. Let me, before you scan this,
+
+34
+00:05:52,656 --> 00:05:58,098
+let me just refresh this. So, okay, you can scan it now.
+
+35
+00:06:01,601 --> 00:06:12,263
+Talk a little bit to your neighbor about this. So in the residential 
+rental market, what would be the strongest justification for limiting
+
+36
+00:06:12,903 --> 00:06:15,384
+contracts, according to your view?
+
+37
+00:06:18,524 --> 00:06:21,085
+And, of course, thinking about economic theory as well.
+
+38
+00:07:34,213 --> 00:07:37,755
+I'm going to wait for a bit more answers before I reveal.
+
+39
+00:07:55,807 --> 00:07:56,007
+Okay.
+
+40
+00:07:58,862 --> 00:08:11,907
+There's not complete agreement, but majority thinks B. And let me talk 
+about A first. So A is sort of seemingly the right answer here because
+
+41
+00:08:14,708 --> 00:08:23,912
+it is true that if you sign an agreement where you don't limit the ability 
+of the landlord to raise the price, you can get into this squeeze, which
+
+42
+00:08:23,992 --> 00:08:35,140
+is very bad. But If the renters understand what they're signing, they 
+wouldn't sign that. So the real problem is B, that renters might not
+
+43
+00:08:35,200 --> 00:08:46,504
+understand this, or at least that's my argument. This is part of why it's 
+important that renters understand what they're signing so they don't
+
+44
+00:08:46,584 --> 00:08:52,986
+get into this squeeze.
+
+45
+00:08:54,086 --> 00:09:05,103
+D, market trends are too high. it could be a justification of 
+intervening in the housing market, and it is sort of used as a
+
+46
+00:09:05,123 --> 00:09:05,783
+justification.
+
+47
+00:09:11,485 --> 00:09:22,127
+So this could be right, but you can also argue that there might be better 
+ways of helping these households get into the rental market than
+
+48
+00:09:22,187 --> 00:09:33,220
+intervening in the private contracting. Because of the arguments of, 
+for instance, Simplest way of trying to help them is to say that there's a
+
+49
+00:09:33,260 --> 00:09:45,048
+cap on how high the rent can be. But that will, as we discussed, can lead to 
+too little flats in the market. It's going to be very hard for people to
+
+50
+00:09:45,108 --> 00:09:46,209
+find a flat at all.
+
+51
+00:09:49,211 --> 00:09:54,833
+But the alternative is to sort of give some kind of housing benefits for 
+people who are trying to find flats and can't afford it at the current
+
+52
+00:09:55,153 --> 00:10:03,916
+price. And that is going to lead to an increase in the supply, which is 
+probably what we want instead of a decrease in the supply of flats.
+
+53
+00:10:09,057 --> 00:10:11,838
+Any comments or questions or more thoughts?
+
+54
+00:10:15,679 --> 00:10:23,327
+So on the exam, you could get a different setting where the question is 
+should
+
+55
+00:10:26,387 --> 00:10:35,789
+we limit the freedom of contracting in this case and why or why not? And 
+you have to be able to think like this.
+
+56
+00:10:45,831 --> 00:10:46,051
+So
+
+57
+00:10:48,901 --> 00:10:59,889
+What you could argue that a lot of the interventions in the housing 
+market, so a lot of the terms that are sort of mandatory in the rental
+
+58
+00:10:59,929 --> 00:11:16,096
+market, or this is not mandatory, this is a default. But like the rent 
+increases can only be with the consumer price index. or to the market
+
+59
+00:11:16,156 --> 00:11:30,520
+every third year. This one, you can argue this is probably an efficient 
+rule. It's a good rule very often because the tenants, they don't want to
+
+60
+00:11:30,560 --> 00:11:41,483
+agree. They wouldn't have agreed on a contract where the landlord can 
+just raise the price at will because of the squeeze problem. The minimum
+
+61
+00:11:41,523 --> 00:11:53,176
+term as well, you can try to justify that on a similar ground. So, well, if 
+the landlord realizes that, well, I can't do the squeeze because of
+
+62
+00:11:53,196 --> 00:12:01,721
+this, well, I can just have a short contract, and then once the contract 
+is over, I can offer a new contract to the same tenant with a very high
+
+63
+00:12:01,741 --> 00:12:13,703
+price to try to do the same squeezing. So this is a similar kind of 
+protection, and probably if tenants were rational, they would ask for a
+
+64
+00:12:13,763 --> 00:12:23,549
+long lease to avoid being in a position where the landlord is trying to 
+squeeze out some extra because you have already moved in and the kids are
+
+65
+00:12:23,589 --> 00:12:35,446
+already in school. So these kinds of rules that we find in the law are, you 
+can argue, are economically efficient. There are rules that would
+
+66
+00:12:35,526 --> 00:12:43,389
+probably have existed in the housing market even without them being 
+mandatory.
+
+67
+00:12:48,950 --> 00:12:56,733
+And the reason they are mandatory, the justification according to this 
+economic theory is that it's to protect the tenants who are not
+
+68
+00:12:56,773 --> 00:13:08,643
+sophisticated enough to understand that these are the clauses that you 
+should want in the first place. So this is kind of a regulation of
+
+69
+00:13:08,743 --> 00:13:16,806
+contract where it's not that the law is dictating some crazy terms in the 
+contract that are not economically efficient, but the law is sort of
+
+70
+00:13:16,846 --> 00:13:26,090
+dictating terms in the contract that are very often reasonable terms, 
+and are terms that increases the economic efficiency of the housing
+
+71
+00:13:26,130 --> 00:13:37,216
+market. And it's made mandatory to protect tenants who might not 
+understand all the details of the contract.
+
+72
+00:13:42,941 --> 00:13:53,971
+Okay, so this is our main hypothesis so far, that this is about the 
+sophistication of the parties involved. So if this theory is true, we
+
+73
+00:13:54,011 --> 00:14:06,507
+would expect that when when there are rental agreements between 
+sophisticated parties, think about businesses, then we shouldn't see
+
+74
+00:14:06,547 --> 00:14:15,552
+these kind of mandatory rules because they wouldn't be necessary 
+because the parties will understand what the good clauses are by
+
+75
+00:14:15,572 --> 00:14:19,494
+themselves and the tenants are going to argue for these kinds of terms.
+
+76
+00:14:23,766 --> 00:14:36,992
+This is basically exactly what we see. So these kinds of rules are 
+mandatory for residential, for private person housing, but for
+
+77
+00:14:37,072 --> 00:14:46,077
+commercial, they are just default rules according to Norwegian law. So 
+in commercial relationship, they can freely decide the contract they
+
+78
+00:14:46,117 --> 00:14:46,317
+want.
+
+79
+00:14:50,388 --> 00:15:02,517
+Why does landlords not try to squeeze out the commercial tenants? Well, 
+maybe they try, but the idea is that the commercial tenants, they
+
+80
+00:15:02,537 --> 00:15:15,307
+understand that they would want a contract that prevents these 
+increases in the price after they have moved in.
+
+81
+00:15:16,148 --> 00:15:16,989
+So think about...
+
+82
+00:15:21,323 --> 00:15:22,784
+you're renting your...
+
+83
+00:15:25,745 --> 00:15:36,551
+Think about the store who sells clothing and you're renting a place to 
+sell those clothes. You wouldn't want a contract where the landlord can
+
+84
+00:15:36,571 --> 00:15:42,574
+just increase the price after you have installed everything into the 
+premises.
+
+85
+00:15:45,432 --> 00:15:54,195
+And you don't want a very short-term lease, because then after that 
+lease, the landlord is going to sort of just propose a much higher price,
+
+86
+00:15:54,235 --> 00:15:56,736
+knowing that it's very costly for you to move to a different location.
+
+87
+00:16:03,438 --> 00:16:06,519
+So basically, when you're talking about professional...
+
+88
+00:16:09,397 --> 00:16:16,100
+people bargaining contracts, there are no restrictions on the 
+contracts that they can enter into.
+
+89
+00:16:19,281 --> 00:16:19,941
+So this is sort of,
+
+90
+00:16:24,103 --> 00:16:32,606
+this indicates that the theory that the reason that the law intervenes 
+in this case is because the parties are not sophisticated. It's not to
+
+91
+00:16:32,646 --> 00:16:38,048
+try to fight the market, but to fix the market in a sense.
+
+92
+00:16:45,361 --> 00:16:59,635
+So you can look at the sort of standard contracts for leasing of premises 
+in commercial relationships, and you can find exactly these kinds of
+
+93
+00:16:59,695 --> 00:17:09,777
+clauses, like limits to rent increases. This is something that is in 
+standard commercial contracts already. And this is not because it's
+
+94
+00:17:09,837 --> 00:17:18,959
+mandated by the law. It's completely optional to have this term in the 
+contract, but this is sort of what typical commercial rental
+
+95
+00:17:18,999 --> 00:17:19,839
+agreements include.
+
+96
+00:17:26,460 --> 00:17:36,634
+And you can also, in commercial relationships, you can have indefinite 
+leases where you sort of have very long leases. And this is something
+
+97
+00:17:36,654 --> 00:17:51,238
+that you can negotiate. And sometimes you will see very long leases 
+probably because of this squeeze problem. But you don't want the
+
+98
+00:17:51,278 --> 00:18:05,998
+landlord to just increase the rate when you want to renew the contract. 
+And Same for terms about renewals. Often you can have terms like this,
+
+99
+00:18:06,498 --> 00:18:16,764
+where if you want to renew, you should get it at the same terms. This is 
+also sort of to protect against this kind of squeezing by the landlord.
+
+100
+00:18:20,806 --> 00:18:31,191
+So the fact that... commercial actors are entering into these 
+agreements that are trying to avoid the same kind of squeeze suggests
+
+101
+00:18:31,251 --> 00:18:40,971
+that if the parties are sophisticated enough, they are going to enter 
+into this agreement. And the reason why it's mandatory to have these
+
+102
+00:18:41,011 --> 00:18:51,898
+kinds of terms in the rental market for households is probably because 
+we think they are not sophisticated enough to understand that this is
+
+103
+00:18:51,939 --> 00:19:01,425
+what they should want in the contract. Let
+
+104
+00:19:01,465 --> 00:19:01,905
+me look at...
+
+105
+00:19:05,772 --> 00:19:14,336
+Supreme Court decisions, this is also often the justification for what 
+they're discussing in these cases. This is a very famous Norwegian
+
+106
+00:19:14,356 --> 00:19:21,799
+Supreme Court case by this old man who got sort of fooled into investing 
+in some very risky assets.
+
+107
+00:19:26,229 --> 00:19:36,435
+this contract, even though it was voluntarily entered into, was I think 
+deemed invalid because this guy was not sophisticated enough to
+
+108
+00:19:36,475 --> 00:19:38,957
+understand the risk that was involved.
+
+109
+00:19:44,940 --> 00:19:58,466
+But when the contract is negotiated between professional equal 
+parties, then typically it takes a lot to declare the contract invalid.
+
+110
+00:19:59,967 --> 00:20:10,454
+Even though the term might not be good terms, but we assume that since 
+they agreed upon it, they must have thought they were good terms. And
+
+111
+00:20:10,474 --> 00:20:16,758
+they were acting in... They were informed and sophisticated when they 
+entered into the agreement.
+
+112
+00:20:24,392 --> 00:20:27,337
+When we just deserve.
+
+113
+00:20:32,761 --> 00:20:44,447
+Just to make it more plausible that actually the law is motivated by 
+economic reasoning, we can look at the preparatory work. This is for the
+
+114
+00:20:44,487 --> 00:20:56,192
+new law that is yet to come. But when you look at experts discussing what a 
+good law is, typically there are economists involved and they will have
+
+115
+00:20:56,272 --> 00:21:06,399
+similar kind of arguments as me. So you can argue that at least to a 
+certain extent, the law is informed about economic principles and sort
+
+116
+00:21:06,419 --> 00:21:12,682
+of economic arguments are taken seriously when you're considering 
+creating a new law.
+
+117
+00:21:23,927 --> 00:21:33,761
+So understanding economic theory, It's sometimes important to 
+understand why the law is designed as it is. Of course, there are
+
+118
+00:21:33,921 --> 00:21:45,774
+arguments that are not only economic arguments, probably, in this 
+expert group, but there's a bunch of experts in these committees who are
+
+119
+00:21:47,876 --> 00:21:48,837
+basically economists.
+
+120
+00:21:53,492 --> 00:21:57,694
+OK. So let me now try to test your understanding a bit.
+
+121
+00:22:01,375 --> 00:22:06,397
+OK. So consider a city who bans Airbnb-style
+
+122
+00:22:08,838 --> 00:22:18,942
+rent. What would be a strong justification for this? So this is 
+something that many cities actually discuss. So it's an interesting
+
+123
+00:22:18,962 --> 00:22:31,167
+question. And the question here is, why would you do that? And what is the 
+best economic justification for doing that, if any? So spend some time
+
+124
+00:22:31,227 --> 00:22:31,868
+talking about this.
+
+125
+00:23:27,932 --> 00:23:28,376
+Thank you.
+
+126
+00:24:23,586 --> 00:24:28,770
+Okay, so I want to hear your thoughts and
+
+127
+00:24:31,928 --> 00:24:48,875
+And let's discuss this together. So there's a majority for A. Can anyone 
+try to explain? Or maybe, I mean, yeah, maybe if someone wants to try to
+
+128
+00:24:48,915 --> 00:24:59,018
+explain why A might be a good justification. Yes?
+
+129
+00:24:59,038 --> 00:24:59,979
+I chose it because
+
+130
+00:25:05,852 --> 00:25:06,652
+Because they also .
+
+131
+00:25:33,688 --> 00:25:48,433
+Great. Yeah, so the argument here is basically an inequality argument 
+in a way that this is bad for the people who can't afford it. And this is, I
+
+132
+00:25:49,353 --> 00:26:00,497
+think, obviously true that Airbnb raises the rental price in many 
+places and sort of pushes local people out of the market or have to live in
+
+133
+00:26:00,517 --> 00:26:01,098
+a different place.
+
+134
+00:26:04,241 --> 00:26:08,442
+or something like that. Any comments on A?
+
+135
+00:26:12,702 --> 00:26:13,803
+Any arguments against it?
+
+136
+00:26:24,604 --> 00:26:39,028
+I can come with an economic argument against it. Of course, here again, 
+it's the... the trade-off between efficiency and inequality here.
+
+137
+00:26:43,092 --> 00:26:53,321
+Because people want to rent Airbnb at a high price, it means that they 
+enjoy it or it's more valuable for them in terms of the money. Of course,
+
+138
+00:26:53,481 --> 00:27:05,448
+the people who rent Airbnb, they might have more money than those who are 
+pushed out. but they sort of value it in monetary terms at a higher rate
+
+139
+00:27:05,788 --> 00:27:18,198
+because they're willing to pay more, which seems to suggest that it's 
+sort of increasing economic efficiency in the very precise sense. But
+
+140
+00:27:18,238 --> 00:27:22,021
+of course, it's doing that by increasing inequality.
+
+141
+00:27:26,361 --> 00:27:32,658
+So, but the question here, what is the right solution to this?
+
+142
+00:27:36,668 --> 00:27:47,117
+So you could think of ways, I'm not sure what is the exact best way of doing 
+this, but you could think of tackling this in a different way than
+
+143
+00:27:47,178 --> 00:27:58,328
+banning Airbnb. You can try to sort of like tax Airbnb in a way and extract 
+some of that rent and give it back to the people who want to rent or
+
+144
+00:27:58,388 --> 00:28:02,972
+something like that. Exactly how to do it in practice, it's not clear in 
+this case.
+
+145
+00:28:12,755 --> 00:28:26,689
+Yeah. Yeah, so basically the people renting it out, they will earn more 
+by doing Airbnb because they do that. And you can think about taxing
+
+146
+00:28:26,709 --> 00:28:38,981
+that, the owners, somehow. and try to get some of that surplus and give it 
+back to the people who are pushed out of the market and make it sort of easy
+
+147
+00:28:39,001 --> 00:28:50,199
+for them to get into the market, a different location maybe. I mean, it's 
+not clear exactly how you want to do that. But the point here is that if you
+
+148
+00:28:50,219 --> 00:28:58,806
+can think about a different way of helping the people who are pushed out 
+of the market, there's going to be money for that. Because basically
+
+149
+00:28:58,846 --> 00:29:13,273
+this is increasing the total pie in society because the people who are 
+more willing to pay to live in those places are... and some of that money
+
+150
+00:29:13,313 --> 00:29:21,217
+could be somehow channeled to those who are pushed out. But how to do that 
+in practice, it's not obvious.
+
+151
+00:29:25,419 --> 00:29:35,663
+But that's the interesting question, if you can solve this in a way that 
+doesn't destroy the value created by the Airbnb.
+
+152
+00:29:38,985 --> 00:29:39,745
+Any more comments?
+
+153
+00:29:45,283 --> 00:29:46,364
+So this point here,
+
+154
+00:29:51,947 --> 00:30:03,774
+this is a question about should you restrict contracting in order to 
+fight inequality, basically? Because Airbnb benefits the landlords
+
+155
+00:30:03,874 --> 00:30:17,820
+who are probably richer than those who are renting. So it's a similar 
+kind of problem of putting a cap on rents. It's not the exact same
+
+156
+00:30:19,101 --> 00:30:22,465
+problem, but it's similar.
+
+157
+00:30:26,869 --> 00:30:34,216
+When you're thinking about Airbnb, you can also think about the market, 
+the supply. So maybe with Airbnb, it's more lucrative to rent out, so
+
+158
+00:30:34,416 --> 00:30:39,336
+more people are going to rent out. When you ban Airbnb, you reduce the 
+supply. But
+
+159
+00:30:42,598 --> 00:30:46,900
+the idea is that, well, you probably increase the supply that's 
+available to locals still.
+
+160
+00:30:57,325 --> 00:30:57,586
+B.
+
+161
+00:31:00,787 --> 00:31:06,130
+Does anyone want to discuss B or explain why B could be relevant? Yes, 
+sir.
+
+162
+00:31:09,808 --> 00:31:18,411
+It comes down to externalities. I think if we're talking about the city 
+plants in Europe and
+
+163
+00:31:21,472 --> 00:31:34,256
+in the United States, we could think about Spain. And I think the most 
+among tourists in Spain are from Norway or British. I once was in a
+
+164
+00:31:34,296 --> 00:31:36,897
+training camp there, and there were some Brits living close by.
+
+165
+00:31:42,847 --> 00:31:52,234
+And so the older people already living there, they didn't consent to 
+people coming and causing all this ruckus. So they should be
+
+166
+00:31:52,335 --> 00:32:01,862
+compensated for this. And it's not in the contract between those two 
+parties. They don't think about the negative externalities of that.
+
+167
+00:32:06,753 --> 00:32:20,281
+Excellent. So this is exactly the picture of you there on the right and 
+the party of the British people. So in this case, this is actually a good
+
+168
+00:32:20,541 --> 00:32:35,612
+justification for banning Airbnb if those who rent on Airbnb cause a lot 
+of noise or disruption and they don't pay for the cost that they cause. Of
+
+169
+00:32:35,652 --> 00:32:50,026
+course, if there would be some way for them to take into account this cost 
+in a way that they have to pay damages or somehow compensate, this could
+
+170
+00:32:50,046 --> 00:33:02,915
+be solved. But currently, there's nothing like that. So if you... It 
+could be a very beneficial contract between the landlord and the Airbnb
+
+171
+00:33:02,975 --> 00:33:14,742
+guys to have these kind of agreements, but there are some third parties 
+who are affected badly by this contract, and they're not part of the
+
+172
+00:33:15,403 --> 00:33:27,948
+negotiating table. They're not consenting to this contract. So in this 
+case, there are third parties who are badly affected by the contract. So
+
+173
+00:33:27,988 --> 00:33:38,433
+this is sort of, in terms of economics, B is a much cleaner justification 
+than A, because for A, you have to justify that this is an efficient way of
+
+174
+00:33:39,534 --> 00:33:49,519
+helping people who can not get into the rental market, and there's no 
+other better ways of doing that, which is not entirely clear. But this is
+
+175
+00:33:49,559 --> 00:34:03,284
+a very clear economic justification for banning Airbnb, or at least 
+have some kind of compensation agreement that if you're a landlord and
+
+176
+00:34:03,304 --> 00:34:13,028
+you do something like this, you have to compensate the neighbors for the 
+noise. I mean, that's the best economic solution is that the landlord
+
+177
+00:34:13,088 --> 00:34:23,632
+actually take into account the disruption they cause on the neighbors 
+when they rent out on Airbnb. But if there's no such way of doing it, maybe
+
+178
+00:34:23,672 --> 00:34:27,034
+banning Airbnb is what you have to do.
+
+179
+00:34:36,389 --> 00:34:40,075
+Okay, none of you chose C or D, so let me not talk too much about them.
+
+180
+00:34:44,161 --> 00:34:52,407
+I mean, here you could sort of think about Tourists get ripped off. That 
+could be something like tourists are not sophisticated. They don't
+
+181
+00:34:52,427 --> 00:35:00,712
+understand the contract they're signing, and then they get sort of 
+misled into signing these very expensive Airbnb contracts, but it's a
+
+182
+00:35:00,732 --> 00:35:10,557
+difficult argument to make here because you typically understand the 
+contract you're entering in. It's just the price, basically, and
+
+183
+00:35:10,778 --> 00:35:26,564
+tourists are willing to pay this price. landlords earning too much, 
+that's part of the inequality story as well. So B is kind of linked to A. A
+
+184
+00:35:26,664 --> 00:35:38,090
+is the story about the people renting getting poorer or having worse 
+options. This is the flip side, the landlord is getting richer. So it's
+
+185
+00:35:38,110 --> 00:35:42,513
+kind of connected. Any questions on this?
+
+186
+00:35:49,345 --> 00:36:05,468
+Okay, let's move to the next question. So this is an actual proposal that 
+the expert committee in 2024 came with, which is a right to demand an
+
+187
+00:36:05,528 --> 00:36:16,610
+extension. So if you have a contract, it ends after three years, then you 
+have the right to get an extension of that contract on the same terms,
+
+188
+00:36:17,290 --> 00:36:26,397
+basically. And they propose to add this as a mandatory rule.
+
+189
+00:36:27,417 --> 00:36:42,003
+So that's an interesting question. Talk together about this proposal. 
+Do you think it's a good or a bad idea and why? And if you can, try to connect
+
+190
+00:36:42,043 --> 00:36:43,083
+to economic theory.
+
+191
+00:37:12,242 --> 00:37:13,183
+Okay.
+
+192
+00:37:46,532 --> 00:37:49,262
+Thank you.
+
+193
+00:39:02,348 --> 00:39:02,568
+Thank you.
+
+194
+00:40:23,633 --> 00:40:35,500
+Great. Let me start commenting on this, and I want more questions. 
+things but just to sort of um this is a good argument for why you might want
+
+195
+00:40:35,520 --> 00:40:49,649
+to have this clause in the contract uh because you sometimes you might 
+want to stay for a long time right but then my counter argument well if you
+
+196
+00:40:49,689 --> 00:40:56,971
+want to stay for a long time why don't you just put that in the contract and 
+you say with the landlord okay i want this in the contract that I can
+
+197
+00:40:57,612 --> 00:41:02,996
+extend it if I want after the three years. And you can put that in the 
+contract and then you have it.
+
+198
+00:41:10,802 --> 00:41:23,371
+So the fact that it could be a good clause doesn't mean that it has to be 
+mandatory in a sense. So this is a good start, but think a bit more.
+
+199
+00:41:27,112 --> 00:41:28,973
+but whether this should be a right or not.
+
+200
+00:43:01,075 --> 00:43:09,630
+Okay, so just to comment on this, it's costly for tenants to move and the 
+landlord will have to advertise the apartment again, so it's kind of
+
+201
+00:43:09,650 --> 00:43:18,316
+costly for both parties to not renew. It's a good argument, but then 
+they're going to renew in any case because they both have incentives to
+
+202
+00:43:18,376 --> 00:43:27,903
+renew, so you don't have to actually make that a mandatory clause in the 
+contract or to give you a right to do it because both sides are going to
+
+203
+00:43:27,943 --> 00:43:36,710
+say, well, of course, both parties save costs by renewing, so let's just 
+renew it. Okay.
+
+204
+00:43:40,464 --> 00:43:53,655
+But sort of one of the key things here is that implicit in this is that when 
+you renew it, you're going to keep the same rate. So it's important. It's
+
+205
+00:43:53,695 --> 00:44:06,806
+not only about renewing or extending the lease and get a new contract, 
+but get a new contract at a similar rate. That's the key thing that maybe
+
+206
+00:44:06,826 --> 00:44:08,588
+should have been written here.
+
+207
+00:44:18,213 --> 00:44:20,795
+Okay, so it gives the tenant an increased amount of power
+
+208
+00:44:24,537 --> 00:44:26,998
+over an asset the landlord owns. That's an interesting point.
+
+209
+00:44:32,762 --> 00:44:39,806
+So it kind of limits the landlord in what the landlord can do
+
+210
+00:44:42,768 --> 00:44:55,404
+with the place. So... I mean, typically, I think what they're 
+proposing, there are going to be some exceptions, like if the landlord
+
+211
+00:44:55,444 --> 00:45:03,748
+is going to want to live there him or herself, then that's going to be an 
+exception, or the son or the daughter of the landlord is going to move in.
+
+212
+00:45:05,308 --> 00:45:11,291
+That's probably going to be an exception, but if there's not an 
+exception like that, then that could be very costly because the
+
+213
+00:45:11,331 --> 00:45:19,438
+landlord is giving up the possibility of doing things like that and 
+doing actually what the landlord wants to do with the asset. Yeah. So he
+
+214
+00:45:19,458 --> 00:45:27,260
+can't just start renting it out if he wants to?
+
+215
+00:45:27,280 --> 00:45:39,322
+Start renting it? So if the landlord is just renting it out, and with 
+this, he can just stop after he has to continue for three, one, two, or
+
+216
+00:45:39,342 --> 00:45:54,718
+until he himself wants to, and he might want to. Yeah, so I'm not sure 
+exactly what the expert committee suggests about that, but yeah,
+
+217
+00:45:54,738 --> 00:46:05,081
+that's an important question if this is only limiting the ability to 
+rent out to a new person or if it also limits the ability to stop renting
+
+218
+00:46:05,161 --> 00:46:14,757
+out. If it's also doing the latter, then that's costly, potentially, 
+because there could be good reasons to stop renting it out if you want to
+
+219
+00:46:14,777 --> 00:46:18,258
+live there yourself or sell the house.
+
+220
+00:46:21,078 --> 00:46:31,821
+Maybe if you're selling the house, does that mean that the one who buys 
+the house need to also have the same tenant there? There could be some
+
+221
+00:46:34,181 --> 00:46:35,202
+arguments against like that.
+
+222
+00:46:39,301 --> 00:46:51,307
+And also this point, so if this is going to be very, it's going to be a very 
+big commitment for the landlord to rent out in this way, then maybe
+
+223
+00:46:51,487 --> 00:47:01,413
+you'll get fewer flats on the market, and it's going to ultimately be a 
+problem for tenants. So let's discuss this more after the break. We're
+
+224
+00:47:01,733 --> 00:47:05,215
+two minutes late, so let's start two minutes past one.
+
+225
+01:03:41,175 --> 01:03:55,707
+So we have here some good arguments for why it's a good clause to have this 
+right of extension. Some arguments that it might not be a good clause.
+
+226
+01:04:05,123 --> 01:04:18,294
+what is sort of missing from this story this is very good so far but what is 
+it misses is first explaining why this is this sort of needs a bit more
+
+227
+01:04:18,354 --> 01:04:29,610
+economic explanation just to explain why this is actually a real cost 
+but that's fine uh But what is sort of missing here is the story that,
+
+228
+01:04:29,670 --> 01:04:39,361
+well, if this is really a good rule, then we would expect the tenants and 
+the landlord to agree to this. And maybe in the case where the landlord
+
+229
+01:04:39,401 --> 01:04:50,830
+wants to have more control, the landlord would say, well, I don't 
+want... this right of extension, and then maybe the tenant who is going
+
+230
+01:04:50,850 --> 01:05:02,094
+to move in is going to be a tenant where this is not going to be a big problem 
+for, or something like that. In settings where the tenants are very
+
+231
+01:05:02,475 --> 01:05:13,820
+worried about having to move, or they're worried about the landlord 
+proposing a new tenancy agreement with a very high price when they want
+
+232
+01:05:13,840 --> 01:05:26,790
+to renew. Then they might be able to bargain with the landlord to say, 
+well, we actually want this right of renewal in the contract. And for
+
+233
+01:05:26,870 --> 01:05:29,332
+landlords where this is not a big problem, they would sign that.
+
+234
+01:05:32,471 --> 01:05:40,237
+So if both sides are sophisticated and informed, then you wouldn't need 
+to have this as a mandatory clause.
+
+235
+01:05:43,199 --> 01:05:53,366
+So our argument for mandatory clauses in contracts was that the tenant 
+might not be a sophisticated tenant, so sometimes the tenant might not
+
+236
+01:05:53,426 --> 01:06:05,414
+understand that they want this extension written into the contract. 
+and they might sign it, and then after three years, they realize that,
+
+237
+01:06:06,275 --> 01:06:13,821
+oh, actually, now we have to renew the contract, and the landlord has a 
+very strong bargaining power because we are not willing to move out
+
+238
+01:06:13,901 --> 01:06:15,062
+because we already settled in.
+
+239
+01:06:18,064 --> 01:06:26,911
+So the argument for this right must be that many tenants are not informed 
+enough to understand that this is the clause they want, so we want to
+
+240
+01:06:26,951 --> 01:06:27,371
+protect them.
+
+241
+01:06:30,569 --> 01:06:40,231
+So to discuss whether this is a good or a bad rule, we need to think about, 
+well, how many tenants are not sophisticated enough to understand
+
+242
+01:06:40,251 --> 01:06:51,074
+this? So how big is this problem in practice? How many do we need to 
+protect? And what is the bad consequences of not having this protection
+
+243
+01:06:53,374 --> 01:07:05,626
+against the cost of making this less flexible? So you would think that in 
+some instances it would be more efficient to have a contract without a
+
+244
+01:07:05,686 --> 01:07:18,629
+right to renewal because the landlord has some specific needs or 
+something. And then the efficient contract between the landlord and
+
+245
+01:07:18,669 --> 01:07:22,170
+the tenant will not include this term.
+
+246
+01:07:23,610 --> 01:07:34,507
+So forcing this term on sophisticated agents is costly. if there are 
+instances where actually the efficient clause is not to have it. And you
+
+247
+01:07:34,527 --> 01:07:41,810
+can think about a situation like that. And then the question is, how 
+often is that the case? How many landlords actually care that much about
+
+248
+01:07:42,950 --> 01:07:53,874
+having the control and being able to kick out the tenant? And also, how 
+would that affect the supply of flats? How many landlords are not going
+
+249
+01:07:53,894 --> 01:08:05,235
+to be willing to rent out because they're not willing to have this clause 
+in the contract? So to answer this question, It's not an easy question,
+
+250
+01:08:05,295 --> 01:08:17,340
+but in order to reason about it, you need to do a cost-benefit analysis in 
+this way. And not only do the cost-benefit analysis of whether this is a
+
+251
+01:08:17,400 --> 01:08:22,903
+good clause or not, but whether it should be mandatory or not.
+
+252
+01:08:26,447 --> 01:08:34,671
+if it's a good clause you don't have to make it mandatory because you 
+would expect that sophisticated parties just they will enter into that
+
+253
+01:08:34,751 --> 01:08:43,016
+agreement in the first place so you need to argue why they wouldn't do 
+that how often that is the case and what is the bad consequences if they
+
+254
+01:08:44,016 --> 01:08:53,482
+fail to understand this is a good clause and you weigh that against the 
+cost of making the law more rigid and making it
+
+255
+01:08:57,863 --> 01:09:07,985
+in the cases where actually this is not the right clause. If this is 
+always the right clause to include, always the most efficient clause
+
+256
+01:09:08,025 --> 01:09:17,267
+that they would have agreed upon if they were sophisticated, then it's 
+not costly. But if there are some instances where actually it would have
+
+257
+01:09:17,287 --> 01:09:21,948
+been better for both sides to agree upon not having the clause, then 
+that's a cost.
+
+258
+01:09:30,661 --> 01:09:41,169
+I'm writing up this in the book as a full question with a full answer. If 
+you want to see my full answer, it's not completely done yet, but I'm
+
+259
+01:09:41,189 --> 01:09:45,652
+working on it, so later today it's going to be done.
+
+260
+01:09:48,634 --> 01:10:01,215
+You can see my full reasoning and what I would answer on the exam. So this 
+question could be an exam question and you can see in the book how it
+
+261
+01:10:01,255 --> 01:10:02,716
+should be responded.
+
+262
+01:10:09,858 --> 01:10:16,340
+So this is here basically what I already said. Any comments or 
+questions?
+
+263
+01:10:31,200 --> 01:10:40,683
+So as usual, for questions like this, if this were an exam question, you 
+probably would have been asked to mention some factors that matter for
+
+264
+01:10:40,723 --> 01:10:50,706
+whether this is a good idea or not. And here are some of those factors, 
+like one factor is how often are tenants actually misled into signing
+
+265
+01:10:50,746 --> 01:10:54,207
+contracts they don't actually would have wanted.
+
+266
+01:10:57,640 --> 01:11:06,084
+How big is this problem of the squeeze? How big investment are people 
+making into settling in?
+
+267
+01:11:09,885 --> 01:11:20,630
+How would landlords respond? How costly is this for landlords to have 
+this mandatory term and how many would not rent out anymore?
+
+268
+01:11:24,413 --> 01:11:35,518
+and it can also depend on the details of the of the rules so if there are 
+some rules saying that if the landlord wants his or her daughter to move
+
+269
+01:11:35,578 --> 01:11:38,920
+in then that's allowed or something like that
+
+270
+01:11:45,703 --> 01:11:52,525
+Okay, so we are soon done with Chapter 14. The last point
+
+271
+01:11:53,845 --> 01:12:06,769
+I'm going to make is what we call in the book the facilitative role of 
+contract law. So we have until now talked about when should we prevent or
+
+272
+01:12:06,829 --> 01:12:19,845
+limit freedom of contracting. This is about how should you facilitate 
+freedom of contracting. Our understanding is that freedom of contract
+
+273
+01:12:20,045 --> 01:12:30,452
+is, in general, very good, typically, because if you sign a contract, it 
+means you're better off if you understand what you sign. And as long as
+
+274
+01:12:30,492 --> 01:12:41,360
+you don't hurt third parties, it's good for everyone that you have 
+contracts. So we should try to encourage contracts to happen. And we
+
+275
+01:12:41,400 --> 01:12:49,842
+should, in general... not intervene in private contracting, with the 
+exceptions that we have discussed today.
+
+276
+01:12:54,585 --> 01:13:05,592
+So this leads to the idea that the law should be designed in a way to 
+encourage mutually beneficial agreements.
+
+277
+01:13:09,872 --> 01:13:20,976
+So it's sort of, in the book, it's called the normative quotient design 
+principles, so this is the same as the quotient benchmark. So it's sort
+
+278
+01:13:20,996 --> 01:13:32,980
+of related to that idea. Since, in general, contracts are good, we want 
+to encourage them. And if you look at the law, there are many signs that
+
+279
+01:13:33,060 --> 01:13:41,925
+actually the law is trying to encourage private contracting. So we have 
+the freedom of contract idea, In Norway, there are no form
+
+280
+01:13:41,965 --> 01:13:51,010
+requirements. It's very cheap to enter into an agreement that you can 
+actually enforce in court. So it's not very expensive to enter into a
+
+281
+01:13:51,050 --> 01:14:01,735
+contract. This makes it easy to enter into contract. a lot of contract 
+law are just default terms. So if you forgot to mention something in the
+
+282
+01:14:01,795 --> 01:14:06,659
+contract, then you can look in the contract law and you can get the 
+default terms. So you don't have to
+
+283
+01:14:09,901 --> 01:14:22,138
+write very long, excessively detailed contracts because whatever is 
+not there is going to sort of be filled in by the contract law. And
+
+284
+01:14:22,358 --> 01:14:30,545
+importantly, these are typically default terms, so you are allowed to 
+write something else in the contract. So this is typically not limiting
+
+285
+01:14:30,565 --> 01:14:35,789
+your ability to contract, but just helping you in case you forgot to put 
+some clauses in the contract.
+
+286
+01:14:39,852 --> 01:14:50,178
+Other things related to disclosure. This is... We discuss that often 
+when you're trying to
+
+287
+01:14:53,521 --> 01:15:05,534
+go into a contract. There could be information asymmetries. The seller 
+of a used car knows a bit more about the car than you know. And rules
+
+288
+01:15:05,594 --> 01:15:07,675
+like... If
+
+289
+01:15:10,396 --> 01:15:21,820
+the seller didn't tell you about the defects of the car, you can sue the 
+seller. Those are things that make this information flow in a better way
+
+290
+01:15:22,560 --> 01:15:36,183
+and encourage contracts. There are some other things as well. things 
+that makes it cheap to enforce contracts, and also this idea that firms
+
+291
+01:15:36,603 --> 01:15:47,830
+can give authority to someone to sign contracts on behalf of the firm, 
+and you have to sort of fulfill those contracts, even though the one who
+
+292
+01:15:47,870 --> 01:16:03,713
+signed it on behalf of the firm didn't actually do what he or she would 
+set. So this is about like how firms can outsource contracting in a way
+
+293
+01:16:03,753 --> 01:16:04,694
+that actually works.
+
+294
+01:16:07,795 --> 01:16:19,657
+Without me knowing, without me being an expert on this topic. So a lot of 
+contract law can be seen as a way to facilitate contracting and private
+
+295
+01:16:19,677 --> 01:16:31,604
+agreement and to lower transaction costs. Some of the contracting law 
+is about barring certain kinds of contracts like contracts that are
+
+296
+01:16:31,704 --> 01:16:44,248
+very unreasonable or where there's no consent or some third parties are 
+harmed or in the housing case where one of the parties are not
+
+297
+01:16:44,288 --> 01:16:51,351
+sophisticated, but beyond that, a lot of contract law is about just 
+facilitating contracts.
+
+298
+01:16:54,933 --> 01:16:55,954
+Any questions?
+
+299
+01:16:59,816 --> 01:17:01,837
+So this is basically the whole of Chapter 14.
+
+300
+01:17:13,340 --> 01:17:24,408
+Okay. And unless there are any questions about Chapter 14, we're going 
+to move on to Chapter 15, which is about how to design efficient
+
+301
+01:17:24,768 --> 01:17:25,229
+contracts.
+
+302
+01:17:28,111 --> 01:17:38,949
+I think this is going to be one of the more useful parts of the course, 
+especially for people who are actually going to think about designing
+
+303
+01:17:39,049 --> 01:17:43,670
+contracts or engaging with contracts in their careers.
+
+304
+01:17:49,012 --> 01:17:59,575
+Okay, so this is going back to this construction company who was going to 
+construct the highway on this stretch and the railroad.
+
+305
+01:18:03,307 --> 01:18:11,849
+And well, you can click on the sources here to get, the reason we're using 
+this is we have a lot of information from the lawsuit that followed this.
+
+306
+01:18:13,209 --> 01:18:22,371
+We're not going to talk about the lawsuit in detail, but we're going to 
+use this as a case to make everything realistic as possible.
+
+307
+01:18:25,992 --> 01:18:34,435
+But we're going to make, some simplification. We're just going to 
+assume that there was some negotiation, that the construction company
+
+308
+01:18:34,515 --> 01:18:44,398
+and the state negotiated the contract. We're not going to think about 
+the whole competitive bidding process that these kind of public
+
+309
+01:18:44,979 --> 01:18:53,842
+tenders involve, because this is going to add some complexities that 
+we're not going to cover in the course.
+
+310
+01:18:57,223 --> 01:19:03,567
+Auctions and bidding processes are extremely interesting from an 
+economic perspective, but it's not part of this course.
+
+311
+01:19:07,349 --> 01:19:23,098
+Okay, so let's jump right into a question. So one clause you could 
+include in the contract is about defect liability. So the state assumed
+
+312
+01:19:23,118 --> 01:19:32,386
+that the state wants to include in the contract a clause that will make 
+Haider responsible for repairing any construction defects at no cost
+
+313
+01:19:32,546 --> 01:19:34,708
+for up to five years after completing.
+
+314
+01:19:38,212 --> 01:19:48,296
+Haider, the construction company, is worried that this is going to be a 
+big financial burden and they're not sure if they want this clause. And
+
+315
+01:19:48,356 --> 01:20:01,296
+the question to you, should they accept this clause or not? Let me, yeah. 
+So discuss this with your neighbors, and then we're going to have a
+
+316
+01:20:01,336 --> 01:20:02,017
+discussion together.
+
+317
+01:21:22,679 --> 01:21:35,866
+okay so uh anyone who wants to okay maybe first let let's have a vote uh how 
+many think that the construction companies should agree on this clause
+
+318
+01:21:40,989 --> 01:21:51,033
+how many think they should okay one how many think they should not agree 
+they should not want this clause Okay, so people haven't decided yet.
+
+319
+01:21:52,214 --> 01:21:58,519
+Maybe you want to have more time to discuss and think. I'm going to give 
+you a little bit more time. Okay.
+
+320
+01:23:14,069 --> 01:23:19,252
+Okay, so any arguments for or against the clause?
+
+321
+01:23:26,833 --> 01:23:26,974
+Yes.
+
+322
+01:23:48,675 --> 01:23:55,918
+Great. So it depends on whether they actually get something in return 
+for taking on that. That's a very good point.
+
+323
+01:24:00,459 --> 01:24:11,660
+And then the question is, do you think they can get something in return? 
+So we have to think about this contract as a negotiation. So if the state
+
+324
+01:24:11,880 --> 01:24:22,303
+say we want this clause, then you would assume that the construction 
+company can bargain to get a higher price. Because they take on more
+
+325
+01:24:22,343 --> 01:24:33,706
+responsibilities, they should be able to get a higher price. And the big 
+question is really, would they be able to bargain for a high enough price
+
+326
+01:24:34,186 --> 01:24:39,576
+to compensate for taking on this risk? That's basically the question 
+here.
+
+327
+01:24:45,259 --> 01:24:48,741
+So do you think they would be able to do that?
+
+328
+01:24:55,484 --> 01:25:02,728
+Or any other thoughts on this question about things that could matter or 
+hunches you have or?
+
+329
+01:25:32,855 --> 01:25:40,837
+Once I give you the answer, it's going to be quite obvious, I think. So,
+
+330
+01:25:41,117 --> 01:25:41,257
+yep.
+
+331
+01:25:48,233 --> 01:25:58,696
+I guess in what we have in mind here, so I mean, in reality, this was a 
+bidding process, right? But what I have in mind here is a setting where
+
+332
+01:25:58,736 --> 01:26:05,978
+the state is negotiating, and it could be that if they say no, that they 
+won't get the contract, right?
+
+333
+01:26:09,439 --> 01:26:21,934
+So there's going to be some bargaining positions here if they if they 
+want sort of an extremely high price for the job, the state will say, no,
+
+334
+01:26:22,454 --> 01:26:32,100
+we're going to go for this alternative construction company. And the 
+same with the construction companies, so they can also say to the state,
+
+335
+01:26:32,140 --> 01:26:40,486
+well, these terms, they're crazy, we're not going to accept those, 
+we're going to go away. So we have in mind here a bargaining situation
+
+336
+01:26:40,526 --> 01:26:51,728
+where they have some outside options on both sides, and And there's 
+going to be some
+
+337
+01:26:51,748 --> 01:26:53,049
+bargaining power.
+
+338
+01:26:57,971 --> 01:27:05,075
+It turns out that actually the bargaining power, how the bargaining 
+situation is, doesn't really matter for the answer here. But
+
+339
+01:27:09,357 --> 01:27:10,377
+that's not immediately clear.
+
+340
+01:27:18,188 --> 01:27:20,431
+Any arguments for or against the clause?
+
+341
+01:27:28,000 --> 01:27:29,062
+Yes, go ahead.
+
+342
+01:27:48,863 --> 01:28:00,306
+Excellent. Okay, so this is exactly what I was waiting for. So the key 
+point here is to think about what does this provide in terms of
+
+343
+01:28:00,366 --> 01:28:07,627
+incentives for the construction companies. So if they have to pay for 
+the defects, of course they have a better incentive to actually do a good
+
+344
+01:28:07,647 --> 01:28:13,669
+job and provide a high-quality railroad so they don't have to spend so 
+much in repair later.
+
+345
+01:28:18,307 --> 01:28:22,789
+That's sort of a key part of the argument I'm going to make.
+
+346
+01:28:28,931 --> 01:28:34,614
+And then, of course, you need to explain, well, why does that matter in 
+the end? More thoughts
+
+347
+01:28:38,175 --> 01:28:38,495
+like that?
+
+348
+01:28:46,154 --> 01:28:51,440
+Why would
+
+349
+01:28:51,580 --> 01:28:53,943
+the construction company care about their own incentives?
+
+350
+01:28:57,747 --> 01:29:10,772
+The reason is that the state are going to, if they understand... the 
+incentives, they're going to be willing to pay less because they get a
+
+351
+01:29:11,112 --> 01:29:27,048
+low quality railroad, right? So if the state understands that, so if 
+they say we don't want this clause, the state will understand that we're
+
+352
+01:29:27,068 --> 01:29:35,537
+going to have to pay for the repairs And we know since they are not going to 
+pay for it, they will have incentives to do a bad job. So we're not going to
+
+353
+01:29:35,837 --> 01:29:37,919
+be willing to pay that much for the road.
+
+354
+01:29:41,462 --> 01:29:50,990
+So if they take on this clause, they sort of give themselves incentives 
+to do a good job and they can sort of get a higher price for the project.
+
+355
+01:29:52,973 --> 01:29:59,300
+That's the idea. So any questions or comments so far before I show you the 
+actual numbers?
+
+356
+01:30:07,229 --> 01:30:19,272
+Okay. So let me put up some... numbers here so you see the argument much 
+clearer. So assume that had a construct good quality railway, it's
+
+357
+01:30:19,292 --> 01:30:30,454
+going to cost 100. Or bad quality, which will cost 90. But if the quality 
+is good, then the repair costs are going to be only 10. If the quality is
+
+358
+01:30:30,514 --> 01:30:45,076
+bad, repair costs are going to be 30. So you see, overall, taking into 
+account the repair cost, the good quality railway is actually cheaper
+
+359
+01:30:45,316 --> 01:30:48,157
+because it's 110 versus 120.
+
+360
+01:30:50,098 --> 01:30:59,344
+So it looks like you're saving money here, but actually the cost of the 
+repairs means that overall this is a more expensive option.
+
+361
+01:31:05,998 --> 01:31:19,385
+and and the problem is that if had is not responsible for paying the 
+repair cost they're going to choose bad quality um now let me show you
+
+362
+01:31:19,445 --> 01:31:32,291
+that for any kind of starting contract uh they they can sort of choose 
+another contract where both sides are going to be made better off if they
+
+363
+01:31:32,331 --> 01:31:38,971
+have this clause um So assume that without the clause, then the state 
+promises to pay 110.
+
+364
+01:31:47,355 --> 01:31:51,257
+Instead of doing that, so let's
+
+365
+01:31:55,138 --> 01:31:57,899
+see, why did I say 110 here? It's a bit,
+
+366
+01:32:03,130 --> 01:32:07,132
+Yeah, because without the clause, they pay 110, and the
+
+367
+01:32:11,193 --> 01:32:17,175
+construction company is going to pay 90, so they gain 20 in profits.
+
+368
+01:32:20,156 --> 01:32:26,919
+The state has to pay 110, plus they have to take care of the repair cost of 
+30. So they pay 140 without the clause.
+
+369
+01:32:31,658 --> 01:32:42,488
+once they take into account the repairs. But if they include the clause, 
+then of course, it's going to have to be compensated for that. They can
+
+370
+01:32:42,548 --> 01:32:55,154
+compensate it in a way that makes both parties better off. So if they 
+compensate by raising the payment to 135, HAD is going to earn 135,
+
+371
+01:32:55,354 --> 01:33:04,035
+that's their payment, and since they paid the repair cost, they're 
+going to provide good quality railroad. They pay 100 in construction
+
+372
+01:33:04,075 --> 01:33:11,297
+costs, and they have to pay for the repairs, but they end up with 25 
+instead of 20 in profits.
+
+373
+01:33:14,797 --> 01:33:27,464
+For the state, they will pay 135, They don't have to pay for the repair 
+costs, so that's actually cheaper than not having the clause of 140. So
+
+374
+01:33:27,584 --> 01:33:38,908
+both the construction company and the state would be better off. So you 
+can sort of bargain about the price so that both sides are better off once
+
+375
+01:33:38,948 --> 01:33:40,329
+you include that clause.
+
+376
+01:33:44,755 --> 01:33:54,318
+And the conclusion is that Haider should accept this clause, of course, 
+in exchange for being compensated. And the argument here is that
+
+377
+01:33:54,858 --> 01:34:02,520
+there's going to be many different prices where they're actually going 
+to be compensated for it, and the state is also going to be more happy than
+
+378
+01:34:02,560 --> 01:34:03,160
+without the clause.
+
+379
+01:34:07,101 --> 01:34:17,872
+The key idea here is that Once you make sure that the total cost of the 
+railroad is cheaper, it's
+
+380
+01:34:21,554 --> 01:34:29,721
+decreasing the total cost or increasing the total benefit of the 
+project. And you can find ways of splitting that, setting the price, so
+
+381
+01:34:29,741 --> 01:34:39,765
+that both sides get a slice of that extra benefit. So if you can make the 
+overall project more efficient by changing a class, you should do that
+
+382
+01:34:40,145 --> 01:34:54,735
+because it's increasing the pi, and you can split that increase between 
+you. This is the key idea. And it's a very general result, and it's the
+
+383
+01:34:54,775 --> 01:34:56,196
+main result in Chapter 15. Typically...
+
+384
+01:35:01,144 --> 01:35:09,827
+I mean, at least economic theory suggests that typically both parties 
+should want a contract that maximizes the total surplus, maximizes the
+
+385
+01:35:09,867 --> 01:35:21,690
+pie created, the value created by the contract, and then they can choose 
+the price to sort of, so make sure that both sides benefit from that
+
+386
+01:35:21,870 --> 01:35:22,950
+increase in the total pie.
+
+387
+01:35:27,624 --> 01:35:36,448
+So if a clause increases the total value of the contract, it should be 
+included, and both sides of the contract should agree that this is a good
+
+388
+01:35:36,488 --> 01:35:47,153
+clause. And the conclusion is that parties in general can think about 
+drafting a contract as a collaboration, figuring out how can we create
+
+389
+01:35:47,373 --> 01:35:59,839
+the most value by sort of splitting responsibilities among us and 
+giving each other good incentives to do a good project. And then the only
+
+390
+01:35:59,879 --> 01:36:10,528
+place where they will disagree is about the price. So this is an 
+extremely general result about how to design efficient contracts. And
+
+391
+01:36:10,588 --> 01:36:21,794
+on the exam, you're going to have to apply that principle to any kind of 
+contract that you meet. And it's basically just cost-benefit analysis
+
+392
+01:36:21,874 --> 01:36:23,956
+applied to a contract.
+
+393
+01:36:28,901 --> 01:36:30,683
+This should not be here.
+
+394
+01:36:36,068 --> 01:36:37,730
+Let me just note to remove that.
+
+395
+01:36:46,363 --> 01:36:55,087
+Okay, so basically, when you're thinking about the contract, the way 
+you can analyze whether a clause is good or not is using basic
+
+396
+01:36:55,808 --> 01:37:05,632
+cost-benefit analysis, taking into account the costs and the benefits 
+for both sides. In this case, well, the cost of having the defect
+
+397
+01:37:05,672 --> 01:37:12,716
+liability clause is that, ah, they're going to spend more on the 
+construction because they're going to provide a good quality road.
+
+398
+01:37:16,923 --> 01:37:27,005
+The other cost is that HAT is going to have to spend the repairs. So this 
+kind of looks bad for the construction company in the first place. But
+
+399
+01:37:27,045 --> 01:37:41,525
+the benefit is that the state is going to pay $30 million less on repairs. 
+And $30 million, the benefit is higher than the cost. Here the benefit is
+
+400
+01:37:41,565 --> 01:37:50,188
+for the state and the cost is for the construction company, but you can 
+adjust the price to make sure that both sides benefit. So you can change
+
+401
+01:37:50,228 --> 01:38:06,734
+the price so that HADA is compensated for these extra costs and the state 
+still benefits. So as long as the overall benefits of the clause are
+
+402
+01:38:06,774 --> 01:38:12,218
+higher than the overall costs, there's going to be ways to change the 
+price so you can make both sides better off.
+
+403
+01:38:15,621 --> 01:38:27,696
+So when you encounter a question on the exam about whether to include 
+this clause or not, then you can apply a cost-benefit analysis and see
+
+404
+01:38:28,016 --> 01:38:31,057
+you can count the cost and the benefits for both sides
+
+405
+01:38:33,899 --> 01:38:44,303
+of the party, of the contract, and then you see if the total benefits 
+rise. If they do, then it's a good clause. Here, when you're counting the
+
+406
+01:38:44,323 --> 01:38:53,608
+cost and the benefit of the benefits, you don't have to include the cost 
+of the contract or the price of the contract because they will enter...
+
+407
+01:38:55,834 --> 01:39:04,708
+on both sides, right? That's something that will cancel out. You have to 
+count the real costs and the real benefits in a way.
+
+408
+01:39:09,836 --> 01:39:18,620
+All right, any questions? I'm going to train you a bit more on this. And 
+there's also going to be one more perspective about efficient
+
+409
+01:39:18,660 --> 01:39:28,002
+contracts or good contracts that I'm going to talk about either, I'm 
+probably going to talk about that next week.
+
+410
+01:39:32,583 --> 01:39:44,379
+The example with defect liability is also suggesting this following 
+general result. So this is something that is very typically true, and
+
+411
+01:39:45,340 --> 01:39:54,505
+you can use the cost-benefit analysis idea and thinking about 
+incentives to argue that, which is that a liability should fall on the
+
+412
+01:39:54,546 --> 01:40:04,532
+party that can prevent or reduce the risk at the lowest cost, which is 
+called the least cost avoider, the one who can avoid or prevent a cost at
+
+413
+01:40:04,572 --> 01:40:15,114
+the lowest cost. should bear the responsibility for paying that cost. 
+Why? Because if they bear the responsibility of paying the cost, they
+
+414
+01:40:15,134 --> 01:40:25,099
+have incentives to actually reduce it. In this case, HADA is the one who 
+can reduce the risk of costly repairs, so they should pay for the
+
+415
+01:40:25,139 --> 01:40:35,424
+repairs, basically. In other settings, you can think about who are 
+going to be liable for accidents.
+
+416
+01:40:39,986 --> 01:40:54,936
+So in the book there is this example of shipping contracts where you're 
+leasing a ship. who is responsible for the accidents, typically the one
+
+417
+01:40:55,137 --> 01:41:05,302
+who can avoid the accident at the lowest cost. So if the accident is 
+caused by the one who is renting the ship colliding into another ship,
+
+418
+01:41:05,743 --> 01:41:17,209
+typically it's the one who rents the ship. But if the accident is caused 
+by defects in the ship, typically the owner is responsible. because the
+
+419
+01:41:17,349 --> 01:41:24,671
+owner is the one who can most cheaply avoid these accidents that are 
+caused by defects in the ship.
+
+420
+01:41:27,852 --> 01:41:33,474
+So this is also a general principle. This is a little bit less general 
+than this.
+
+421
+01:41:37,935 --> 01:41:47,627
+If you're talking about the least cost avoider principle on the exam, 
+you should also be able to argue why it holds or you should be able to
+
+422
+01:41:47,687 --> 01:41:59,692
+explain it using the sort of cost benefit analysis and talking about 
+incentives. But I just want to let you know that there is this principle
+
+423
+01:41:59,732 --> 01:42:10,377
+that applies in many different settings. And typically this is about 
+clauses about who is going to pay for different costs or different
+
+424
+01:42:10,457 --> 01:42:10,717
+risks.
+
+425
+01:42:18,377 --> 01:42:35,921
+Okay, we're running out of time, but let's discuss this a little bit in 
+the last two minutes. So talk together. So we argued that it's best for
+
+426
+01:42:35,941 --> 01:42:44,773
+the construction company to pay for the repairs, but could you think of 
+some kinds of repairs that the state should pay for? We'll discuss
+
+427
+01:42:45,475 --> 01:42:48,263
+briefly together, and I want to hear if you have something to say.
+
+428
+01:43:53,500 --> 01:44:00,242
+Okay, so any ideas about the kind of repair that the state should pay for?
+
+429
+01:44:04,964 --> 01:44:05,144
+Yes.
+
+430
+01:44:12,006 --> 01:44:23,962
+Perfect. You have read the slide. Or no. That's perfect. So here's one 
+kind of maintenance that is... that the state should do, they should
+
+431
+01:44:24,043 --> 01:44:36,376
+grind these, I mean, you don't have to know this, but apparently you have 
+to grind the rails to sort of avoid them to be, if you don't grind them, you
+
+432
+01:44:36,416 --> 01:44:48,474
+can have very costly damages to them. So if you get repairs that are due to 
+the state not having done this properly, it seems both morally right
+
+433
+01:44:48,534 --> 01:44:54,105
+that they should pay for it, and also you can apply the same economic 
+reasoning to explain why...
+

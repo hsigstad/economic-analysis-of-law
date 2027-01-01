@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* law-text boxes — copied from competition.html for the Competition review slides */
+  .lawbox{max-width:34em;margin:.3em auto 0;text-align:left;font-size:.62em;line-height:1.35;
+    border-left:3px solid #888;padding:.2em 0 .2em .8em}
+  .lawbox ol{margin:.25em 0 .25em 1.2em;padding:0}
+  .lawbox li{margin:.1em 0}
+  .eqnote{font-size:.6em;color:#666;margin-top:.5em}
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/review-opener.png" data-background-size="cover" data-background-position="center" aria-label="A bird's-eye panorama of a Norwegian fjord city assembling every running case from the course: a classical courthouse (law), offshore drilling rigs cold-stacked in the fjord (Seadrill — debt and distress), a container port with tankers (the Fredriksen shipping empire — the controlling owner), fishing boats at the quay (Kari's boat — why corporations exist), a road crew laying asphalt (the Hæhre contract and the asphalt cartel), a rank of taxis (the Ski Taxi joint bid — competition), a glass office tower with trading screens (Wirecard and the EY audit), and a bank branch (credit rating — non-legal punishment).">
+      <div class="titlecard">
+        <div class="course">Review</div>
+        <h1>Review</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- * Overview / Big Picture -->
+    <section class="center">
+      <h2>Law and Economics / The Economic Analysis of Law</h2>
+      <img src="assets/lawandecon.jpg" alt="Law and economics" style="max-height:300px">
+      <p>Using economic theory to understand</p>
+      <ul style="display:inline-block;text-align:left"><li>How agents respond to legal rules</li><li>How to design legal rules</li></ul>
+      <div class="src" style="text-align:right">In Norwegian: <em>Rettsøkonomi</em></div>
+    </section>
+
+    <section class="center">
+      <h2>A New Way To Think</h2>
+      <img src="assets/lyspaere.png" alt="Idea" style="max-height:280px">
+      <p style="max-width:26em;margin:.4em auto 0">Law and economics gives you a framework to <em>think about</em>, <em>understand</em>, and <em>interpret</em> the law</p>
+    </section>
+
+    <section class="center">
+      <h2>The Course at a Glance</h2>
+      <img src="assets/course-map.svg" alt="Course map: the Foundations Toolkit (Cost–Benefit Analysis, the Legal Incentives Model, Transaction Costs / the Coasean benchmark, Information and Verifiability, Self-Enforcement, Market Power) applied across the five areas of law — Crime and Deterrence, Tort, Contracts, Corporate Governance, and Competition." style="width:96%;max-height:600px">
+    </section>
+
+    <!-- * Methods -->
+    <section>
+      <h2>Efficiency</h2>
+      <p><strong>Economic surplus</strong> — The total benefits created minus the real costs consumed, added up across everyone affected</p>
+      <p><strong>Efficient</strong> — An outcome (or rule) is efficient if no alternative could produce a higher total surplus = Total surplus is maximized</p>
+    </section>
+
+    <section>
+      <h2>Cost-Benefit Analysis (CBA)</h2>
+      <p>According to <em>Cost-Benefit Analysis (CBA)</em> we should implement a legal rule if it <em>increases total surplus</em>:</p>
+      <ul><li>if the benefits of implementing the rule outweigh the costs.</li></ul>
+    </section>
+
+    <section class="center"><img src="assets/tort-0.png" alt="The CEO chooses steal or not, then the investor chooses sue or not"></section>
+
+    <!-- * Solving Legal Problems Without The Judiciary -->
+    <section>
+      <h2>Solving Legal Problems Without The Judiciary</h2>
+      <ol><li>Reputation</li><li>Third party certification</li></ol>
+    </section>
+
+    <section class="center"><h2>Reputation: Credit Score</h2><figure class="img-omitted" data-file="fico.png" aria-label="Credit score"><figcaption>Image omitted in the open version · Logo: FICO</figcaption><!--teach:img <img src="assets/fico.png" alt="Credit score" style="max-height:400px"> --></figure></section>
+    <section class="center">
+      <h2>Reputation: Ratings</h2>
+      <figure class="img-omitted" data-file="airbnb.png" aria-label="Airbnb ratings"><figcaption>Image omitted in the open version · <a href="https://www.airbnb.com/">Source: Airbnb</a></figcaption><!--teach:img <img src="assets/airbnb.png" alt="Airbnb ratings" style="max-height:360px"> --></figure>
+      <p>If you engage in fraud on AirBnB you will get bad reviews and receive no more customers</p>
+    </section>
+    <section class="center"><h2>Reputation: Credit Rating of Firms</h2><div style="display:flex;gap:3rem;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:1.5rem"><img src="assets/moodys.svg" alt="Moody's" style="max-height:48px;max-width:30%"><img src="assets/sp_global.svg" alt="S&amp;P Global" style="max-height:55px;max-width:30%"><img src="assets/fitch.svg" alt="Fitch Ratings" style="max-height:70px;max-width:30%"></div></section>
+    <section class="center">
+      <h2>Reputation: Credit Rating</h2>
+      <style>
+        .crt{border-collapse:collapse;margin:0 auto;font-size:.44em;line-height:1.1}
+        .crt th,.crt td{padding:.1em .7em;border:1px solid rgba(0,0,0,.15);text-align:center;white-space:nowrap}
+        .crt thead th{background:#e9e9e6;color:#1a1a1a;font-weight:700}
+        .crt td{color:#1a1a1a}
+        .crt .grade{text-align:left;font-weight:700}
+        .crt .prime{background:#2e8b57}  .crt .prime td{color:#fff}
+        .crt .high {background:#7cc47f}
+        .crt .umed {background:#cddc39}
+        .crt .lmed {background:#ffca5c}
+        .crt .spec {background:#ff9e5c}
+        .crt .hspec{background:#f4694a} .crt .hspec td{color:#fff}
+        .crt .srisk{background:#e03b2f} .crt .srisk td{color:#fff}
+        .crt .xspec{background:#b71c1c} .crt .xspec td{color:#fff}
+        .crt .note{font-size:.8em;opacity:.85}
+      </style>
+      <table class="crt">
+        <thead><tr><th>S&amp;P</th><th>Fitch</th><th>Moody's</th><th>Grade</th></tr></thead>
+        <tbody>
+          <tr class="prime"><td>AAA</td><td>AAA</td><td>Aaa</td><td class="grade">Investment grade: Prime</td></tr>
+          <tr class="high"><td>AA+</td><td>AA+</td><td>Aa1</td><td class="grade" rowspan="3">High Grade</td></tr>
+          <tr class="high"><td>AA</td><td>AA</td><td>Aa2</td></tr>
+          <tr class="high"><td>AA-</td><td>AA-</td><td>Aa3</td></tr>
+          <tr class="umed"><td>A+</td><td>A+</td><td>A1</td><td class="grade" rowspan="3">Upper Medium Grade</td></tr>
+          <tr class="umed"><td>A</td><td>A</td><td>A2</td></tr>
+          <tr class="umed"><td>A-</td><td>A-</td><td>A3</td></tr>
+          <tr class="lmed"><td>BBB+</td><td>BBB+</td><td>Baa1</td><td class="grade" rowspan="3">Lower Medium Grade</td></tr>
+          <tr class="lmed"><td>BBB</td><td>BBB</td><td>Baa2</td></tr>
+          <tr class="lmed"><td>BBB-</td><td>BBB-</td><td>Baa3</td></tr>
+          <tr class="spec"><td>BB+</td><td>BB+</td><td>Ba1</td><td class="grade" rowspan="3">Non-Investment Grade: Speculative</td></tr>
+          <tr class="spec"><td>BB</td><td>BB</td><td>Ba2</td></tr>
+          <tr class="spec"><td>BB-</td><td>BB-</td><td>Ba3</td></tr>
+          <tr class="hspec"><td>B+</td><td>B+</td><td>B1</td><td class="grade" rowspan="3">Highly Speculative</td></tr>
+          <tr class="hspec"><td>B</td><td>B</td><td>B2</td></tr>
+          <tr class="hspec"><td>B-</td><td>B-</td><td>B3</td></tr>
+          <tr class="srisk"><td>CCC+</td><td>CCC+</td><td>Caa1</td><td class="grade" rowspan="3">Substantial Risk</td></tr>
+          <tr class="srisk"><td>CCC</td><td>CCC</td><td>Caa2</td></tr>
+          <tr class="srisk"><td>CCC-</td><td>CCC-</td><td>Caa3</td></tr>
+          <tr class="xspec"><td>CC</td><td>CC</td><td>Ca</td><td class="grade" rowspan="2">Extremely Speculative</td></tr>
+          <tr class="xspec"><td>C</td><td>C</td><td>C</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="center"><p class="big"><strong>Key Feature:</strong> Public Information</p></section>
+
+    <section class="center">
+      <h2>Third Party Certification: Used Cars</h2>
+      <div class="imgrow"><img src="assets/usedcardealer.jpg" alt="Used car dealer" style="max-height:320px"><figure class="img-omitted" data-file="carfax.png" aria-label="Carfax"><figcaption>Image omitted in the open version · Logo: Carfax</figcaption><!--teach:img <img src="assets/carfax.png" alt="Carfax" style="max-height:320px"> --></figure></div>
+      <p>The dealer might pay an expert to certify information about the car</p>
+    </section>
+    <section class="center">
+      <h2>Third Party Certification: Audits</h2>
+      <div class="imgrow"><figure class="img-omitted" data-file="ey_report.png" aria-label="EY report"><figcaption>Image omitted in the open version · Source: EY</figcaption><!--teach:img <img src="assets/ey_report.png" alt="EY report" style="max-height:320px"> --></figure><img src="assets/holmes.jpg" alt="Executive" style="max-height:320px"></div>
+      <p>She can hire an independent auditor to certify her financial statements.</p>
+    </section>
+
+    <!-- * Tort Law -->
+    <section class="center"><h2>Tort</h2><img src="assets/iwillsueyou.jpg" alt="I will sue you"><p>Tort = Harmful Behaviour</p></section>
+
+    <section>
+      <h2>An Economic Theory of Tort Liability</h2>
+      <ul>
+        <li><em>x</em> — precaution</li><li><em>w</em> — the cost per unit of precaution</li>
+        <li><em>A</em> — the harm from an accident</li><li><em>p(x)</em> — the probability of an accident</li>
+      </ul>
+      <p>Optimal precaution minimizes the <em>expected social cost</em></p>
+      <p class="eq">E(SC) = wx + p(x)A</p>
+    </section>
+
+    <section>
+      <h2>The Auditing Example</h2>
+      <ul>
+        <li><em>x</em> — number of accounts verified</li><li><em>w</em> — the cost of verifying an account (€100)</li>
+        <li><em>A</em> — the investors' loss from undetected fraud (€1 million)</li><li><em>p(x)</em> — the probability that firm is a fraud</li>
+      </ul>
+      <p>The optimal audit minimizes the <em>expected social cost</em></p>
+      <p class="eq">E(SC) = wx + p(x)A</p>
+    </section>
+
+    <section class="center"><h2>A Fraudulent Firm</h2><img src="assets/fraud_firm.png" alt="A fraudulent firm"></section>
+    <section class="center"><h2>An Honest Firm</h2><img src="assets/honest_firm.png" alt="An honest firm"></section>
+    <section class="center"><h2>Unaudited Firm</h2><img src="assets/unaudited_firm.png" alt="Unaudited firm"></section>
+    <section class="center"><h2>Verifying Accounts Reduces Chance Of Firm Being Fraud</h2><img src="assets/prob_fraud.png" alt="Probability of fraud"></section>
+
+    <section class="dense">
+      <h2>The Optimal Number of Accounts To Verify</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>18</td><td>0.094%</td><td>0.019 pp</td><td>€190</td><td>€100</td></tr>
+          <tr><td>19</td><td>0.076%</td><td>0.015 pp</td><td>€140</td><td>€100</td></tr>
+          <tr><td>20</td><td>0.061%</td><td>0.012 pp</td><td>€120</td><td>€100</td></tr>
+          <tr><td>21</td><td>0.049%</td><td>0.0097 pp</td><td>€97</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 21 accounts.</p>
+    </section>
+
+    <section class="center"><h2>The Optimal Number of Accounts To Verify</h2><img src="assets/margplot.png" alt="Marginal plot"></section>
+    <section class="center"><h2>The Optimal Number of Accounts To Verify</h2><img src="assets/optimal_auditing.png" alt="Optimal number of accounts"></section>
+
+
+    <section>
+      <h2>Strict Liability <span class="muted">(objektivt ansvar)</span></h2>
+      <p>The injurer is liable for any harm she causes the victim.</p>
+      <p>Even if the injurer exercised precaution <span class="muted">(utviste aktsomhet)</span>.</p>
+      <p><strong>Perfect compensation:</strong> In the event of an accident, the injurer pays D=A in damages <span class="muted">(erstatning)</span> to the victim.</p>
+    </section>
+
+    <section class="center"><h2>The Auditor's Best Strategy Under Strict Liability</h2><img src="assets/strict_liability_graph.png" alt="Auditor's best strategy"></section>
+
+    <section class="center">
+      <h2>Strict Liability Does Not Give The Victim Efficient Incentives</h2>
+      <img src="assets/wirecard_building.jpg" alt="Wirecard building" style="max-height:380px">
+      <p class="src">Photo: Kaethe17 / Wikimedia Commons (CC BY-SA 4.0)</p>
+      <p>"Should I invest in Wirecard? It might be a fraud, but then EY will just compensate me."</p>
+    </section>
+
+    <section class="center"><h2>Negligence <span class="muted">(culpa, uaktsomhet)</span></h2><img src="assets/culpa.png" alt="Negligence"></section>
+    <section class="center">
+      <h2>Negligence</h2>
+      <p>The injurer only pays damages if precaution was below "due care"</p>
+    </section>
+    <section class="center"><h2>Auditors Are Only Liable If They Are Negligent</h2><img src="assets/negligent_auditor.png" alt="Negligent auditor"></section>
+    <section class="center">
+      <h2>The Reasonable Person / Bonus Pater Familias</h2>
+      <img src="assets/reasonable_man.jpg" alt="Reasonable person" style="max-height:380px">
+      <p>A hypothetical individual who approaches any situation with the appropriate amount of caution and then sensibly takes action.</p>
+    </section>
+    <section class="center"><h2>Injurer's Costs Under A Negligence Rule</h2><img src="assets/expected_cost_injurer.png" alt="Expected cost of injurer"></section>
+
+    <section>
+      <h2>The Economic Interpretation of Negligence Rules</h2>
+      <p>A negligence rule is optimal if the legal standard equal the efficient level of care. This suggests the following interpretations:</p>
+      <ul>
+        <li><strong>"Reasonable" =</strong> Socially efficient (maximizes total surplus)</li>
+        <li><strong>"Negligent" =</strong> Less precaution than socially optimal</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Strict Liability vs Negligence</h2>
+      <table>
+        <thead><tr><th>Strict liability</th><th>Negligence</th></tr></thead>
+        <tbody>
+          <tr><td>Gives injurer optimal incentives</td><td>Gives injurer optimal incentives</td></tr>
+          <tr><td>Gives injured no incentives</td><td>Gives injured optimal incentives</td></tr>
+          <tr><td>Clear rule</td><td>Vague rule</td></tr>
+        </tbody>
+      </table>
+      <p>Negligence works if the legal standard of care equals the efficient standard of care</p>
+    </section>
+    <section>
+      <h2>Strict Liability vs Negligence</h2>
+      <table>
+        <thead><tr><th>Strict liability</th><th>Negligence</th></tr></thead>
+        <tbody>
+          <tr><td>Gives auditor optimal incentives</td><td>Gives auditor optimal incentives</td></tr>
+          <tr><td>Gives investor no incentives</td><td>Gives investor optimal incentives</td></tr>
+          <tr><td>Clear rule</td><td>Vague rule</td></tr>
+        </tbody>
+      </table>
+      <p>Negligence works if the legal standard of care equals the efficient standard of care</p>
+    </section>
+
+    <!-- * Contracts -->
+    <section class="center"><h2>Without Contract</h2><img src="assets/why_contract2.svg" alt="Without contract"></section>
+    <section class="center"><h2>With Contract</h2><img src="assets/why_contract4.svg" alt="With contract"></section>
+
+    <section>
+      <h2>The Coasean Benchmark</h2>
+      <div class="cols">
+        <div class="col-narrow" style="text-align:center"><img src="assets/coase.jpg" alt="Ronald Coase" style="max-height:320px"><div class="muted" style="font-size:.62em">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg" style="color:inherit;text-decoration:none">University of Chicago Law School</a></div></div>
+        <div class="col-wide"><p>If transaction costs are low and property rights are clearly defined and tradeable, private bargains will ensure that the outcome is efficient.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>The Normative Coasean Design Principle</h2>
+      <p>To improve economic efficiency, we should:</p>
+      <p>Structure legal rules to remove the impediments to private agreement — reducing the costs of contracting and enforcement so mutually beneficial agreements can occur.</p>
+      <p class="src">Sometimes called the <em>normative Coase theorem</em> in the literature.</p><!-- lint-ok: coase-theorem -->
+    </section>
+
+    <!-- * Efficient Contracts -->
+    <section>
+      <h2>Efficient Contracts: General Result</h2>
+      <div class="imgrow imgrow-fill" style="margin-top:.3em">
+        <img src="assets/haehre2.jpg" alt="Hæhre" style="max-height:300px">
+        <img src="assets/minnesund_kleverud_map.svg" alt="Minnesund–Kleverud map" style="max-height:300px">
+      </div>
+      <p style="margin-top:.4em">Both parties want a contract that maximizes total surplus! A clause should be included in the contract if it increases the total benefits for both parties</p>
+    </section>
+
+    <section>
+      <h2>Cost-Benefit Analysis of Contracts</h2>
+      <p>How to determine if a clause should be included in a contract:</p>
+      <ol>
+        <li>Conduct a Cost-Benefit Analysis of the clause
+          <ul><li>Include costs and benefits for both parties to the contract</li></ul></li>
+        <li>Include the clause if the benefits are higher than the costs</li>
+      </ol>
+      <p><strong>Example:</strong></p>
+      <table>
+        <thead><tr><th>Cost of deficit liability clause</th><th>Benefit of clause</th></tr></thead>
+        <tbody>
+          <tr><td>Hæhre spends 10M more on construction</td><td>The state pays 30M</td></tr>
+          <tr><td>Hæhre spends 10M on repairs</td><td>less on repairs</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="center">
+      <h2>The Least-Cost Avoider Principle</h2>
+      <blockquote class="big" style="max-width:20em;margin:0 auto">Liability should fall on the party that can prevent or reduce the risk at the lowest cost — the least-cost avoider.</blockquote>
+    </section>
+
+    <section>
+      <h2>Clauses We Have Discussed</h2>
+      <ul>
+        <li>Defect liability clause</li>
+        <li>Penalty clause for delay</li>
+        <li>Clause assigning liability for environmental fines</li>
+        <li>Bad weather clause</li>
+        <li>Clauses in venture capital contracts</li>
+        <li>...</li>
+      </ul>
+      <p>On the exam you will see a clause we have not discussed in class</p>
+    </section>
+
+    <section class="center">
+      <h2>Asymmetric Information</h2>
+      <img src="assets/used_car_dealer.jpg" alt="Used car dealer" style="max-height:340px">
+      <p>The dealer has an incentive to overstate the condition of the car</p>
+      <p>⇒ He should include a guarantee clause</p>
+    </section>
+
+    <!-- * Corporate Governance (copied from corp-gov / controlling-owner / debt-and-distress) -->
+    <section class="center"><h2>Corporate Governance</h2></section>
+
+    <!-- Ch17 — why the corporate form exists (corp-gov.html) -->
+    <section>
+      <h2>Three Features, One Form</h2>
+      <ul>
+        <li><strong>Separate legal person</strong> — the assets are the firm's, beyond each owner's private creditors, and survive an owner leaving. <em>Needs more than one owner.</em></li>
+        <li><strong>Limited liability</strong> — each owner's loss is capped at the stake. <em>Needs passive investors who cannot monitor.</em></li>
+        <li><strong>Transferable shares</strong> — sell out without unwinding the firm. <em>Needs owners who may want liquidity.</em></li>
+      </ul>
+      <p class="caption">sameie: none &middot; ANS: + separate legal person &middot; AS: + limited liability &amp; transferable shares</p>
+    </section>
+
+    <!-- Ch18 — the controller/minority conflict (controlling-owner.html) -->
+    <section>
+      <h2>Controller vs Minority</h2>
+      <img src="assets/agency-controlled.svg" alt="Controlled ownership diagram for Frontline: John Fredriksen is its controlling shareholder with ~35% (via Hemen, de-facto control), picking the board and management, while a dispersed minority (~65%) holds the rest but cannot steer it. Annotation: de-facto control — the owner picks the board and runs the firm; the minority co-invests but cannot steer it." style="max-width:100%;max-height:560px">
+    </section>
+
+    <section>
+      <h2>How the Law Protects the Minority</h2>
+      <p>The law works the same levers &mdash; and, where none holds, <strong>bounds the loss</strong>.</p>
+      <div class="cols" style="align-items:flex-start">
+        <div style="flex:1">
+          <h3>Raise <em>p</em> <span style="font-weight:400;font-size:.65em">&mdash; detect &amp; challenge</span></h3>
+          <ul>
+            <li>Audit + related-party disclosure</li>
+            <li>Special investigation (<em>gransking</em>)</li>
+          </ul>
+        </div>
+        <div style="flex:1">
+          <h3>Raise <em>S</em> <span style="font-weight:400;font-size:.65em">&mdash; sanction</span></h3>
+          <ul>
+            <li>Director + controller liability</li>
+            <li>Damages; abusive resolutions voided</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cols" style="align-items:flex-start">
+        <div style="flex:1">
+          <h3>Prevent <span style="font-weight:400;font-size:.65em">&mdash; block the deal</span></h3>
+          <ul>
+            <li>Related-party gate (&sect;3-8 / &sect;&sect;3-10 ff.)</li>
+            <li>Pre-emption (<em>fortrinnsrett</em>) + supermajority</li>
+          </ul>
+        </div>
+        <div style="flex:1">
+          <h3>Limit the harm <span style="font-weight:400;font-size:.65em">&mdash; a way out</span></h3>
+          <ul>
+            <li>Mandatory bid (<em>tilbudsplikt</em>)</li>
+            <li>Squeeze-out / appraisal at fair value (<em>virkelig verdi</em>)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ch19 — debt & distress (debt-and-distress.html) -->
+    <section>
+      <h2>Gambling for Resurrection</h2>
+      <p>When a firm is worth less than it owes, limited liability turns its shareholders into gamblers: they keep the <strong>upside</strong> of any risk, while the creditors bear the <strong>downside</strong>.</p>
+      <p>So they take bets that <strong>destroy value on average</strong> &mdash; heads the shareholders win, tails the creditors lose.</p>
+    </section>
+
+    <!-- * Competition (copied from competition.html — 2026 scope: cartels + Art 101 only; Art 102/mergers parked for v2) -->
+    <section class="center"><h2>Competition</h2></section>
+
+    <section class="center">
+      <h2>The cartel gains less than buyers lose</h2>
+      <p style="max-width:42em;margin:.1em auto .35em">100 roads, each costs <strong>50</strong> to pave — 90 are worth <strong>70</strong> to the municipality, 10 are worth <strong>60</strong>.</p>
+      <table style="font-size:.92em">
+        <thead>
+          <tr>
+            <th></th>
+            <th style="text-align:right">Competition<br><span style="font-weight:400;color:var(--muted)">price 50</span></th>
+            <th style="text-align:right">Cartel<br><span style="font-weight:400;color:var(--muted)">price 70</span></th>
+            <th style="text-align:right">Change</th>
+          </tr>
+        </thead>
+        <tbody style="font-variant-numeric:tabular-nums">
+          <tr><td>Buyers' surplus</td><td style="text-align:right">1900</td><td style="text-align:right">0</td><td style="text-align:right">−1900</td></tr>
+          <tr><td>Cartel's profit</td><td style="text-align:right">0</td><td style="text-align:right">1800</td><td style="text-align:right">+1800</td></tr>
+          <tr style="font-weight:700"><td>Total surplus</td><td style="text-align:right">1900</td><td style="text-align:right">1800</td><td style="text-align:right;color:var(--bad)">−100</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" style="max-width:44em;margin:.4em auto 0;font-size:.82em">The extra <strong>1800</strong> the cartel earns is a <em>transfer</em> from buyers — zero-sum. But the higher price leaves the <strong>10 roads worth building (60 &gt; 50)</strong> unbuilt: that <strong>100</strong> is lost to everyone (<strong>efficiency loss</strong>). The cartel's gain is always smaller than buyers' loss.</p>
+    </section>
+
+    <section class="center">
+      <h2>Art 101(1) TFEU — agreements</h2>
+      <div class="lawbox">
+        "The following shall be prohibited as incompatible with the internal market: all agreements between undertakings, decisions by associations of undertakings and concerted practices which may affect trade between Member States and which have as their <strong>object or effect</strong> the prevention, restriction or distortion of competition within the internal market, and in particular those which:
+        <ol type="a">
+          <li>directly or indirectly fix purchase or selling prices or any other trading conditions;</li>
+          <li>limit or control production, markets, technical development, or investment;</li>
+          <li>share markets or sources of supply;</li>
+          <li>apply dissimilar conditions to equivalent transactions with other trading parties, thereby placing them at a competitive disadvantage;</li>
+          <li>make the conclusion of contracts subject to acceptance … of supplementary obligations which … have no connection with the subject of such contracts."</li>
+        </ol>
+      </div>
+      <div class="eqnote">≈ EØS art. 53 ≈ konkurranseloven § 10. Same content.</div>
+    </section>
+
+    <section class="center">
+      <h2>Art 101(3) TFEU — the efficiency exemption</h2>
+      <div class="lawbox">
+        "The provisions of paragraph 1 may … be declared inapplicable in the case of any agreement … which <strong>contributes to improving the production or distribution of goods or to promoting technical or economic progress, while allowing consumers a fair share of the resulting benefit</strong>, and which does not:
+        <ol type="a">
+          <li>impose … restrictions which are not indispensable to the attainment of these objectives;</li>
+          <li>afford … the possibility of eliminating competition in respect of a substantial part of the products in question."</li>
+        </ol>
+      </div>
+      <div class="eqnote">≈ konkurranseloven § 10 tredje ledd. A cost–benefit test, written into the statute.</div>
+    </section>
+
+    <!-- * Exam (surviving content) -->
+    <section class="dense">
+      <h2>Guidelines For Answering The Exam</h2>
+      <p>It is your task to demonstrate that you have understood the course material. Answer the questions in a way that demonstrates your understanding:</p>
+      <ol>
+        <li>Use concrete examples related to the question. (If your examples are connected to the specific case discussed in the question you show that you have not just memorized the course material, but that you have <em>understood</em> it)</li>
+        <li>It is a good idea to use concrete numerical examples to make your points</li>
+        <li>Explicitly use the theory discussed in the course in your answers. For example, if your answer relies on cost-benefit analysis, explicitly state that you use cost-benefit analysis and explain why it is relevant.</li>
+        <li>Explicitly state the assumptions behind your analysis. If possible, also state how your conclusions would change if your assumptions do not hold.</li>
+      </ol>
+    </section>
+
+    <section class="center"><h1>Good luck!</h1></section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+</script>
+</body>
+</html>

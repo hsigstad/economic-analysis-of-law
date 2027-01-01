@@ -1,0 +1,47 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq6
+#+begin_examquestion
+#+EXAM_TITLE: Bareboat Charter Accident Liability
+#+PROPERTY: chapter 15
+#+PROPERTY: source Eksamensøving 4, Question 2
+#+PROPERTY: points 25
+
+You are an advisor at an international shipping company that is considering entering into a long-term bareboat charter (lease) of a tanker from a shipowner. A “bareboat” charter means that the vessel is leased without crew or equipment, such that the chartering company is responsible for operations, including crewing, fuel, and all operating costs.
+
+During the contract period, accidents may occur, such as collisions, shipwrecks, and groundings. Which factors affect who should bear the costs of such accidents? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Moral hazard. Good answers could also draw on Cost–Benefit Analysis. The key is to link accident-cost allocation to which party can most cheaply reduce accident risk (through crewing, maintenance, routing, and safety systems) versus which party is better positioned to bear or diversify residual risk (e.g., via insurance). A strong answer distinguishes operational accidents during the charter from pre-existing defects and normal wear, and explains how liability placement changes incentives to take care and to disclose vessel condition. It also notes that risk allocation will be priced into the charter rate, and that the efficient allocation can depend on verifiability, enforceability, and the functioning of insurance markets.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Moral hazard, and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is the contract term(s) in a long-term bareboat charter that allocate the costs of collisions, groundings, and similar accidents between (i) the shipowner/lessor and (ii) the charterer/lessee, who operates the vessel. The counterfactual is an alternative allocation (e.g., owner bears more of the accident losses, charterer bears more, or the allocation is split by cause).
+
+*Incentives and behavioral responses*
+Because a bareboat charter gives the charterer operational control, accident risk is strongly affected by the charterer’s choices: crew quality, training, safety routines, maintenance while operating, routing, speed, and investment in navigation systems. If the charterer does not bear (most of) the accident cost, a moral hazard problem arises: the charterer captures the savings from cutting corners but pushes expected accident losses onto the owner.
+
+A simple way to see the incentive is expected-value reasoning. Suppose “low care” saves the charterer \(B=2\) (e.g., cheaper crew and fewer safety routines) but raises the accident probability from \(p=0.01\) to \(p=0.05\). If the accident cost that must be paid by the responsible party is \(S=100\), then the increase in expected accident cost is \((0.05-0.01)\cdot 100=4\). If the charterer bears the loss, low care is not privately attractive (\(B < 4\)), so the charterer chooses higher care. If instead the owner bears the loss, the charterer compares only the private saving \(B\) and will tend to choose low care even when it is inefficient.
+
+By contrast, some accident-related losses are not mainly driven by the charterer’s operational choices, especially:
+- latent defects or structural weaknesses that existed before delivery into the charter, and
+- normal wear from ordinary use that is not tied to negligent operation.
+For these categories, placing the risk on the owner better aligns incentives: the owner has stronger incentives to invest in seaworthiness before delivery and to disclose known defects, while the charterer cannot efficiently reduce these risks through day-to-day operations.
+
+*Real costs and benefits*
+- *Precaution and compliance costs (crew, routines, equipment):* Allocating operational accident losses to the charterer increases incentives to spend real resources on safety where the charterer is the low-cost risk reducer. Allocating them to the owner weakens these incentives and can raise expected accident frequency/severity.
+- *Expected accident harm (repairs, downtime, cargo/third-party harm):* Efficient allocation reduces expected accident harm by inducing care by the party with control over the relevant margin (often the charterer for navigation/operation, the owner for pre-existing seaworthiness).
+- *Information and inspection costs:* If owners bear losses tied to latent defects, they may invest more in pre-delivery inspection/maintenance. If charterers bear too much of this risk, they may duplicate inspections or underinvest due to limited ability to detect defects.
+- *Enforcement and dispute costs:* Splitting losses by cause (operational vs. latent defect vs. force majeure) can lower moral hazard but can raise litigation and verification costs because parties will dispute causation.
+- *Risk-bearing and insolvency costs:* Concentrating large accident losses on a party that cannot absorb them can create real distortions (e.g., inefficiently low activity, or inability to pay leading to under-deterrence). Better risk spreading through insurance can reduce these real distortions.
+
+Payments between owner and charterer (e.g., indemnities, higher/lower charter hire to compensate for liability) are transfers and are not real social costs, but they matter for incentives and for whether the parties will accept a given allocation.
+
+*Verifiability and enforcement*
+Efficient “split-by-cause” clauses depend on what can be proven. Operational negligence (e.g., violation of safety procedures) may be easier to document than whether a defect was truly latent and pre-existing. If latent defects are hard to verify in court, putting too much on the owner may invite opportunistic claims by the charterer after an accident. If operational care is hard to verify, putting too much on the charterer may not generate the intended safety investments unless liability is strict or backed by observable proxies (e.g., certification, logbooks). These verifiability limits push toward allocations that rely on clearer, more documentable events.
+
+*Conditional conclusion*
+An efficient allocation typically puts the costs of operational accidents on the charterer, because the charterer controls the main safety margins and bearing the loss mitigates moral hazard by inducing investment in competent crew and safety systems. Costs tied to latent defects and pre-charter seaworthiness should typically remain with the owner, because the owner is the low-cost avoider and has superior information about the vessel’s condition at delivery. Normal wear from ordinary use is also naturally treated as the owner’s residual risk (or priced into hire) unless the charter specifies otherwise. Residual, non-controllable “force majeure”-type risks are efficiently assigned to the party that can bear and diversify them at lowest real cost, often through insurance, with the contract price adjusting to compensate whichever side takes on more risk. This conclusion is strongest when causation is reasonably verifiable and when insurance/solvency constraints do not undermine deterrence.
+#+end_examplesolution
+#+end_examquestion

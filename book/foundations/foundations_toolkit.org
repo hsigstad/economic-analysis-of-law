@@ -1,0 +1,175 @@
+#+TITLE: Foundations Toolkit
+#+DATE: [Academic Year]
+
+This file contains the canonical analytical toolkit used throughout the course.
+
+** Purpose and Scope
+
+The Foundations Toolkit defines the authoritative models, notation, terminology, and assumptions used across all application chapters. Application chapters (11+) must comply with this toolkit and may not introduce new models or notation not defined here.
+
+The toolkit is deliberately minimal and reusable. It provides a small set of analytical frameworks that apply across different areas of law by changing what counts as an action, a sanction, or an enforcement mechanism.
+
+** Core Analytical Frameworks
+
+*** The Legal Incentives Model (Chapter 6)
+
+*Purpose:* Analyze how legal rules affect behavior through incentives and expected sanctions.
+
+*Key insight:* Behavior is shaped not only by the size of sanctions, but also by the likelihood that sanctions are imposed.
+
+*Principals and agents:*
+A principal is a party whose payoff depends on actions taken by another party (the agent). This vocabulary is used throughout the course to describe relationships where one party's behavior affects another's payoff — including shareholders and managers, regulators and firms, and employers and employees.
+
+*Model structure:*
+- Private benefit: \(B\) (benefits and costs ignoring legal system)
+- Sanction: \(S\) (damages, fines, imprisonment, reputational harm)
+- Probability: \(p\) (detection, litigation, adjudication)
+
+*Decision rule:*
+\[
+\max \; B - pS
+\]
+
+*Applications:*
+- Criminal law: deterrence through sanctions and detection
+- Tort law: precaution incentives through liability
+- Contract law: performance vs. breach decisions
+- Corporate law: managerial behavior and sanctions
+
+*Risk aversion:*
+The baseline model assumes risk neutrality (evaluation by expected value). When actors are risk-averse, uncertain sanctions may amplify deterrence or require lower expected sanctions for similar effects. Relevant for insurance, risk allocation, settlement, and corporate risk-shifting.
+
+*How to apply:*
+1. Identify the action
+2. Identify the private payoff
+3. Identify the sanction
+4. Identify the probability of sanction
+5. Analyze how legal rules change incentives
+
+*** Cost–Benefit Analysis (Chapter 5)
+
+*Purpose:* Provide a framework for evaluating legal rules and institutional designs.
+
+*Core concepts:*
+- Total surplus: sum of benefits minus costs across all parties
+- Efficiency: a rule is efficient if no alternative generates higher surplus
+- Externalities: costs or benefits not reflected in private payoffs
+- Internalization: aligning private incentives with social costs by making actors bear externalities
+
+*Cost–benefit analysis:*
+- Compare expected benefits to expected costs
+- Account for behavioral responses
+- Include enforcement costs
+- Balance marginal deterrence benefits against marginal enforcement costs
+
+*Scope and limits:*
+- Appropriate for business-relevant legal settings (contracts, torts, corporate law, competition)
+- Both efficiency and distribution matter. The question is which instrument achieves redistribution at lowest cost
+- In contract design, redistribution typically happens through price adjustments, so there is no efficiency-distribution trade-off
+- Apply with care where law serves redistributive or rights-based functions
+
+*** Transaction Costs (Chapter 7)
+
+*Purpose:* Explain when and why legal intervention matters.
+
+*Core concept:*
+Transaction costs are the costs of identifying trading partners, negotiating agreements, monitoring performance, and enforcing obligations.
+
+*Coasean benchmark:*
+If transaction costs were zero, parties would bargain to efficient outcomes regardless of initial rights allocation. In practice, transaction costs often prevent efficient bargaining, and legal rules shape outcomes.
+
+*Role of law:*
+- Provide clear default rules
+- Lower enforcement costs
+- Reduce information problems
+- Facilitate coordination
+
+*** Market Power (Chapter 8)
+
+*Purpose:* Provide the analytical foundation for competition law analysis.
+
+*Core concepts:*
+- Competitive pressure (benchmark): many small sellers of the same good, so no one can move the price and price is driven to marginal cost. Rivals and the threat of entry discipline a firm toward it.
+- Market power: the ability of a firm, or firms acting together (collective market power), to sustain terms worse than that benchmark without being competed back toward it. Inferred from proxies (market shares, concentration, switching costs, entry conditions).
+- Why it harms customers: an *efficiency loss* (trades priced out and lost) and a *distributional* transfer from customers to the firm—the latter being why competition law protects consumers.
+
+*Out of scope in 2026:* fixed/sunk costs and natural monopoly, innovation, abuse of dominance, and mergers.
+
+*Applications:*
+- Competition law: anticompetitive agreements between firms (Article 101 TFEU / konkurranseloven § 10)
+
+*** Information and Verifiability (Chapter 9)
+
+*Purpose:* Analyze how information problems shape legal rules and institutions.
+
+*Key distinctions:*
+- Symmetric vs. asymmetric information
+- Observable vs. verifiable information
+- Adverse selection (hidden characteristics before transaction)
+- Moral hazard (hidden actions after transaction)
+
+*Responses to information problems:*
+- Disclosure: mandatory revelation
+- Screening: designing choices to induce revelation
+- Signaling: costly actions to convey information
+
+*Legal implications:*
+- Contract design: reliance on objective, documentable events
+- Corporate governance: formal procedures and records
+- Enforcement: expected sanctions depend on probability of detection
+
+*** Self-Enforcement (Chapter 10)
+
+*Purpose:* Explain when formal legal enforcement can be replaced or complemented by private mechanisms through reputation and repeated interaction.
+
+*Conditions for self-enforcement:*
+1. Information about past behavior must be available
+2. Future interaction must be valuable enough to discipline current behavior
+
+*Mechanisms:*
+- Reputation
+- Repeated interaction
+- Relational contracts
+
+*When self-enforcement fails:*
+- One-shot transactions
+- Information is difficult to verify
+- Parties can exit easily after cheating
+- Gains from opportunism are large
+
+*Role of law:*
+Legal institutions support private ordering by improving information, increasing costs of opportunism, and stabilizing expectations. Law complements rather than replaces reputational incentives.
+
+** How the Toolkit Is Used
+
+*** Across Legal Domains
+The same frameworks apply to different areas of law by changing what counts as:
+- The relevant action
+- The private payoff
+- The sanction
+- The enforcement mechanism
+
+*** In Application Chapters
+Application chapters must:
+- Use models and notation defined in this toolkit
+- Not introduce new theories or notation
+- Explicitly reference foundations concepts when applying them
+- Maintain consistency with assumptions documented in assumptions.org
+
+*** In Problem Sets and Exams
+Students are expected to:
+- Apply toolkit models to new situations
+- Use notation consistently
+- State assumptions clearly
+- Show how legal rules affect incentives using the Legal Incentives Model or other frameworks
+
+** Relationship to Other Toolkit Files
+
+- See =notation.org= for mathematical symbols and notation conventions
+- See =glossary.org= for definitions of key terms
+- See =assumptions.org= for core behavioral and methodological assumptions
+- Consult individual foundation chapters (04-10) for detailed exposition
+
+** Status
+
+This toolkit is authoritative for all application chapters, problem sets, and exams. Changes to the toolkit should be rare and carefully considered, as they affect the entire course structure.

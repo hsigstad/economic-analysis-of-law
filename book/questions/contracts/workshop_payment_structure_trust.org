@@ -1,0 +1,39 @@
+#+ATTR_HTML: :data-question-id why-contracts-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Payment Structure and Trust
+#+PROPERTY: chapter 13
+#+PROPERTY: source Question bank
+#+PROPERTY: points 10
+
+A small workshop builds custom-made machines to order for its customers. Since the workshop is low on cash, it prefers to receive half the payment before it starts building the machine. The remaining half of the payment is paid when the workshop delivers the machine to the customer.
+
+A potential customer wants a machine built but is worried that the workshop will break its promise and not deliver the machine after receiving the first half of the payment. Is the potential customer right to worry? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Self-enforcement. The core of the analysis is the workshop’s incentive at the moment after receiving the upfront payment: delivering the machine requires incurring real build cost, while non-delivery lets the workshop keep the upfront payment unless some sanction or reputational loss follows. Strong answers make the sequential nature of decisions explicit (customer pays first, workshop chooses delivery, customer pays the remainder), and use simple expected-value reasoning to show when delivery is privately optimal. The conclusion depends on whether non-delivery is deterred by expected legal consequences \(pS\) or by valuable future business.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model, and we will also use Self-enforcement.
+
+*Actors and decision margin*
+The customer decides whether to pay the first half up front. After receiving it, the workshop decides whether to deliver the machine. The relevant margin for “trust” is the workshop’s choice to deliver versus keep the upfront payment and stop.
+
+*Incentives and behavioral responses*
+This interaction can be analyzed as a simple sequential game. Work backward from the workshop’s decision after it has already received the first payment.
+
+Use the numbers from the prompt as an illustration: build cost is 80 and the total price is 100, split as 50 now and 50 on delivery. After the workshop has received the first 50, delivering means it must incur the full build cost (80) and then receives only the remaining 50. So, at that point the workshop compares:
+- *Deliver:* additional payoff \(+50 - 80 = -30\).
+- *Not deliver:* additional payoff \(0\) (it keeps the 50 already received and avoids the 80 cost).
+
+If the workshop faces no other consequences, it will rationally choose not to deliver, even if the customer would in fact pay the last 50 once delivery occurs. Anticipating this, the customer is right to worry: paying 50 up front is unlikely to be followed by delivery.
+
+*Verifiability and enforcement*
+Under the Legal Incentives Model, the workshop delivers only if the expected sanction for non-delivery outweighs the private gain from cheating. Here, the private gain from not delivering (relative to delivering) is 30, because the workshop avoids a net loss of 30 at the delivery stage. If non-delivery triggers a sanction \(S\) with probability \(p\), then delivery is induced when \(pS \ge 30\). If \(p\) is low (hard to prove breach, costly enforcement) or \(S\) is limited, then \(pS\) may be below 30 and non-delivery remains attractive.
+
+Self-enforcement can substitute for formal enforcement if the workshop expects valuable future business that it would lose by cheating (reputation, repeat customers). In that case, the “sanction” from lost future opportunities can make delivery privately optimal even when legal enforcement is weak.
+
+*Conditional conclusion*
+The customer is right to worry if the workshop has weak expected legal consequences for non-delivery (low \(pS\)) and weak reputational/repeat-business incentives. In the numerical example, absent such consequences, the workshop’s incentive after receiving the first 50 is to avoid the net \(-30\) from delivering, so it will not deliver. If instead \(pS\) is sufficiently large (at least 30 here) or reputational losses from cheating are large, then delivery becomes privately optimal and the customer’s worry is reduced.
+#+end_examplesolution
+#+end_examquestion

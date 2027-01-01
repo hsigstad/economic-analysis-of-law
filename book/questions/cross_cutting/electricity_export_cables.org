@@ -1,0 +1,50 @@
+#+ATTR_HTML: :data-question-id limits-eq5
+#+begin_examquestion
+#+EXAM_TITLE: Electricity Export Cables
+#+PROPERTY: chapter 14
+#+PROPERTY: source Norwegian course materials, strom.org Q3
+#+PROPERTY: points 25
+
+NordEnergi AS is a medium-sized electricity supplier selling power to both households and businesses. In 2024, the company experienced large fluctuations in electricity prices due to increased exports, varying inflows to hydropower reservoirs, and unpredictable weather conditions. Several customers and industrial companies believe prices have been unreasonably high, and a debate has arisen about whether the current market model for electricity is working as intended.
+
+Furthermore, the government is considering halting the construction of additional foreign cables for electricity export, following pressure from industry and households who believe the cables have contributed to high electricity prices in Norway. Is this a good idea? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Market power. The analysis identifies the policy object (a stop in building additional export cables) and compares it to the baseline of continued integration with foreign markets. It then explains how cables change price formation and behavior: they expand arbitrage, link Norwegian prices more tightly to foreign scarcity, and change incentives for consumption, investment, and security of supply. A strong answer distinguishes transfers (higher/lower prices shifting surplus between consumers and producers) from real resource effects such as gains from trade, blackout risk, inefficient industrial shutdowns, and investment distortions. The conclusion is conditional on facts like how often Norway is import-constrained, how valuable the import option is in dry years, and whether market power or other frictions prevent the market model from working well.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and (where relevant) Market power.
+
+*Object and counterfactual*
+The object is a government decision to stop building additional foreign cables for electricity export. The relevant counterfactual is to allow further cable expansion, so Norway becomes more connected to neighboring markets and can both export more in surplus periods and import more in deficit periods. The policy question is not whether prices change, but whether the change increases total economic surplus once behavioral responses and real resource costs are included.
+
+*Incentives and behavioral responses*
+More cable capacity tightens the link between Norwegian and foreign prices. When foreign prices are higher, the ability to export increases the opportunity cost of selling domestically, so domestic prices can rise. When Norway is short (e.g., low reservoir inflow), cables also allow imports that can limit extreme scarcity prices or even prevent rationing. Stopping cables weakens these arbitrage forces.
+
+Behavioral responses matter:
+- Consumption: Higher prices (from more integration in tight periods) induce conservation and shifting of use to off-peak/low-price periods. Stopping cables blunts those incentives and can raise consumption in scarce periods.
+- Production and investment: If producers expect better export opportunities, they have stronger incentives to maintain capacity and invest. Stopping cables can reduce expected returns to such investments, potentially lowering future supply resilience.
+- Risk allocation: Cables can increase exposure to foreign price shocks, but also provide an “insurance” margin via imports in dry years. A cable stop reduces that insurance.
+
+A simple numerical illustration clarifies transfers versus real gains from trade. Suppose producing 1 MWh costs 40. Domestic customers value it at 50, while foreign buyers value it at 80. Without export capacity, the MWh stays at home: surplus is \(50-40=10\). With export capacity, exporting creates surplus \(80-40=40\). Domestic customers lose the 10 surplus they would have gotten, but society gains 40 instead. Net surplus rises by 30 (and the higher domestic price is mainly a transfer from domestic buyers to sellers). This is the core efficiency case for allowing trade, even though some domestic customers face higher prices.
+
+*Real costs and benefits*
+- Gains from trade: Allowing exports when foreign willingness to pay exceeds domestic willingness to pay increases total surplus. Stopping cables foregoes these gains.
+- Security of supply / shortage risk: Cables provide import capacity in deficit periods. Stopping expansion can increase the expected real harm from shortages (lost load, production stoppages), especially in “dry year” states.
+- Investment and maintenance incentives: Greater market access can strengthen incentives to invest in generation, storage flexibility, and grid reliability. A cable stop may reduce these incentives and raise long-run real costs (e.g., more expensive domestic backup solutions).
+- Volatility and adjustment costs: Greater integration can increase price volatility in Norway. Volatility creates real adjustment costs for some actors (e.g., inefficient shutdowns of otherwise productive industrial capacity, costly emergency adaptation). A cable stop may reduce some of these volatility-related costs, but at the expense of less import insurance.
+- Environmental and system-operation costs: If less trade forces more domestic high-cost/low-flexibility adjustments in tight periods, system operation can become more resource-intensive. Conversely, if exports lead to more domestic production in periods where it is socially costly (e.g., water value in reservoirs), that can be a real cost. The sign depends on system conditions.
+- Administrative and political economy costs: Intervention can create ongoing costs of regulation and lobbying over exceptions, allocation rules, or accompanying price measures.
+
+Higher domestic prices due to cables are largely transfers from consumers to producers and do not themselves constitute a net social cost, but they can matter indirectly if they cause real production losses (e.g., inefficient industrial shutdowns) or if risk-sharing markets are incomplete.
+
+Overall magnitude depends on how often Norway is constrained by domestic scarcity versus having surplus, and on how valuable the import option is in extreme states. If a cable stop materially increases the probability or severity of shortages, the expected real cost can be large.
+
+*Market power and competitive constraints*
+If domestic producers have market power in tight periods, additional interconnection can act as a competitive constraint by bringing in imports and disciplining price-setting. In that case, stopping cables can increase the scope for market power and raise real misallocation (too little consumption by high-value users or inefficient rationing). If instead foreign markets are the source of market power (e.g., constrained import routes into a broader region), more integration may import those distortions. Then the case for more cables is weaker. Which direction dominates is an empirical question about where competitive constraints are strongest.
+
+*Conditional conclusion*
+A stop in building additional export cables is a good idea only under conditions where the real costs created by further integration (e.g., large volatility-induced shutdown costs, or importing market power/distortions) are likely to exceed the real gains from trade and the security-of-supply benefits of import capacity. If, as is often the case, higher prices mainly reflect scarcity and trade opportunities rather than pure market failure, then stopping cables mainly converts a surplus-increasing trade margin into a politically attractive but inefficient price reduction (a transfer), while increasing long-run scarcity risk and weakening investment incentives. The conclusion therefore turns on (i) the frequency and severity of scarcity states, (ii) the ability of households and industry to adjust/hedge, and (iii) whether market power or other frictions prevent prices from reflecting real scarcity.
+#+end_examplesolution
+#+end_examquestion

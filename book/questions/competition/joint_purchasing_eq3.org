@@ -1,0 +1,56 @@
+# UNUSED SPARE (2026-11-12): removed as PS4 Q2 / chapter 20.3 — sat too close to
+# the production-JV question (20.1), both shared-stake softening. Replaced by
+# shelf_space_eq3.org (Tine pays Rema for prime shelf space, squeezing Synnøve
+# Finden — foreclosure under § 10). Kept here as a question-bank spare; NOT
+# #+INCLUDEd anywhere. If re-homed, note the data-question-id below collides with
+# shelf_space_eq3.org (competition-eq3) — renumber one of them first.
+#+ATTR_HTML: :data-question-id competition-eq3
+#+begin_examquestion
+#+EXAM_TITLE: A Joint Purchasing Alliance Between Supermarkets
+#+PROPERTY: chapters Competition (primary)
+#+PROPERTY: source Problem Set 4 (Competition) — graded assignment, Q2
+#+PROPERTY: topics Horizontal cooperation, Joint purchasing, Buyer power, Collective market power, Efficiency defence
+#+PROPERTY: type Type 1
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-19
+
+**Question:**
+
+Several competing supermarket chains agree to buy a large range of branded groceries jointly, through a shared purchasing organisation (/innkjøpssamarbeid/), in order to obtain better terms from suppliers.
+
+A competition authority is assessing the arrangement under the prohibition on anti-competitive agreements (Article 101 /konkurranseloven/ § 10).
+
+Which factors determine whether this agreement should be allowed? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Market Power and the Article 101(3) efficiency defence (a cost–benefit analysis). It should see that buying jointly can soften the chains' competition with one another in the same way a production venture does — a common input cost, and a shared stake if the buying body is jointly owned — so that if their combined share is large, collective market power rises and retail prices with it, unless enough competition remains to force the procurement savings through to shoppers. The distinctive point is buyer power (/kjøpermakt/): a strong answer recognises that forcing lower prices from suppliers is, under a consumer-welfare standard, a transfer rather than a harm — often passed on to consumers as lower prices — and becomes a competition concern only through indirect channels: a squeeze deep enough to cut supplier investment, the foreclosure of rival buyers who cannot match the terms, or the chains also holding downstream power so nothing is passed on. The conclusion is conditional on the parties' combined share on both the buying and the selling side, the size of the genuine procurement efficiency, and whether residual competition secures pass-through. A concern that suppliers simply earn less is a different (fairness) standard.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Market Power and the Article 101(3) efficiency exemption (/konkurranseloven/ § 10 tredje ledd), which operates as a cost–benefit analysis.
+
+*Object and counterfactual*
+
+The parties are several competing supermarket chains. The object is their agreement to buy branded groceries jointly through a shared purchasing organisation, against the baseline of each chain negotiating with suppliers and competing for shoppers on its own. The analysis turns on the agreement's effect on parties not at the table: suppliers, rival retailers, and above all consumers.
+
+*Incentives and behavioral responses*
+
+The arrangement works on both sides of the market. Downstream, buying together gives the chains a common input cost — and, if they jointly own the purchasing body, a shared stake in it — so, exactly as in a production venture, pricing aggressively to win a rival chain's shoppers now hurts a cost base (and a company) they share, and each has less reason to undercut: retail competition softens, with no agreement on shop prices and no repeated interaction. Upstream, pooling their purchases gives the chains buyer power (/kjøpermakt/) — the ability to push the terms they offer suppliers below what competition among buyers would produce.
+
+*Market power and competitive constraints*
+
+Whether either effect bites depends on competitive constraints, and the harm on each side scales with the parties' combined share — downstream, their share of grocery sales, and upstream, their share of suppliers' sales. If the combined shares are small, rival retailers and alternative suppliers still discipline the chains and little changes. If large, the cooperation creates collective market power on one or both sides. A practical screen treats such cooperation as generally safe only when the combined share is modest on both the buying and the selling market.
+
+*Real costs and benefits*
+
+- Procurement efficiency (benefit): genuine scale and logistics savings in buying — real resources saved — large only where joint buying reaches a scale the chains could not reach alone.
+- Lost competition (cost): to the extent the chains jointly hold downstream power and compete less at the shelf, higher prices and foregone sales — a real allocative loss.
+- Buyer power is a transfer, not by itself a cost: the lower prices wrung from suppliers move surplus from suppliers to the chains, which is not a real resource cost or gain. Under a consumer-welfare standard this transfer is not itself the concern — passed through, it lowers retail prices and helps consumers (countervailing power). It becomes a real cost to consumers only indirectly: if the squeeze is deep enough to cut suppliers' investment, innovation or quality (a dynamic loss), if it forecloses rival buyers who cannot match the chains' terms, raising their costs and weakening retail competition, or if the chains also hold downstream power, so the savings are pocketed rather than passed on.
+
+The shop and supplier prices are transfers that drive these incentives but are not themselves counted as real costs. Whether consumers gain therefore turns on pass-through, which again requires residual downstream competition. A concern that suppliers simply earn less — fairness to suppliers — is a different standard from consumer welfare and is pursued by separate rules.
+
+*Conditional conclusion*
+
+The agreement should be allowed when the parties' combined share is modest on both the buying and the selling side — so rivals and alternative suppliers still discipline them — the procurement efficiency is genuine, and residual competition forces it through to shoppers. It should be restricted when their combined share is large enough that retail competition is softened and the savings are not passed on, that buyer power cuts into supplier investment or forecloses rival buyers, or that competition is substantially eliminated. The conclusion turns on the combined share (buying and selling), the size of the genuine procurement efficiency, and whether enough competition survives to pass it on. Supplier-fairness concerns belong to a different standard.
+#+end_examplesolution
+#+end_examquestion

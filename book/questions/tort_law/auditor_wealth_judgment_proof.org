@@ -1,0 +1,38 @@
+#+ATTR_HTML: :data-question-id tort-law-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Auditor Wealth Judgment Proof
+#+PROPERTY: chapter 12
+#+PROPERTY: source Problem Set 2, Question 2a
+#+PROPERTY: points 15
+
+Your firm considers hiring audit firm A or audit firm B to audit the firm's accounts. The two audit firms are equally competent and charge the same price. The only difference is that audit firm A is wealthier. Firm A has more assets and less debt than firm B. Should this fact matter for which auditor you choose? Why? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use the Legal Incentives Model. Good answers could also draw on Cost–Benefit Analysis. The core idea is that the auditor’s wealth affects both (i) the credibility of the audit to outside investors and (ii) the auditor’s incentives to take costly care, because expected liability depends on how much of any judgment can actually be collected. A strong answer identifies investors as the relevant third party, explains the judgment-proof constraint (damages effectively capped by assets), and links that cap to investors’ willingness to invest and to the auditor’s care choice. Good answers also note the doctrinal/institutional complication that liability is conditioned on negligence: if both auditors meet the standard of care, wealth should not matter much.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Legal Incentives Model, focusing on how expected liability changes the auditor’s incentives and outsiders’ willingness to rely on the audit.
+
+*Object and counterfactual*
+The decision is whether to hire audit firm A or B, holding audit competence and price fixed. The only difference is that A is wealthier (higher assets, lower debt), so a larger damages award can be collected from A than from B if investors sue.
+
+*Incentives and behavioral responses*
+Investors value an audit because it can (i) reduce the probability of undetected fraud and (ii) provide a credible basis for relying on the firm’s financial statements. A key economic reason wealth matters is the judgment-proof problem: even if investors win a lawsuit, they cannot recover more than the auditor’s available assets. That limits the effective sanction \(S\) the auditor faces and the compensation investors can expect.
+
+A simple illustration: suppose investors could lose 1000 if fraud is not detected. If B’s assets are only 100, then the most investors can recover from B is 100. Anticipating this, investors may be reluctant to invest more than about 100 (or will demand worse terms), because the auditor cannot back its opinion with “deep pockets.” If A’s assets allow recovery up to 1000, then investors can be compensated for losses up to 1000 by suing A, so they are willing to invest more on the basis of A’s audit. This makes A’s audit opinion more valuable to the firm.
+
+A second channel is incentives to take care. Assume auditors are liable only when negligent (substandard audit). If investors invest 1000 and B cuts corners, then in the bad state (undetected fraud caused by negligence) B’s effective sanction is capped at 100 because it goes bankrupt. Its expected sanction is therefore at most \(p \cdot 100\). If the cost of meeting audit standards is high enough, B may rationally choose a suboptimal audit because the “punishment” is too small. By contrast, A can be made to pay up to 1000 in the same scenario. Its expected sanction can be \(p \cdot 1000\), which gives A stronger incentives to follow audit standards. Anticipating this, investors will trust A’s opinion more than B’s, again making A the preferred auditor.
+
+*Real costs and benefits*
+- *Audit effort / precaution costs:* Hiring an auditor with stronger liability exposure tends to increase the auditor’s incentive to incur real audit effort (more testing, better procedures), raising real audit costs (or shifting effort toward higher-care audits) relative to a judgment-proof auditor.
+- *Expected harm from undetected fraud:* If stronger incentives lead to more care, the probability of undetected fraud falls, reducing expected real losses from misstatements and fraud.
+- *Misallocation of capital:* A more credible audit can reduce underinvestment driven by lack of trust. Investors supply capital on better terms, improving allocation relative to the “low-credibility” case with B.
+- *Enforcement and litigation activity:* Greater collectible damages can increase expected litigation and settlement activity when fraud occurs, using real resources (lawyers, court time). This is a real cost that rises with the practical enforceability of liability.
+
+Damages paid by the auditor are transfers and are not themselves real costs, but they matter for incentives and for how much of investors’ losses can be shifted to the auditor in bad states.
+
+*Conditional conclusion*
+You should prefer audit firm A (the wealthier auditor) if investors’ reliance and the auditor’s care are materially affected by the ability to collect damages—i.e., if there is meaningful risk of negligent audit failure and investors care about compensation and credibility. One important complication is that liability is conditioned on negligence: if both A and B in fact follow audit standards, then neither will be liable, and the wealth difference matters much less for expected compensation. But if B’s lower wealth weakens its incentive to meet the standard (because it is effectively judgment-proof), then A’s “deep pockets” increase trust and can induce more investment, making A the better choice.
+#+end_examplesolution
+#+end_examquestion

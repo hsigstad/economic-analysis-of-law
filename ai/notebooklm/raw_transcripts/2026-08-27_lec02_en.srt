@@ -1,0 +1,2258 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:49,662 --> 00:01:00,286
+So welcome to the second lecture of topics in economic analysis of law. 
+We are going to continue talking about this wire card scandal and the
+
+3
+00:01:00,406 --> 00:01:13,155
+economic theory of crime today. So this is just a quick recap. This is the 
+very simple model we're going to use to think about whether people
+
+4
+00:01:13,675 --> 00:01:26,960
+comply or not with the law. We're going to use it in this part on criminal 
+law. We're going to use it for tort law and different parts. It's a very
+
+5
+00:01:27,000 --> 00:01:38,264
+simple idea. You're going to violate the law if the benefit of doing so is 
+higher than the cost for you. And we assume that people are risk neutral,
+
+6
+00:01:38,284 --> 00:01:41,585
+so the cost is just the probability times the punishment.
+
+7
+00:01:45,063 --> 00:01:56,406
+If people are risk averse, you will just be less likely to do it. If you 
+don't like risking a big fine or risking going into prison or something,
+
+8
+00:01:57,987 --> 00:02:08,870
+if you value this cause as something that is worse than the expected 
+value, then you're risk averse and you will be less likely to violate the
+
+9
+00:02:08,910 --> 00:02:11,151
+law or any rule.
+
+10
+00:02:16,974 --> 00:02:28,259
+All right, so we were talking about that model and we were also talking 
+about using cost-benefit analysis to think about how to best fight
+
+11
+00:02:28,359 --> 00:02:41,583
+crime. And we had this simple example. In this case, the cost of the 
+cameras are seven euros, and they will lead to less harm from crime for
+
+12
+00:02:41,643 --> 00:02:53,247
+society by only five euros per unit or whatever. So it's not worth it. 
+It's a very simple idea, but it's hard to do in practice. So you're going
+
+13
+00:02:53,267 --> 00:03:02,170
+to do cost-benefit analysis a lot in this course. Here it looks very 
+simple, but you're going to see it's not easy in practice.
+
+14
+00:03:05,171 --> 00:03:17,695
+So we're thinking, at least me as an economist, think that criminal law 
+should try to avoid, to not only eliminate crime, but also to limit the
+
+15
+00:03:17,755 --> 00:03:31,198
+cost of fighting crime. And the goal should not be to eradicate crime, at 
+any cost, but to sort of balance the cost of the crime against the cost of
+
+16
+00:03:33,961 --> 00:03:34,902
+actually fighting the crime.
+
+17
+00:03:40,947 --> 00:03:52,003
+Right, so we can, I think I showed you this picture, so there is, the more 
+you enforce the law the more you the more the police is going around and
+
+18
+00:03:52,023 --> 00:04:01,890
+looking for crime and the more people you put in prison and so on the 
+higher is the cost for society but of course the less crime you get so here
+
+19
+00:04:01,970 --> 00:04:10,911
+is the expected harm from the crime so you get less crime but it's more 
+costly and One can argue that at one point there's going to be some
+
+20
+00:04:10,971 --> 00:04:20,855
+criminals that are very hard to stop from doing their crimes because 
+it's very hard to detect or they are just irrational or some reason why
+
+21
+00:04:20,895 --> 00:04:30,179
+people commit crimes. So at one point the cost of fighting crime more is 
+not worth it and there is some optimal level of enforcement.
+
+22
+00:04:33,380 --> 00:04:46,534
+Okay. I think this one we didn't cover last time. This is a discussion 
+question. Here you can select more than one option. So there is more than
+
+23
+00:04:46,674 --> 00:04:56,622
+one potentially, that is true, or it could be none. So this is to test 
+whether you've understood this economic theory of crime. The question
+
+24
+00:04:56,723 --> 00:05:06,048
+is, which of these factors should lead us to be less willing to prevent a 
+particular crime? Let me see if I need to clarify something here.
+
+25
+00:05:09,331 --> 00:05:21,102
+No, I think you might not completely understand what all these are, but 
+you get an idea. So discuss with those you sit together with and take some
+
+26
+00:05:21,142 --> 00:05:21,983
+time before you answer. Okay.
+
+27
+00:05:35,017 --> 00:05:35,697
+Thank you.
+
+28
+00:06:04,582 --> 00:06:05,122
+Thank you.
+
+29
+00:06:35,025 --> 00:06:40,748
+All
+
+30
+00:06:40,868 --> 00:06:41,368
+right.
+
+31
+00:07:02,256 --> 00:07:13,748
+This is good. So first, crime is victimless. This is true, at least 
+according to my reading of the theory as well. If there are no victims of
+
+32
+00:07:13,768 --> 00:07:20,234
+the crime, then there's no cost of the crime, in a sense. So...
+
+33
+00:07:27,018 --> 00:07:35,169
+say, if you believe that using certain drugs or something doesn't cause 
+any harm to either yourself or to anyone else in society, which, I mean,
+
+34
+00:07:35,229 --> 00:07:40,436
+probably there aren't that many drugs like that, but if you believe 
+there are some drugs like that, there's no reason to outlaw that.
+
+35
+00:07:46,353 --> 00:07:58,160
+You can think of other historical crimes like gay marriage or gay sex was 
+illegal back in the time. It's not clear that that was causing any harm at
+
+36
+00:07:58,200 --> 00:08:07,145
+all for society. So it's a good example of a victim of crime that 
+according to the economic theory we shouldn't try to fight or it
+
+37
+00:08:07,166 --> 00:08:08,066
+shouldn't be a crime at all.
+
+38
+00:08:15,138 --> 00:08:24,663
+Crime is hard to prove in court. Very good. So if it's hard to prove in 
+court, it means that it's kind of hard to fight it. It's costly to gather
+
+39
+00:08:24,683 --> 00:08:36,189
+these proofs. So there's a lot of costs going into fighting it. And some 
+of these crimes we might just allow to exist and sort of give up fighting
+
+40
+00:08:36,249 --> 00:08:36,309
+it.
+
+41
+00:08:41,012 --> 00:08:45,655
+Hard for the criminal to spend the stolen money. This is an interesting 
+one.
+
+42
+00:08:50,657 --> 00:08:53,058
+Let me think through it myself before I say something.
+
+43
+00:09:03,481 --> 00:09:13,623
+So it could go either way, depending on how you set things up. Does anyone 
+want to say something why they think this should make us more likely or
+
+44
+00:09:13,643 --> 00:09:15,384
+less likely to fight the crime?
+
+45
+00:09:22,890 --> 00:09:23,070
+Yes.
+
+46
+00:09:32,678 --> 00:09:43,266
+Great. And that means that we're going to... Less likely to... Great, 
+okay, so that's an argument that you don't have to fight it that much
+
+47
+00:09:43,306 --> 00:09:51,914
+because if they can't spend it, they might not do it even if the police 
+is... Then you don't need the police to fight it because they can't spend
+
+48
+00:09:51,974 --> 00:09:52,675
+that stolen money.
+
+49
+00:09:58,400 --> 00:10:10,007
+Yeah, great. But you can also turn that argument on its head and say, 
+well, then you don't need that much enforcement to make people not
+
+50
+00:10:10,167 --> 00:10:23,738
+commit a crime because they already gained little from it. So maybe you 
+want to fight it. It's sort of easier to get rid of. Any other arguments on
+
+51
+00:10:23,758 --> 00:10:23,858
+this?
+
+52
+00:10:30,463 --> 00:10:36,070
+So one thing is, one
+
+53
+00:10:36,110 --> 00:10:38,713
+argument for fighting it is that it's kind of,
+
+54
+00:10:42,276 --> 00:10:51,484
+an inefficient crime because not even the criminal gains from it. So in 
+our cost-benefit analysis, we think about the benefits of the criminal
+
+55
+00:10:51,544 --> 00:11:00,592
+as well. And here the criminal doesn't really benefit that much from it 
+because the criminal can't spend it. And the loss for whoever got the
+
+56
+00:11:01,372 --> 00:11:12,918
+money or... whatever's stolen from them is high. So it's a crime that has 
+high cost but not that much benefits. So that's a reason to fight it.
+
+57
+00:11:16,239 --> 00:11:22,641
+I also agree with your first point that you could also argue that, well, 
+here you don't need to fight it because people are not going to commit it
+
+58
+00:11:23,442 --> 00:11:28,083
+in the first place.
+
+59
+00:11:28,704 --> 00:11:43,778
+So this is the flip side. Criminals gain a lot. From the crime, does that 
+make us want to be more or less willing to fight the crime? Anyone wants to
+
+60
+00:11:43,798 --> 00:11:45,200
+say something about that one?
+
+61
+00:12:02,138 --> 00:12:02,318
+Yes.
+
+62
+00:12:14,583 --> 00:12:27,428
+Great. So a lot of crime could increase inequality. And if the criminals 
+are already rich somehow, it sort of increases inequality. If the
+
+63
+00:12:27,468 --> 00:12:35,128
+criminals are poor, coming from a poor background, maybe it's... 
+causing more equality. So it depends on who the criminals are in that
+
+64
+00:12:35,168 --> 00:12:44,211
+case. But that's a valid consideration. And remember that inequality 
+is not something that is part of cost-benefit analysis. So it's a
+
+65
+00:12:44,271 --> 00:12:47,533
+separate point that we always have to keep in mind. So very good.
+
+66
+00:12:51,214 --> 00:12:52,695
+Other comments on this one?
+
+67
+00:12:58,313 --> 00:13:01,595
+If the criminal makes a lot of money from the crime, then
+
+68
+00:13:05,097 --> 00:13:06,438
+it's less likely that they
+
+69
+00:13:16,870 --> 00:13:26,115
+Excellent. So this kind of crime could be hard to fight because, I mean, 
+it's the opposite argument from this one here. It's like they don't get
+
+70
+00:13:26,135 --> 00:13:32,518
+so much, so you don't have to fight it that much to stop it. But here, you 
+have to really increase the probability of detection and the
+
+71
+00:13:32,578 --> 00:13:43,303
+punishment to stop this crime. And then you can also say like, well, they 
+gain a lot from the crime, so it's sort of good for them. So if you have some
+
+72
+00:13:43,383 --> 00:13:56,195
+sort of crimes where the criminal gains a lot, you sort of have to count 
+that gain as some value for society. So that's a separate reason for not
+
+73
+00:13:56,275 --> 00:14:05,803
+fighting it that much. But of course, if the reason the criminals gain a 
+lot from this crime is that it's very bad for society, so if it's very
+
+74
+00:14:05,843 --> 00:14:14,928
+costly for society because they steal a lot or they sort of destroy a lot 
+in society, of course that would mean that we want to fight it more. So
+
+75
+00:14:15,148 --> 00:14:25,493
+this is keeping everything else constant. If they gain more, it's first 
+harder to fight it, and also second, it's less of a problem in the first
+
+76
+00:14:25,533 --> 00:14:25,733
+place.
+
+77
+00:14:28,579 --> 00:14:30,860
+because we count the benefits of the criminals as well.
+
+78
+00:14:34,481 --> 00:14:45,563
+Okay, more comments or questions? Okay,
+
+79
+00:14:45,583 --> 00:14:54,125
+so this is, let me see. Okay.
+
+80
+00:14:55,647 --> 00:14:59,529
+Yeah, I think, I hope this is the same thing that I said.
+
+81
+00:15:02,471 --> 00:15:11,936
+Okay, now let's do a different kind of question. So say we want to fight a 
+crime, you can do it in two ways. You can have a high probability of
+
+82
+00:15:11,976 --> 00:15:25,650
+detection and a low fine, or a low punishment, or a high fine but a lower 
+probability of detection. So You could use the economic theory of crime
+
+83
+00:15:26,450 --> 00:15:37,942
+or just your own intuition. Discuss what you think is the best way of 
+fighting crime among these four options.
+
+84
+00:16:22,575 --> 00:16:23,395
+Thank you.
+
+85
+00:17:07,869 --> 00:17:08,889
+Are you able to answer? No?
+
+86
+00:17:27,354 --> 00:17:34,220
+Okay, there's something wrong here. Let's see if I can fix this.
+
+87
+00:17:46,512 --> 00:17:49,295
+Okay, I'm not sure why it didn't work, but now it works.
+
+88
+00:18:03,135 --> 00:18:11,578
+So I'm going to wait for a couple of answers. You can't still? You still 
+can't? Strange.
+
+89
+00:18:27,823 --> 00:18:35,623
+Okay. Let me not waste time trying to fix this, but how many think... A is 
+the best way.
+
+90
+00:18:38,424 --> 00:18:40,725
+Okay, so what about D?
+
+91
+00:18:43,746 --> 00:18:56,170
+Okay, what about B or C? Okay, so it's quite spread out. Anyone who wants 
+to sort of defend their choice? Yes? Economically, I think it would be
+
+92
+00:18:56,190 --> 00:18:56,350
+the most...
+
+93
+00:19:03,408 --> 00:19:14,877
+suited answer, but since criminals are doing criminal activity 
+because they need the gains, the money, most of them cannot pay,
+
+94
+00:19:14,997 --> 00:19:31,311
+actually pay the $1,000 fine, and therefore I sell by my choice fee, 
+which is $400, with a probability of Excellent. Okay, very good. So this
+
+95
+00:19:31,411 --> 00:19:44,058
+is like two good answers, and you're already sort of ahead of the slides 
+here. So the correct answer is that, well, the simple application of
+
+96
+00:19:44,118 --> 00:19:55,905
+economic theory of crime is actually D, is the answer. Does anyone want 
+to explain why, or anyone has any other comments before I reveal the
+
+97
+00:19:55,945 --> 00:20:10,711
+answer? Okay. Yes? I would think that A would be best since criminals 
+are, they're not risk averse, they're risk takers. So every answer will
+
+98
+00:20:10,771 --> 00:20:23,659
+have an expected fine of 100, but they are more likely to take the 10% 
+chance of getting caught or the 90% chance of not getting caught. Great.
+
+99
+00:20:24,079 --> 00:20:35,148
+Excellent. So that's So in the simple theory, we assume that people are 
+risk neutral, in which case this doesn't matter. But if you like taking
+
+100
+00:20:35,208 --> 00:20:46,964
+risks, then this one is better because, well, there is a chance that you 
+have to pay a lot, but you sort of like gambling. And we think that those
+
+101
+00:20:46,984 --> 00:20:56,328
+who select into a career as a criminal, they like gambling. But maybe the 
+reason they like gambling is because punishment looks sometimes like
+
+102
+00:20:56,368 --> 00:21:04,709
+this, like there's a chance that you win or a chance that you lose. if we 
+had a system where probability of getting caught is 100%, then maybe
+
+103
+00:21:05,109 --> 00:21:14,672
+those who select into crime are the risk-neutral or the risk-averse 
+ones instead. But that's a separate question. In practice, probably
+
+104
+00:21:14,712 --> 00:21:28,718
+most criminals are risk-loving, and they would think that this is a 
+lesser punishment than this one. So, very good. Any other comments
+
+105
+00:21:28,778 --> 00:21:45,317
+before I... explain my thinking. Okay, so if they are risk neutral and 
+they're able to pay this fine, you can argue that this is the cheapest
+
+106
+00:21:45,437 --> 00:21:58,661
+one. The reason is very simple, that the amount of policing, the cost of 
+raising the probability to 10% chance of getting caught is much lower
+
+107
+00:21:59,001 --> 00:22:07,438
+than the cost of 100%. So if you take into account the cost for the police 
+to detect this, this is much cheaper.
+
+108
+00:22:10,380 --> 00:22:17,486
+So the sort of standard economic theories say that, well, we should have 
+a very high fine and a small probability of detection.
+
+109
+00:22:21,169 --> 00:22:28,074
+And, well, there's a very famous economist, Gary Becker, who sort of 
+made this argument that,
+
+110
+00:22:30,533 --> 00:22:33,134
+that, well, this is the best way of fighting crime.
+
+111
+00:22:37,397 --> 00:22:47,723
+Okay, well, one of you already raised a problem with this argument, so 
+I'm just going to restate what the problem is. And the problem is that
+
+112
+00:22:47,803 --> 00:23:00,594
+most criminals, they can't pay a huge fine. So maybe... 1,000 euro fine 
+is too much for many criminals. Or if you want to take the argument of
+
+113
+00:23:00,634 --> 00:23:09,859
+Becker to the extreme, you would say, like, just put this 0.001 
+probability chance of getting caught and a 1 billion fine, which
+
+114
+00:23:10,099 --> 00:23:15,102
+obviously nobody can pay. So at one point you reach
+
+115
+00:23:18,704 --> 00:23:23,467
+this point where people are not going to be able to pay the fine.
+
+116
+00:23:30,016 --> 00:23:39,138
+and you have to put them in prison instead. Or you would just, either you 
+have to accept that you can't issue this big fine that you're never going
+
+117
+00:23:39,178 --> 00:23:42,119
+to get it paid, or you need to have some worse punishment.
+
+118
+00:23:44,980 --> 00:24:01,382
+Right. So why don't we just put people in prison? Well, the reason is that 
+fines are, for an economist, much better Because if you look at the
+
+119
+00:24:01,422 --> 00:24:12,124
+cost-benefit analysis of a fine, not taking into account the incentive 
+effects and so on, it's just that the criminal has to pay, say, 100 euros,
+
+120
+00:24:12,465 --> 00:24:23,047
+and the state benefits 100, and they can use that money to pay for schools 
+or pay for the police or do something useful for it. So net for society,
+
+121
+00:24:23,127 --> 00:24:35,352
+the cost of a fine is zero. except there's some maybe administration or 
+collection cost. But incarceration, putting people in prison, is
+
+122
+00:24:35,512 --> 00:24:52,199
+extremely costly for society. I think... In Norway, having a person in 
+prison for a year is about 1 million Norwegian kroner. So just putting
+
+123
+00:24:52,279 --> 00:24:55,941
+people in prison in itself is costly, and of course it's costly for the 
+criminal.
+
+124
+00:24:59,244 --> 00:25:09,587
+Of course, the reason it's costly for the criminals is to stop them from 
+doing crimes. But... In the case of the fine, that cost is sort of a
+
+125
+00:25:09,647 --> 00:25:19,633
+benefit for the state, but the state doesn't benefit from having people 
+in prison. It's not a transfer from the criminal to the state. So there
+
+126
+00:25:19,653 --> 00:25:30,180
+are two reasons why incarceration, putting people in prison, is 
+extremely costly, and we want to avoid that. And what does that mean?
+
+127
+00:25:33,923 --> 00:25:43,371
+Let's discuss here. I mean, you don't have to discuss this with your 
+neighbor, but you can just try to answer this, what you think is the best
+
+128
+00:25:43,551 --> 00:25:43,731
+solution
+
+129
+00:25:46,871 --> 00:26:01,499
+strategy here and it should be probability of detection 100%, 50% and 
+25% here. And let's assume that 15 days of prison and this is 10% chance of
+
+130
+00:26:01,879 --> 00:26:11,704
+being caught is as bad as this one. This was not very well calibrated. I'm 
+going to fix this slide. Probably 15 days in prison is much more than
+
+131
+00:26:11,724 --> 00:26:12,725
+that.
+
+132
+00:26:17,222 --> 00:26:29,465
+No, you cannot. I forgot you cannot answer on this poll for some reason. 
+So just think in your head what you think is the right answer. Probably
+
+133
+00:26:29,505 --> 00:26:37,207
+most of you think that putting people in prison is not a good idea because 
+it is... Yeah,
+
+134
+00:26:39,887 --> 00:26:41,128
+I'm going to let you talk a little bit.
+
+135
+00:26:47,206 --> 00:26:47,646
+Thank you.
+
+136
+00:27:45,301 --> 00:27:46,502
+All right, so
+
+137
+00:27:49,704 --> 00:27:59,711
+my choice would be C here. You want to avoid putting people in prison. Of 
+course, you don't want necessarily to have 100% detection
+
+138
+00:27:59,751 --> 00:28:11,729
+probability, which should have been set here. So you want to have... a 
+low detection probability to save policing costs, but not too low, so
+
+139
+00:28:11,749 --> 00:28:21,058
+you have to make the fine too big for people. Oh,
+
+140
+00:28:21,678 --> 00:28:35,708
+actually, I was wrong. It's really not possible to tell here because, 
+well, you have to distinguish between actually threatening with this
+
+141
+00:28:35,748 --> 00:28:45,373
+punishment or having to do it so if just threatening with 15 days of 
+prison is enough to scare everyone from doing this crime you don't
+
+142
+00:28:45,413 --> 00:28:58,099
+actually have to pay the cost of putting them in prison so even though 
+this looks much more costly because the punishment is costly if you
+
+143
+00:28:58,119 --> 00:29:09,764
+don't have to carry out the punishment then it's not so bad for society in 
+the end So if you have some kind of crime where you think that it's, well,
+
+144
+00:29:09,844 --> 00:29:21,092
+putting up a prison sentence is enough to scare everyone away from doing 
+it, then maybe prison is a good idea. But if you have a crime where you
+
+145
+00:29:21,132 --> 00:29:22,053
+know, for instance,
+
+146
+00:29:24,895 --> 00:29:35,295
+selling drugs, you can sort of increase the prison sentence for selling 
+drugs, the people are going to continue to do it. Why? Because the more
+
+147
+00:29:35,335 --> 00:29:44,037
+you punish for selling drugs, the higher will be the price for drugs in 
+society because people are going to sell less and then the price is going
+
+148
+00:29:44,057 --> 00:29:51,680
+to increase and someone is going to be willing to do it anyway and you have 
+to put them in prison. So depending on the type of crime, prison can work
+
+149
+00:29:52,280 --> 00:30:03,552
+or not. If you cannot scare people away from doing the crime, then prison 
+is going to be very costly because you have to actually carry out the
+
+150
+00:30:03,592 --> 00:30:04,033
+punishment.
+
+151
+00:30:07,895 --> 00:30:08,455
+Any comment?
+
+152
+00:30:14,518 --> 00:30:26,788
+Okay, I wish this one was going to work, but let me do a last shot at this. 
+Just... Taking down the browser.
+
+153
+00:30:42,676 --> 00:30:57,822
+No, okay, it doesn't work. I'm going to fix this during the break. All 
+right. So, For some kind of crime, you have to do imprisonment because
+
+154
+00:30:57,842 --> 00:31:09,209
+the criminals can't pay high fines or you cannot increase the 
+probability of detection sufficiently high to make the fines
+
+155
+00:31:09,409 --> 00:31:24,774
+reasonable. In which case, imprisonment could be the choice. So here 
+let's look at among prison sentences, Do you want a long prison sentence
+
+156
+00:31:24,814 --> 00:31:36,604
+and then you don't have to pay that much for policing? Or you want shorter 
+prison sentences and have much more policing? So those are relevant
+
+157
+00:31:36,664 --> 00:31:46,252
+trade-offs that a society can make. And I want you to discuss this. And 
+you can't answer here, but you can just raise your hand. After we have
+
+158
+00:31:46,292 --> 00:31:50,816
+discussed, I'm going to ask you to raise your hand, which one of you vote 
+for which answer.
+
+159
+00:32:03,118 --> 00:32:12,261
+So just one assumption. So you can maintain the assumption that these 
+are equally effective at scaring people away from doing the crime.
+
+160
+00:32:12,281 --> 00:32:30,367
+Thank
+
+161
+00:32:31,688 --> 00:32:34,145
+you. Thank you.
+
+162
+00:32:58,850 --> 00:33:00,372
+Thank you.
+
+163
+00:33:18,853 --> 00:33:38,020
+Okay, so you can try and see if you can log into the poll now. It worked on my 
+phone. And if it works, you can answer there. Okay.
+
+164
+00:33:42,241 --> 00:33:46,883
+I don't know.
+
+165
+00:33:54,072 --> 00:34:01,654
+OK, so how many of you think A is the best policy? OK,
+
+166
+00:34:01,674 --> 00:34:23,328
+how many think D? Great. And how many thinks either B or C? OK, so actually 
+most of you say D. And that is also the answer that the simple model that
+
+167
+00:34:23,348 --> 00:34:26,310
+we've seen is going to tell us. So can anyone try to explain why? Yes.
+
+168
+00:34:31,112 --> 00:34:44,860
+I think at 100% catch rate, the amount of police officers you need on the 
+street is like carcass. And that would be like each percentage closer
+
+169
+00:34:44,880 --> 00:35:01,012
+and closer to 100 would be more and more expensive to insure. So the 
+deterrence cost is the same for everyone, but the fixed or the variable
+
+170
+00:35:01,052 --> 00:35:07,500
+cost is the police enforcement. So if you have the salary of everyone in 
+the nation, that would be way higher than it would be.
+
+171
+00:35:12,749 --> 00:35:20,896
+Excellent. Yes. So this is going to be extremely costly in terms of the 
+police that are going to detect everyone doing this crime. It seems
+
+172
+00:35:21,516 --> 00:35:29,242
+almost impossible to do. So you probably would settle for something 
+less. And while this is one possibility...
+
+173
+00:35:32,200 --> 00:35:44,149
+you could consider going even lower, like, say, 5% and then a 20-year 
+sentence. And the question is, like, how far would you want to go?
+
+174
+00:35:47,631 --> 00:35:48,292
+So
+
+175
+00:35:51,894 --> 00:36:00,627
+we also have here to count. So it feels like this is going to be more costly 
+for society in a way because you have to have more being in prisons. for
+
+176
+00:36:00,667 --> 00:36:12,936
+some reason, but it's not true. So here you catch, say there are 10 
+criminals. Here you catch all 10 and they all spend one year in prison. So
+
+177
+00:36:12,996 --> 00:36:23,659
+in total, this is 10 spots in a prison that you have to maintain. And here 
+you just have one guy that you keep for 10 years. So it's sort of in terms of
+
+178
+00:36:23,719 --> 00:36:32,021
+total years of prison that you have to pay for, it's the same. So the cost 
+of this punishment in terms of the incapacitation and the cost of
+
+179
+00:36:32,362 --> 00:36:44,365
+running the prison is the same. But here the cost for the police is much 
+lower. So that's sort of the reason to prefer D if you think about
+
+180
+00:36:44,445 --> 00:36:54,726
+reducing the cost of fighting crime. Does anyone see any problems with D 
+or any counter-arguments against choosing D or even choosing
+
+181
+00:36:54,766 --> 00:36:58,327
+something like even lower probability and even higher punishment? 
+Yes. Yes.
+
+182
+00:37:16,808 --> 00:37:25,798
+Okay, excellent. So it's a big important cost of being in prison that I 
+forgot to mention. It's not only that it's bad for them and it's costly
+
+183
+00:37:25,838 --> 00:37:33,887
+for the state, but also they can't work, usually. So it's a big cost for 
+society that people are sitting in prison when they could do productive
+
+184
+00:37:33,907 --> 00:37:34,087
+work.
+
+185
+00:37:36,909 --> 00:37:45,434
+Here you put, but that kind of cost is not necessarily higher either, 
+because here you'd put like all the 10 criminals for just one year, but
+
+186
+00:37:46,074 --> 00:37:59,221
+you lose like 10 persons work. In this case, here you have one person who 
+doesn't work for 10 years. So in terms of the number of people working in
+
+187
+00:37:59,261 --> 00:38:10,749
+society, in total, it doesn't change. Of course, here maybe this person 
+could lose much more relevant human capital, and maybe it's going to be
+
+188
+00:38:11,189 --> 00:38:20,752
+very hard for this person to find a job afterwards compared to these 
+guys. But roughly, I would say that cost would be similar.
+
+189
+00:38:23,974 --> 00:38:34,116
+But any other questions? concerns against this it could be some moral 
+concern or like some you don't have to if you don't see how the economic
+
+190
+00:38:34,156 --> 00:38:37,417
+theory fits you can sort of just like say it based on your
+
+191
+00:38:40,239 --> 00:38:49,103
+whatever intuition or if there's some reason why you you don't like to go 
+in this direction where you have very long sentences and small chances
+
+192
+00:38:49,143 --> 00:38:49,623
+of getting caught
+
+193
+00:38:56,100 --> 00:39:20,305
+So I can think of two counterarguments. Yes.
+
+194
+00:39:20,822 --> 00:39:21,722
+Maybe if you spend 10 years in
+
+195
+00:39:31,906 --> 00:39:37,768
+jail, you can't be reformed. You can't return to society, so the chance 
+of you committing another crime is higher. Yeah, so, I mean, that could
+
+196
+00:39:37,788 --> 00:39:47,309
+be one thing. It's not one of the two things that I have in mind, but you 
+could... think of that but I mean you could put that argument on its head
+
+197
+00:39:47,349 --> 00:39:55,494
+and here you get like so many people being like partially spending time 
+in prison and they get to know each other and you get like this network of
+
+198
+00:39:56,834 --> 00:40:00,436
+inmates who know each other and can commit crimes so you get much more 
+like
+
+199
+00:40:03,898 --> 00:40:06,900
+you make it much easier for criminals to meet each other in this case
+
+200
+00:40:12,503 --> 00:40:12,643
+yes
+
+201
+00:40:40,132 --> 00:40:55,034
+Great. So... So here, the punishment in expectation is said to be the 
+same. So in terms of how bad the punishment is in expectation, it's the
+
+202
+00:40:55,074 --> 00:40:59,377
+same. Of course, assuming that the criminal is risk neutral.
+
+203
+00:41:02,740 --> 00:41:10,502
+But if you raise punishment, if you raise expected punishment, then 
+they... the criminals would want a higher return on their crimes in
+
+204
+00:41:10,542 --> 00:41:15,126
+order to be willing to commit those crimes, and in which case you get
+
+205
+00:41:18,208 --> 00:41:29,433
+more profits from crime in an equilibrium because, say, in drug 
+trafficking, people are less willing to... to sell because the
+
+206
+00:41:29,473 --> 00:41:38,738
+punishment is higher, but then you get less supply of drugs in society 
+and the price of drug goes up. And then for those who remain in the market
+
+207
+00:41:38,758 --> 00:41:50,245
+selling drugs, they get a higher profits to compensate for the higher 
+punishment. But that mechanism wouldn't be different among this
+
+208
+00:41:50,305 --> 00:41:56,268
+alternative because that mechanism will go through the expected 
+punishment and we assume that it's the same here.
+
+209
+00:41:59,638 --> 00:42:10,027
+but good idea. Okay, but I still have two counterarguments against 
+going in this direction where having, I mean, maybe 10% is fine, but
+
+210
+00:42:10,467 --> 00:42:18,674
+think about going down to 5% and have a 20-year sentence. There are two 
+problems with that. Yes?
+
+211
+00:42:53,338 --> 00:43:01,880
+Excellent. Okay, great. So... This is one of those two, and I'm going to
+
+212
+00:43:04,761 --> 00:43:15,787
+give you exactly that picture for that, the exact same idea. So assume 
+for robbing a bank there's life imprisonment, the rest of your life.
+
+213
+00:43:15,907 --> 00:43:24,792
+This is like a very big, say it's a small probability of getting caught, 
+and a very big, long prison sentence. And then this guy is going to get
+
+214
+00:43:24,852 --> 00:43:36,701
+caught here, but he has a gun and can kill the policeman Will the criminal 
+do it? Yes, because if he's getting caught, he's already getting life
+
+215
+00:43:36,761 --> 00:43:45,807
+imprisonment. There's no way of getting a bigger punishment for 
+killing the policeman as well. So you're going to get this escalation of
+
+216
+00:43:45,867 --> 00:43:56,434
+crime. When you're about to get caught, you're going to be desperate and 
+commit a lot of crimes to avoid getting caught. and you can't have a worse
+
+217
+00:43:56,474 --> 00:44:04,365
+punishment for killing the policeman in this case, so there's no reason 
+to abstain from it. And you can also think about that for other kinds of
+
+218
+00:44:05,167 --> 00:44:06,929
+crimes. You already committed one crime.
+
+219
+00:44:10,930 --> 00:44:19,497
+and other ways of covering up the crime and like crimes you're going to 
+kill witnesses and like do a lot of bad things to avoid getting caught
+
+220
+00:44:19,917 --> 00:44:28,183
+because like doing those additional crimes is not going to increase the 
+sentence. So the problem here is that we have a maximum number of years a
+
+221
+00:44:28,203 --> 00:44:36,570
+person can spend in prison and so we don't want to spend that amount 
+already on the minor crimes.
+
+222
+00:44:39,625 --> 00:44:49,453
+So this means that while it could be tempting to sort of have very long 
+prison sentences and small probability of getting caught, it's
+
+223
+00:44:49,473 --> 00:45:00,142
+probably not a good idea to have long sentences for small crimes, in 
+which case you might want to sort of increase the probability of getting
+
+224
+00:45:00,182 --> 00:45:05,186
+caught up from this in order to get shorter sentences.
+
+225
+00:45:08,602 --> 00:45:20,166
+The other counterargument against D is that it leads to more inequality 
+in society. So you have to think about inequality as well. Here, it's
+
+226
+00:45:20,226 --> 00:45:29,890
+like the same for all the criminals. They are treated the same. Here, 
+nine out of ten are lucky and get away with their crime, and one is going to
+
+227
+00:45:29,910 --> 00:45:40,638
+suffer ten years of prison. It sort of increases inequality. and it 
+feels like unfair that some are able to get away and others are punished.
+
+228
+00:45:41,798 --> 00:45:46,963
+And that's a separate reason than the cost-benefit argument that we're 
+making.
+
+229
+00:45:49,785 --> 00:45:59,393
+All right, very good. So we are, I think we've finished, no, we didn't 
+finish this slide deck, but we finished this part, and we're going to go
+
+230
+00:45:59,433 --> 00:46:02,075
+back to Wirecard after the break. So thanks.
+
+231
+00:46:18,230 --> 00:46:18,550
+Thank you.
+
+232
+00:50:05,283 --> 00:50:05,512
+Thank you.
+
+233
+00:51:27,025 --> 00:51:27,125
+so so
+
+234
+00:51:57,510 --> 00:51:57,771
+Thank you.
+
+235
+00:52:51,646 --> 00:52:51,927
+Thank you.
+
+236
+00:53:19,884 --> 00:53:20,404
+Thank you.
+
+237
+00:53:54,523 --> 00:53:55,243
+Thank you.
+
+238
+00:54:35,063 --> 00:54:35,243
+Thank you.
+
+239
+00:56:03,255 --> 00:56:03,435
+Thank you.
+
+240
+00:56:15,420 --> 00:56:15,900
+Thank you.
+
+241
+00:56:44,967 --> 00:56:45,150
+Thank you.
+
+242
+00:57:25,280 --> 00:57:25,980
+Thank you.
+
+243
+01:00:57,967 --> 01:01:07,256
+Okay, so now let's go back to the Wirecard case. Should we spend more 
+effort in detecting these kinds of frauds?
+
+244
+01:01:11,162 --> 01:01:18,866
+More specifically, let's think about this question, which factors 
+determine whether prosecutors or police should spend more time
+
+245
+01:01:18,926 --> 01:01:25,069
+detecting fraud? This is like a typical exam question, so I'm going to 
+ask you which are the factors that affect something.
+
+246
+01:01:28,150 --> 01:01:35,514
+Well, I think it's a useful type of question because then you can think 
+about many different factors and theories and you can sort of use
+
+247
+01:01:36,154 --> 01:01:42,357
+economic theory freely. and think about different factors and sort of 
+explain those factors using the theory.
+
+248
+01:01:46,738 --> 01:01:58,022
+So let me already give you my answer here. So this is just applying the 
+theory. So first, if the potential fraudsters are able to pay a huge
+
+249
+01:01:58,102 --> 01:02:02,504
+fine, then maybe it's OK with the small probability of detection.
+
+250
+01:02:05,642 --> 01:02:16,007
+that's unlikely to be true in practice. So either you need a combination 
+of smaller fines and probably imprisonment. Question?
+
+251
+01:02:21,930 --> 01:02:22,631
+Sorry, can you repeat?
+
+252
+01:02:29,314 --> 01:02:40,697
+Um... Yes, probably. That's a good reason because white-collar 
+criminals, they probably have more money to pay fines. So maybe that's
+
+253
+01:02:41,017 --> 01:02:49,701
+an explanation. I never thought about that. I'm not sure if it's true, 
+but if it's true, then that feels like a natural explanation why for
+
+254
+01:02:49,741 --> 01:02:58,286
+white-collar crimes you are less likely to put people in prison because 
+they might have the money to actually pay the fine. which seems a bit
+
+255
+01:02:58,366 --> 01:03:03,509
+unfair, maybe. But that could be an economic explanation
+
+256
+01:03:05,991 --> 01:03:13,115
+for something like that.
+
+257
+01:03:14,276 --> 01:03:15,537
+So probably for fraud, it's...
+
+258
+01:03:18,623 --> 01:03:30,785
+I mean, in some cases, maybe a fine would make it, but some frauds are very 
+big. It seems unlikely that you can just punish it with a fine. You need
+
+259
+01:03:30,825 --> 01:03:39,287
+some imprisonment, and if you realize you need extremely large prison 
+sentences to deter, to prevent fraud, then you probably have to think
+
+260
+01:03:39,347 --> 01:03:43,368
+about increasing the probability of detection.
+
+261
+01:03:49,308 --> 01:03:58,617
+So in the end, everything comes back to this costly detection 
+probability that you can't sort of avoid actually spending time on the
+
+262
+01:03:58,657 --> 01:04:04,082
+police and prosecution and auditors and all this detection that we 
+have.
+
+263
+01:04:08,346 --> 01:04:10,207
+Okay.
+
+264
+01:04:11,589 --> 01:04:21,006
+So... We're now done with this slide deck. This was just the start of the 
+Wirecard case. So we're going to think about
+
+265
+01:04:23,926 --> 01:04:31,647
+First, tort law in this case, we're going to think about the auditors, so 
+thinking about the detection probability of the fraud, and we're going
+
+266
+01:04:31,667 --> 01:04:42,489
+to think about the incentives of the auditors auditing Wirecard and why 
+they didn't discover the fraud. So we're going to follow this case for a
+
+267
+01:04:42,529 --> 01:04:54,488
+long time. But now I think we're going to spend some time discussing the 
+first question on the first problem set. I'm going to pull that up.
+
+268
+01:05:08,462 --> 01:05:18,028
+Okay, so I asked you to look at this question before today. We're going to 
+discuss it. I'm not going to give you the answer because... You are going
+
+269
+01:05:18,068 --> 01:05:28,494
+to write up your answers and submit it. It's a mandatory assignment. But 
+I want to spend some time during lecture to discuss together the
+
+270
+01:05:28,534 --> 01:05:39,940
+assignments and giving you some hints and sort of forcing you to engage. 
+Because nowadays it's very easy to just postpone solving the problem
+
+271
+01:05:39,960 --> 01:05:51,019
+set to the latest date and just get some AI to write it up for you and you 
+learn nothing. I'm not going to try to detect if you use AI or not in your
+
+272
+01:05:51,059 --> 01:06:03,507
+assignment. There's no way I can do it. So whether you use the assignment 
+to actually prepare for the exam or not, I can't enforce, so it's all up to
+
+273
+01:06:03,547 --> 01:06:12,512
+you. But what I can do at least is to use some time during the lecture to 
+discuss them to make sure that you're engaged. You don't learn anything
+
+274
+01:06:12,553 --> 01:06:14,894
+from these exercises unless you try to solve them.
+
+275
+01:06:18,440 --> 01:06:31,068
+Okay, so before we talk about that question, let me discuss a little bit 
+about how I want you to solve these questions, both on these assignments
+
+276
+01:06:31,268 --> 01:06:43,056
+and on the exam. So on the exam, what I want to test is whether you have 
+understood the course material, whether you have understood the
+
+277
+01:06:43,116 --> 01:06:53,376
+economic theories that we're talking discussing and whether you know 
+how to apply them to a new case. So remember on the exam you're going to see
+
+278
+01:06:53,437 --> 01:07:04,819
+a totally new case that you haven't seen before and you're going to use 
+your understanding of economic theory and your ability to apply those
+
+279
+01:07:04,839 --> 01:07:17,954
+theories to that new case. And it's a hard skill. It's something that you 
+have to practice. And it's not sufficient to just listen to the lectures
+
+280
+01:07:18,414 --> 01:07:28,618
+and understand the cases that we do during the lecture, because even if 
+you remember by heart everything we say during the lecture, you can't
+
+281
+01:07:28,678 --> 01:07:36,278
+solve the exam because it's a completely different case. you have to be 
+able to generalize from what we see in the lecture to something
+
+282
+01:07:36,358 --> 01:07:49,566
+completely new. Of course, using the same theories as we do during the 
+course, but applying it to a totally new topic. And why do I want you to do
+
+283
+01:07:49,606 --> 01:08:02,211
+that? Because I think that is what, if anything, what useful skill I can 
+give you that will be useful in your later life. In your work life,
+
+284
+01:08:02,491 --> 01:08:14,419
+remembering these cases we discussed during the lecture is not going to 
+be worthwhile, or it's not going to be useful. But being able to apply
+
+285
+01:08:14,459 --> 01:08:21,404
+these theories to your new setting, wherever you're going to work, is 
+hopefully going to be useful. So that's the skill that I'm trying to
+
+286
+01:08:21,824 --> 01:08:27,749
+teach you, or I can't teach it to you. You have to practice in order to get 
+that skill yourself.
+
+287
+01:08:31,634 --> 01:08:44,543
+So when you answer the exam, you need to demonstrate this ability. If I 
+see in your exam answer that you're just rephrasing notes from the
+
+288
+01:08:44,603 --> 01:08:55,070
+lecture or from the cases that we've seen during the lecture and you're 
+not able to sort of adopt it to the new case, it's going to be a bad grade
+
+289
+01:08:55,130 --> 01:09:07,900
+because I sort of will conclude that you're not able, you don't have that 
+skill yet. So it's important in your answer that you sort of connect to
+
+290
+01:09:07,960 --> 01:09:17,071
+that specific case. You don't write something that doesn't fit to that 
+case. And you're using examples connected to that question and not
+
+291
+01:09:17,111 --> 01:09:25,753
+something general about the economic model of crime. you're applying 
+that economic model of crime to the question, and you show how it
+
+292
+01:09:25,773 --> 01:09:38,418
+connects to that setting. So you have to always, in your answer, use 
+concrete examples of how this applies to your question. And you're
+
+293
+01:09:38,438 --> 01:09:44,760
+going to get example solutions for the assignments to see exactly what I 
+mean.
+
+294
+01:09:46,200 --> 01:09:54,939
+Very often, it's a good idea to use concrete numerical examples to just 
+invent some numbers. On the questions, you are not going to be given any
+
+295
+01:09:54,979 --> 01:10:06,182
+numbers, usually. But in your answer, it's sometimes useful to sort of 
+come up with some numbers to make it concrete. Then it's also easy for me
+
+296
+01:10:06,222 --> 01:10:13,384
+to understand your reasoning and how you're thinking about it. If you 
+just say the probability of detection, assume it's 5%, and assume the
+
+297
+01:10:13,404 --> 01:10:23,984
+penalty is whatever, 100,000, fine. And then you can discuss, like, 
+well, what happens if the fine is higher and so on, and you make it
+
+298
+01:10:24,024 --> 01:10:24,424
+concrete.
+
+299
+01:10:29,566 --> 01:10:39,649
+And also, if you sort of make those numbers fit to the case, it's sort of 
+easier for me to sort of be... I'm going to be more convinced that you
+
+300
+01:10:39,669 --> 01:10:49,272
+actually are able to sort of apply the setting, the case, the theories to 
+a new case where maybe different numbers are more realistic. If you just
+
+301
+01:10:49,372 --> 01:10:57,879
+use the numbers from the slides and those numbers don't fit the case, 
+maybe I'm thinking you're just remembering the slides and you're not
+
+302
+01:10:57,939 --> 01:11:04,884
+able to actually apply it in the setting where maybe, say,
+
+303
+01:11:04,904 --> 01:11:09,868
+a 100,000 find is not realistic or it doesn't apply in this setting or 
+something.
+
+304
+01:11:13,207 --> 01:11:20,109
+And you're always asked to use economic theory to answer the questions, 
+so you have to actually say what are the theories you use.
+
+305
+01:11:23,130 --> 01:11:31,092
+You can answer these questions not using economic theory, but then 
+you're not going to get a good grade. You have to actually use the
+
+306
+01:11:31,112 --> 01:11:31,492
+theories.
+
+307
+01:11:34,113 --> 01:11:43,244
+Very often you need to state, you need to make some assumptions on your 
+own. the question doesn't give you all the assumptions that you need in
+
+308
+01:11:43,304 --> 01:11:54,711
+order to solve it. So say, you can add assumptions like let's assume that 
+the person is risk neutral or something like that. I mean, that's an
+
+309
+01:11:54,751 --> 01:12:03,496
+assumption that we always sort of keep. And then sometimes it's also 
+good to sort of discuss how your conclusion changes if you change that
+
+310
+01:12:03,556 --> 01:12:08,879
+assumption. So what if people are risk averse, then well, this is what is 
+going to change.
+
+311
+01:12:11,895 --> 01:12:23,379
+I'm going to show you this slide once in a while, and you're going to sort 
+of practice doing this. This is a lot of information at one point in time
+
+312
+01:12:23,419 --> 01:12:28,620
+before you have actually seen the assignments, but I want to show this 
+already now.
+
+313
+01:12:32,241 --> 01:12:42,223
+Questions? I guess you might have a lot of questions, and actually 
+seeing some concrete example answers is going to answer a lot of those.
+
+314
+01:12:49,950 --> 01:13:02,041
+All right. So this is question one from problem set one. This is about 
+anti-money laundering. So banks, they have to engage in anti-money
+
+315
+01:13:02,081 --> 01:13:16,023
+laundering and try to sort of catch money launderers or do background 
+checks, track suspicious transactions, report anything to the
+
+316
+01:13:17,444 --> 01:13:19,645
+authorities, things like that.
+
+317
+01:13:23,265 --> 01:13:33,011
+There's this case with Danske Bank who was fined an enormously high fine 
+after it was discovered that in one of their Estonian branches there was
+
+318
+01:13:33,051 --> 01:13:40,515
+a lot of money laundering going on. And they sort of didn't do anything to 
+detect or stop that.
+
+319
+01:13:46,158 --> 01:13:57,722
+Who had to pay this fine? it was the bank, not the Estonian branch, but the 
+whole bank had to pay for this. Even though the senior management of the
+
+320
+01:13:57,762 --> 01:14:05,848
+bank, they didn't know about this happening, they weren't involved in 
+this, they didn't profit from it, but the bank centrally had to pay for
+
+321
+01:14:05,908 --> 01:14:19,156
+it, not the Estonian branch and not the employees, I mean probably in 
+addition the employees had to also pay for this. But importantly
+
+322
+01:14:19,196 --> 01:14:24,858
+there's a very big fine on the bank itself.
+
+323
+01:14:25,158 --> 01:14:37,102
+So the first question is basically what should the bank do when they face 
+this possibility of a fine? The problem for the bank, for the management
+
+324
+01:14:37,142 --> 01:14:46,060
+of the bank is that they can't I mean, they can say that the employees 
+should not engage in money laundering or that
+
+325
+01:14:47,962 --> 01:14:48,742
+they
+
+326
+01:14:54,066 --> 01:15:03,732
+should report suspicious transactions and so on. But how do they make 
+sure that they actually do that? And which factors shape that design?
+
+327
+01:15:04,192 --> 01:15:15,735
+And you should use economic theory in this case. So I want you to discuss a 
+bit with your neighbors how you would attack this question, and
+
+328
+01:15:16,576 --> 01:15:29,000
+importantly, what is the economic theory that you should use in this 
+question? Thank
+
+329
+01:15:29,681 --> 01:15:31,081
+you.
+
+330
+01:15:33,439 --> 01:15:34,120
+Thank you.
+
+331
+01:16:05,980 --> 01:16:06,440
+Thank you.
+
+332
+01:16:29,743 --> 01:16:30,384
+Thank you.
+
+333
+01:16:58,859 --> 01:16:59,419
+Thank you.
+
+334
+01:17:18,859 --> 01:17:19,120
+Thank you.
+
+335
+01:17:47,101 --> 01:17:47,601
+Thank you.
+
+336
+01:18:10,617 --> 01:18:10,977
+Thank you.
+
+337
+01:18:39,050 --> 01:18:41,991
+Okay, let's discuss a bit together. So
+
+338
+01:18:46,993 --> 01:18:57,816
+maybe we can start with just what are the ways that they can make sure that 
+the employees comply. So we don't even need much economic theory to
+
+339
+01:18:57,856 --> 01:19:05,399
+think about what those ways are, but it's good to have those ideas. So 
+anyone? Yes? I would start from the...
+
+340
+01:19:08,457 --> 01:19:16,431
+function, the b minus ps. The s is already settled, so finding ways to
+
+341
+01:19:21,652 --> 01:19:37,703
+Excellent. Okay, so this is already on the economic theory, which is 
+good. So certainly you would want to use the B and the minus SP, the legal
+
+342
+01:19:37,743 --> 01:19:47,069
+incentives model that I call it. The sanction here, there's a sanction 
+on the bank. So the
+
+343
+01:19:50,991 --> 01:19:54,873
+you can apply this to that sanction and think about, well,
+
+344
+01:19:59,655 --> 01:20:09,729
+one thing you can think about using that sanction is the incentives of 
+the bank. I mean, should they... actually try to fight money laundering
+
+345
+01:20:09,789 --> 01:20:21,846
+or is the benefit of having the criminals use Danske Bank as their 
+laundering machine is so high because the bank benefits so much that
+
+346
+01:20:22,487 --> 01:20:33,002
+it's worth it. So it could be that, well, actually they don't have to do 
+anything because they earn so much from this money laundering that even
+
+347
+01:20:33,022 --> 01:20:36,544
+the high fine is not enough to prevent them from doing that.
+
+348
+01:20:41,067 --> 01:20:52,072
+And then the question is like, should they change that B or P? Well, in 
+that case, the benefit is whatever they gain as a bank from the money
+
+349
+01:20:52,092 --> 01:21:05,275
+laundering. And the P is the probability that the finanstilsynne or the 
+authorities is going to detect it. And those are things that they are not
+
+350
+01:21:05,395 --> 01:21:17,039
+able to change. I mean, of course, they could make it more or less 
+profitable to do the money laundering, but they would probably then
+
+351
+01:21:17,120 --> 01:21:18,320
+decide to make it more profitable.
+
+352
+01:21:21,137 --> 01:21:32,767
+So that's one angle, and that should be part of the story. But it doesn't 
+really explain, like, well, what if it wants to prevent their employees
+
+353
+01:21:33,388 --> 01:21:35,710
+from doing this? What can they do?
+
+354
+01:21:39,053 --> 01:21:42,956
+So any thoughts about what the bank can do if they really want to get rid of 
+this?
+
+355
+01:21:48,030 --> 01:21:55,893
+Great, great. So they can hire a compliance officer. And what would that 
+officer do? I guess they can hire a compliance officer to make it look
+
+356
+01:21:55,933 --> 01:22:00,455
+like they tried to fight it, and then they can get a lower fine.
+
+357
+01:22:02,416 --> 01:22:10,220
+So a lot of compliance, you can think it's just like trying to look like 
+you're trying to take it seriously, but you actually don't do anything.
+
+358
+01:22:10,620 --> 01:22:24,983
+The question is, like, what could this compliance officer do in order to 
+prevent this? Yes. Monitoring and training. Excellent. So try to
+
+359
+01:22:25,263 --> 01:22:39,529
+monitor the employees, see what they're doing, train them in how to 
+detect money laundering. Very good. More? Yep. I just have a question.
+
+360
+01:22:44,911 --> 01:22:49,891
+What kind of theory can I employ? Yeah, so... That monitoring,
+
+361
+01:22:53,612 --> 01:23:06,276
+you could, yeah, I'm going to give this already to you. So here we can 
+apply that legal incentive model too. So you're monitoring the
+
+362
+01:23:06,296 --> 01:23:14,301
+employees. So say the employees have some probability of being 
+detected. In this case, it was the Estonian branch or some employees in
+
+363
+01:23:14,321 --> 01:23:21,305
+the Estonian branch who were somehow colluding with Russian criminals 
+to launder their money or something.
+
+364
+01:23:24,027 --> 01:23:36,532
+And they were not detected by the central bank, the central company. 
+management of the bank, if the management had some way of detecting
+
+365
+01:23:36,552 --> 01:23:44,638
+those. That would be sort of an application of the legal incentives 
+model to the relationship between the management and the employees.
+
+366
+01:23:47,280 --> 01:23:54,265
+So there are two ways of applying the legal incentives model here. You 
+can think about the incentives of the bank as a whole, or you can think
+
+367
+01:23:54,305 --> 01:23:56,806
+about the incentives of the employees.
+
+368
+01:24:00,522 --> 01:24:03,083
+And when you're thinking about the incentives of the employees, you can 
+see that
+
+369
+01:24:05,943 --> 01:24:11,044
+the bank can sort of change those parameters, the probability of 
+detection and so on.
+
+370
+01:24:15,065 --> 01:24:25,347
+Training, I don't see exactly how to connect that to economic theory 
+explicitly. Of course, in practice, it's important to be able to know
+
+371
+01:24:26,948 --> 01:24:35,734
+how to see the signs of money laundering, what you as a bank employee 
+should and should not do. How do you comply? It's important, but it
+
+372
+01:24:35,994 --> 01:24:40,416
+doesn't fit exactly this theory that we have. More thoughts?
+
+373
+01:24:48,360 --> 01:24:57,804
+The training would cost money, yes. So you could think about, well, the 
+cost of the training is like easy to measure, but how are you going to
+
+374
+01:24:57,844 --> 01:25:09,279
+think about the benefit? I mean, there would be benefits and costs, of 
+course, but it's hard for me to think about the economic theory about how
+
+375
+01:25:09,319 --> 01:25:18,524
+the training leads to... I mean, maybe it's not hard for me to do it, but it 
+would be some theories that is outside the curriculum of this course.
+
+376
+01:25:23,347 --> 01:25:30,909
+Could you use the principal agent theory? Okay, so very good. So the 
+principal agent theory... is an economic theory, but it's not
+
+377
+01:25:30,949 --> 01:25:42,993
+something that we don't use that word in this course. So, I mean, it's not 
+part of the theory package in this course, but really, it's the
+
+378
+01:25:43,033 --> 01:25:50,515
+principal-agent problem. So if you know that theory, sort of, you can 
+think about the management as the principal and the employees as the
+
+379
+01:25:50,615 --> 01:25:54,516
+agent. We just don't use that term in this course.
+
+380
+01:25:57,620 --> 01:26:08,265
+But basically, this legal incentive model could apply to this kind of 
+principal and agent relationship. But I don't want to introduce too
+
+381
+01:26:08,305 --> 01:26:15,989
+many economic terms and jargons into the course. But you're right that 
+it's a theory that fits.
+
+382
+01:26:19,733 --> 01:26:33,798
+So just to follow up on that, so there are many economic theories that we 
+don't cover in the course. So if you, for instance, use ChatGPT to get
+
+383
+01:26:34,459 --> 01:26:43,302
+some help on the course, you could get a lot of suggestions about using 
+principal agent theory or game theory or different kinds of theories
+
+384
+01:26:43,342 --> 01:26:45,263
+that are relevant but not part of the course.
+
+385
+01:26:48,201 --> 01:26:57,829
+And how do you avoid that? I mean, it's not that it's useless to learn 
+these theories, but they won't help you on the exam. And you might be
+
+386
+01:26:57,889 --> 01:27:06,556
+confused on the exam because if I see you're writing about different 
+theories that is not part of the course, I might give you a bad grade. So
+
+387
+01:27:06,596 --> 01:27:17,682
+how do you avoid getting bad advice from AI? You use the notebook LM. 
+Because if you upload all the course material in the notebook LM, the
+
+388
+01:27:18,042 --> 01:27:27,210
+notebook will know which are the theories that we don't cover, for 
+instance. And then you will not get feedback of using, say, principal
+
+389
+01:27:27,250 --> 01:27:29,573
+agent theory when we don't cover that.
+
+390
+01:27:37,019 --> 01:27:38,080
+Great. Yeah.
+
+391
+01:27:43,255 --> 01:27:55,084
+Okay, so it is in the book. Okay. Okay, so I misremember. I thought I 
+banned it from the book. But those terms might be there. But basically,
+
+392
+01:27:55,945 --> 01:28:07,269
+there is no separate principal agent theory. But maybe those labels are 
+there. But... Let me double-check what is actually on the course,
+
+393
+01:28:07,309 --> 01:28:17,657
+because there is something on the part on corporate governance, which 
+is new this year. I have not really thought through exactly what we're
+
+394
+01:28:17,677 --> 01:28:25,882
+going to cover, so we might actually... Yeah, okay, so I'm going to check 
+this and get back to you.
+
+395
+01:28:30,605 --> 01:28:41,367
+Okay, very good. So there are two new topics this year, and I have not 
+developed the material for those lectures yet. So maybe I should hold on
+
+396
+01:28:41,587 --> 01:28:45,689
+and not say that principal agent is not going to be a theory.
+
+397
+01:28:48,490 --> 01:28:49,410
+OK, more questions.
+
+398
+01:28:55,500 --> 01:29:08,086
+Okay. So you have sort of mentioned some ways already on how to make sure 
+the employees comply. Can you think of even more ideas? So we have
+
+399
+01:29:08,346 --> 01:29:23,523
+monitoring the employees and training them. Can you think of more ways 
+in which the bank could make sure they comply? Yes. Great, okay, so
+
+400
+01:29:23,703 --> 01:29:33,088
+fines. They can probably not issue a fine, like, formally, but they can 
+have punishments. Like,
+
+401
+01:29:35,870 --> 01:29:44,716
+in worst case, you can get fired, or you can be sort of, like, moved to a 
+less lucrative position, or you can, bonus can be withheld, or, like,
+
+402
+01:29:45,216 --> 01:29:56,098
+there are many ways in which you can punish without actually issuing a 
+fine and getting the authorities to collect that fine. But you can do
+
+403
+01:29:56,138 --> 01:30:11,732
+something similar to a fine. Very good. So basically, the fine in the 
+theory would be the S, the sanction, basically. Or you can't impose a
+
+404
+01:30:11,752 --> 01:30:13,534
+fine, but you can impose sanctions
+
+405
+01:30:16,178 --> 01:30:16,859
+on the employees.
+
+406
+01:30:27,094 --> 01:30:33,257
+If you just have a probability of detection but you don't do anything if 
+you detect your employees engaging in money laundering, then maybe
+
+407
+01:30:33,277 --> 01:30:35,599
+that's not so effective. There has to be some consequence.
+
+408
+01:30:38,400 --> 01:30:45,924
+More ideas on how to fight or how to prevent employees from violating the 
+law?
+
+409
+01:30:52,287 --> 01:30:53,028
+Thank you.
+
+410
+01:31:06,859 --> 01:31:21,073
+Excellent. Very good idea. So you can sort of report them if they find 
+some evidence of money laundering and report that to the management.
+
+411
+01:31:22,895 --> 01:31:23,115
+Let me...
+
+412
+01:31:28,205 --> 01:31:36,817
+So it's a very good idea. It won't fit exactly with the theory of just like 
+the punishment and the probability detection.
+
+413
+01:31:39,757 --> 01:31:48,721
+and the reward, but it's definitely something that if you write that on 
+the exam, it's going to be rewarded, even though you can't fit it. I mean,
+
+414
+01:31:48,881 --> 01:32:01,246
+it would be, you should be able to set up a simple theory, but it wouldn't 
+be this punishment that we have. It would be more like a reward. So
+
+415
+01:32:01,266 --> 01:32:07,449
+exactly how to set it up, it's not so clear, but it's definitely a very 
+good idea.
+
+416
+01:32:16,330 --> 01:32:19,192
+So there are more ideas. There are more factors.
+
+417
+01:32:21,894 --> 01:32:33,564
+I don't think I'm going to give you more hints, but there is at least one 
+factor that they can, one policy that they can engage in or tweak that is
+
+418
+01:32:33,604 --> 01:32:41,890
+not here yet, that we didn't discuss yet. So there is more here. I'm not 
+going to give everything away.
+
+419
+01:32:44,834 --> 01:32:56,577
+And the key question here is, so we have discussed different ways of 
+fighting it. But the question is, which factor shaped the design? So
+
+420
+01:32:59,158 --> 01:33:03,039
+are you going to
+
+421
+01:33:03,959 --> 01:33:13,355
+increase the punishment or increase the detection probability? Or 
+which of these different ways of making sure the employees comply, are
+
+422
+01:33:13,375 --> 01:33:22,360
+you going to do? And how are you going to combine these? And which factors 
+determine which one is more efficient? So it's a very rich, complicated
+
+423
+01:33:22,400 --> 01:33:33,688
+question. Which factors shape the design of this compliance program? 
+So sometimes you will engage in some kind of compliance program if, say,
+
+424
+01:33:36,171 --> 01:33:44,959
+the detection is easy to detect. If it's hard to detect, maybe you do 
+something else. So this question opens up for a very rich analysis, and
+
+425
+01:33:44,979 --> 01:33:50,504
+you can think about different factors that affect how you most 
+efficiently do it.
+
+426
+01:33:53,624 --> 01:34:04,247
+And then the last hint I'm going to make is that in order to determine what 
+is the most efficient way of doing it, you need to use some kind of cost
+
+427
+01:34:04,288 --> 01:34:18,172
+benefit analysis. So what is the cheapest way of ensuring that the 
+employees comply? So this is a good exam type question because everyone
+
+428
+01:34:18,192 --> 01:34:19,132
+can say something about it.
+
+429
+01:34:22,585 --> 01:34:25,647
+there's the possibility
+
+430
+01:34:26,768 --> 01:34:37,634
+to have a very good answer and be very, I mean, there's a lot of 
+opportunity to create a good answer and there's a lot of opportunities
+
+431
+01:34:37,654 --> 01:34:39,295
+to use different kinds of economic theories.
+
+432
+01:34:44,238 --> 01:34:54,426
+And you should be able to do it using just the two theories that we have 
+seen so far, cost-benefit analysis and this legal incentive model.
+
+433
+01:34:57,488 --> 01:35:09,278
+Any questions on this one or how to answer it or how to tackle it or what I 
+mean with this formulation?
+
+434
+01:35:22,805 --> 01:35:23,125
+All right.
+
+435
+01:35:26,146 --> 01:35:36,650
+Let's spend the remaining time on the second part of question one, which 
+is the question, why would the authorities place the fine on the firm
+
+436
+01:35:38,258 --> 01:35:49,306
+when basically it was the employees who failed. It was the Estonian 
+branch or like some employees inside the Estonian branch who helped
+
+437
+01:35:49,646 --> 01:36:01,535
+people laundering money. Why would the firm as a whole be held liable for 
+that? Why not just make these employees liable for it? So
+
+438
+01:36:05,598 --> 01:36:17,448
+why do we have this kind of rule? Okay, so of course here, also you need to 
+explain this using economic theory, why this makes sense. So talk to
+
+439
+01:36:17,488 --> 01:36:30,876
+your neighbors a bit, and then we're going to discuss a little bit 
+together. Thank you.
+
+440
+01:36:42,295 --> 01:36:43,076
+Thank you.
+
+441
+01:37:20,255 --> 01:37:20,575
+Thank you.
+
+442
+01:37:56,574 --> 01:38:02,199
+Okay, so we can take this a little bit together. Any ideas?
+
+443
+01:38:05,021 --> 01:38:20,355
+We need to be able to explain why the firm as a whole has to pay this fine. 
+And of course, in practice, the employees, they are also liable. But in
+
+444
+01:38:20,395 --> 01:38:25,707
+addition... And the firm as a whole is going to have to pay the fine.
+
+445
+01:38:32,312 --> 01:38:32,492
+Yes.
+
+446
+01:38:45,781 --> 01:38:56,344
+Excellent. This is going to have to be part of the explanation that, I 
+mean, this fine for Natsuki Bank was huge, enormous. There's no way you
+
+447
+01:38:56,384 --> 01:39:03,469
+could have imposed that fine on the people involved. So that's sort of 
+part of the story that
+
+448
+01:39:07,032 --> 01:39:17,019
+it's just easier to impose a fine on a big firm than on an individual 
+because the individual only has a limited amount of money. Great. Yes,
+
+449
+01:39:17,039 --> 01:39:19,086
+sir. you
+
+450
+01:39:21,727 --> 01:39:24,408
+could
+
+451
+01:39:25,688 --> 01:39:33,730
+imagine that employees are representative of the firm? Yep. Great, so 
+the employees are like, I mean, legally, the employees are considered
+
+452
+01:39:33,790 --> 01:39:42,313
+like representatives of the firm, and that's why the firm is sort of held 
+liable in this case. Like when someone is acting on behalf of the firm, I
+
+453
+01:39:42,333 --> 01:39:49,716
+mean, I'm not a lawyer, but I think this is more or less how it works. When 
+you act on behalf of a firm, and do something illegal, then the firm is
+
+454
+01:39:49,756 --> 01:39:59,207
+liable. But that's the law, and that's kind of the law that we want to 
+explain why you have this liability of the firm for their employees
+
+455
+01:40:00,168 --> 01:40:07,276
+violations of the law. It's a general rule in Norwegian law and probably 
+other countries as well. Yes.
+
+456
+01:40:20,625 --> 01:40:31,337
+Okay, excellent. So the term least cost avoider is something that 
+you're going to see later. So it's very good. So in order to answer this
+
+457
+01:40:31,377 --> 01:40:32,318
+question, you have to think about
+
+458
+01:40:35,601 --> 01:40:44,607
+what is the cheapest way of fighting these violations, right? And if you 
+can sort of argue that it's cheaper for the firms to try to prevent this
+
+459
+01:40:44,647 --> 01:40:49,470
+than it is for the state to directly prevent this,
+
+460
+01:40:50,771 --> 01:41:03,341
+then it's a good idea for the answer. I'm not going to give you all the 
+details on how you can make that argument, but that's a very fruitful
+
+461
+01:41:03,922 --> 01:41:05,403
+idea.
+
+462
+01:41:06,984 --> 01:41:18,767
+Think about... the cost of different ways of fighting this and somehow 
+you should end up with it being cheaper for the firm to sort of monitor
+
+463
+01:41:18,807 --> 01:41:29,435
+their employees and try to prevent their employees from doing it than 
+the state to do it directly. More ideas?
+
+464
+01:41:32,953 --> 01:41:33,694
+Great. Yeah.
+
+465
+01:41:57,627 --> 01:42:01,533
+the government that you get that back in increased wages.
+
+466
+01:42:05,294 --> 01:42:15,957
+Great. It's a very interesting idea, and it's probably true. I mean, it 
+has to be true that if the employees will have to face potentially large
+
+467
+01:42:15,997 --> 01:42:24,299
+fines, they would need to be compensated for that. I mean, sometimes 
+even if they didn't mean to engage to help the money launderers, maybe
+
+468
+01:42:24,339 --> 01:42:31,820
+they accidentally did it and they end up having to pay a huge fine. So they 
+have to be compensated for that.
+
+469
+01:42:39,351 --> 01:42:47,618
+Let me try to think about how that influences whether it's a good idea or 
+not, because when you're thinking about, well, the firm has to pay a
+
+470
+01:42:47,659 --> 01:42:54,985
+higher salary of the worker, well, in terms of social cost and benefit, 
+that is
+
+471
+01:42:59,669 --> 01:43:02,252
+bad for the firm and good for the worker because they get a higher pay.
+
+472
+01:43:07,597 --> 01:43:19,547
+But maybe one can argue that, I mean, one can still argue that it matters 
+for in a wider cost-benefit analysis if you sort of argue that it sort of
+
+473
+01:43:26,372 --> 01:43:38,299
+makes it somehow that firms are hiring less than they should have done or 
+something like that. You can try to make, because they have to pay We
+
+474
+01:43:41,000 --> 01:43:50,845
+don't have a way of discussing that in this course, but you could somehow 
+try to make that into a social cost. So there's a difference here between
+
+475
+01:43:50,905 --> 01:43:59,909
+an individual cost, so it's costly for the firm, the bank, to pay higher 
+wages, but it's a benefit for the worker that they get higher pay. So in
+
+476
+01:43:59,929 --> 01:44:03,431
+terms of the social cost,
+
+477
+01:44:04,151 --> 01:44:13,143
+it might not matter that much. So when we have this kind of question is why 
+do we have this rule finding the firm, typically you need to take into
+
+478
+01:44:13,183 --> 01:44:20,769
+account the full cost and benefit of society, not only for one or two, for 
+the firm involved.
+
+479
+01:44:26,014 --> 01:44:29,197
+More thoughts in the remaining 20 seconds?
+
+480
+01:44:35,788 --> 01:44:45,174
+Okay, so this one, it's also, I like this question a lot. It's also kind of 
+a rich and deep and difficult question to get right.
+
+481
+01:44:48,256 --> 01:44:53,159
+Both question 1A and question 1B I think would be good exam questions.
+

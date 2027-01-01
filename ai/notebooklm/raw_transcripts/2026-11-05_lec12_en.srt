@@ -1,0 +1,1214 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:25,867 --> 00:01:39,171
+Now that you had your corporate finance exam, I hope you're an expert on 
+this topic. So this is the third lecture on corporate governance and
+
+3
+00:01:39,211 --> 00:01:47,513
+corporate law. It's the last one of them. And we're also going to talk 
+about the problem set today, which is due next week.
+
+4
+00:01:50,504 --> 00:01:56,009
+So this part is going to be about the relationship between shareholders 
+and creditors in a firm.
+
+5
+00:01:58,972 --> 00:02:10,022
+And it's chapter 19 that I just published in the book half an hour ago. So 
+I'm sorry again for being a bit late on publishing the chapters. I want to
+
+6
+00:02:10,062 --> 00:02:13,405
+make sure they're in good shape before I release them.
+
+7
+00:02:17,983 --> 00:02:30,769
+Okay, so we're going to continue this case about Jon Fredriksen's 
+shipping empire. This part is going to be about one of his main firms
+
+8
+00:02:31,029 --> 00:02:43,315
+called Seadrill, which basically it owns these different kinds of oil 
+rigs that are portable so they can sort of move around and drill for oil in
+
+9
+00:02:43,355 --> 00:02:43,695
+the ocean.
+
+10
+00:02:47,847 --> 00:02:51,650
+And
+
+11
+00:02:51,770 --> 00:03:02,658
+my understanding is that he's renting out these rigs with the crew in 
+order to drill for oil and get paid by the day.
+
+12
+00:03:08,242 --> 00:03:20,906
+So in this... company and in many other companies, a large part of the 
+capital comes from debt and not from equity. So equity is the
+
+13
+00:03:20,926 --> 00:03:33,473
+shareholders who are putting in value, investing in the firm. Debt 
+could be loans from banks or from bondholders. So anyone who is lending
+
+14
+00:03:33,733 --> 00:03:44,495
+money to this firm and getting an interest So these are not owners of the 
+firm. The owners of the firms are the owners of the equity, the
+
+15
+00:03:44,535 --> 00:03:59,223
+shareholders. And we're going to see that there is going to be potential 
+conflicts between the shareholders, who in this case have put up a large
+
+16
+00:03:59,743 --> 00:04:10,987
+amount of capital, but not... so much compared to the creditors. And the 
+shareholders are the ones who are actually controlling the company and
+
+17
+00:04:11,527 --> 00:04:20,673
+playing around with the money of the bank and the bondholders. So this is 
+sort of a key conflict in corporations.
+
+18
+00:04:24,676 --> 00:04:25,777
+So Seedrill,
+
+19
+00:04:29,230 --> 00:04:40,219
+gets loans in order to pay for new rigs, and they also owe debt to these 
+constructors, the companies who actually construct these rigs,
+
+20
+00:04:41,800 --> 00:04:44,762
+because they typically allow you to pay later.
+
+21
+00:04:49,065 --> 00:04:58,713
+So, debt, in a way, is how John Fredericks is able to have this vast 
+shipping empire. It's not only his own wealth.
+
+22
+00:05:02,865 --> 00:05:15,169
+So what happened around 2014, the price of oil went down unexpectedly. 
+This meant that seed drill came in deep troubles.
+
+23
+00:05:18,290 --> 00:05:29,914
+So since the oil price went down, the amount of drilling for oil went 
+down, and the rigs of seed drill didn't have anything to do. So
+
+24
+00:05:29,934 --> 00:05:40,896
+basically, the price... for renting these rigs went down because there 
+was some oversupply and not enough demand.
+
+25
+00:05:45,978 --> 00:05:58,804
+And then the bank was knocking on the door and sort of, a lot of these debt 
+will, of course, any kind of debt have to be repaid at one point.
+
+26
+00:06:02,127 --> 00:06:06,428
+This is in 2017, so after this has been going on for some time.
+
+27
+00:06:09,489 --> 00:06:22,493
+There was already a lot of debt that CEDRIL had to pay. It was still able to 
+pay the debt, but it became clear that if this is going to continue and
+
+28
+00:06:22,513 --> 00:06:31,156
+they have to pay this amount in 2018, this amount in 2019 and so on, that 
+they're not going to be able to repay the debt.
+
+29
+00:06:34,340 --> 00:06:44,242
+and they had a hard time finding new money, new banks willing to lend 
+because the banks understood that if we lend to this guy, we might not get
+
+30
+00:06:44,862 --> 00:06:49,323
+the money back. So this was a big problem.
+
+31
+00:06:53,243 --> 00:07:05,354
+And something had to be done in order to rescue this firm. And we're going 
+to talk about that rescue use this as a case in order to understand the
+
+32
+00:07:05,374 --> 00:07:12,159
+relationship between shareholders and creditors and how this 
+conflict is best resolved.
+
+33
+00:07:14,861 --> 00:07:26,429
+So let's jump right into a practice exam question. So I'm not going to 
+provide any new theories at all for this part. We're going to use the same
+
+34
+00:07:26,469 --> 00:07:29,211
+theories that we already have. So think about...
+
+35
+00:07:32,317 --> 00:07:40,522
+everything you learned so far, all the theories you learned so far, and 
+think about how to apply it to this question. There is really nothing
+
+36
+00:07:40,862 --> 00:07:43,443
+new, so I don't need to introduce any new theory to you.
+
+37
+00:07:47,305 --> 00:08:00,115
+So this question is, what should be done? What is the best resolution to 
+this problem? One option is to just close down the company, liquidate
+
+38
+00:08:00,415 --> 00:08:11,621
+the company, sell off all the rigs to any kind of buyer, and use the money 
+to pay back the bank and the bondholders.
+
+39
+00:08:14,243 --> 00:08:17,705
+So that's one option. This is basically bankruptcy.
+
+40
+00:08:20,506 --> 00:08:32,718
+Another option is to not tear the company apart, but sort of maintain the 
+company together, but let the lenders, the creditors, take control of
+
+41
+00:08:32,758 --> 00:08:33,199
+the company.
+
+42
+00:08:37,761 --> 00:08:49,548
+So the bank becomes the owner of Cedril, basically. The third option 
+could be to just give the shareholders and the management that they
+
+43
+00:08:49,568 --> 00:09:02,843
+control more time to fix this issue, maybe write it out, give them a bit 
+more time. Maybe the oil price is going to go up again, for instance.
+
+44
+00:09:03,163 --> 00:09:09,704
+Maybe this is going to be solved.
+
+45
+00:09:09,724 --> 00:09:21,887
+So discuss this question together. what you think is the best option and 
+try to link that to the economic theory. And also think about what might I
+
+46
+00:09:21,927 --> 00:09:29,471
+mean when I say the best option. Do I think about the best option for the 
+shareholders, the best option for the creditors?
+
+47
+00:09:33,831 --> 00:09:42,037
+Basically, I'm going to tell you what I have in mind here. This is the best 
+for society. Think about the society as a whole or for both the creditor
+
+48
+00:09:42,117 --> 00:09:50,544
+and the shareholder together. Since we are so few today, I'm going to 
+maybe just walk around and discuss with you instead of doing a
+
+49
+00:09:50,884 --> 00:09:51,565
+discussion together.
+
+50
+00:10:12,184 --> 00:10:15,046
+Thank you.
+
+51
+00:10:22,469 --> 00:10:22,990
+Okay.
+
+52
+00:10:49,257 --> 00:10:49,518
+Thank
+
+53
+00:10:58,164 --> 00:10:58,284
+you.
+
+54
+00:11:20,668 --> 00:11:22,409
+Thank
+
+55
+00:11:29,491 --> 00:11:29,571
+you.
+
+56
+00:11:48,173 --> 00:11:48,774
+Thank you.
+
+57
+00:12:17,268 --> 00:12:17,308
+Um.
+
+58
+00:12:36,024 --> 00:12:36,684
+Thank you.
+
+59
+00:12:58,691 --> 00:12:59,011
+um
+
+60
+00:13:31,297 --> 00:13:31,757
+Yeah.
+
+61
+00:14:15,572 --> 00:14:16,052
+Thank you.
+
+62
+00:14:49,208 --> 00:14:49,508
+Yes.
+
+63
+00:15:08,783 --> 00:15:10,204
+um um
+
+64
+00:15:30,951 --> 00:15:31,212
+Thank you.
+
+65
+00:16:05,665 --> 00:16:06,166
+Thank you.
+
+66
+00:16:24,703 --> 00:16:25,324
+Thank you.
+
+67
+00:16:55,497 --> 00:16:58,778
+Thank
+
+68
+00:16:58,858 --> 00:17:13,101
+you.
+
+69
+00:17:25,440 --> 00:17:26,100
+Thank you.
+
+70
+00:17:55,255 --> 00:17:55,796
+Thank you.
+
+71
+00:18:24,432 --> 00:18:24,492
+you
+
+72
+00:18:29,230 --> 00:18:30,190
+Thank you.
+
+73
+00:19:16,941 --> 00:19:28,662
+Okay, so lots of good thinking around. I have commented on your 
+thoughts, but also if you have some things you want to discuss that we
+
+74
+00:19:28,982 --> 00:19:35,849
+didn't get the time to discuss, you can raise your hand, but I'm going to 
+go over my solution.
+
+75
+00:19:41,755 --> 00:19:48,562
+First, always when you have questions like this, you have to think 
+about, well, what can we apply? What are the legal theories we can apply?
+
+76
+00:19:49,780 --> 00:19:58,968
+And there's a limited set of theories we can choose from. And almost 
+always it's cost-benefit analysis, which is what we're going to use
+
+77
+00:19:59,128 --> 00:19:59,688
+here as well.
+
+78
+00:20:02,811 --> 00:20:14,461
+Why cost-benefit analysis? Because this is a question asking about 
+what is the best option. It doesn't say, like, best option for who. So the
+
+79
+00:20:14,721 --> 00:20:25,503
+natural... thing to reach about is cost-benefit analysis, counting 
+all the benefits and costs in society. In this case, we can think about
+
+80
+00:20:28,085 --> 00:20:38,772
+basically the shareholders and the creditors and everyone sort of 
+connected to that firm as the involved parties. We could think of, so
+
+81
+00:20:38,792 --> 00:20:43,676
+there was a discussion here, do we think about the taxes that this 
+company is paying as well?
+
+82
+00:20:47,082 --> 00:20:58,111
+Yes, I think that would be part of that. But basically, as long as the 
+value of the firm is increasing, it leads to more taxes as well. It sort of
+
+83
+00:20:58,952 --> 00:21:09,761
+basically boils down to what is maximizing the value of this firm. 
+Because this firm is sort of owned by the creditors and the
+
+84
+00:21:10,602 --> 00:21:14,305
+shareholders. In this case, the shareholders don't have much left. 
+But...
+
+85
+00:21:19,701 --> 00:21:30,447
+and maybe the state has some claim in taxes or something like that, so if 
+you're maximizing the value of that firm, or... I mean, you don't have to
+
+86
+00:21:30,487 --> 00:21:39,232
+keep the firm. You could go for A, and if that is what is maximizing the 
+value, just selling off everything, then one should do that.
+
+87
+00:21:46,817 --> 00:21:46,897
+Um...
+
+88
+00:21:51,917 --> 00:22:01,560
+And then finally, you have to think about transaction costs. This is 
+almost always something to think about. What are the different
+
+89
+00:22:01,600 --> 00:22:12,393
+transaction costs for the different solutions? Like for instance, 
+selling off the oil rigs, there's a lot of transaction costs selling say
+
+90
+00:22:12,433 --> 00:22:22,419
+selling an apartment, there's a lot of fees and costs to selling an 
+apartment. Imagine selling an oil rig. It's going to be extremely
+
+91
+00:22:22,959 --> 00:22:24,100
+expensive just to sell it.
+
+92
+00:22:28,583 --> 00:22:30,924
+Okay, so let me start with option C.
+
+93
+00:22:34,186 --> 00:22:45,231
+What about just giving the shareholders a bit more time to sort of turn 
+around the business and get it on the right track? maybe the oil price is
+
+94
+00:22:45,251 --> 00:22:54,659
+going to increase, so maybe this problem is going to be resolved. Maybe 
+they find ways of solving the problems. Maybe you just want to give them
+
+95
+00:22:54,679 --> 00:23:10,846
+more time because option A and option B is very costly in a sense. Closing 
+down everything seems very costly to do. Giving control to the lenders
+
+96
+00:23:11,086 --> 00:23:22,291
+might be very costly because they might not know how to run a firm like 
+this. So there is some inclination towards choosing C. So what could be
+
+97
+00:23:22,331 --> 00:23:25,452
+the problem of option C is basically the question.
+
+98
+00:23:30,375 --> 00:23:40,369
+Does anyone want I don't think anyone yet has raised any problems with 
+option C, so I'm going to give you a chance to raise your hand if you see a
+
+99
+00:23:40,389 --> 00:23:44,452
+potential problem with option C. Yes, Maya. If the oil prices tense, the 
+oil prices will also tend, and it will go complex.
+
+100
+00:23:59,484 --> 00:24:14,148
+Yeah, so at one point, they might actually not be able to pay the debt, and 
+basically the creditors are going to just say, okay, give us back the
+
+101
+00:24:14,188 --> 00:24:27,912
+money. You have to go for option A in the end. So it's better to do it now 
+than later. That is the argument.
+
+102
+00:24:31,436 --> 00:24:46,845
+That sort of brings me to the question, well, doing C, if that just means 
+postponing A, then you pay this cost anyway, but you keep the chance of
+
+103
+00:24:46,865 --> 00:24:58,251
+the business bouncing back. So I don't think that's an argument that, 
+well, it might fail in the end, because that just means that we're doing A
+
+104
+00:24:58,812 --> 00:24:59,072
+later.
+
+105
+00:25:05,344 --> 00:25:18,690
+So can you think of any problem with C? Or is basically C the best way to 
+just let it run until it basically runs out of cash and I'm not able to pay
+
+106
+00:25:19,970 --> 00:25:20,271
+anything?
+
+107
+00:25:32,436 --> 00:25:45,214
+So... We're at this position now that you know that over time it's not 
+going to be able to pay the debts, but it's certainly able to pay it now.
+
+108
+00:25:46,235 --> 00:25:57,363
+It's just that the overall assets of the firm, at least valued as of 
+today, is lower than the debts. So...
+
+109
+00:26:00,410 --> 00:26:14,356
+It's basically insolvent over time. But it can still pay. It still has 
+money around. It's just because the debt is not due until a couple of
+
+110
+00:26:14,396 --> 00:26:27,942
+years. So maybe C is a good choice because you give them some time. You 
+don't have to do anything yet. But there is a problem with C that you
+
+111
+00:26:27,962 --> 00:26:34,845
+haven't identified yet. So maybe discuss a bit and see if you can find the 
+problem with C.
+
+112
+00:26:47,514 --> 00:26:56,921
+And by the way, usually bankruptcy doesn't work like that, that you are 
+allowed to sort of run the company all the way until you can't pay, like
+
+113
+00:26:56,941 --> 00:27:06,187
+physically can't pay. typically bankruptcy happens at the point when 
+you realize that you're not going to be able to pay your debt. So
+
+114
+00:27:06,207 --> 00:27:18,292
+basically, C is not the option that the law typically gives us. So there 
+has to be a problem with C. Yes, Maya. Is the trust thing also because the
+
+115
+00:27:18,312 --> 00:27:24,494
+bank gives...
+
+116
+00:27:26,743 --> 00:27:45,207
+in more time, and why should I trust the company to change the idea? How 
+can I predict that they will, given time, make more money, or be able to
+
+117
+00:27:45,307 --> 00:27:58,635
+turn around, or will they just go forward like they always have? Yeah, 
+good. So C, in a way, requires the bank to trust that the owners are going
+
+118
+00:27:58,695 --> 00:28:08,762
+to do whatever is in the best interest of the bank, in a sense. And they 
+might not necessarily trust that they're going to do that. Yes? Yeah.
+
+119
+00:28:18,492 --> 00:28:31,182
+So they cannot, I mean, the oil price is, none of the parties can control 
+the oil price. So if C is going to work or not depends on the oil price to a
+
+120
+00:28:31,222 --> 00:28:31,763
+large degree.
+
+121
+00:28:36,446 --> 00:28:48,532
+That does not necessarily mean that the bank shouldn't trust the 
+shareholders of doing their best. in a sense to me but if there is a chance
+
+122
+00:28:48,632 --> 00:28:57,780
+that the oil price is going to spike up maybe C is a good idea if you trust 
+the shareholders to do the right thing and try to
+
+123
+00:29:04,726 --> 00:29:11,252
+make the right decisions for the company going forward and then you can 
+avoid doing this now which is very costly
+
+124
+00:29:16,584 --> 00:29:31,356
+More thoughts? I'm going to argue that C is a bad idea. To realize that, we 
+have to think about the incentives of the shareholders in this kind of
+
+125
+00:29:31,396 --> 00:29:31,857
+situation.
+
+126
+00:29:34,819 --> 00:29:48,726
+Let me give you that argument. Thank you. Okay, so I'm not an expert on 
+this business, but from what I've read,
+
+127
+00:29:52,168 --> 00:29:59,132
+in this kind of situation where there's no contracts, you can either 
+choose to so-called
+
+128
+00:30:02,133 --> 00:30:02,714
+cold stack
+
+129
+00:30:05,535 --> 00:30:20,844
+the rig, basically, tow it to some place, close down everything, ask all 
+the workers to leave, have just a minimal number of people there, just
+
+130
+00:30:20,864 --> 00:30:25,468
+making sure things are not vandalized and things like that.
+
+131
+00:30:28,804 --> 00:30:35,029
+This is maybe the right choice if you think there is not the chance that 
+you're going to get the contract in the near future. So you can store it
+
+132
+00:30:35,089 --> 00:30:48,118
+like that for years, just waiting for the market to go back up. And it's 
+not very costly to maintain it in this way. But it's very costly once you
+
+133
+00:30:48,178 --> 00:31:00,705
+want to start it up again, and it's going to take... months to start 
+bringing it back up into the position of this warm stack. So if you think
+
+134
+00:31:01,486 --> 00:31:12,172
+the market is going to go back, the oil price is going to increase soon, 
+then it's much better to leave it warm like this with the crew on board
+
+135
+00:31:12,332 --> 00:31:13,473
+ready to take on a contract.
+
+136
+00:31:17,070 --> 00:31:22,311
+The downside of this is that, of course, it's very expensive to maintain 
+the rig in this state.
+
+137
+00:31:25,211 --> 00:31:33,233
+But if you think there's a good chance the oil price is going to spike, 
+maintaining it in this way is a very good idea because you're going to be
+
+138
+00:31:33,253 --> 00:31:42,354
+the first one to get those contracts. So you can potentially earn a lot of 
+money by doing this if the oil price goes up.
+
+139
+00:31:45,435 --> 00:31:56,282
+And then the question is, is the shareholder. The shareholders are, 
+let's say we do option C, and the shareholders are in charge of making the
+
+140
+00:31:56,322 --> 00:32:07,106
+decision of what to do with the rigs. Are they going to cold stack them, 
+the safe choice, or they're going to do the more sort of optimistic and
+
+141
+00:32:07,166 --> 00:32:16,909
+risky choice of maintaining them warm stack, which is expensive, but 
+they can potentially earn a lot of money if the oil price increases.
+
+142
+00:32:19,912 --> 00:32:20,392
+So
+
+143
+00:32:23,653 --> 00:32:34,837
+what do you think they're going to choose here? Maybe... Yes, Maya. Red? 
+You want to explain why?
+
+144
+00:32:43,800 --> 00:32:52,881
+Excellent. So they are already... The equity, the shareholders, they 
+already have... their shares are worth zero because basically the bank
+
+145
+00:32:53,242 --> 00:33:02,529
+and the bondholders own the... basically has claims to the entire 
+company. The only way that the shareholders can gain is if they sort of
+
+146
+00:33:02,989 --> 00:33:16,719
+are able to turn around the company and increase the profits by a lot. 
+This is the kind of strategy that it's costly, but there's a chance that
+
+147
+00:33:16,739 --> 00:33:29,005
+they're going to... gain a lot, and so they can get back some value for 
+themselves. Burning $25,000 per day, this is the bank's money. This is
+
+148
+00:33:29,045 --> 00:33:38,488
+not their own money. So they don't take into account this cost. They only 
+take into account the benefit of this, that there is a chance that the oil
+
+149
+00:33:38,508 --> 00:33:42,669
+price is going to spike and they're going to get back value.
+
+150
+00:33:48,283 --> 00:34:02,235
+So let's assume that Cereal owes $6 billion to the creditors. If the oil 
+price recovers quickly, say there's a 20% chance that there's a war in
+
+151
+00:34:02,255 --> 00:34:14,994
+the Middle East and the oil price spikes up again, then having them in 
+cold stack like this is going to give them six, but warm stack, nine,
+
+152
+00:34:15,995 --> 00:34:28,625
+because they're going to get the first contracts and they don't have to 
+pay the cost of activating these rigs again. So if this happens, well,
+
+153
+00:34:28,645 --> 00:34:41,379
+that's good in both cases, but especially good if you have kept them warm 
+stacked. But if the oil price stays low with 80% chance, then cold stack
+
+154
+00:34:41,419 --> 00:34:54,423
+is going to give 4.5 billion. So you sort of maintain. You don't burn as 
+much as here. So if you just kept them warm stack and the oil price stays
+
+155
+00:34:54,503 --> 00:35:00,684
+low, you're just spending up all the money of the company. And 
+basically, you're spending the money of the bank.
+
+156
+00:35:03,748 --> 00:35:18,440
+If you look at the expected value, what is maximizing the value of the 
+firm, cold stack gives 4.8 in expectation, 20% times six plus 80% times
+
+157
+00:35:18,800 --> 00:35:32,971
+4.5, and warm stack gives 4.2 in expectation. So keeping the rigs warm 
+stacked is going to destroy value of the company in expectation.
+
+158
+00:35:38,188 --> 00:35:49,431
+But the shareholders are going to be inclined towards doing it in any 
+case, because as long as the value of the firm is below six, they get zero.
+
+159
+00:35:51,371 --> 00:36:05,090
+So if they cold stack, they get zero, both if the oil price goes up and if it 
+goes down. If they warm stack, they get zero if... The oil price stays
+
+160
+00:36:05,151 --> 00:36:18,538
+low, but they get $3 billion if the oil price goes up. So they have 
+incentives to do this very risky option because they can never get less
+
+161
+00:36:18,558 --> 00:36:30,505
+than zero. They have limited liability. So the cost of worm stacking in 
+this low oil price world is going to fall entirely on the creditors.
+
+162
+00:36:31,391 --> 00:36:36,874
+which get $3 billion instead of $4.5 under warm stack in expectation.
+
+163
+00:36:39,915 --> 00:36:53,162
+No, in expectation, it's not here. In expectation, the creditors get 
+$4.8 under cold stack and $3.6 under warm stack. The shareholders get
+
+164
+00:36:53,262 --> 00:37:05,417
+zero in any case if they cold stack, but they have a chance... of getting 3 
+billion with 20%
+
+165
+00:37:05,857 --> 00:37:13,422
+chance if they warm stack, and that gives them 600 million in profits, in 
+expectation.
+
+166
+00:37:16,684 --> 00:37:26,010
+So basically, this is the problem of having someone running a firm that 
+they don't really own anymore. They can only gain if they increase the
+
+167
+00:37:26,050 --> 00:37:28,408
+profits a lot. but they don't lose
+
+168
+00:37:31,349 --> 00:37:35,170
+if the profits become negative, basically, because this is the money of 
+the bank.
+
+169
+00:37:38,751 --> 00:37:46,573
+So this is called the gambling for resurrection problem in economics.
+
+170
+00:37:49,034 --> 00:37:58,679
+Basically, it's a general problem. When a firm is worth less than what it 
+owes, then limited liability is turning the shareholders into
+
+171
+00:37:58,759 --> 00:38:08,541
+gamblers. They basically can start to gamble with the company because 
+if the gamble succeeds, they can gain. If it doesn't succeed, they don't
+
+172
+00:38:08,561 --> 00:38:19,324
+have to pay the cost because they have limited liability. They don't 
+take the downside. So they have incentives to take bets that can destroy
+
+173
+00:38:19,364 --> 00:38:24,125
+the value of the firm on average because there's a chance that they can 
+gain on it.
+
+174
+00:38:27,896 --> 00:38:32,619
+So this is the reason why option C might be a bad idea.
+
+175
+00:38:37,781 --> 00:38:48,167
+There are also, of course, benefits of C, because these A and B are also 
+costly. So if you think that this problem is not going to be so bad in
+
+176
+00:38:48,207 --> 00:38:58,952
+practice, maybe this is the right choice. So maybe I shouldn't have 
+striked this out. And basically what it comes down to is the cost of If you
+
+177
+00:38:58,992 --> 00:39:08,256
+think that the shareholders are going to gamble and do these kinds of 
+things, maybe it's better for the creditors to be in control and say,
+
+178
+00:39:08,736 --> 00:39:18,861
+well, let's call stack this and save value. Let's not do these crazy 
+gambles. If they're not in control, then maybe the shareholders are
+
+179
+00:39:18,901 --> 00:39:20,121
+going to do something like that.
+
+180
+00:39:26,475 --> 00:39:27,935
+Questions, comments?
+
+181
+00:39:44,318 --> 00:39:53,180
+Okay, so what about A versus B? These are kind of, I mean, these are not 
+similar, but here,
+
+182
+00:39:55,972 --> 00:40:04,679
+at least in my solution, it comes down to transaction costs. Because in 
+both of these cases, the debtors are in control. Here they just sell off
+
+183
+00:40:04,719 --> 00:40:16,327
+the assets. Here they actually run the business. So which one of these 
+are best probably comes down to what is reducing the transaction costs
+
+184
+00:40:16,948 --> 00:40:32,691
+most. The transaction costs here is the cost of selling off all of this. 
+probably a lot of costs connected to selling oil rigs. Because of issues
+
+185
+00:40:32,752 --> 00:40:45,357
+like asymmetric information, the buyer might want to do all kinds of 
+checks of the rigs, all kinds of lawyers being involved to check
+
+186
+00:40:45,397 --> 00:40:57,875
+everything. Probably enormous transaction costs here. But B also has 
+big transaction costs in the terms of the cost for the creditors to
+
+187
+00:40:57,956 --> 00:41:07,285
+actually run a company and a business they don't understand. Of course, 
+they can hire management or they can even keep the management of the old
+
+188
+00:41:07,645 --> 00:41:18,656
+shareholders that has the expertise, but in order for the creditors to 
+actually exercise their power and stop the management from doing
+
+189
+00:41:18,696 --> 00:41:25,762
+something like this, they have to understand the industry and they have 
+to understand the decisions and maybe they are worried that the
+
+190
+00:41:25,802 --> 00:41:36,120
+management is doing some kind of gamble like that and they stop it. Maybe 
+that was a bad idea of stopping that thing because maybe actually this is
+
+191
+00:41:36,420 --> 00:41:49,472
+the good choice now. So it's not clear that they would be able to do this in 
+a very good way to actually prevent different issues that management
+
+192
+00:41:50,012 --> 00:41:53,275
+can do. We haven't talked too much about the
+
+193
+00:41:57,000 --> 00:42:05,824
+the conflict of interest between management and shareholders, but of 
+course the management can have all sorts of incentives to expand the
+
+194
+00:42:05,864 --> 00:42:06,685
+empire, sort of
+
+195
+00:42:10,447 --> 00:42:14,509
+do things that are not necessarily in the interest of the owners.
+
+196
+00:42:21,172 --> 00:42:30,396
+And if there are many creditors, running it together might be very 
+costly to sort of coordinate everything.
+
+197
+00:42:34,138 --> 00:42:43,121
+So both A and B could have potentially large transaction costs, which 
+could mean that actually C is better, even though you have this problem
+
+198
+00:42:43,161 --> 00:42:54,766
+of gambling for resurrection. So in order to decide which one is best, 
+you of course have to trade the costs You want to choose the option that
+
+199
+00:42:54,806 --> 00:43:06,330
+has the lowest cost, basically. Thinking about the entire value of the 
+firm. What is going to maintain the value of the firm in the best way?
+
+200
+00:43:12,113 --> 00:43:16,654
+Okay, so a quick poll before the break.
+
+201
+00:43:19,623 --> 00:43:30,595
+Given this, who do you think should decide what is going to happen to a 
+firm like Cedril? The shareholders, the creditors, or do you think that
+
+202
+00:43:30,615 --> 00:43:35,280
+you need some kind of neutral third party like a court to decide what is 
+going to happen?
+
+203
+00:43:54,917 --> 00:44:05,770
+Great. So there is a majority for creditors, and that's also going to be 
+my solution. So why do we think that creditors can actually make a good
+
+204
+00:44:05,790 --> 00:44:11,136
+decision in this case? Because the creditors basically, all of the...
+
+205
+00:44:14,372 --> 00:44:28,092
+money or assets of the firm is basically the creditor's assets because 
+the debt is higher than the value of the assets, so basically the
+
+206
+00:44:28,132 --> 00:44:40,424
+creditor's in a way, own all the assets. And since they are basically the 
+owners, they should also be in control in order to make sure that the
+
+207
+00:44:40,464 --> 00:44:42,847
+value of the firm is maintained.
+
+208
+00:44:46,608 --> 00:44:54,091
+at the best possible way, so we can sort of trust creditors here to make 
+the right decision, you know, either should they liquidate the firm,
+
+209
+00:44:54,551 --> 00:45:07,596
+should they take over control, or should they let the current 
+management try to fix it, or whatever. So, in my view, there's not a good
+
+210
+00:45:07,636 --> 00:45:18,323
+reason that you need a third party, because this party basically will 
+maximize the firm value because they own the entire firm. All right.
+
+211
+00:45:18,583 --> 00:45:23,786
+Let's talk about problem set three after the break. So see you soon.
+
+212
+01:00:07,064 --> 01:00:22,972
+Let's start up again. So I wanted to spend time discussing the third 
+problem set on the corporate governance. So we're going to spend this
+
+213
+01:00:23,152 --> 01:00:36,058
+part of the lecture with you discussing this in groups, and I'm going to 
+walk around and sort of talk to you about what you're thinking and sort of
+
+214
+01:00:36,098 --> 01:00:39,179
+give you some hints.
+
+215
+01:00:40,540 --> 01:00:49,163
+Let's do this for all the questions. I don't have to read this question 
+for you. You can read it yourself and then I'm going to walk around and
+
+216
+01:00:49,203 --> 01:00:57,307
+talk to you how you're thinking, how you're thinking about solving 
+this, what kinds of theories you plan to use and so on. So I think this is
+
+217
+01:00:57,347 --> 01:01:01,167
+the best use of this. second half of the lecture
+
+218
+01:10:09,013 --> 01:10:22,864
+I'm going to give you a few hints, just a few ones. In this question, you 
+have to think about basically transaction costs.
+
+219
+01:10:25,766 --> 01:10:39,535
+Both models, they have different transaction costs, and you have to 
+pinpoint what those are. Some of you mentioned The potential problem
+
+220
+01:10:39,595 --> 01:10:51,386
+here that she's going to be owning both companies and set the price so she 
+can, after setting this up, she can have some incentives to change that
+
+221
+01:10:51,446 --> 01:10:54,930
+price to benefit the company she owns more of.
+
+222
+01:10:59,614 --> 01:10:59,775
+So...
+
+223
+01:11:04,747 --> 01:11:13,296
+That kind of problem has to be dealt with somehow, and you can think of 
+that as a transaction cost. How are you going to reassure minority
+
+224
+01:11:13,496 --> 01:11:16,419
+shareholders that you're not going to do it? Things like that.
+
+225
+01:11:22,553 --> 01:11:36,120
+also think about yeah so i'm not going to give too much hint but basically 
+transaction cost is is could be sort of unifying um idea and of course in
+
+226
+01:11:36,140 --> 01:11:45,945
+the end it's cost benefit analysis which way of organizing increases 
+the total benefits or decreases the cost but here basically the costs
+
+227
+01:11:46,065 --> 01:11:48,666
+are you can think of them as transaction costs
+
+228
+01:11:51,488 --> 01:11:59,093
+um Questions? Yes.
+
+229
+01:12:09,062 --> 01:12:15,447
+So how the possibility of the start of failing influences this 
+decision, basically.
+
+230
+01:12:22,012 --> 01:12:29,774
+It's a very good I'm
+
+231
+01:12:29,794 --> 01:12:37,116
+not going to give you a full analysis of this because I need to think about 
+it. I'm still writing my own solution to this.
+
+232
+01:12:40,937 --> 01:12:52,317
+But there is at least seemingly a benefit here of doing it separately 
+because if this central check-in fails, it doesn't mean that the
+
+233
+01:12:53,317 --> 01:12:58,819
+restaurant or the cafes are going to have to pay for that failure.
+
+234
+01:13:02,260 --> 01:13:13,944
+So that's one seeming benefit of this. But it's not necessarily a 
+benefit because if it's really a big chance that this is going to fail,
+
+235
+01:13:13,964 --> 01:13:18,445
+then it might be hard to get investors willing to invest, right? Or...
+
+236
+01:13:23,196 --> 01:13:36,287
+or to get a loan and things like that if it's likely to fail. In order to get 
+access to loans, maybe it's better to have it combined so it's overall a
+
+237
+01:13:36,427 --> 01:13:43,033
+more solid business.
+
+238
+01:13:43,073 --> 01:13:50,679
+It's not obvious how to think about that, if that's a reason to split or 
+not.
+
+239
+01:13:53,738 --> 01:14:01,081
+And I'm going to hold off saying more, both because I don't want to give 
+you too many hints, and also because I haven't written my own solution
+
+240
+01:14:01,101 --> 01:14:01,261
+yet.
+
+241
+01:14:05,383 --> 01:14:06,203
+More questions?
+
+242
+01:14:16,542 --> 01:14:25,630
+OK, let's move on to question 2A. So I'm going to let you read this 
+yourself, and I'm going to walk around again.
+
+243
+01:26:51,723 --> 01:27:04,186
+Think of this as something similar to theft. If you find this difficult, 
+think about how you can argue why theft is illegal.
+
+244
+01:27:07,744 --> 01:27:22,289
+So it's a similar kind of story here. If you don't have this preemption 
+right, then the majority shareholders can steal from the minorities.
+
+245
+01:27:23,349 --> 01:27:35,323
+Why is that bad? And to do that, you have to use a cost-benefit analysis. 
+Of course, you can also discuss that sometimes it might be good,
+
+246
+01:27:38,425 --> 01:27:47,288
+and sometimes you might be allowed to do it. And if you can find the 
+conditions under which that's a good idea, that's also good.
+
+247
+01:27:51,209 --> 01:27:55,691
+Of course, the condition would depend on what this price is and what the 
+discount is.
+
+248
+01:28:05,125 --> 01:28:22,229
+Okay, so next question. It turns out that these directed issues of 
+shares is a big thing in Norway these days. 90% of the offerings of the
+
+249
+01:28:22,249 --> 01:28:30,831
+capital raised on the offshore stock exchange takes this form. So it's 
+sort of a big current debate in Norway if this should be restricted and
+
+250
+01:28:30,891 --> 01:28:39,675
+should in particular should we make it mandatory to have a so-called 
+repair offering? So to give the opportunity to the minority
+
+251
+01:28:39,695 --> 01:28:52,422
+shareholders to take part and buy shares at the same price. And the 
+question is, should Norway adopt this rule? Yes or no, use economic
+
+252
+01:28:52,502 --> 01:28:56,464
+theory. So I'm going to walk around and talk to you again.
+
+253
+01:37:52,996 --> 01:38:03,562
+Okay, so let me give you my couple of hints so you're on the right track. 
+Cost-benefit analysis and transaction costs.
+
+254
+01:38:12,708 --> 01:38:24,654
+So basically, all questions like this, you have to use cost-benefit 
+analysis. You need to figure out what is the cost of having this rule
+
+255
+01:38:24,754 --> 01:38:40,463
+compared to the cost of not having it. And one hint is transaction costs 
+of... I mean, in itself, having these repair offerings is a transaction
+
+256
+01:38:40,503 --> 01:38:55,266
+cost. And you need to... trade that off against the cost of not having 
+this rule, what would be the sort of consequences of not having the rule
+
+257
+01:38:56,467 --> 01:39:02,049
+in terms of total benefits in society.
+
+258
+01:39:04,250 --> 01:39:08,471
+Things like problems of raising capital for firms.
+
+259
+01:39:19,945 --> 01:39:33,428
+So we only have five minutes left, but let's talk briefly about question 
+3A, and then you'll have to think about 3B on your own until next week.
+

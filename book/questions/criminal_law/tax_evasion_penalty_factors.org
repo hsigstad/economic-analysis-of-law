@@ -1,0 +1,76 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Tax Evasion Penalty Factors
+#+PROPERTY: chapter 11
+#+PROPERTY: source Eksamensøving 1, Question 2
+#+PROPERTY: points 25
+
+A rig broker was sentenced to four years and six months in prison for aggravated tax fraud. On the sentencing, the Court of Appeal wrote:
+
+#+begin_quote
+The offence is regarded as aggravated because the income and wealth not reported to the Norwegian authorities concern very substantial amounts, and because the act was carried out in a way that made discovery particularly difficult [...] the evasion was made possible in large part through the use of foreign-registered companies, where the tax authority's ability to conduct controls was limited, and through a set of transactions designed to conceal the reality.
+#+end_quote
+
+That the penalty should be higher when the evaded amount is large and the evasion has been difficult to detect also follows from the Penal Code:
+
+#+begin_quote
+*§ 379. Aggravated tax fraud*
+
+Aggravated tax fraud is punishable by a fine or imprisonment for up to 6 years. In deciding whether the tax fraud is aggravated, particular weight shall be given to whether it
+- has led to, or could have led to, the evasion of a substantial amount,
+- was carried out in a way that made it particularly difficult to detect,
+- [...]
+#+end_quote
+
+Why should these two factors lead to an increased penalty? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Cost–Benefit Analysis. The key move is to link the statutory “grossness” factors to the deterrence condition that tax evasion should not be privately profitable once expected sanctions are accounted for. A strong answer explains that a larger evaded amount increases the private benefit from evasion, while concealment techniques reduce the probability of detection and punishment, and that both changes require a higher sanction to restore deterrence. Good answers typically also note that raising detection is costly and imperfect, so sanction adjustments can be the cheaper margin for achieving general deterrence.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is the sentencing rule that punishment should be higher when (i) the evaded amount is large and/or (ii) the evasion was carried out in a way that makes discovery difficult (e.g., foreign-registered companies and transactions designed to obscure reality). The counterfactual is a sentencing practice where punishment does not increase with the private gain from evasion or with the difficulty of detection.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, a potential evader compares the expected private gain from evasion with the expected punishment. Let saved tax be the gain if not detected, let \(p\) be the probability that evasion is detected and punished, and let \(T\) be the severity of punishment. Then expected gain is \(\text{saved tax}\times (1-p)\) and expected punishment is \(T\times p\). Evasion is deterred when
+\[
+\text{saved tax}\times (1-p) < T\times p.
+\]
+These two statutory factors map directly into this comparison:
+- A larger evaded amount means higher saved tax, i.e., a higher temptation to evade, so \(T\) must be higher to keep evasion unattractive.
+- More sophisticated concealment lowers \(p\), so the expected punishment \(pT\) falls for any fixed \(T\). Deterrence can be restored by increasing \(T\) when \(p\) is low.
+
+A simple numerical illustration shows why both factors should increase punishment. Consider three cases:
+
+- Evasion A: saved tax \(=100\), \(p=10\%\). Deterrence requires
+\[
+100 \times 0.9 < T \times 0.1 \Rightarrow 900 < T.
+\]
+- Evasion B: saved tax \(=100\), \(p=1\%\) (harder to detect). Deterrence requires
+\[
+100 \times 0.99 < T \times 0.01 \Rightarrow 9{,}900 < T.
+\]
+- Evasion C: saved tax \(=1{,}000\), \(p=10\%\) (larger amount). Deterrence requires
+\[
+1{,}000 \times 0.9 < T \times 0.1 \Rightarrow 9{,}000 < T.
+\]
+Intuition: when the private upside is higher (more tax saved) or when the chance of punishment is lower (harder discovery), punishment must rise to keep expected punishment large enough to offset expected gain. This supports general deterrence: “it should not pay” to evade.
+
+*Real costs and benefits*
+- *Public enforcement and adjudication costs:* Hard-to-detect schemes typically require more investigative resources (international information gathering, forensic accounting). A rule that increases punishment when detection is hard can reduce the needed reliance on costly increases in enforcement intensity.
+- *Private resource waste on concealment:* If concealment reduces \(p\), actors may spend real resources on structures and transactions designed to hide evasion. Higher punishment targeted at such methods reduces the incentive to waste resources on concealment.
+- *Distortions from shifting activity into harder-to-monitor forms:* When evasion is “optimized” through offshore structures, economic activity may be reorganized toward opacity rather than productivity. Increasing punishment for such methods reduces this misallocation.
+- *Punishment costs:* Harsher punishment (especially imprisonment) is itself a real social cost (lost productive time, incarceration resources). The efficiency case for higher punishment is therefore strongest where it yields large deterrence gains because \(p\) is low or the private gain is large.
+
+Fines and collected taxes are transfers and are not counted as real resource benefits in this list, but they matter for incentives because they change the evader’s private payoff.
+
+*Verifiability and enforcement*
+The “difficult to detect” factor is fundamentally about enforcement: when evasion is executed through foreign entities and layered transactions, the tax authority’s monitoring and proof options are limited, so \(p\) is lower. Raising \(p\) is possible but typically costly (more audits, international cooperation, complex evidence), so adjusting \(T\) in precisely those cases is an enforcement-responsive way to maintain deterrence despite verifiability constraints.
+
+*Conditional conclusion*
+If the policy goal is general deterrence—making tax evasion unprofitable on average—then higher punishment is economically justified when (i) the evaded amount is large (higher private benefit) and/or (ii) detection is difficult (lower \(p\)). Under these conditions, a fixed punishment level would under-deter. If instead \(p\) could be made high at low cost (easy detection) or if the private gain were small, the same deterrence could be achieved with a lower punishment, reducing the real costs of severe sanctions.
+#+end_examplesolution
+#+end_examquestion

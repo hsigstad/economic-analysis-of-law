@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(emacs:*)",
+      "Bash(find:*)",
+      "Bash(for:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(paste:*)",
+      "Bash(pdfinfo:*)",
+      "Bash(python3:*)",
+      "Bash(sort:*)",
+      "Bash(tree:*)",
+      "Bash(wc:*)",
+      "Bash(./export_to_pdf.sh:*)",
+      "Bash(./export_to_html.sh:*)"
+    ]
+  }
+}

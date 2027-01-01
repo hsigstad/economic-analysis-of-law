@@ -1,0 +1,116 @@
+** Why Corporations Exist
+:PROPERTIES:
+:CUSTOM_ID: why-corporations
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#transaction-costs][Transaction Costs]]
+- [[#information-verifiability][Information and Verifiability]]
+- [[#legal-incentives-model][Legal Incentives Model]]
+
+*Learning goal:*
+recommend a legal form and ownership structure for a business venture by applying the Transaction Costs, Information, and Legal Incentives foundations.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- Which corporate structure should a business adopt, and why?
+- When does incorporating add value, and when is it unnecessary?
+- How does the right structure change as a business grows — in owners, capital, and risk?
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id why-corporations-prereq :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: A protection must bind people who never agreed to it — an owner's future or involuntary creditors. Why can a private contract not achieve it?
+
+#+OPTION: a
+Because such creditors are usually wealthier than the owner
+
+#+OPTION: b :correct t
+Because a contract binds only the parties who sign it, not third parties
+
+#+OPTION: c
+Because courts refuse to enforce contracts about liability
+
+#+OPTION: d
+Because the owner cannot afford the transaction costs
+#+end_activationquestion
+
+Almost every business of any size is a corporation. From the neighborhood shop to Equinor and the bank that holds your savings, they are all limited companies — most an aksjeselskap (AS), the listed giants an allmennaksjeselskap (ASA). The form is so ordinary that it looks like a natural fact of commercial life — yet it is a deliberate and rather strange legal invention. The law treats the business as a /person/ in its own right: the company owns the assets, makes the contracts, and owes the debts in its own name, separate from the people who own it. Those owners hold shares — each has put in a fixed sum, can lose no more than it, and can sell the share to someone else — and a company may have a single owner or many thousands.
+
+Why should such a thing exist? Someone in business already has strong tools without it: she can own assets, pledge them to borrow, insure against accidents, and bind others by contract. And the [[#coasean-benchmark][Coasean benchmark]] tells us that where property rights are well defined and tradable and transaction costs are zero, private parties can reach any efficient business arrangement by contract alone. The puzzle is why, in the world we actually inhabit, they almost never do: why people instead pay to set up and run a separate legal form rather than relying on ownership and contract alone.
+
+Understanding why and when the corporate form is necessary is of direct practical use. A founder, investor, or adviser must choose a form for a concrete business: incorporate or not, AS or ASA, one company or several, and how to split ownership and control among those involved. These are among the first and most consequential decisions a venture makes. Someone who grasps what each feature of the form is for can make these choices by reasoning rather than by imitation. This chapter answers both the /why/ and the /which/ — why the corporate form exists, and how to choose and structure one for a given business.
+
+*** Why Joint Ownership?
+
+Even a large, complex business could in principle be run without a company at all. Picture a single person who owns a factory: she borrows to build it, hires workers, buys materials, and sells what they make — each of these an ordinary contract. Nothing about producing at scale requires a second owner. If contracts were costless, this is how a business could work.
+
+Why, then, is almost no large business actually run this way? Scale needs capital, and the obvious source is a loan — but a bank will not lend the whole cost of a large venture. The obstacle is not the bank's money but its information. With little of her own at stake, the owner has every reason to take risks with the bank's money ([[#adverse-selection-moral-hazard][moral hazard]]), and before lending, the bank cannot tell a sound venture from a weak one ([[#adverse-selection-moral-hazard][adverse selection]]). These are transaction costs — the frictions the Coasean benchmark assumes away. To protect itself, the bank lends only against a substantial cushion of the owner's own capital.
+
+That capital is the catch. For a large business the cushion the bank demands can exceed what the owner has — and even if she has it, she may not want to sink her whole fortune into a single venture, with all her eggs in one basket. So she takes in fellow investors who supply the capital she cannot or will not put up alone, each holding a share of the business and its risk. This is /joint ownership/, and it is the hinge of the chapter: once a business has several owners, it faces problems a sole owner never does — several sets of personal creditors eyeing the firm's assets, owners who may want to withdraw their capital or sell out, and investors too passive to monitor the business or one another. The features of the corporate form, taken one at a time in the rest of this chapter, are the responses to these problems.
+
+*** The Separate Legal Person
+
+The corporate form's most basic feature is the one the others rest on: the law treats the firm as a person distinct from its owners. The company — not the shareholders — owns the assets, makes the contracts, and owes the debts of the business. One consequence defines the form: the firm's assets answer first to the firm's own creditors, and an owner's /personal/ creditors can reach only her shares, not the assets the firm holds. The business is thereby insulated from each owner's private misfortunes — a divorce, a personal lawsuit, an unpaid personal debt.
+
+This is the feature contract alone cannot reproduce. To give the firm's creditors first claim on its assets, the arrangement must bind the owners' /other/ creditors — including future and involuntary ones — who are party to no agreement and cannot be made to sign one. Only a separate legal person, recognised by law against everyone, can do that.
+
+Its value comes from having more than one owner. For a sole owner the separation does little. With several it does a great deal: without it, anyone lending to the firm would first have to investigate each owner's private finances and personal creditors — and check again whenever an owner borrowed privately or a new owner joined — since those private debts could otherwise reach the firm's assets. That investigation is a transaction cost the separation removes, so a firm's lender need look only at the firm.
+
+*** Limited Liability
+
+The separate legal person builds one half of a wall between owner and firm. Limited liability builds the other. Where asset partitioning keeps the owners' personal creditors out of the firm, limited liability keeps the firm's creditors out of the owners' personal wealth: it caps an owner's loss at what she has put in, and any shortfall falls on the firm's creditors. Its effect depends on which creditor. A /voluntary/ creditor who agrees to lend can price the added risk or decline to bear it, and on a thinly capitalised firm will simply require a personal guarantee. Against such a creditor limited liability changes little, and the same cap could be reached by an ordinary non-recourse loan. It bites only against /involuntary/ creditors — people harmed by the business who never agreed to anything. There it shifts real risk onto the victim and can weaken the owner's incentive to take care: the judgment-proof problem. The standard responses are compulsory liability insurance and, in extreme cases, setting the shield aside.
+
+Why, then, is the cap worth having? Not for the risk it shifts — against a voluntary creditor that is priced back, and against an involuntary one it is a cost, not a benefit. Its value is what a fixed, known ceiling lets an investor do. Because her loss can never exceed her stake — whatever the firm owes, however it is run — she need not examine the firm's full liabilities or monitor its managers to protect the rest of her wealth, and because each stake is small and self-contained, she can hold many at once, spreading her capital across ventures instead of sinking it into one. This is the mirror of the separation above: there a firm's lender need look only at the firm. Here an investor need look only at her stake. That economy is what makes passive, diversified ownership possible at low cost — the many owners that a business too large for one person must take on.
+
+#+begin_awarenessbox
+*Who really bears the cost of limited liability?* Against a bank the cost is priced back to the firm, so limited liability makes almost no real difference. Its real social cost falls on involuntary victims of losses that exceed the firm's insurance and assets — they cannot bargain over the risk or price it. This is why the law makes liability insurance compulsory in dangerous activities, and why courts occasionally set the shield aside.
+#+end_awarenessbox
+
+*** Transferable Shares
+
+Limited liability does more than make a stake safe to hold. It makes it easy to sell. Because an owner's loss is fixed at her stake whoever she is, a share's worth depends only on the firm and not on who holds it — so it is worth the same to any buyer, a single market price can form, and a buyer need investigate only the firm, not the seller. That is what makes a share /liquid/. And what is sold is the whole stake as a single bundle — the entire interest in the firm at once, rather than a fraction of each asset or a forced winding-up — so one transaction replaces many. Because an owner takes her money out by selling rather than by withdrawing capital, no single owner can force the business to be broken up to cash her out: the firm is protected from its own owners.
+
+Free transfer is safe only because liability is limited. Were owners personally liable, a shareholder could escape the firm's debts by selling to someone with no wealth, leaving the firm's creditors a worthless guarantor. A clean sale would then need the consent of every existing creditor to release the seller, gathered anew for each sale — a transaction cost so high that such firms give up and restrict transfer instead. The wish to let owners sell their stakes freely is thus a further reason to choose limited liability in its own right.
+
+*** Going Public and the Separation of Ownership and Control
+
+The largest step is to raise equity from the public. A company whose shares are offered to the public or traded on a regulated market must take the form of a public limited company (allmennaksjeselskap, ASA) and accept extensive disclosure and governance rules. In return it reaches a deep pool of dispersed, anonymous investors and gives them liquid, freely priced shares, which lowers the cost of capital and lets investors diversify. The defining consequence is that ownership becomes separated from control. Where shares are widely dispersed, the many small shareholders neither can nor wish to run the firm, which is left to professional managers who, spending others' money, may not act in the owners' interest. This manager–owner conflict is the classic agency problem of the public company. This book does not take it up. In Norway and much of Europe, listed firms more often keep a /controlling owner/ who holds a large block and runs the firm directly. A controlling owner dissolves the manager–owner conflict but creates another, between the controller and the outside minority who supply much of the capital. That is the agency problem corporate governance must address here, and the subject of the next chapter.
+
+*** Choosing a Form
+
+The form is chosen not wholesale but feature by feature. Each feature carries a benefit — set out in the sections above — and a cost: a company must be registered and capitalised, keep its own accounts and filings, and be run as genuinely separate from its owners, or it forfeits the very separation it was created for. A feature earns its place only where its benefit to the particular venture outweighs that cost.
+
+A few principles help weigh this. The benefits grow with the venture while the costs stay roughly fixed: more owners, more outside and passive capital, and larger uninsurable risk each make the features more valuable — which is why they switch on as a business grows, and why the smallest ventures need none of them. So match the form to the need: take the least elaborate structure that supplies the features the venture actually requires, rather than paying for features it will not use. And the same weighing applies again /within/ a business — whether to divide it across several companies, so that a risk arising in one cannot reach the others, is the same trade-off between the benefit of isolation and the cost of running extra entities. These are ways to reason about the choice, not a formula.
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-why-corporations
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- More than one owner, or want the firm's assets kept beyond the reach of the owners' private creditors? → a separate legal person — a partnership (ansvarlig selskap, ANS) or a company.
+- Outside or passive investors who will not monitor the firm? → limited liability (an AS).
+- Want owners to be able to sell out without unwinding the firm? → freely transferable shares, which only limited liability makes safe.
+- Raising equity from the public? → a public company (ASA), accepting disclosure and the separation of ownership from control.
+- A large risk that insurance will not fully cover? → limited liability.
+- A small, single-owner venture with insurable risk → none of the above: a sole proprietorship with insurance and secured credit is enough.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-why-corporations
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/corporate_governance/brewery_legal_form.org"
+
+# Further candidates (Claude-generated, NOT approved) are in problem_sets/ideas.org under
+# "Corp-gov / 'Why corporations'". The earlier crane-hire draft was rejected as too close to
+# the fishing-boat running example.

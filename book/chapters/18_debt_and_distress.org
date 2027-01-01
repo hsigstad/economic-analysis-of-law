@@ -1,0 +1,222 @@
+** Debt and Distress
+:PROPERTIES:
+:CUSTOM_ID: debt-and-distress
+:END:
+# STUB — Chapter 3 of the corporate-governance trio (deck: debt-and-distress.html "Debt and
+# Distress", itself still opener-only). Body relocated from the former monolithic ch17
+# (Limited Liability / Risk-Shifting + Insolvency). NOT yet developed: abstract rewrite,
+# the Seadrill 2017-vs-2021 worked example, controller-as-creditor / absolute-priority,
+# activation question, Assumptions & Robustness, Takeaways, Exam Questions. Build after
+# Deck 2. See teach/cases/corp-gov-chapter-plan.md (Segment 4) + the road-ahead note.
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#legal-incentives-model][Legal Incentives Model]]
+- [[#transaction-costs][Transaction Costs]]
+
+*Learning goal:*
+understand how limited liability and distress distort a firm's incentives toward its creditors and third parties, and how corporate law, governance, and bankruptcy rules are shaped to address these conflicts.
+
+#+end_chapterorientationbox
+
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- Is legal rule or governance mechanism X a good idea for protecting creditors?
+- What is the economic explanation of a creditor-protection or bankruptcy rule X?
+#+end_questionblock
+
+# TODO (fill pass): activationquestion — prerequisite gate (e.g. expected-sanction / limited-liability recall).
+
+This chapter examines how the corporate form's downside — limited liability and the
+approach of insolvency — reshapes incentives toward the parties who bear the losses:
+creditors, and involuntary third parties who never agreed to bear any risk at all.
+
+*** Limited Liability and Risk-Shifting
+
+A defining feature of the corporate form is *limited liability* (/begrenset ansvar/). Shareholders are
+not personally liable for the firm's obligations beyond their invested capital.
+This feature plays a central role in shaping incentives inside the firm.
+
+From an economic perspective, limited liability lowers the expected cost of
+failure for shareholders and, indirectly, for managers acting on their behalf.
+By capping downside risk, it encourages investment and risk-taking that would
+otherwise be unattractive — one of the main reasons the corporate form is so
+widely used.
+
+At the same time, limited liability weakens incentives to internalize losses.
+When the firm's actions impose costs on creditors or third parties, those losses
+may not be fully borne by shareholders. In terms of the legal incentives model,
+limited liability reduces the expected sanction \(S\) associated with harmful
+behavior. It therefore creates a trade-off: it facilitates capital formation, but
+it also shifts the firm's downside onto those who bear the losses — above all its
+creditors, and involuntary third parties who cannot protect themselves by contract.
+
+This distortion is sharpest as a firm approaches insolvency. When equity is close
+to worthless, shareholders have little left to lose from failure and much to gain
+from success, so they come to prefer projects with high upside and large downside
+even when these reduce expected firm value: the losses in bad states fall on the
+creditors, while the gains in good states are the shareholders'. This is *gambling
+for resurrection*.
+
+#+NAME: gambling-for-resurrection
+#+ATTR_HTML: :data-title Gambling for Resurrection :id gambling-for-resurrection
+#+begin_examplebox
+An offshore-drilling company owes its creditors \(6\). After a crash in oil prices its
+fleet is worth less than that: the firm is underwater, and its equity — whatever is left
+after the debt — is already worthless. With limited liability the shareholders cannot lose
+more than their stake, and it is already gone.
+
+The rigs are idle, and management must decide how to hold them while waiting for the
+market to turn. It can *lay them up cheaply* (the cautious course) or *keep them crewed and
+ready* at a cost, betting that a sharp price recovery lets the ready rigs win the first and
+richest contracts (the gamble). Either way the firm's value is uncertain: a \(20\%\) chance
+the oil price recovers quickly, an \(80\%\) chance it stays low.
+
+- Cautious: worth \(6\) if the price recovers, \(4.5\) if not — expected
+  \(0.2 \times 6 + 0.8 \times 4.5 = 4.8\).
+- Gamble: worth \(9\) if the price recovers, \(3\) if not — expected
+  \(0.2 \times 9 + 0.8 \times 3 = 4.2\), fully \(0.6\) *less*. It destroys value.
+
+Yet the shareholders prefer the gamble. Equity is what is left after the \(6\) of debt, never
+below zero. Under the cautious course the firm is worth at most \(6\), so equity is \(0\) in
+both states. Under the gamble it is \(\max(9 - 6,\, 0) = 3\) if the price recovers and \(0\)
+otherwise — worth \(0.2 \times 3 = 0.6\): the only course that pays the shareholders anything.
+The upside above the debt is theirs, the downside is the creditors': their expected payout
+falls from \(4.8\) to \(3.6\), a loss of \(1.2\) — the \(0.6\) destroyed plus the \(0.6\)
+handed to shareholders. The gamble is privately rational for the shareholders even though it
+destroys value for the firm, because they capture the upside while the creditors bear the
+downside.
+#+end_examplebox
+
+The same logic reaches beyond creditors to *involuntary third parties* — people the
+firm may harm who never agreed to bear any risk and cannot price or contract around it
+in advance. When the firm cannot pay for the harm it causes, it internalizes only part
+of that harm and so takes too little care — again, a distortion that worsens as its
+assets shrink toward distress.
+
+#+NAME: judgment-proof-problem
+#+ATTR_HTML: :data-title The Judgment-Proof Problem :id judgment-proof-problem
+#+begin_examplebox
+A firm's activity risks an accident that would cause an outsider harm of \(10\). A
+precaution costing \(0.5\) would cut the accident probability from \(20\%\) to \(10\%\).
+This is worth doing: it avoids expected harm of \((0.20 - 0.10) \times 10 = 1\), well
+above its cost. A firm that would pay the full harm takes the precaution.
+
+Near distress the firm's assets are only \(3\). If the accident happens it can pay at
+most \(3\). The victim absorbs the remaining \(7\). So the firm weighs the precaution
+only against the harm it would actually pay: \(0.20 \times 3 = 0.6\) without it versus
+\(0.10 \times 3 = 0.3\) with it — a saving of just \(0.3\), below the \(0.5\) cost. It
+skips the precaution.
+
+The closer the firm is to distress, the less of the harm falls within its reach, the
+lower its expected sanction \(S\), and the less care it takes — it is *judgment-proof*.
+Two standard responses restore the missing sanction, and with it both the incentive to
+take care and compensation for the victim. *Compulsory liability insurance*
+(/obligatorisk ansvarsforsikring/) puts a solvent payer behind the harm, so the full
+\(10\) is borne again. Because insurers price and monitor the risk they cover, the firm
+still faces the cost of skipping the precaution. And, in extreme cases, *piercing the
+corporate veil* (/ansvarsgjennombrudd/) sets the limited-liability shield aside so the
+owners' own assets are exposed — reviving their incentive to prevent the harm and
+ensuring compensation of the victim.
+#+end_examplebox
+
+*** Insolvency, Bankruptcy, and the Control of a Distressed Firm
+
+As a firm approaches insolvency, the conflict between shareholders and creditors
+sharpens, and the governance mechanisms that discipline a solvent firm lose force.
+Monitoring becomes harder, information problems intensify, and those in control —
+whose equity is nearly worthless — have every reason to keep going, conceal problems,
+and gamble rather than wind the firm down.
+
+This is why *bankruptcy* (/konkurs/) law reallocates control. Once the firm's value
+falls below what it owes, the shareholders are no longer the residual claimants: the
+creditors are the ones who now bear the remaining gains and losses, so it is their
+stake that should govern how the firm is run. Bankruptcy shifts control toward the
+creditors and enforces a *priority order* — secured lenders first, then unsecured
+lenders, then owners — under which an underwater owner receives nothing. A neutral
+decider, rather than the conflicted owner, then chooses what happens to the firm.
+
+That choice is between closing the firm and selling its assets, or reorganizing it and
+keeping it running under new ownership. The efficient answer turns on whether the
+business is worth more as a going concern than broken up and sold, net of the costs of
+each route — the going-concern value lost in a break-up and any fire-sale discount, set
+against the cost of operating under new and dispersed owners. How the remaining value
+is divided among the claimants is a transfer. It matters not in itself but through the
+incentives it creates.
+
+These rules also work *before* distress occurs, not only after it. Because creditors
+anticipate how a firm in distress will behave and how it will be resolved, the design
+of bankruptcy and corporate law changes expected payoffs ex ante — shaping the cost of
+credit and the incentive to take risk long before any firm actually fails.
+
+*** How to Approach These Questions
+
+The questions in this chapter ask whether some corporate-law, governance, or bankruptcy
+rule is a good idea, and why such rules take the form they do. Approach them the same
+way we approached contracts: as *ex-ante design*. Before any distress, shareholders and
+creditors set up the terms that will govern the conflict between them — the corporate
+charter, the debt contract, and its covenants — and much of corporate and bankruptcy
+law can be read as supplying or standardizing the terms the parties would want in
+advance.
+
+Evaluate a rule with [[#cba][Cost–Benefit Analysis]], from two angles that use the same
+logic. The private, ex-ante view asks what terms maximize the joint value of the
+shareholders and creditors who must live with them — terms they would agree to, because
+a better-protected creditor lends more cheaply. The social view asks what the law
+should require, given effects the contracting parties do not weigh — above all on
+involuntary third parties, who are party to no contract at all and for whom only a
+mandatory rule can substitute.
+
+In both, [[#transaction-costs][transaction costs]] are real costs to be counted in the
+balance: coordinating many dispersed creditors, valuing and monitoring a firm, a
+fire-sale or a broken-up going concern, and the delay and litigation that distress
+invites. The division of value between shareholders and creditors, by contrast, is a
+transfer — it changes who gets what, not how much there is, and matters only through
+the incentives it creates.
+
+*** COMMENT Assumptions and Robustness
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: assumptions-debt-distress
+:HTML_CONTAINER_CLASS: structural-section assumptions-section
+:END:
+
+# STUB — fill pass. COMMENT keyword hides this empty section from export until
+# filled; remove "COMMENT" from the heading to restore it.
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-debt-distress
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Limited liability shifts a firm's downside onto its creditors and involuntary third
+  parties, and the distortion is sharpest near insolvency — when shareholders, with little
+  left to lose, gain from risks whose losses fall on others.
+- Because creditors foresee this, the firm bears the conflict ex ante as a higher cost of
+  capital, so corporate law, governance, and bankruptcy rules are best understood as ways
+  for the firm to commit to limiting it — not as protections imposed from outside.
+- In distress, judge a resolution by efficiency rather than by how it divides the loss:
+  control should follow the residual claim, and whether to liquidate or reorganize turns on
+  preserving value net of transaction costs.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-debt-distress
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/corporate_governance/distressed_firm_resolution.org"
+
+#+INCLUDE: "../questions/corporate_governance/asset_cover_covenant.org"
+
+#+INCLUDE: "../questions/corporate_governance/controller_funded_rescue.org"
+
+#+INCLUDE: "../questions/corporate_governance/asset_transfers_before_bankruptcy.org"
+
+#+INCLUDE: "../questions/corporate_governance/asset_transfer_covenant.org"

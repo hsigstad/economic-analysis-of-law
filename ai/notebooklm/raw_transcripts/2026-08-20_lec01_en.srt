@@ -1,0 +1,2290 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+ 2
+00:00:30,523 --> 00:00:47,597
+All right. Okay. Welcome to this course on economic analysis of topics
+in law. I am Henrik. I'm an economist, so I'm an expert on economic
+
+ 3
+00:00:47,677 --> 00:01:04,432
+analysis. I'm not an expert on the law, but I I'm sort of self-taught in
+the law, so I might have some holes in my legal knowledge, but I'm very
+
+ 4
+00:01:04,472 --> 00:01:12,457
+fascinated about the law, and it's part of my research, is to study the
+law from an economic standpoint.
+
+ 5
+00:01:15,339 --> 00:01:18,921
+So let me briefly...
+
+ 6
+00:01:22,353 --> 00:01:33,876
+mention what economic analysis of law is. So first, economics in
+Norwegian, samfundsøkonomi, is basically the study of how agents
+
+ 7
+00:01:34,117 --> 00:01:49,179
+respond to incentives and the economic analysis of law is basically
+using that toolkit to study the law, study how people respond to the law,
+
+ 8
+00:01:49,720 --> 00:02:02,528
+to the incentives that the law provide. And it's also about how to design
+good legal rules that lead to sort of economic efficient outcomes or
+
+ 9
+00:02:02,548 --> 00:02:09,172
+good outcomes that at least what economists think are good outcomes.
+
+ 10
+00:02:14,372 --> 00:02:23,079
+So I think law and economics or the economic analysis of law is providing
+you with a new way of thinking about the law that maybe your pure law
+
+ 11
+00:02:23,119 --> 00:02:32,586
+courses doesn't give you that much. Probably it gives you some of it
+because it's hard to talk about the law without talking about the
+
+ 12
+00:02:32,626 --> 00:02:44,212
+incentives that it creates and whether it's a good rule and why we have
+them. But this course is going to sort of give you a way of thinking about
+
+ 13
+00:02:44,252 --> 00:02:46,332
+these issues in a systematic way.
+
+ 14
+00:02:51,354 --> 00:03:03,659
+So the course is going to be case-based. We're going to start with cases
+and some interesting questions that derive from those cases, and then
+
+ 15
+00:03:03,699 --> 00:03:15,255
+we're going to attack them together using economic analysis. So just
+some examples of what we're going to cover. For instance, how are you as a
+
+ 16
+00:03:15,335 --> 00:03:26,839
+firm going to prevent your employees of engaging in misconduct using,
+for instance, this example of the Danish bank where employees engage in
+
+ 17
+00:03:27,359 --> 00:03:28,999
+money laundering activities.
+
+ 18
+00:03:32,041 --> 00:03:40,905
+Another example, we're going to start already today looking at this
+case, this huge Wirecard scandal,
+
+ 19
+00:03:42,785 --> 00:03:50,369
+which is sort of one of the biggest corporate scandals in Europe in
+recent years. And we're going to look at the role of auditors,
+
+ 20
+00:03:50,549 --> 00:03:55,971
+incentives of auditors, and so on, and why that scandal happened and how
+to avoid it.
+
+ 21
+00:04:01,330 --> 00:04:15,243
+We're going to think about when the legal rules enables you to trust a
+third party. When is the ability to sue the other person sufficient to
+
+ 22
+00:04:15,283 --> 00:04:16,243
+make you trust the person?
+
+ 23
+00:04:19,398 --> 00:04:28,461
+A big part of this course is going to be about thinking about how to design
+contracts. So it's not strictly within the law, but in a way contract
+
+ 24
+00:04:28,741 --> 00:04:39,404
+design is where private actors and businesses can design the law in a way
+because the clauses in a contract is sort of equivalent to the law
+
+ 25
+00:04:39,524 --> 00:04:49,064
+because judges will enforce the clauses in the contract. So it's sort of
+a very nice setting. to use economics to think about it because we can
+
+ 26
+00:04:49,104 --> 00:05:02,611
+think about what should you put in a contract, what should you not, how do
+you create a contract that maximizes efficiency and creates value. So
+
+ 27
+00:05:02,631 --> 00:05:14,416
+for instance, how should you penalize delays in a contract is one just
+concrete example of a clause we should discuss. Who should bear the risk
+
+ 28
+00:05:15,077 --> 00:05:25,343
+when you're digging in this tunnel if the underground conditions are
+worse than you expect? Who are going to pay for it? How are you going to
+
+ 29
+00:05:25,383 --> 00:05:32,567
+structure a good M&A transaction? It's another example. What are the
+clauses that you want to put there?
+
+ 30
+00:05:38,387 --> 00:05:49,175
+This course has been taught, version of this course has been taught
+before, but this year's version is going to include more topics because
+
+ 31
+00:05:49,215 --> 00:06:02,745
+we're moving from a 6.5 or 6 to 7.5 point course. So it's going to include
+two new topics that I'm still developing. So these are sort of some
+
+ 32
+00:06:02,805 --> 00:06:14,032
+possible cases that we might study there. So the first topic is
+corporate governance and corporate law. And here's one potential case
+
+ 33
+00:06:14,072 --> 00:06:23,237
+you might want to look at. Here's another case. So this is going to think
+about relationships between creditors, shareholders, managers, and
+
+ 34
+00:06:23,277 --> 00:06:38,054
+how to structure corporations in an efficient way. And then the final
+topic is going to be competition. How can we design rules that prevent
+
+ 35
+00:06:38,274 --> 00:06:49,464
+cartels from forming in the economy, monopolies from forming? How do we
+ensure competition? And how do we sort of deal with abuse of dominant
+
+ 36
+00:06:49,504 --> 00:06:50,605
+positions in the economy?
+
+ 37
+00:06:53,872 --> 00:07:04,586
+So these are just some of the cases that we're going to look at. All right.
+Let me tell you, you can interrupt me at any point with questions, but let
+
+ 38
+00:07:04,626 --> 00:07:09,653
+me, if you don't have questions, I can continue with the organization of
+the course.
+
+ 39
+00:07:13,217 --> 00:07:26,665
+So first, the book. It's a book written by me in collaboration with AI.
+The reason I decided to write the book for the course is that, first,
+
+ 40
+00:07:26,866 --> 00:07:35,900
+there was not really a good book available. And the second is, once we
+have this course book available, that's written by me, you are free to
+
+ 41
+00:07:35,920 --> 00:07:45,788
+sort of upload it to any AI that you want in order to sort of interact with
+the book through your favorite AI tool. And I'm going to tell you what
+
+ 42
+00:07:46,008 --> 00:07:49,611
+should be your favorite AI tool to interact with it in a moment.
+
+ 43
+00:07:54,207 --> 00:08:08,099
+So this book looks like this. I mean, you should read it like a textbook if
+you want. You don't have to interact it. with it via the AI. It's written
+
+ 44
+00:08:08,119 --> 00:08:18,047
+in a way that is meant to give you a good introduction to the material. So
+you should read it. But if you want to look up something or you want to see
+
+ 45
+00:08:18,087 --> 00:08:21,870
+connections between different parts of the book, you can sort of
+interact with it via the AI.
+
+ 46
+00:08:25,513 --> 00:08:34,089
+So you see all of the parts are here, except... The corporate governance
+and competition law chapters are not developed yet, but I'm going to
+
+ 47
+00:08:34,129 --> 00:08:36,514
+write them as we go.
+
+ 48
+00:08:49,271 --> 00:09:00,013
+There's also, I'm using Canvas for the course, but I'm also using a
+separate website. The reason is that it's sort of like easier to
+
+ 49
+00:09:00,073 --> 00:09:12,676
+maintain a separate website, especially now using AI, because my AI
+can't enter Canvas that easily. So a lot of the material is going to be on
+
+ 50
+00:09:12,716 --> 00:09:13,256
+this website.
+
+ 51
+00:09:16,637 --> 00:09:26,706
+So of course the textbook, You can see things about exam and syllabus.
+These things are also on Canvas. And then here, most importantly, you
+
+ 52
+00:09:26,746 --> 00:09:36,494
+see the roadmap, and you can get the slides. You see links to the chapters
+in the book that we're covering. We're going to cover a little bit more
+
+ 53
+00:09:36,514 --> 00:09:47,319
+than lecture one today. We're going to cover some of this as well. I'm
+going to publish the slides a little bit before the lecture in case some
+
+ 54
+00:09:47,359 --> 00:09:57,925
+of you want to have it open on your laptops or something, make notes, but
+I'm going to open to make them available just 15 minutes before. If you
+
+ 55
+00:09:58,325 --> 00:10:02,008
+really want to print them out or something, I can release them earlier,
+but let me know.
+
+ 56
+00:10:06,875 --> 00:10:16,302
+So, yep, this is the website, and it's going to be updated continuously.
+So if you spend more time on a topic, it's going to be sort of shifting
+
+ 57
+00:10:16,483 --> 00:10:18,584
+things in the right way.
+
+ 58
+00:10:31,194 --> 00:10:31,394
+Okay.
+
+ 59
+00:10:34,310 --> 00:10:45,832
+So there's also an app. If you want to download, get everything on your
+phone or tablet, you can get the app. And it will look something like
+
+ 60
+00:10:45,872 --> 00:10:52,654
+this. And then you can go and read the book.
+
+ 61
+00:10:55,574 --> 00:11:01,976
+And everything is there. So it's just more convenient if you're opening
+things on your phone or on your tablet.
+
+ 62
+00:11:05,782 --> 00:11:12,128
+So let me give you instructions on how to download
+
+ 63
+00:11:12,508 --> 00:11:22,076
+this app. So I suggest that you spend some time now opening your phone and
+just installing the app, because if you don't do it now, you think it's a
+
+ 64
+00:11:22,517 --> 00:11:34,600
+big hurdle to do it. So this is for iPhone, and this is for Android. For
+iPhone, you need to go into Safari browser. You can't open Chrome. You
+
+ 65
+00:11:34,640 --> 00:11:38,942
+need to do this in the Safari browser. And you just go into the...
+
+ 66
+00:11:42,124 --> 00:11:52,169
+Here is the website. And then you sort of add it to the home screen for
+iPhone or install app.
+
+ 67
+00:12:03,717 --> 00:12:14,381
+And you're going to get this icon on your home screen. That's the app.
+Basically, it's just an interface to the website. There's nothing more
+
+ 68
+00:12:15,601 --> 00:12:18,582
+in the app than on the website. It's just a nicer format.
+
+ 69
+00:12:26,104 --> 00:12:31,246
+Has anyone succeeded yet? OK, so it's working. I'll give you some more
+time.
+
+ 70
+00:12:59,105 --> 00:13:08,488
+All right, so anyone who is still struggling, or we can continue to the
+next slide. Okay, so if you didn't get the chance to do it now, you can do it
+
+ 71
+00:13:08,528 --> 00:13:13,109
+later. You can just go on the slide deck and look at the slides.
+
+ 72
+00:13:15,890 --> 00:13:26,493
+Okay, so here is my recommended AI. It's Notebook LM. It's what BI pays
+for that all students have access to. And
+
+ 73
+00:13:30,495 --> 00:13:31,877
+On the website,
+
+ 74
+00:13:43,874 --> 00:13:55,637
+you can get all the things here. So these are the files that you're going
+to upload to your notebook LM. So you have to do this manually. You have to
+
+ 75
+00:13:55,697 --> 00:14:09,164
+create your own notebook in notebook LM. You upload these files. So it's
+the book, importantly. The syllabus, like whatever, so it knows the
+
+ 76
+00:14:09,204 --> 00:14:10,004
+context of the course.
+
+ 77
+00:14:13,086 --> 00:14:16,648
+There are many Markdown files here about...
+
+ 78
+00:14:19,758 --> 00:14:31,721
+what is the typical exam questions, so the notebook will know what an
+exam question looks like, how it's going to give you feedback if you're
+
+ 79
+00:14:32,961 --> 00:14:42,863
+trying to answer an exam question and you post your answer, it's going to
+generate some feedback that is based on how I am going to grade your exam.
+
+ 80
+00:14:44,195 --> 00:14:55,222
+and it works reasonably well. Sometimes it, I mean, we're going to talk a
+little bit more in detail how it works later. Sometimes it's, so mostly
+
+ 81
+00:14:55,443 --> 00:15:09,015
+the comments that you get is like 99% correct comments. Some of them are a
+bit too pedantic, like, things that you don't have to do. I'm going to
+
+ 82
+00:15:10,076 --> 00:15:23,086
+sort of tell you what those are. So none of the comments you get are wrong,
+but some are like maybe... asking you to be extremely precise about your
+
+ 83
+00:15:23,146 --> 00:15:35,192
+assumptions or something. So if you follow the feedback you get, you're
+not led on the wrong path, you're just maybe over-preparing a bit for the
+
+ 84
+00:15:35,212 --> 00:15:35,473
+exam.
+
+ 85
+00:15:38,694 --> 00:15:51,717
+And it's also having access to the past exams with the solutions. You
+should note that in the past versions of this course, there is a part on
+
+ 86
+00:15:51,797 --> 00:16:05,282
+litigation that we don't teach this year. So some of these exam
+questions are not relevant anymore. If you look at the exam page here,
+
+ 87
+00:16:05,502 --> 00:16:08,823
+you'll get exactly which one you should skip.
+
+ 88
+00:16:19,379 --> 00:16:26,953
+Well, so the point is that you upload all these files to the notebook LM,
+and then you have an AI that knows everything about the course and will
+
+ 89
+00:16:26,993 --> 00:16:37,305
+give you answers that are grounded in the course material. So later on,
+I'm going to add lecture transcripts and slides so you get exactly what I
+
+ 90
+00:16:37,325 --> 00:16:47,273
+said in the course. So as you see, we're recording this. So everything
+I'm saying now is going to be here as text. So the notebook will know
+
+ 91
+00:16:47,313 --> 00:16:59,382
+exactly what I said in the lecture as well. And the slides, of course. So
+the point is, we're going to get this AI interface that can sort of answer
+
+ 92
+00:16:59,422 --> 00:17:05,309
+any questions thing about the course for you. The only thing it won't do
+is to
+
+ 93
+00:17:08,453 --> 00:17:19,299
+to teach you, it's not going to put things into your head. That's the work
+that you have to do yourself. So it's very nice to get these fast answers,
+
+ 94
+00:17:19,359 --> 00:17:28,784
+but on the exam, you can't use the notebook. So you should use it to help
+put things into your head. Develop an understanding of the course
+
+ 95
+00:17:28,824 --> 00:17:41,050
+material, train your skills, and use it sort of as a sparring partner to
+improve your skills. And we're going to talk more about this later.
+
+ 96
+00:17:44,192 --> 00:17:44,732
+Any questions?
+
+ 97
+00:17:57,897 --> 00:17:58,057
+Okay.
+
+ 98
+00:18:03,132 --> 00:18:09,635
+Let me talk briefly about the material we're going to cover. These are
+the topics in law that we're going to cover. So you see we're not covering
+
+ 99
+00:18:09,855 --> 00:18:20,501
+all topics in law. It's called topics in law because we're choosing some
+topics. Why are we choosing these topics? First, they are selected to be
+
+ 100
+00:18:20,541 --> 00:18:28,105
+sort of business relevant, so contracts and firms and markets are very
+business relevant and BI relevant topics in the law.
+
+ 101
+00:18:32,310 --> 00:18:41,877
+and also Torch, and for crimes, we're going to focus on economic crimes.
+Some topics are not here, like litigation, for instance. The reason is
+
+ 102
+00:18:41,897 --> 00:18:50,104
+that there's a bachelor elective, and that shouldn't be in law and
+economics as well, and there shouldn't be too much overlap. So there are
+
+ 103
+00:18:50,124 --> 00:19:02,556
+some topics that are covered in that course but not here. So did any one of
+you take my elective bachelor course in law and economics? Okay, so you
+
+ 104
+00:19:02,596 --> 00:19:15,702
+know. You're going to have some advantage here because there's some
+overlap, but less than 30%, which is what I'm supposed to have for you to
+
+ 105
+00:19:15,742 --> 00:19:17,063
+be able to take both courses.
+
+ 106
+00:19:23,325 --> 00:19:34,486
+Okay. So economic theory, we're going to use... different theories.
+We're only going to use the theories that we actually need. I'm not going
+
+ 107
+00:19:34,526 --> 00:19:44,909
+to introduce some advanced economic theories that are not useful. I'm
+going to try to keep it as simple as possible, but still making the
+
+ 108
+00:19:44,949 --> 00:19:58,110
+theories useful. The main economic theory is cost-benefit analysis.
+This is the main thing. Then, of course, and also what I call the legal
+
+ 109
+00:19:58,150 --> 00:20:08,095
+incentives models. Basically, how are you thinking about the law
+creating incentives? This is the behavioral part. This is how we're
+
+ 110
+00:20:08,155 --> 00:20:19,340
+evaluating the law, if it's good or not. And then some other theories
+that we have to cover, but these two are the main ones.
+
+ 111
+00:20:28,277 --> 00:20:37,361
+So there are mandatory assignments in this course. There's going to be
+five problems set. One of them is going to be an open assignment where you
+
+ 112
+00:20:37,381 --> 00:20:49,845
+can sort of like select your own question. The other four are going to be
+connected to the topics that we're covering. By experience, not many do
+
+ 113
+00:20:49,865 --> 00:21:02,858
+the open assignment, but it's there for people who have something that
+they want to develop for their master thesis or future career or want to
+
+ 114
+00:21:03,178 --> 00:21:15,404
+do economic analysis of a topic in law that they are interested in. And,
+of course, if you fail two of the first four, you have to take the last one
+
+ 115
+00:21:15,444 --> 00:21:26,329
+because three of five need to be approved for the exam. And, of course,
+you're... So, yeah, I'm just flagging. And if you do the open
+
+ 116
+00:21:26,350 --> 00:21:35,254
+assignment, I'm going to give you some extra feedback on that,
+especially if you ask for it, if it's something for your master thesis or
+
+ 117
+00:21:35,274 --> 00:21:35,534
+something.
+
+ 118
+00:21:40,120 --> 00:21:51,624
+To get those approved, the bar of getting approval is low. The point of
+these assignments is that you're going to get to practice for the exam.
+
+ 119
+00:21:52,845 --> 00:22:03,729
+And it's a small merge. The assignments are basically exam questions.
+And if you don't use the opportunity to actually try to solve them
+
+ 120
+00:22:03,969 --> 00:22:12,410
+yourself, and you just reach for an AI to hand to solve them and you hand it
+in, you're going to get approved, but you're not going to learn
+
+ 121
+00:22:12,470 --> 00:22:23,457
+anything. So these are opportunities for you to learn and you should
+take them because these are very exam relevant questions and it's going
+
+ 122
+00:22:23,497 --> 00:22:36,148
+to train you in the exact skill that you need on the exam. You can submit in
+groups of up to three students. I think I'm not sure if there's a group
+
+ 123
+00:22:36,208 --> 00:22:47,357
+submission possibility now on Canvas or not. I have to check. But if you
+just submit individually, you can just submit the same answer
+
+ 124
+00:22:47,818 --> 00:22:56,785
+individually. And we're going to discuss these questions during the
+lectures as well. Any questions?
+
+ 125
+00:23:04,215 --> 00:23:10,038
+So there are some preliminary deadlines. These deadlines might
+change. I'm going to let you know.
+
+ 126
+00:23:16,220 --> 00:23:29,066
+The exam is going to be a written school exam. You are allowed to bring a
+calculator and one A4 sheet of handwritten notes.
+
+ 127
+00:23:32,123 --> 00:23:43,550
+I have to check if you can machine write those. I kind of remember that. I
+had to double check. Maybe you can have it machine written. The point is
+
+ 128
+00:23:43,630 --> 00:23:53,437
+that, if you can bring this sheet, is that you shouldn't think of this
+course as something that trains you in memorization, or like you have to
+
+ 129
+00:23:53,477 --> 00:23:59,701
+remember a lot of things. If you worry about not remembering whatever
+the name of a theory or something...
+
+ 130
+00:24:03,332 --> 00:24:13,564
+on the exam you can sort of put that in the sheet. So the point of this
+course is to train you to get an understanding of economic analysis and
+
+ 131
+00:24:13,584 --> 00:24:26,419
+the ability to do economic analysis. It's an ability, it's not
+knowledge. So there's a big distinction between an ability, be able to
+
+ 132
+00:24:26,459 --> 00:24:33,201
+do something, or just memorizing something. And this course is not
+about memorizing things. You don't need to remember things about the
+
+ 133
+00:24:33,241 --> 00:24:38,002
+law or whatever. If there's something you think you need to memorize,
+you can put it on that sheet.
+
+ 134
+00:24:43,904 --> 00:24:52,831
+And the exam is going to be economic analysis of one or more cases you have
+not seen before. It's going to be a case that you have never seen during
+
+ 135
+00:24:52,851 --> 00:25:01,573
+the lecture. So the lectures are going to be case-based. We're going to
+cover many different cases. You won't see any of those cases on the exam.
+
+ 136
+00:25:01,893 --> 00:25:12,023
+You will see a completely new case. The reason is that I don't want you to
+memorize these cases. I want you to get the ability to do economic
+
+ 137
+00:25:12,083 --> 00:25:21,908
+analysis of any new case. That's a skill that I think is going to be useful
+for you in the future, not to memorize these cases that we do during the
+
+ 138
+00:25:21,948 --> 00:25:33,494
+course, during the lecture. The cases during the lecture is meant to
+train you in this skill, and you're going to test yourself if you can sort
+
+ 139
+00:25:33,514 --> 00:25:45,045
+of do economic analysis of any kind of contract clause, you're going to
+be able to sort of say something meaningful about using economic
+
+ 140
+00:25:45,085 --> 00:25:56,963
+theory, not only the clause about delays that we're going to see in the
+lectures. So I'm trying to teach you something that is challenging,
+
+ 141
+00:25:57,643 --> 00:26:06,328
+that's going to sort of challenge you. It's going to be hard, but I think
+it's going to be useful and it's going to sort of be a kind of skill that you
+
+ 142
+00:26:06,348 --> 00:26:16,734
+can use in your future career. That's my aim. We'll see if you actually
+use it, but that's sort of my philosophy.
+
+ 143
+00:26:19,662 --> 00:26:26,067
+If you want to meet with me, just send me an email or message on Canvas. I
+don't have any special office hours.
+
+ 144
+00:26:29,269 --> 00:26:31,291
+Okay, any questions about the course?
+
+ 145
+00:26:55,489 --> 00:27:00,771
+If there are no questions, we can start right with the first topic, which
+is going to be criminal law.
+
+ 146
+00:27:05,093 --> 00:27:21,172
+So the case I'm going to talk about is the Wirecard case. Wirecard was a
+German company, tech company. They were sort of into digital payment.
+
+ 147
+00:27:22,032 --> 00:27:34,681
+They were like an extremely successful, big German company. It was sort
+of like Germans answer to like Amazon or Facebook or whatever. It was
+
+ 148
+00:27:34,741 --> 00:27:36,322
+like really big company.
+
+ 149
+00:27:39,463 --> 00:27:46,846
+So here in the statement of the CEO, they were a global driver of
+innovation in digitalization of payments.
+
+ 150
+00:27:50,568 --> 00:28:01,312
+They were very innovative, sort of like using technology to improve
+different ways of this payment industry.
+
+ 151
+00:28:04,334 --> 00:28:07,335
+They had sort of a presence in like
+
+ 152
+00:28:10,803 --> 00:28:24,471
+countries across the globe. So they were like an international global
+company based in Germany. They were extremely profitable. These are
+
+ 153
+00:28:24,491 --> 00:28:30,275
+sort of the revenues. And you see that these are the profits in, I guess,
+in 1,000 euros. OK.
+
+ 154
+00:28:42,070 --> 00:29:00,397
+And you see the share price was just skyrocketing here. This is 2019. So
+this is a very successful story of a European tech company with only one
+
+ 155
+00:29:00,457 --> 00:29:02,558
+problem, is that everything was fake.
+
+ 156
+00:29:05,472 --> 00:29:13,956
+So it turned out that all the business that they claimed to have across
+Asia and so on, and all the profits that they had were basically paper
+
+ 157
+00:29:14,616 --> 00:29:28,803
+profits. The money didn't exist. So this is sort of the biggest
+accounting scandal in Europe ever, probably, and globally the biggest
+
+ 158
+00:29:29,063 --> 00:29:30,324
+recent scandal.
+
+ 159
+00:29:34,203 --> 00:29:40,409
+And this fraud took place over at least a decade without being detected.
+
+ 160
+00:29:45,995 --> 00:29:53,783
+And you see the share price was just like going to zero. The company did
+not have any value.
+
+ 161
+00:29:57,197 --> 00:30:09,682
+Okay, so let's start with a very, very simple model to think about this
+situation first. Let's think about, is this kind of fraud something we
+
+ 162
+00:30:09,702 --> 00:30:23,128
+should care about or not? We know, of course, that this kind of fraud is a
+criminal offense, and the CEO ended up in prison. But the question is,
+
+ 163
+00:30:24,109 --> 00:30:35,832
+should it be illegal, and why should it be illegal? So let's start with a
+very simple model. There's an investor who lends 100 to Wirecard. The
+
+ 164
+00:30:35,872 --> 00:30:47,238
+CEO just steals the money, and Wirecard files for bankruptcy, and
+that's it. It's a little bit more simple than this story, but basically
+
+ 165
+00:30:47,258 --> 00:30:56,469
+what happens here is that investors are pouring in money into this
+company, and this was sort of like somehow either just mismanaged or
+
+ 166
+00:30:56,629 --> 00:31:04,675
+embezzled by the management. We don't know exactly what happened to all
+the money, so maybe it was just like mismanaged, but possibly like some
+
+ 167
+00:31:04,715 --> 00:31:06,177
+parts of the management took that money.
+
+ 168
+00:31:12,162 --> 00:31:14,183
+So, is it good or bad, and should we care?
+
+ 169
+00:31:17,846 --> 00:31:29,462
+So, let me give you the economic tools to answer that question.
+Basically, the economic concepts we're going to talk about to think
+
+ 170
+00:31:29,502 --> 00:31:35,727
+about if something is good or bad is economic surplus, efficiency, and
+most importantly, cost-benefit analysis.
+
+ 171
+00:31:41,211 --> 00:31:46,755
+So economic surplus is basically the total benefits created minus the
+costs.
+
+ 172
+00:31:50,078 --> 00:31:58,893
+So you're just adding up You're trying to put a number on all the benefits
+that are created, all the values that are created in the economy. You
+
+ 173
+00:31:58,933 --> 00:32:03,816
+value them according to how people value those things.
+
+ 174
+00:32:06,877 --> 00:32:10,799
+And you try to sort of sum up everything, and that's economic surplus.
+
+ 175
+00:32:17,262 --> 00:32:25,105
+Efficiency. In economics, there are different types of efficiency.
+We're just going to talk about efficiency. Now,
+
+ 176
+00:32:26,666 --> 00:32:33,572
+with this definition, which economists will call Calder-Hicks
+efficiency, you don't have to use that term. We can just talk about
+
+ 177
+00:32:33,652 --> 00:32:47,040
+efficiency as basically a rule that is such that you cannot create more
+surplus, basically. So you cannot find another rule that can generate
+
+ 178
+00:32:47,080 --> 00:32:58,050
+higher value in society than you're in an efficient situation. And
+economists tend to think that we want to have an efficient economy. If we
+
+ 179
+00:32:58,090 --> 00:33:04,255
+can create more value without more costs, we should do it, basically.
+
+ 180
+00:33:07,218 --> 00:33:21,236
+So here, just think about an economy with two individuals. in one,
+according to one set of rules, A is going to get two euros in real value,
+
+ 181
+00:33:22,276 --> 00:33:32,980
+and B is going to get five, then the total surplus is going to be seven. But
+assume you can change the rules of society in such a way that A ends up
+
+ 182
+00:33:33,000 --> 00:33:44,501
+getting five, and B ends up getting five, then it gives a total surplus of
+10, and it's higher, you create more value. And if that's the best you can
+
+ 183
+00:33:44,521 --> 00:33:45,601
+do, then this is efficient.
+
+ 184
+00:33:48,622 --> 00:33:57,365
+So it's very simple. I'm going to tell you what the problems are with this
+definition. And maybe you already see some of the problems with this
+
+ 185
+00:33:57,385 --> 00:33:57,765
+definition.
+
+ 186
+00:34:02,799 --> 00:34:15,863
+Now, let me test you if you understood what I just said. So you need to scan
+the QR code, and you can sort of try to figure out which of these
+
+ 187
+00:34:15,943 --> 00:34:27,026
+alternatives are efficient if we assume that these are the only
+alternatives that exist. Just to sort of engage you and see if you
+
+ 188
+00:34:27,046 --> 00:34:28,266
+understood what I said.
+
+ 189
+00:34:53,257 --> 00:34:53,818
+So
+
+ 190
+00:34:56,740 --> 00:35:07,366
+everyone thinks that D is efficient, which it is, because 2 plus 8 is 10,
+and you can't get more than 10 in any of these alternatives. But you can
+
+ 191
+00:35:07,386 --> 00:35:20,494
+get 10 here as well. So 9 to A and 1 to B is also efficient in terms of
+maximizing the total surplus. C gives 9 in total, so it's not efficient.
+
+ 192
+00:35:23,249 --> 00:35:24,110
+Now you see that
+
+ 193
+00:35:27,654 --> 00:35:42,086
+efficiency does not look at inequality here. So this is a highly unequal
+allocation, nine to A and one to B, but it's more efficient than C. which
+
+ 194
+00:35:42,366 --> 00:35:50,033
+almost gives the same surplus, but is much more equal. So in reality,
+we're going to have to think about trading off efficiency against
+
+ 195
+00:35:50,413 --> 00:36:03,264
+inequality, and we probably want both, both efficiency or close to
+efficiency and equality in society. So we're going to not only talk
+
+ 196
+00:36:03,304 --> 00:36:12,651
+about efficiency, we're also going to talk about inequality and
+equality. We're not going to make a stance on how we trade those against
+
+ 197
+00:36:12,671 --> 00:36:22,543
+each other. Everyone would agree that C is better than B. Even though we
+sacrifice one in total value, it's much more equal.
+
+ 198
+00:36:30,179 --> 00:36:44,087
+But D versus E, maybe people would accept, think that D is better because
+here one gets eight instead of six, but it's more unequal, so it's a
+
+ 199
+00:36:44,127 --> 00:36:53,073
+subjective thing. It's not something that me as an economist can tell
+you what is right or not. What we can do is we can sort of look at how do
+
+ 200
+00:36:53,113 --> 00:37:03,302
+different rules increase the total value in society and how do they
+affect inequality and then me as an economist is going to make that value
+
+ 201
+00:37:03,342 --> 00:37:11,104
+judgment up to whatever the politicians or voters or whoever can make a
+decision.
+
+ 202
+00:37:17,465 --> 00:37:30,428
+Okay, so cost-benefit analysis is basically the application of what I
+already talked about. It's just counting up the cost and the benefits of
+
+ 203
+00:37:30,488 --> 00:37:34,572
+a new rule and implement that rule if the benefits are higher than the
+cost.
+
+ 204
+00:37:38,396 --> 00:37:49,140
+It's a very simple idea. Applying it is the hard thing. So you're going to
+Maybe you think this is going to be very easy. Basically, the whole
+
+ 205
+00:37:49,200 --> 00:37:58,628
+course is going to be, almost the whole course is going to be about doing
+this, counting benefits and costs, but actually doing that is not that
+
+ 206
+00:37:58,668 --> 00:38:01,470
+easy, and doing it in the right way.
+
+ 207
+00:38:05,293 --> 00:38:18,422
+Okay, so new question to you. Testing your understanding so far. Assume
+there's a new rule. who moves A from having one euro to three euros and B
+
+ 208
+00:38:18,462 --> 00:38:31,516
+from having six to five. Should it be implemented? You can answer based
+on your own gut feeling or if you think it should. Or you can use the theory
+
+ 209
+00:38:31,556 --> 00:38:32,437
+that I just gave you.
+
+ 210
+00:38:41,399 --> 00:38:52,705
+Okay, so most will say yes, and cost-benefit analysis will also say yes
+in this case. Because it increases total surplus, we're going from 1
+
+ 211
+00:38:52,745 --> 00:39:06,030
+plus 6, which is 7, to 3 plus 5, which is 8. So here we see that B is getting
+worse off and E is getting better off. So there are some winners and some
+
+ 212
+00:39:06,070 --> 00:39:16,053
+losers, but overall, society benefits on net, if you sum up everything.
+And here we also see that inequality is reduced, so there's a double
+
+ 213
+00:39:16,093 --> 00:39:20,814
+benefit, that you get more value and also less inequality.
+
+ 214
+00:39:24,255 --> 00:39:33,914
+Okay, what about this one? You can answer based on your whatever values
+or feelings or... There's no right or wrong answer here.
+
+ 215
+00:39:37,176 --> 00:39:56,169
+Say A is going from 2 to 1, and B is going from 10 to 20. Do you want this rule
+to be implemented or not? Okay,
+
+ 216
+00:39:56,189 --> 00:39:56,529
+sorry. Okay.
+
+ 217
+00:40:02,990 --> 00:40:18,204
+Yes. Okay. So according to cost-benefit analysis, this one is going to
+be implemented because the sum of the value in society is going from 12 to
+
+ 218
+00:40:20,386 --> 00:40:30,584
+21. However, note that this dramatically increases inequality as well
+because you're halving but you're dividing in half whatever this poor A
+
+ 219
+00:40:30,624 --> 00:40:41,529
+had, and you're doubling what the rich B had. So it's sort of
+dramatically increasing inequality in society. So maybe many would
+
+ 220
+00:40:41,569 --> 00:40:47,431
+actually say no if you think more about the consequences of this drastic
+increase in inequality.
+
+ 221
+00:40:51,413 --> 00:41:01,434
+So you see the tension between efficiency and inequality here. And the
+conclusion might differ according to how much you value efficiency
+
+ 222
+00:41:01,474 --> 00:41:02,314
+versus inequality.
+
+ 223
+00:41:10,137 --> 00:41:22,384
+All right, so on the exam, sometimes inequality is not really that
+important. because, say, the parties, or very often inequality is not
+
+ 224
+00:41:22,404 --> 00:41:29,308
+going to be that important. The parties in the cases are going to be sort
+of big businesses interacting with each other and contracting with
+
+ 225
+00:41:29,348 --> 00:41:37,432
+each other. It's not so... It's probably not a good idea to... Or it may
+be...
+
+ 226
+00:41:41,492 --> 00:41:50,459
+So first, these businesses might be equally sized, so one being made
+worse off or the other being made worse off is not that important.
+
+ 227
+00:41:54,803 --> 00:41:59,407
+And even though it might be a small firm against a big firm,
+
+ 228
+00:42:02,363 --> 00:42:15,410
+you might think that the inequality concerns can be addressed in a
+different way. So in society, we have ways of dealing with inequality in
+
+ 229
+00:42:15,470 --> 00:42:19,032
+a general way through the tax and transfer system. So
+
+ 230
+00:42:22,974 --> 00:42:27,076
+people who are always losers are going to have some safety net.
+
+ 231
+00:42:31,249 --> 00:42:42,673
+So you can argue that that's a better way of ensuring equality in society
+than using private law rules like contract law or tort law or civil
+
+ 232
+00:42:42,733 --> 00:42:51,195
+procedure or any kind of rule that we're going to talk about in this
+course, like corporate governance rules or competition rules. Maybe
+
+ 233
+00:42:51,215 --> 00:43:03,876
+competition rule is an exception, but for many of the rules we think
+about in this course, they might not be the best way of ensuring
+
+ 234
+00:43:04,117 --> 00:43:08,319
+redistribution in society. If you're making it such that
+
+ 235
+00:43:12,641 --> 00:43:20,444
+in contract law, say you might want to restrict certain kinds of
+contracts because you're afraid that someone is going to be signing
+
+ 236
+00:43:20,484 --> 00:43:30,087
+contracts that they don't – or they might get into contractual
+arrangements that are – eventually bad for them. They don't want to
+
+ 237
+00:43:30,267 --> 00:43:42,357
+repay. So say the good example is you get a loan in the bank and you're
+struggling to repay it. So you're kind of poor. So maybe it's a good idea
+
+ 238
+00:43:42,377 --> 00:43:53,821
+to make it such that if you're owing a lot to the bank, you don't have to
+repay. But if you think about the consequences of that rule, it means
+
+ 239
+00:43:53,861 --> 00:44:01,992
+that people won't get a loan in the first place because the bank knows
+that they can't get you to repay. So if you worry about people falling
+
+ 240
+00:44:02,032 --> 00:44:15,743
+into a debt trap, maybe you think of a way to build a transfer system to
+cash these people so they don't have a miserable life and not change the
+
+ 241
+00:44:15,783 --> 00:44:26,351
+contract law so that you can't enforce contracts for people who get
+loans. Because if you do that, people won't be able to get any loan in the
+
+242
+00:44:26,391 --> 00:44:29,714
+first place, and you get very bad consequences for the economy.
+
+ 243
+00:44:33,327 --> 00:44:46,561
+So we're going to use cost-benefit analysis here without taking too
+much into consideration inequality when it's about things where
+
+ 244
+00:44:46,581 --> 00:44:57,622
+inequality is not the first-order question. But if you were to apply
+cost benefit analysis in, say, the health sector, education sector,
+
+ 245
+00:44:59,343 --> 00:45:08,747
+and in sectors of society where we have designed rules in ways to
+redistribute, among people from the rich to the poor. So say the
+
+ 246
+00:45:08,967 --> 00:45:16,494
+universal health system, if you apply cost-benefit analysis there,
+you would just get the conclusion that the rich should get more health
+
+ 247
+00:45:16,534 --> 00:45:25,163
+care than the poor because they value, in terms of monetary value,
+they're willing to pay more to get a good treatment. So you end up
+
+ 248
+00:45:25,483 --> 00:45:36,312
+benefiting the rich. and you're increasing inequality. So there's a
+big, big difference in applying cost-benefit analysis in say the
+
+ 249
+00:45:36,332 --> 00:45:39,675
+health sector and the education sector than in contract law and tort
+law.
+
+ 250
+00:45:42,977 --> 00:45:51,985
+So in this course we are going to use cost-benefit analysis but you have
+to, understand that if you apply it in sectors where the point is
+
+ 251
+00:45:52,665 --> 00:46:02,147
+redistribution or ensuring equality in society, then it can become
+very bad and we can end up in a very unequal society.
+
+ 252
+00:46:05,428 --> 00:46:05,928
+Any questions?
+
+ 253
+00:46:09,089 --> 00:46:15,870
+Okay, I think we're going to have a break and then we're going to talk more
+about the theory and then go back to the Wirecard case after the break.
+
+ 254
+01:00:06,642 --> 01:00:09,187
+So just to finish this slide,
+
+ 255
+01:00:12,673 --> 01:00:22,182
+I said that cost-benefit analysis should not be applied in the health
+sector. Some of you may know that cost-benefit analysis is a lot applied
+
+ 256
+01:00:22,222 --> 01:00:32,589
+in the health sector, just so you understand. That's a different kind of
+cost-benefit analysis where they count costs and benefits not in terms
+
+ 257
+01:00:32,649 --> 01:00:41,274
+of money, like we do here, but in terms of quality-adjusted life years.
+And that's much more defensible because then you treat the rich and the
+
+ 258
+01:00:41,294 --> 01:00:49,297
+poor in the same way. So in the health sector, they use an adapted
+cost-benefit mouse to think about what are the treatments we should
+
+ 259
+01:00:49,337 --> 01:00:51,899
+offer and not, for instance.
+
+ 260
+01:00:57,500 --> 01:01:08,809
+Okay, so let's go back to Wirecard and see if we can now analyze that case
+using the tools that I've given you.
+
+ 261
+01:01:09,730 --> 01:01:22,181
+So before we do that, let me just say what types of questions we're going
+to be able to answer using economic theory. First, we can answer
+
+ 262
+01:01:22,241 --> 01:01:28,513
+questions like, why is conduct X a crime? Like, why is fraud a crime? Why
+is it considered a crime?
+
+ 263
+01:01:31,534 --> 01:01:45,557
+How can we most effectively address it? That's not going to use only
+cost-benefit analysis, but also a theory of how criminals behave that
+
+ 264
+01:01:45,657 --> 01:01:58,482
+I'm going to introduce soon. And then the third type of questions, how
+can the firm avoid employees of engaging in harmful activities on
+
+ 265
+01:01:58,562 --> 01:01:59,363
+behalf of the firm?
+
+ 266
+01:02:03,506 --> 01:02:15,053
+All right. So back to the question. Assume there's an investor that
+lends 100 to Wirecard. The CEO steals it and the company goes bankrupt.
+
+ 267
+01:02:15,994 --> 01:02:22,314
+Is it good or bad? You can talk to your neighbors or you can just answer
+right away.
+
+ 268
+01:02:25,815 --> 01:02:29,715
+You can do it based on your gut feeling or based on cost-benefit
+analysis.
+
+ 269
+01:02:41,435 --> 01:02:41,855
+Thank you.
+
+ 270
+01:03:14,580 --> 01:03:24,207
+Okay, so there is only one person who thinks it's good. Maybe that was an
+error, or maybe they think it's good. But some think it's neither good
+
+ 271
+01:03:24,227 --> 01:03:38,551
+nor bad. We shouldn't basically care. So let me now, before I give you my
+answer, do an attempt of a cost-benefit analysis on this one. Okay, so
+
+ 272
+01:03:38,591 --> 01:03:48,215
+let's count the costs. Well, the cost is the investor who loses the 100.
+But there's a benefit of the fraud because the CEO gets to keep the 100.
+
+ 273
+01:03:49,836 --> 01:03:59,980
+So, according to this simple cost-benefit analysis, this fraud
+doesn't have any cost to society. It's just a redistribution from one
+
+ 274
+01:04:00,020 --> 01:04:05,242
+person to another. In terms of the total value of the society, nothing
+changes.
+
+ 275
+01:04:12,088 --> 01:04:23,032
+so question to you do you agree with this very simple cost benefit
+analysis that I gave you that fraud really doesn't have any cost to
+
+ 276
+01:04:23,072 --> 01:04:29,554
+society so we shouldn't really consider it a crime at all because it's
+just money going from one person to another
+
+ 277
+01:04:42,528 --> 01:04:42,768
+Okay.
+
+ 278
+01:04:48,514 --> 01:04:59,345
+So the important question that you should discuss is, so all of you agree
+that there was something wrong with this analysis. The fraud does have
+
+ 279
+01:04:59,385 --> 01:05:10,866
+some costs that somehow didn't count or... something like that. So what
+are those costs that I forgot to put in my cost-benefit analysis? You can
+
+ 280
+01:05:10,906 --> 01:05:13,550
+discuss that sometime and put up your responses here.
+
+ 281
+01:06:05,510 --> 01:06:10,375
+Okay, let me start commenting on this, and you can sort of continue
+adding things.
+
+ 282
+01:06:13,478 --> 01:06:29,470
+So, lawsuit. Well, if it wasn't a crime or an offense or an illegal thing,
+if fraud wasn't illegal, then there wouldn't be a lawsuit. It is true
+
+ 283
+01:06:29,510 --> 01:06:41,896
+that when you make this illegal and then there's the fraud, you get the
+lawsuit, which is costly. So in a way, it's correct. But sort of the
+
+ 284
+01:06:41,916 --> 01:06:52,557
+bigger picture question that I had in mind is like, should fraud even be
+illegal? And if fraud was legal, there wouldn't be a lawsuit. So then
+
+ 285
+01:06:52,577 --> 01:06:57,981
+this cost wouldn't be there. So the lawsuit isn't an argument for making
+fraud illegal.
+
+ 286
+01:07:03,524 --> 01:07:13,631
+Let me see. Opportunity cost. So maybe the person has in mind something
+different, but think about the opportunity cost of money. The investor
+
+ 287
+01:07:13,651 --> 01:07:26,081
+could have invested somewhere else, the money. So that could partly
+be... a story, but really the CEO could take that money and invest it as
+
+ 288
+01:07:26,121 --> 01:07:36,769
+well in another place and get that return. So it's not clear that the
+opportunity cost is actually going to matter. If you sum up the total
+
+ 289
+01:07:37,370 --> 01:07:45,096
+cost and benefit in society, the CEO who steals the money can invest
+those in the stock market or something and get the return.
+
+ 290
+01:07:50,729 --> 01:07:53,252
+Let me see which one next I'm going to attack.
+
+ 291
+01:07:57,696 --> 01:08:01,540
+So trust. Many of you write trust.
+
+ 292
+01:08:05,184 --> 01:08:20,871
+And it's part of the story. It is correct. But trust is not a cost. Trust, I
+trust you, I don't trust you, doesn't really matter much unless there's
+
+ 293
+01:08:20,931 --> 01:08:33,918
+a reason I have to trust you. So the trust in itself is an abstract
+concept. It's not something that you can really count in euros or in
+
+ 294
+01:08:33,978 --> 01:08:46,907
+money. So trust is the correct answer. It's part of the answer, but it's
+not the actual cost. Because you have to think about, so let me tell you
+
+ 295
+01:08:46,947 --> 01:08:58,474
+what the trust story is. So if investors get their money stolen when they
+invest, they will not trust
+
+ 296
+01:08:59,815 --> 01:09:09,980
+CEOs or managers with their money anymore. So they are not going to be
+willing to invest. And that is probably what you have in mind here with
+
+ 297
+01:09:10,020 --> 01:09:19,529
+trust. So if there's a lot of fraud in society, investors won't trust
+anyone else with their money. And the problem is then that they won't
+
+ 298
+01:09:19,609 --> 01:09:32,794
+invest that money in firms. So the true cost that I forgot is... this
+misallocation of capital because if there's a lot of fraud in society,
+
+ 299
+01:09:32,894 --> 01:09:43,797
+investors won't invest their capital and capital won't go to the most
+productive use. And the channel is trust, but trust is not the cost. It's
+
+ 300
+01:09:43,857 --> 01:09:53,039
+the explanation, so it's the theory or the abstract concept that the
+actual, if you want to do a proper cost-benefit analysis and see what is
+
+ 301
+01:09:53,059 --> 01:10:01,100
+the cost of fraud, you have to think about how much will capital be
+misallocated and what is the cost of that for the growth of the economy
+
+ 302
+01:10:01,141 --> 01:10:09,746
+and so on. And probably that cost is very high. If firms can't raise
+capital from investors, if you have a good idea, you can't raise capital
+
+ 303
+01:10:09,766 --> 01:10:16,231
+because investors don't trust you because you can just defraud them.
+
+ 304
+01:10:19,473 --> 01:10:32,624
+So, as you see, cost-benefit analysis sounds very simple, but it's
+actually quite hard to get right. First, it's easy to not remember
+
+ 305
+01:10:33,505 --> 01:10:42,269
+certain costs or benefits that you should include. And second,
+sometimes you might have some very vague notion of what the cost is or use
+
+ 306
+01:10:42,289 --> 01:10:51,915
+some like – so when you're answering on the exam, trust as a cost, that's
+wrong. It's sort of perfectly fine here because I didn't tell you that
+
+ 307
+01:10:51,975 --> 01:11:06,745
+yet. But on the exam, if you say something like the cost is less trust in
+management of firms, that's not – A cost, the cost is sort of the actual
+
+ 308
+01:11:06,805 --> 01:11:19,554
+monetary or real cost that it leads to. So try, when we're doing the
+cost-benefit analysis, we are going to try to make the cost and the
+
+ 309
+01:11:19,594 --> 01:11:24,758
+benefits as concrete and real as possible. And that's not always easy.
+
+ 310
+01:11:32,281 --> 01:11:34,482
+Yeah. Any more comments or questions?
+
+ 311
+01:11:43,185 --> 01:11:52,668
+So the bottom line here is that fraud is costly to society. And because
+it's costly, it should be an offense. It should be illegal. And that is
+
+ 312
+01:11:52,688 --> 01:12:02,684
+sort of the justification for why fraud is at least a civil offense, if
+not a criminal offense. We're going to talk about why it should be
+
+ 313
+01:12:03,044 --> 01:12:06,845
+criminal offense and not just civil liability later.
+
+ 314
+01:12:16,889 --> 01:12:25,673
+So we see here how I frame it. It's sort of decreased trust in capital
+markets leading to misallocation of capital. And so it's the
+
+ 315
+01:12:25,713 --> 01:12:33,796
+misallocation of the capital that you count. Of course, it's hard to
+count, it's hard to know exactly how big that number is, but
+
+ 316
+01:12:36,838 --> 01:12:38,880
+that's the relevant cost to include.
+
+ 317
+01:12:43,043 --> 01:12:53,631
+Okay, so we are able to use economic theory to establish that fraud
+should be illegal. The more interesting question is how can we avoid and
+
+ 318
+01:12:53,671 --> 01:12:55,013
+prevent fraud from happening?
+
+ 319
+01:13:01,435 --> 01:13:14,048
+Okay, so I want to hear your thoughts on ways that we can prevent fraud. So
+you can talk to your neighbors a bit, and I want to see some hands. If you
+
+ 320
+01:13:14,088 --> 01:13:23,337
+want, when you raise your hand, if you want to answer in Norwegian, it's
+fine. I can translate to English. Are there many international
+
+ 321
+01:13:23,357 --> 01:13:35,989
+students in the room, by the way? Nobody? Okay. Still, there might be
+people watching the videos, but for your questions, you can perfectly
+
+ 322
+01:13:36,209 --> 01:13:38,150
+ask them in Norwegian. Thank you.
+
+ 323
+01:13:51,493 --> 01:13:52,574
+Thank you.
+
+ 324
+01:14:07,845 --> 01:14:07,925
+Yes.
+
+ 325
+01:14:46,806 --> 01:14:59,898
+Okay, so let's do it together. I'm going to aim for a list of four, five
+different ways. There's not only one way of fighting fraud. So what do
+
+ 326
+01:14:59,918 --> 01:15:00,798
+you have so far?
+
+ 327
+01:15:16,209 --> 01:15:28,573
+Yes. Yep, so... Making fraud illegal, for instance, is one way of
+fighting it. That in itself might not have an effect unless you try to
+
+ 328
+01:15:28,613 --> 01:15:33,155
+enforce it. But it's definitely part of the story.
+
+ 329
+01:15:37,518 --> 01:15:49,719
+Let me see if I... So sometimes even making something illegal could in
+itself reduce crime because people just, even if you don't punish it, it
+
+ 330
+01:15:49,759 --> 01:15:59,146
+could be sometimes that just the law in itself has some, we call it
+expressive power, that it has some effect even though it's not, even
+
+ 331
+01:15:59,166 --> 01:16:00,227
+though it's just on the paper.
+
+ 332
+01:16:03,949 --> 01:16:08,713
+More? Yep.
+
+ 333
+01:16:10,752 --> 01:16:23,385
+social sanctions for example a lot of countries cannot have self
+checkouts because people will steal anyways and it's the same laws but
+
+ 334
+01:16:23,505 --> 01:16:33,102
+it's much greater social sanctions for example Excellent. So
+
+ 335
+01:16:34,164 --> 01:16:40,055
+some kinds of norms or social norms against fraud. It doesn't have to...
+So if...
+
+ 336
+01:16:43,890 --> 01:16:56,665
+say my friends know that I'm defrauding people they might not invite me
+to dinner or like they might sort of object to it or excellent it's part of
+
+ 337
+01:16:56,705 --> 01:17:08,055
+the part of the reason why people follow rules are these social norms and
+So it's not something we're going to discuss a lot in this course because
+
+ 338
+01:17:08,115 --> 01:17:17,006
+it's kind of like hard to know exactly for an economist at least how these
+norms work and when they operate. I'm not going to give you a very precise
+
+ 339
+01:17:17,606 --> 01:17:20,610
+theory of that, but this is certainly part of the story. Mark?
+
+ 340
+01:17:31,944 --> 01:17:37,328
+Excellent. So we're going to talk a lot about that. More?
+
+ 341
+01:17:45,013 --> 01:17:49,696
+Excellent. So fines, punishments, basically.
+
+ 342
+01:17:52,879 --> 01:17:53,259
+Could
+
+ 343
+01:17:57,462 --> 01:17:59,143
+be fines or even imprisonment.
+
+ 344
+01:18:01,756 --> 01:18:11,322
+More ways. This is sort of like criminal
+
+ 345
+01:18:14,865 --> 01:18:15,285
+punishment.
+
+ 346
+01:18:21,149 --> 01:18:23,070
+More ways.
+
+ 347
+01:18:30,535 --> 01:18:30,675
+Yes.
+
+ 348
+01:18:37,325 --> 01:18:44,289
+Yeah, so probably education could be part of this thing that is a bit hard
+for me to
+
+ 349
+01:18:50,813 --> 01:18:58,818
+quantify. I mean, certainly it's a very important part of why we follow
+rules and how these norms are established, maybe through education.
+
+ 350
+01:19:02,921 --> 01:19:03,041
+Yeah.
+
+ 351
+01:19:07,370 --> 01:19:20,321
+There's one more that I wanted to have here, but I can also put it down
+myself. Any last ones? So maybe it's already, you think it's already
+
+ 352
+01:19:20,361 --> 01:19:23,404
+part of this, but sort of like there's also
+
+ 353
+01:19:26,026 --> 01:19:35,755
+civil liabilities there. so the investor can sue the CEO for damages, .
+
+ 354
+01:19:37,016 --> 01:19:48,387
+So that's one way to, that fraud can be, I mean, the management don't want
+to defraud the investors because they can get sued by the investors. And
+
+ 355
+01:19:48,427 --> 01:19:59,575
+it's a different mechanism from this criminal thing. And you need less
+amount of evidence, for instance. Criminal lawsuits are typically by
+
+ 356
+01:19:59,675 --> 01:20:06,500
+prosecutors, and these lawsuits are by the actual injured person, the
+investors.
+
+ 357
+01:20:12,112 --> 01:20:28,942
+There's one thing that is sort of part of this transparency issue is what
+I'm going to call non-legal sanctions or reputation. I mean, it's not
+
+ 358
+01:20:28,982 --> 01:20:39,305
+really here, and it's different from norms. It's basically if you as a
+CEO, you get people know that you have defrauded investors before,
+
+ 359
+01:20:39,765 --> 01:20:50,451
+you're probably not going to get the job as a CEO in the future. So there is
+some reputation mechanism here that makes it such that management,
+
+ 360
+01:20:50,491 --> 01:20:58,055
+they don't just steal the money because it's going to destroy their
+reputation and their career. It's not civil liability. It's not
+
+ 361
+01:20:58,656 --> 01:21:10,062
+criminal punishment. It's not really social sanctions. It's kind of
+like a reputation mechanism. And it works if, I mean, it has, there needs
+
+ 362
+01:21:10,082 --> 01:21:18,387
+to be a way of knowing that this fraud is going on for this to work. But of
+course, transparency also helps with civil liability and criminal
+
+ 363
+01:21:18,427 --> 01:21:18,827
+liability.
+
+ 364
+01:21:21,689 --> 01:21:33,575
+So we're going to talk about all these ways of fighting fraud and what is
+the best way of doing it. We're going to talk about why civil liability
+
+ 365
+01:21:33,695 --> 01:21:45,202
+might not be sufficient, why you actually need criminal liability on
+top of that. And we're going to talk about how to ensure transparency and
+
+ 366
+01:21:45,362 --> 01:21:58,407
+the role of auditors in discovering these frauds. And we're going to
+think about how auditors get incentives to actually discover frauds
+
+ 367
+01:21:58,787 --> 01:22:09,992
+and why it failed in the Wirecard case. So Wirecard operated over 10
+years doing this fraud and the auditors didn't discover or at least
+
+ 368
+01:22:10,132 --> 01:22:12,132
+claim they didn't discover this.
+
+ 369
+01:22:17,215 --> 01:22:25,976
+Okay. So to think about behavior and how the law, civil liability,
+criminal liability, and so on, influences behavior, we're going to
+
+ 370
+01:22:26,476 --> 01:22:36,201
+have this very simple, what I call legal incentives model. We're going
+to apply this to many different settings. It's a very simple model.
+
+ 371
+01:22:37,702 --> 01:22:48,905
+There's some B, which is the benefit model. in this case, the benefit of
+the CEO from the fraud, 100 in our numerical example. There's some
+
+ 372
+01:22:48,925 --> 01:22:59,571
+punishment, sanction S, could be a fine, could be damages in civil
+liability, and then there's the probability of detection.
+
+ 373
+01:23:05,193 --> 01:23:18,520
+So, for example, assume that The CEO can embezzle one million, but if he
+or she is caught, there's a fine of 10 million.
+
+ 374
+01:23:23,424 --> 01:23:28,308
+And then the CEO is going to do it or not, depending on the probability of
+getting caught.
+
+ 375
+01:23:33,893 --> 01:23:48,162
+So we're going to assume that people are rational, and risk neutral. In
+which case, you're going to imbecile if the benefit of doing so is higher
+
+ 376
+01:23:48,182 --> 01:23:59,411
+than the expected punishment. It's a simplification of reality, not
+everything that we do are like fully rational. And of course, people
+
+ 377
+01:23:59,752 --> 01:24:10,768
+might think about risk in a different way of just like multiplying the
+probability and the sanction. Typically, firms, we think, are
+
+ 378
+01:24:10,808 --> 01:24:22,855
+behaving in a way that they just look at the expected amount of costs and
+benefits because they can sort of engage in diversification in
+
+ 379
+01:24:22,915 --> 01:24:32,858
+different kinds of risks. So, like, all kinds of risks are, like...
+washes out, so they should care about expected value. But private
+
+ 380
+01:24:32,898 --> 01:24:44,665
+individuals and thinking about the punishment, potentially having to
+pay a 10 million fine could be worse than just 10% times 10 million. It
+
+ 381
+01:24:44,685 --> 01:24:56,005
+could be. So people usually are risk averse. We're going to assume for
+simplicity in the mat that people are risk neutral. But the only thing
+
+ 382
+01:24:56,045 --> 01:25:05,088
+that changes is if people are risk averse is that this is going to be
+higher. So the cost, you need less punishment to scare people away than
+
+ 383
+01:25:05,749 --> 01:25:13,591
+from what we do in the mat. So nothing else is going to change. What
+matters is still going to be the probability of getting caught and the
+
+ 384
+01:25:13,611 --> 01:25:16,732
+punishment and the benefit of doing the crime.
+
+ 385
+01:25:23,857 --> 01:25:43,451
+Okay, so a test for you. Let's assume that the CEO is risk neutral and the
+fraud could give one million euros and there's a 5% chance of getting
+
+ 386
+01:25:43,491 --> 01:25:55,803
+caught. How big does the fine need to be to make it not worthwhile for the
+CEO to do the investment? You can talk together if you want before you
+
+ 387
+01:25:56,163 --> 01:25:56,823
+submit your answer.
+
+ 388
+01:26:30,311 --> 01:26:32,332
+Thank you.
+
+ 389
+01:26:58,783 --> 01:26:59,264
+Thank you.
+
+ 390
+01:27:35,239 --> 01:27:38,280
+All right, so very good. You're
+
+ 391
+01:27:40,600 --> 01:27:54,233
+exactly right. If the fine is 20 million or above, then this risk neutral
+executive will not embezzle. Because then the expected punishment is
+
+ 392
+01:27:54,253 --> 01:28:07,645
+going to be more than one million. So 5% times 20 is one. So very simple
+math. This is the level of math that we require in this course, more or
+
+ 393
+01:28:07,685 --> 01:28:07,825
+less.
+
+ 394
+01:28:16,139 --> 01:28:27,263
+I don't think we need this question because you already answered this.
+So if the fine is only $10 million, then the correct answer is that the
+
+ 395
+01:28:27,563 --> 01:28:37,767
+executive will embezzle because the punishment is not high enough to
+deter the crime. Of course, if the CEO is risk-averse...
+
+ 396
+01:28:41,068 --> 01:28:51,596
+he or she might still decide not to do it. But if the CEO is risk neutral,
+then the answer is yes. So in order to deter this crime, we need to either
+
+ 397
+01:28:51,696 --> 01:29:03,579
+increase the probability of getting caught or the fine. And you already
+see that there's a problem here. Setting the fine at 10 million euro is
+
+ 398
+01:29:04,199 --> 01:29:15,186
+probably too high for any person to be able to pay. So you probably need to
+increase the probability of detection for this to work. Or just hope
+
+ 399
+01:29:16,046 --> 01:29:25,192
+that the executive is risk-averse or you have to impose prison
+sentences or something like that.
+
+ 400
+01:29:33,628 --> 01:29:44,197
+Okay, so this is just the math. So the expected profit of this crime is
+500,000 because one million minus the expected punishment is equal to
+
+ 401
+01:29:44,237 --> 01:29:44,377
+that.
+
+ 402
+01:29:49,801 --> 01:29:53,785
+Okay, so this is the risk aversion note that I just mentioned.
+
+ 403
+01:29:57,732 --> 01:30:03,815
+Right, so this very simple model tells us something that is very
+obvious, that there's going to be more crime when the probability of
+
+ 404
+01:30:03,855 --> 01:30:12,960
+detection is low, when the punishment is low, and when the profit from
+crime is high. So it's a very simple model, and we're going to use this
+
+ 405
+01:30:13,000 --> 01:30:23,823
+model throughout. The assumption is basically that people are
+rational. They respond to incentives. Some kinds of crimes maybe are
+
+ 406
+01:30:23,863 --> 01:30:35,812
+not that rational, like crimes done in effect or something. This theory
+might not apply well in those cases. But for economic crimes, I think
+
+ 407
+01:30:35,852 --> 01:30:43,517
+this model is probably, everyone will agree that this is more or less how
+the world works. Because when you're engaging in economic crimes like
+
+ 408
+01:30:43,557 --> 01:30:48,841
+fraud, you do have time to think about the consequences and the
+probability of getting caught and so on.
+
+ 409
+01:30:54,519 --> 01:31:02,124
+Okay, so in order to fight crime, you can either increase the
+probability of detection, increase the punishment, or you can
+
+ 410
+01:31:02,204 --> 01:31:15,591
+decrease the profits from crime. So can you think of any way of fighting
+crime in this way? So the first few ways are kind of obvious. The latter
+
+ 411
+01:31:15,631 --> 01:31:26,617
+way, maybe not that obvious. So can you think of a way to fight fraud by
+reducing the benefit of embezzling one million? You can talk to your
+
+ 412
+01:31:26,917 --> 01:31:32,701
+neighbor if you want. And I'm going to wait for a hand. Thank you.
+
+ 413
+01:31:42,563 --> 01:31:43,904
+Thank you.
+
+ 414
+01:32:12,969 --> 01:32:13,249
+All
+
+ 415
+01:32:17,474 --> 01:32:27,446
+right, so any ideas of a way to fight crime that is not increasing
+probability of getting caught, nor increasing the punishment, but to
+
+ 416
+01:32:27,506 --> 01:32:28,287
+reduce the profits?
+
+ 417
+01:32:43,022 --> 01:32:47,245
+So those who took my bachelor elective should know of one way, at least.
+
+ 418
+01:33:07,679 --> 01:33:11,922
+Or think of the benefit of those 1 million.
+
+ 419
+01:33:22,170 --> 01:33:33,203
+I can give the answer to you if you want, but last chance. So basically the
+idea is that you're making it hard to spend those money. So think about
+
+ 420
+01:33:33,223 --> 01:33:44,390
+anti-money laundering. Why do we have this? Why is money laundering
+illegal? Because we're thinking that if we make money laundering
+
+ 421
+01:33:44,530 --> 01:33:53,836
+illegal, it's going to be hard for the criminals to spend their money. So
+you can embezzle those one million, but you can't find a way of spending
+
+ 422
+01:33:53,916 --> 01:34:05,635
+it because of the AML rules of the banks. You can have those money in an
+account in whatever, Switzerland, but it's hard for you to spend that
+
+ 423
+01:34:05,695 --> 01:34:15,818
+money because the AML routines is going to catch you or something like
+that. So there are ways of fighting crime that is not by increasing the
+
+ 424
+01:34:16,298 --> 01:34:26,705
+probability of getting caught or the sanctions, but by reducing the
+ability of you to spend that proceeding from the crime. And, well, you
+
+ 425
+01:34:26,745 --> 01:34:36,648
+can think of other ways of doing it as well. So here's an article from
+Malaysia where they're discussing, like, making living beyond your
+
+ 426
+01:34:36,808 --> 01:34:47,730
+means an offense. Like, if you're spending more than you can sort of
+justify based on your official income, then that's an offense. I don't
+
+ 427
+01:34:47,750 --> 01:34:54,332
+think this law, type of law, is ever in place, but you can think of other
+ways of, like, making it hard to spend money that you have stolen.
+
+ 428
+01:35:01,052 --> 01:35:16,296
+Okay. So here's an example of how we can use cost-benefit analysis to
+think about what is a good or a bad way of fighting crime. So should police
+
+ 429
+01:35:16,396 --> 01:35:26,456
+wear body cameras? Well, it's costly to have these cameras. So say it's
+increasing the cost of policing by seven. but it's decreasing crime by,
+
+ 430
+01:35:26,496 --> 01:35:34,478
+I mean, it's very hard to get a number on that, of course, but assume that
+we can know how much they reduce crime and we can sort of value that
+
+ 431
+01:35:34,538 --> 01:35:45,662
+reduction in a monetary way, then we can sort of use that analysis to
+decide whether they should or should not pay for this technology.
+
+ 432
+01:35:48,383 --> 01:35:59,144
+And, well, the cost-benefit analysis in this case is that it's not worth
+it, Because the cost is higher than the benefit. So you can think of
+
+ 433
+01:35:59,864 --> 01:36:07,107
+applying cost-benefit analysis for different ways of fighting crime.
+Is this a good or a bad way of fighting crime? And you can think about what
+
+ 434
+01:36:07,207 --> 01:36:19,592
+is the efficient way of fighting fraud in this case. Maybe not the police
+camera is a good way of fighting fraud, but we can apply the same analysis
+
+ 435
+01:36:19,612 --> 01:36:20,873
+to ways of fighting fraud.
+
+ 436
+01:36:26,858 --> 01:36:38,168
+So according to cost-benefit analysis, the aim of criminal law is going
+to be to minimize the sum of the harm of the crime and the cost of
+
+ 437
+01:36:38,228 --> 01:36:47,316
+preventing it. So you have to think about not only the cost of the crime
+and we want to reduce it, but also the cost of actually preventing it.
+
+ 438
+01:36:51,060 --> 01:37:01,516
+And the consequence is that sometimes it might be beneficial to
+actually allow some crimes to happen because it's so costly to fight it.
+
+ 439
+01:37:02,617 --> 01:37:13,626
+Even though the crime is harmful, it's so costly to fight it, it's so
+difficult to detect it, that you just give up. And that saves money for
+
+ 440
+01:37:13,706 --> 01:37:14,087
+society.
+
+ 441
+01:37:20,452 --> 01:37:36,477
+All right. So, how are we going to cost to measure the social cost of the
+crime in order to know if it's worth it to fight it or not. So just this is
+
+ 442
+01:37:36,497 --> 01:37:45,745
+sort of like, if you understood what we already said, this is said
+before, this is going to be easy. But take some time to discuss this
+
+ 443
+01:37:45,765 --> 01:37:54,653
+before you answer. So the executive is embezzling one million. What is
+the cost of this crime? Is it one million more or less? It's hard to say.
+
+ 444
+01:38:02,032 --> 01:38:02,893
+Thank you.
+
+ 445
+01:38:19,318 --> 01:38:19,898
+Thank you.
+
+ 446
+01:38:49,231 --> 01:38:49,611
+Thank you.
+
+ 447
+01:39:30,613 --> 01:39:34,094
+Okay, so
+
+ 448
+01:39:35,695 --> 01:39:48,622
+nobody answered just exactly 1 million, which is good, so it's probably
+not the right answer, because as we already said, this 1 million is just a
+
+ 449
+01:39:48,662 --> 01:40:01,026
+transfer from the investor to the CEO. In the cost-benefit analysis,
+this is zero because it's just minus one million for one person and plus
+
+ 450
+01:40:01,106 --> 01:40:11,752
+one million for another person. And the actual cost of this crime is the
+misallocation of the capital. And most likely, the cost is higher than
+
+ 451
+01:40:11,832 --> 01:40:20,532
+one million. But, I mean, really it's not possible to say because it
+could also be smaller. Who knows? And it's very hard to... We're not
+
+ 452
+01:40:20,552 --> 01:40:31,739
+going in this course to be able to have a method of quantifying this. In
+practice, it's hard to quantify exactly what would be that cost. It's an
+
+ 453
+01:40:31,799 --> 01:40:41,286
+empirical question, how much one fraud is causing in misallocation of
+capital and what's the cost of that. But we need in this course to be able
+
+ 454
+01:40:41,326 --> 01:40:45,932
+to reason about what are the costs, even if we can't quantify them. Yes. I
+chose war because the question you were asking is the social costs. And
+
+ 455
+01:40:45,952 --> 01:40:52,440
+the first question
+
+ 456
+01:40:52,460 --> 01:40:56,145
+about a similar case was...
+
+ 457
+01:41:00,770 --> 01:41:09,674
+Great, okay, very good. So actually I'm using the social, so the social
+cost here means the sum of the cost in society, basically. And
+
+ 458
+01:41:14,196 --> 01:41:21,379
+when I used cost earlier, I probably also meant the social cost. So I
+didn't mean to make this a different question.
+
+ 459
+01:41:24,340 --> 01:41:35,907
+So by social cost, whenever I say social cost, I mean the sum of the cost in
+the society. And here, counting the benefit of the... And basically
+
+ 460
+01:41:35,947 --> 01:41:46,675
+taking into account the benefit as well. So, like, this one million is a
+benefit for the CEO and a cost for the investor, so that goes to zero. And
+
+ 461
+01:41:46,715 --> 01:41:46,895
+then
+
+ 462
+01:41:50,397 --> 01:41:52,819
+the remaining cost is the misallocation of capital.
+
+ 463
+01:41:57,823 --> 01:42:04,989
+So it's kind of... It maybe feels a bit weird that we should take into
+account the benefit for the criminal
+
+ 464
+01:42:07,673 --> 01:42:14,244
+because we don't want criminals to benefit in a sense. But the
+principled way of using cost-benefit analysis is that we take into
+
+ 465
+01:42:14,264 --> 01:42:21,927
+account the cost and the benefit for everyone, even though we don't like
+that person or whatever. We should take into account the benefit of the
+
+ 466
+01:42:21,948 --> 01:42:27,910
+crime. And if there are some crimes that are really beneficial for the
+criminals, maybe we should allow them to happen because it's good for
+
+ 467
+01:42:27,950 --> 01:42:38,356
+them. But of course, the reason we feel it's bad to count the benefit for
+the criminal is that We know that it's the benefit to give them
+
+ 468
+01:42:38,396 --> 01:42:47,682
+incentives to actually do the crime. So we might want to reduce this
+benefit through, like, say, anti-money laundering or something to
+
+ 469
+01:42:47,742 --> 01:43:00,747
+reduce the crime because the crime is harmful, not because we don't like
+the criminal. So we have to sort of... try to sort of detach ourselves
+
+ 470
+01:43:00,787 --> 01:43:12,430
+from the moral thinking and just like try to count the actual cost and the
+benefits in a principled way. And we care about everyone and we care
+
+ 471
+01:43:12,490 --> 01:43:20,373
+about people who suffer in prison, even though they did something bad.
+That's the stance of economists, at least.
+
+ 472
+01:43:26,933 --> 01:43:37,179
+um all right so i already said this so deterrence preventing crime is
+costly so probably the optimal level of crime in society is also
+
+ 473
+01:43:37,279 --> 01:43:47,004
+positive if we were to fight all crime in society it's going to be very
+costly in terms of policing and so on so we probably have to accept that in
+
+ 474
+01:43:47,045 --> 01:44:00,331
+the optimal society and efficient society there is going to be some
+crime probably that level is going to be low So this picture shows you how
+
+ 475
+01:44:00,371 --> 01:44:10,823
+it could be like. So here, the green line is the cost of enforcement, the
+cost of policing. The more effort you put in, the more is the cost for the
+
+ 476
+01:44:10,863 --> 01:44:20,589
+police and judges and whatever, the enforcement of the law. But of
+course, the more you enforce, the less crime there will be because the
+
+ 477
+01:44:20,629 --> 01:44:29,254
+probability of detection goes up. So as you increase, if you have zero
+enforcement, of course, there's going to be a lot of crime. And then by
+
+ 478
+01:44:29,354 --> 01:44:39,724
+increasing the enforcement effort, you reduce the number of crimes.
+But still there's going to be some crimes. At one point, the cost of doing
+
+ 479
+01:44:39,744 --> 01:44:46,796
+more enforcement is not going to be worth it. Because there are some
+crazy people who are going to engage in crime almost no matter what. Or
+
+ 480
+01:44:48,139 --> 01:44:55,331
+some people who are very good at hiding their crimes or something like
+that. So there's going to be some optimal level of crime in society.
+
+ 481
+01:44:56,453 --> 01:44:57,575
+Probably that level is low.

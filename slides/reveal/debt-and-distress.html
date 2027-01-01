@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debt and Distress</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/distress-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tr">
+        <div class="course">Corporate Governance</div>
+        <h1>Debt and Distress</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#debt-and-distress">Chapter 19: Debt and Distress</a></h2></section>
+
+    <!-- ===== OPENER — the problem: Seadrill in distress (boom -> bust -> debt wall -> headline -> poll) ===== -->
+
+    <!-- S1 — meet Seadrill: who it is + the rig types it owns -->
+    <section>
+      <h2>Seadrill</h2>
+      <p>One of the world's largest offshore drilling contractors, controlled by <strong>John Fredriksen</strong>. It owns mobile rigs and operates them — drilling wells for oil companies under contract, paid a day-rate.</p>
+      <div class="cols" style="margin-top:.4em">
+        <div style="flex:1;text-align:center">
+          <img src="assets/rig-drillship.jpg" alt="A drillship: a ship-shaped vessel with a tall central drilling derrick over a moonpool." style="width:100%;height:230px;object-fit:cover;border-radius:8px">
+          <p><strong>Drillship</strong><br><span style="color:var(--muted)">deepwater</span></p>
+        </div>
+        <div style="flex:1;text-align:center">
+          <img src="assets/rig-semisub.jpg" alt="A semi-submersible rig: a platform deck on thick columns standing on submerged pontoons." style="width:100%;height:230px;object-fit:cover;border-radius:8px">
+          <p><strong>Semi-submersible</strong><br><span style="color:var(--muted)">harsh environment</span></p>
+        </div>
+        <div style="flex:1;text-align:center">
+          <img src="assets/rig-jackup.jpg" alt="A jack-up rig: a boxy hull raised above the waves on three tall lattice legs jacked down onto the seabed, with drilling derricks and a cantilever on deck." style="width:100%;height:230px;object-fit:cover;border-radius:8px">
+          <p><strong>Jack-up</strong><br><span style="color:var(--muted)">shallow water</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- S1b — "An Empire Built on Debt": the real SEC 20-F FY2013 balance sheet + leverage bar + money-flow diagram -->
+    <section>
+      <h2>An Empire Built on Debt</h2>
+      <div class="cols" style="align-items:center">
+        <div style="flex:0 0 33%">
+          <figure class="img-omitted" data-file="seadrill-balancesheet-2013.png" aria-label="The asset side of Seadrill Limited's consolidated balance sheet from its SEC Form 20-F for 2013 (US$ millions): drilling units 17,193 and newbuildings 3,419 dominate the non-current assets; total assets 26,300."><figcaption>Image omitted in the open version · Seadrill 2013 annual report</figcaption><!--teach:img <img src="assets/seadrill-balancesheet-2013.png" alt="The asset side of Seadrill Limited's consolidated balance sheet from its SEC Form 20-F for 2013 (US$ millions): drilling units 17,193 and newbuildings 3,419 dominate the non-current assets; total assets 26,300." style="max-height:540px;max-width:100%"> --></figure>
+        </div>
+        <div style="flex:1">
+          <img src="assets/seadrill-leverage.png" alt="Bar showing Seadrill's 26.3 billion dollars of assets at end-2013 financed by 14.9bn of debt, 3.2bn of other liabilities and only 8.2bn of equity; plus 7.7bn more rigs on order." style="max-width:100%">
+          <svg viewBox="0 0 780 250" style="max-width:100%;max-height:270px;margin-top:.5em" xmlns="http://www.w3.org/2000/svg" font-family="inherit" role="img" aria-label="Money-flow diagram: banks and bondholders lend cash to Seadrill, which pays it to shipyards (Samsung, Daewoo) to buy rigs; Seadrill keeps the rigs and owes the lenders debt plus interest.">
+            <defs>
+              <marker id="ag" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0f9d78"/></marker>
+              <marker id="ar" markerWidth="9" markerHeight="9" refX="1" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b3261e"/></marker>
+            </defs>
+            <rect x="10" y="70" width="180" height="80" rx="12" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+            <text x="100" y="104" text-anchor="middle" font-weight="700" fill="#12508f" font-size="19">Banks &amp;</text>
+            <text x="100" y="128" text-anchor="middle" font-weight="700" fill="#12508f" font-size="19">bondholders</text>
+            <rect x="300" y="70" width="180" height="80" rx="12" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+            <text x="390" y="106" text-anchor="middle" font-weight="700" fill="#12508f" font-size="21">Seadrill</text>
+            <text x="390" y="130" text-anchor="middle" fill="#5c6070" font-size="15">keeps the rigs</text>
+            <rect x="590" y="70" width="180" height="80" rx="12" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+            <text x="680" y="104" text-anchor="middle" font-weight="700" fill="#12508f" font-size="19">Shipyards</text>
+            <text x="680" y="128" text-anchor="middle" fill="#5c6070" font-size="14">Samsung · Daewoo</text>
+            <line x1="192" y1="110" x2="297" y2="110" stroke="#0f9d78" stroke-width="3" marker-end="url(#ag)"/>
+            <text x="244" y="98" text-anchor="middle" fill="#0f9d78" font-weight="700" font-size="15">$ loans &amp; bonds</text>
+            <line x1="482" y1="110" x2="587" y2="110" stroke="#0f9d78" stroke-width="3" marker-end="url(#ag)"/>
+            <text x="534" y="98" text-anchor="middle" fill="#0f9d78" font-weight="700" font-size="15">$ buys rigs</text>
+            <path d="M390,150 L390,208 Q390,230 368,230 L132,230 Q110,230 110,208 L110,168" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#ar)"/>
+            <text x="245" y="222" text-anchor="middle" fill="#b3261e" font-weight="700" font-size="16">owes debt + interest</text>
+          </svg>
+        </div>
+      </div>
+      <p class="src">Source: Seadrill Limited, SEC Form 20-F (FY2013) — consolidated balance sheet, US$ millions</p>
+      <aside class="notes">
+        FY2013 20-F (CIK 1351413): total assets $26,300m; total interest-bearing debt ~$14,936m (LT debt 11,900 + LT related-party 1,415 + current portion 1,566 + ST related-party 55); total equity $8,202m (incl. $690m NCI). Newbuild commitments note: 24 contracts (4 semisubs, 12 jack-ups, 8 drillships), $7,683m total.
+        CAVEAT (book vs market): BOOK equity actually stayed POSITIVE (~$8–10bn) through end-2016 — impairments lagged and debt was even paid down ($14.9bn→$9.8bn). The wipeout was ECONOMIC/market (rig values fell far below book) + a LIQUIDITY/maturity wall (couldn't refinance as day-rates collapsed). So this slide makes the LEVERAGE point; "underwater" is the economic-value model in Beat 2 — don't claim the book showed insolvency.
+      </aside>
+    </section>
+
+    <!-- S2 — the bust: oil + day rates collapse (house-style chart) + the era's phrase -->
+    <section>
+      <h2>Then the Market Collapsed</h2>
+      <img src="assets/seadrill-collapse.png" alt="Line chart, 2013–2021. Brent crude (grey) falls from about $109/bbl in 2013 to the $40s by 2016; ultra-deepwater drillship leading-edge day rates (blue) collapse from about $620,000/day in 2013 to about $150,000/day by 2018 and stay there." style="max-width:100%;max-height:500px">
+      <p>Oil crashed; drilling demand with it. Rig day rates fell from <strong>~$600k</strong> to <strong>~$150k</strong> a day — "<strong>the mother of all downturns</strong>."</p>
+      <p class="src">Day rates: indicative industry leading-edge estimates · Brent: annual averages · quote attributed to Seadrill management, bankruptcy-era coverage</p>
+      <aside class="notes">VERIFY exact speaker + date of "mother of all downturns" before relying on it on-slide (widely used across offshore drilling execs in 2017; WorkBoat/Bloomberg attribute it to Seadrill's CEO). Chart figures are indicative — shape over precision; day-rate series is leading-edge UDW drillship, Brent is annual average.</aside>
+    </section>
+
+    <!-- S3 — the debt wall: billions maturing that couldn't be refinanced (real 20-F maturity schedule) -->
+    <section>
+      <h2>The Debt Came Due</h2>
+      <img src="assets/seadrill-debtwall.png" alt="Bar chart of Seadrill's scheduled debt repayments as of end-2016: $3.2bn due in 2017 (marked 'due now'), $2.5bn in 2018, $2.9bn in 2019, $1.0bn in 2020 — about $9.6bn total, all falling due within four years." style="max-width:100%;max-height:440px">
+      <p>Loans you would normally just <strong>roll over</strong> — but no one refinances a driller in freefall.</p>
+      <p class="src">Source: Seadrill Limited, SEC Form 20-F (FY2016) — scheduled debt maturities, US$bn</p>
+      <aside class="notes">FY2016 20-F (CIK 1351413), Long-term debt note (Debt Maturity table): principal due 2017 $3,230m · 2018 $2,480m · 2019 $2,893m · 2020 $1,005m · 2021+ $0 · total $9,608m. Interest expense 2016 ~$412m net. The point: ~$3.2bn was due in 2017 that Seadrill could not refinance as the market collapsed — that wall triggered the Sept-2017 Chapter 11. (Don't get into the restructuring details here — that's the poll + later beats.)</aside>
+    </section>
+
+    <!-- S4 — a period news headline (DN, 13 Sep 2017). Headline+lede only; no wipeout detail (that's Beat 5). -->
+    <section>
+      <figure class="img-omitted" data-file="seadrill-headline.png" aria-label="Dagens Næringsliv headline, 13 September 2017: 'Seadrill bekrefter ny omfattende redningsplan' (Seadrill confirms a major new rescue plan). Standfirst: John Fredriksen's company Seadrill has long been heading toward bankruptcy; now it finally presents a restructuring plan."><figcaption>Image omitted in the open version · Screenshot: news headline</figcaption><!--teach:img <img src="assets/seadrill-headline.png" alt="Dagens Næringsliv headline, 13 September 2017: 'Seadrill bekrefter ny omfattende redningsplan' (Seadrill confirms a major new rescue plan). Standfirst: John Fredriksen's company Seadrill has long been heading toward bankruptcy; now it finally presents a restructuring plan." style="max-width:92%;max-height:440px">
+      <p class="src">Dagens Næringsliv, 13. september 2017 — <em>"Seadrill has long been heading toward bankruptcy."</em></p> --></figure>
+    </section>
+
+    <!-- Opener framing question — scenario + A/B/C options + prompt, ALL on one slide (merged the former
+         "What Should Happen?" slide in). Replaces the old gut-vote poll; full exam set at the deck end. -->
+    <section>
+      <h2>Practice Exam Question: What Should Happen?</h2>
+      <p style="max-width:1020px;margin:0 auto .1em">Seadrill owes far more than its rigs are now worth, and will likely be unable to pay as the debts come due. Three things could be done:</p>
+      <div class="cols" style="align-items:flex-start;max-width:1120px;margin:.35em auto;text-align:left;font-size:.9em">
+        <div style="flex:1">
+          <h3>A · Close it</h3>
+          <p>Sell the rigs and pay out the proceeds to those it owes, in order of priority.</p>
+        </div>
+        <div style="flex:1">
+          <h3>B · Hand it to the lenders</h3>
+          <p>Cancel the debts for ownership — the lenders become the new owners and the business keeps running.</p>
+        </div>
+        <div style="flex:1">
+          <h3>C · Give it time</h3>
+          <p>Leave the current owners in charge to try to trade their way out.</p>
+        </div>
+      </div>
+      <p style="max-width:1020px;margin:.1em auto 0">Which factors determine the best option?</p>
+      <p style="margin-top:.35em"><em>Discuss using economic theory.</em></p>
+      <aside class="notes">Scenario + A/B/C + prompt on ONE slide (merged in the former "What Should Happen?" slide). Replaces the old opener gut-vote; a government bailout is a separate question at the deck end. Good-answer sketch (plan doc): A vs B turns on going-concern vs liquidation value (owners wiped under A &amp; B → they push for C); danger of C = underwater owners gamble with the creditors' money (risk-shifting); B puts the residual claimants (creditors) in charge. Posed open to avoid telegraphing; the deck then answers it — Beat 2 takes C, Beat 3 takes A &amp; B.</aside>
+    </section>
+
+    <!-- Commit step: students pick A/B/C and write one argument before the reveal. Keep results hidden (R) during discussion. -->
+    <section><div class="pollmount" data-poll="seadrill_distress_choice"></div></section>
+
+    <section class="center"><h2>Worked solution</h2></section>
+
+    <!-- =============================================================================
+         Q1 WORKED SOLUTION — Beat 2 (option C = gambling) then Beat 3 B3.1–B3.4 (options A & B).
+         Risk-shifting / "gambling for resurrection" (the worked example)
+         ============================================================================= -->
+
+    <!-- B0 — name the frameworks before working the options (canonical labels from the foundations toolkit). -->
+    <section>
+      <h2>The Frameworks</h2>
+      <ul style="max-width:1020px;margin:.5em auto;text-align:left">
+        <li><strong>Cost&ndash;Benefit Analysis</strong> &mdash; the best option maximizes total value: here, <strong>firm value</strong>.</li>
+        <li><strong>Legal Incentives Model</strong> &mdash; what are the incentives of shareholders under C?</li>
+        <li><strong>Transaction costs</strong></li>
+      </ul>
+      <aside class="notes">The three canonical frameworks (foundations toolkit) that structure this worked solution. COST–BENEFIT ANALYSIS: the normative criterion — the best option maximizes total value; here "value" is firm value (fleet + contracts), bracketing third-party externalities (jobs, suppliers, the town). The options differ in real firm value (gambling destroys ~0.6; closing vs keeping differ by transaction costs), not merely in who gets the slices. LEGAL INCENTIVES MODEL: which option gets chosen depends on the decider's incentives — underwater shareholders gamble (Beat 2), creditors as residual claimant are aligned (Beat 3). TRANSACTION COSTS (the Coasean benchmark): closing loses going-concern value + risks misallocation in a fire sale (the price cut itself is only a transfer); keeping it running costs coordination + lost operating expertise — the lower cost decides A vs B.</aside>
+    </section>
+
+    <!-- B2.1 — divider: option C -->
+    <section class="center"><h2>Option C: Give the Shareholders More Time?</h2></section>
+
+    <!-- B2.3 — the idle fleet: labeled diptych, the two ways to wait (no numbers yet). -->
+    <section>
+      <h2>The Rigs Sit Idle. Now What?</h2>
+      <img src="assets/rig-choice-diptych-labeled.jpg" alt="Two photos of the same semi-submersible rig. Left, labelled COLD-STACK: the rig laid up in a calm fjord — crew stood down and systems shut to cut the cash burn, but kept for later. Right, labelled WARM-STACK: the same rig lit, crewed and operating with a supply vessel alongside — at about $25,000 per day per rig." style="max-width:100%;max-height:520px">
+      <aside class="notes">Warm-stacking a floater ≈ $25–40k/day (crew retained, systems live, class kept, can mobilize in weeks); cold-stacking ≈ $3–7k/day but reactivation costs $10–100m + months. Keeping ~20 idle floaters warm for ~2 years ≈ ~$0.4bn of cash burn. Operators prefer ready, recently-operated rigs → a warm rig is first in line for the first (richest) contracts in a sharp upturn; a cold rig misses the window.</aside>
+    </section>
+
+    <!-- B2.4 — firm value by oil scenario: the BASE of the Who-Gets-What table.
+         The next two slides GROW this same table (add the split rows, then the expected rows).
+         Scenario rows are shaded group headers carrying firm value; sub-rows add the split.
+         Debt $6bn; equity = max(firm value − 6, 0); creditors = min(firm value, 6). -->
+    <section>
+      <h2>Cold-Stack, or Warm-Stack?</h2>
+      <img src="assets/rig-choice-diptych-labeled.jpg" alt="The same two rigs: left COLD-STACK (laid up), right WARM-STACK (lit and crewed)." style="max-width:100%;max-height:300px">
+      <table style="margin:.4em auto 0;max-width:1000px;font-size:.88em">
+        <thead><tr><th style="text-align:left">$bn</th><th style="white-space:nowrap">Cold-stack</th><th style="white-space:nowrap">Warm-stack</th></tr></thead>
+        <tbody>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price quickly recovers (20%)</td><td style="font-weight:700;background:var(--card)">6</td><td style="font-weight:700;background:var(--card)">9</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price stays low (80%)</td><td style="font-weight:700;background:var(--card)">4.5</td><td style="font-weight:700;background:var(--card)">3</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Expected value</td><td style="font-weight:700;background:var(--card)">4.8</td><td style="font-weight:700;background:var(--card)">4.2</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.9em;margin:.4em auto 0">Firm value (in $bn). Assume Seadrill owes <strong>$6bn</strong> to its creditors.</p>
+      <aside class="notes">Firm value = fleet + contracts, before splitting equity vs creditors. Cold-stack = cheap wait, slow to restart; warm-stack burns ~$0.4bn over ~2 yrs to stay first in line for the richest contracts in a spike. EV: cold = 0.2×6 + 0.8×4.5 = 4.8; warm = 0.2×9 + 0.8×3 = 4.2 — warming destroys ~0.6. The next two slides add who gets each slice.</aside>
+    </section>
+
+    <!-- B2.5 — SAME table, now with the shareholder/creditor split added under each oil state. Image shrinks. -->
+    <section>
+      <h2>Who Gets What?</h2>
+      <img src="assets/rig-choice-diptych-labeled.jpg" alt="The same two rigs: left COLD-STACK (laid up), right WARM-STACK (lit and crewed)." style="max-width:100%;max-height:120px">
+      <table style="margin:.3em auto 0;max-width:1000px;font-size:.82em">
+        <thead><tr><th style="text-align:left">$bn</th><th style="white-space:nowrap">Cold-stack</th><th style="white-space:nowrap">Warm-stack</th></tr></thead>
+        <tbody>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price quickly recovers (20%)</td><td style="font-weight:700;background:var(--card)">6</td><td style="font-weight:700;background:var(--card)">9</td></tr>
+          <tr><td style="text-align:left">Shareholders</td><td>0</td><td>3</td></tr>
+          <tr><td style="text-align:left">Creditors</td><td>6</td><td>6</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price stays low (80%)</td><td style="font-weight:700;background:var(--card)">4.5</td><td style="font-weight:700;background:var(--card)">3</td></tr>
+          <tr><td style="text-align:left">Shareholders</td><td>0</td><td>0</td></tr>
+          <tr><td style="text-align:left">Creditors</td><td>4.5</td><td>3</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Expected value</td><td style="font-weight:700;background:var(--card)">4.8</td><td style="font-weight:700;background:var(--card)">4.2</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.9em;margin:.3em auto 0">In each state, shareholders get what's left after the <strong>$6bn</strong> of debt.</p>
+      <aside class="notes">Recover (20%): cold firm 6 → SH 0 / Cr 6; warm firm 9 → SH 3 / Cr 6 (creditors capped at the $6bn owed, so warm's extra $3bn is ALL equity's). Stay low (80%): cold firm 4.5 → SH 0 / Cr 4.5; warm firm 3 → SH 0 / Cr 3 (warm's $1.5bn shortfall is ALL the creditors'). Upside → shareholders, downside → creditors.</aside>
+    </section>
+
+    <!-- B2.6 — SAME table again, now with the expected-value rows appended; the risk-shift conclusion. -->
+    <section>
+      <h2>Who Gets What?</h2>
+      <table style="margin:.1em auto 0;max-width:1000px;font-size:.8em">
+        <thead><tr><th style="text-align:left">$bn</th><th style="white-space:nowrap">Cold-stack</th><th style="white-space:nowrap">Warm-stack</th></tr></thead>
+        <tbody>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price quickly recovers (20%)</td><td style="font-weight:700;background:var(--card)">6</td><td style="font-weight:700;background:var(--card)">9</td></tr>
+          <tr><td style="text-align:left">Shareholders</td><td>0</td><td>3</td></tr>
+          <tr><td style="text-align:left">Creditors</td><td>6</td><td>6</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Oil price stays low (80%)</td><td style="font-weight:700;background:var(--card)">4.5</td><td style="font-weight:700;background:var(--card)">3</td></tr>
+          <tr><td style="text-align:left">Shareholders</td><td>0</td><td>0</td></tr>
+          <tr><td style="text-align:left">Creditors</td><td>4.5</td><td>3</td></tr>
+          <tr><td style="text-align:left;font-weight:700;background:var(--card)">Expected value</td><td style="font-weight:700;background:var(--card)">4.8</td><td style="font-weight:700;background:var(--card)">4.2</td></tr>
+          <tr><td style="text-align:left">Shareholders</td><td>0</td><td>0.6</td></tr>
+          <tr><td style="text-align:left">Creditors</td><td>4.8</td><td>3.6</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.9em;margin:.3em auto 0">Shareholders get <strong>more</strong> from warm-stacking ($0.6bn vs $0) &mdash; so they <strong>choose to warm-stack, even though it destroys firm value</strong> ($4.8bn &rarr; $4.2bn). Its upside is theirs; its downside falls on the creditors.</p>
+      <aside class="notes">Expected value = 0.2 × recover + 0.8 × stay-low. Firm: cold 4.8 vs warm 4.2 — warming destroys 0.6. Shareholders: 0 vs 0.6; creditors: 4.8 vs 3.6. So equity gambles ($0 → $0.6bn) even though it destroys value, because creditors eat the loss (1.2 = 0.6 handed to equity + 0.6 destroyed). Warm-stacking only creates value above p* = 1/3 (9p+3(1−p) = 6p+4.5(1−p)); at our 20% it is value-destroying, yet equity picks it anyway. All figures $bn.</aside>
+    </section>
+
+    <!-- B2.7 — capstone: the general principle (gambling for resurrection / risk-shifting). -->
+    <section>
+      <h2>Gambling for Resurrection</h2>
+      <p>When a firm is worth less than it owes, limited liability turns its shareholders into gamblers: they keep the <strong>upside</strong> of any risk, while the creditors bear the <strong>downside</strong>.</p>
+      <p>So they take bets that <strong>destroy value on average</strong> &mdash; heads the shareholders win, tails the creditors lose.</p>
+      <aside class="notes">The general result (risk-shifting / asset substitution): once a firm's value is near or below its debt, limited liability makes shareholders prefer risk — even bets with negative expected value — because they capture the gains while creditors absorb the losses. The expected loss is irrelevant to equity: its downside is already capped at zero, so only the upside moves it. This is WHY creditors demand protection (covenants, security, control) — Practice Exam Question 2 next — and why control passes to creditors in bankruptcy once equity is wiped.</aside>
+    </section>
+
+    <!-- =============================================================================
+         BEAT 3 — the other two options: close (A) vs keep running under the lenders (B).
+         Transaction-cost comparison (the Coasean half of the worked solution) → who controls
+         → priority → then the EX-ANTE pivot: the relocated lend poll + covenants/security.
+         ============================================================================= -->
+
+    <!-- B3.1 — callback to the opener with option C struck: gambling rules C out, so it's A vs B. -->
+    <section>
+      <h2>Practice Exam Question: What Should Happen?</h2>
+      <p style="max-width:1020px;margin:0 auto .1em">Seadrill owes far more than its rigs are now worth, and will likely be unable to pay as the debts come due. Three things could be done:</p>
+      <div class="cols" style="align-items:flex-start;max-width:1120px;margin:.35em auto;text-align:left;font-size:.9em">
+        <div style="flex:1">
+          <h3>A · Close it</h3>
+          <p>Sell the rigs and pay out the proceeds to those it owes, in order of priority.</p>
+        </div>
+        <div style="flex:1">
+          <h3>B · Hand it to the lenders</h3>
+          <p>Cancel the debts for ownership — the lenders become the new owners and the business keeps running.</p>
+        </div>
+        <div style="flex:1;color:var(--bad)">
+          <h3 style="color:var(--bad);text-decoration:line-through">C · Give it time</h3>
+          <p style="color:var(--bad);text-decoration:line-through">Leave the current owners in charge to try to trade their way out.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- B3.2 — the transaction-cost comparison, as a cost–benefit analysis (Coasean). -->
+    <section>
+      <h2>Should Creditors Run the Firm?</h2>
+      <p>Equity is wiped &mdash; the firm's value is now the <strong>creditors'</strong>, so they'll choose whatever <strong>preserves the most value</strong>.</p>
+      <p>Both routes deploy the same rigs; what differs is the <strong>transaction costs</strong> each one incurs. Pick the route with the <strong>lower</strong> ones:</p>
+      <table style="max-width:900px;margin:.4em auto 0;font-size:.9em">
+        <thead><tr><th>Costs of closing it</th><th>Costs of creditors running it</th></tr></thead>
+        <tbody>
+          <tr>
+            <td style="text-align:left"><ul style="margin:.2em 0"><li>Rigs may not reach their best use (buyers also distressed)</li><li>Worth less in pieces (lost going-concern value)</li></ul></td>
+            <td style="text-align:left"><ul style="margin:.2em 0"><li>Coordinating many lenders</li><li>Losses from poor decisions (creditors are not drillers)</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <aside class="notes">Framework: Transaction costs (the Coasean benchmark) — the rigs should reach their highest-value use; what differs between selling on the market and keeping it under new (creditor) ownership is the transaction cost of each route, so choose the lower. COSTS OF CLOSING: a low fire-sale price is in itself a transfer to the buyer, not a social cost; the real loss is MISALLOCATION — when every potential buyer is also distressed, the rigs may not reach their highest-value user and sit idle or go to a lower-value use — plus the loss of GOING-CONCERN value (a business's worth as a living, operating whole: fleet + crew + contracts working together, exceeding the rigs sold off separately) and the transaction costs of the sale; introduce going-concern here. COSTS OF CREDITORS RUNNING IT: coordinating many dispersed lenders (banks, bondholders) + the losses from poor operating decisions by owners who are not drillers — the cost is the value lost to wrong decisions, not the lack of expertise itself. The crash lowers both liquidation and going-concern value about equally, so the market level is a common factor, not the deciding margin.</aside>
+    </section>
+
+    <!-- =============================================================================
+         Reorganized 2026-10-18 (Henrik): the deck is FOUR practice exam questions, each
+         posed then worked out. Q1 "What should happen?" + its worked solution = the opener
+         slide + Beats 2–3 above. Below: Q2 lender protection, Q3 court power, Q4 controller
+         rescue — each question then its worked solution. Then optional bonus questions.
+         ============================================================================= -->
+
+    <!-- Reflective poll closing Q1: who should the law put in charge? (keep results hidden during discussion) -->
+    <section><div class="pollmount" data-poll="seadrill_who_decides"></div></section>
+
+    <!-- Answer to the who-decides poll: the residual claimant (creditors) is the value-aligned decider. -->
+    <section>
+      <h2>Our Answer: The Creditors</h2>
+      <p>Once equity is wiped, the creditors' claim is on the <strong>entire firm</strong> &mdash; they bear the full gain or loss of every choice.</p>
+      <p>So their incentive is to pick whatever <strong>maximizes firm value</strong>: liquidate it, run it, or give current management a little more time &mdash; whichever is worth most.</p>
+      <aside class="notes">The residual claimant should decide: whoever holds the claim on the whole firm internalizes its full value, so their self-interested choice is the value-maximizing one. Not the shareholders — underwater, they gamble (Beat 2). A court is the neutral forum that enforces the rules and the no-worse-than-liquidation floor, but the value-aligned economic decider is the residual claimant — now the creditors. Note this cuts the other way too: give-management-time is fine IF the creditors, who bear the downside, judge it value-maximizing — unlike leaving wiped-out shareholders in charge.</aside>
+    </section>
+
+    <!-- ===== PRACTICE EXAM QUESTION 2 — a lender protecting itself (concrete: lending to Seadrill) ===== -->
+    <section>
+      <h2>Practice Exam Question: A Promise in the Loan</h2>
+      <p style="max-width:1000px;margin:0 auto">Fredriksen's lenders fear that if rig prices fall and the company gets <strong>close to the point where it cannot pay</strong>, its owners — with <em>limited liability</em> — will take <strong>large risks</strong> with the borrowed money. He is considering offering a term in the loan agreement (a <em>covenant</em>): if the rigs' market value ever falls below, say, <strong>125% of the loan</strong>, the company must <strong>post more cash or repay part of the loan</strong> — and if it cannot, the whole loan <strong>falls due at once</strong> and the lender can step in.</p>
+      <p style="max-width:1000px;margin:.5em auto"><strong>Should he offer such a term?</strong></p>
+      <p style="margin-top:.35em"><em>Discuss using economic theory.</em></p>
+      <aside class="notes">One concrete lever (an asset-cover / minimum-value covenant), borrower-framed — tests reasoning about a trade-off, not a menu of real instruments. Limited liability + the gamble are the PREMISE. Good-answer sketch: GAIN — security fixes priority but not value, so a secured lender's real exposure is the rig falling below the loan; this covenant forces an early reckoning (top up / repay / accelerate), capping the gamble-for-resurrection and keeping the loan over-collateralised → lower expected loss → the owner borrows at a lower rate, a cost they bear otherwise (Legal Incentives Model: limited liability lowers the loss the owner bears; + commitment / state-contingent control). COST — the trigger is blunt: a price fall trips it whether it reflects gambling or bad luck (common market factor, cf. Q1), so it can force a top-up or fire-sale at the worst moment, turning a survivable dip into forced distress; plus monitoring/valuation cost. VERDICT — conditional: offer it when the rate saving outweighs the forced-distress risk. (Debt-limit covenant is a weaker fit here: with first-priority security, junior new debt doesn't erode the queue, and the Q1 gamble needed no new debt.)</aside>
+    </section>
+    <!-- Q2 — outline of solution only; full worked solution lives in the book (deployed ch.19). -->
+    <section>
+      <h2>Outline of Solution</h2>
+      <p style="max-width:1040px;margin:0 auto .2em">Offer the covenant if it grows the <strong>pie</strong> &mdash; the total value to the owner and the lenders together. The interest rate just splits that pie, so they can set the loan terms to leave <strong>both sides better off</strong>.</p>
+      <div class="cols" style="align-items:flex-start;max-width:820px;margin:.5em auto;text-align:left">
+        <div style="flex:1">
+          <h3>Benefits</h3>
+          <ul>
+            <li>Caps gambling</li>
+            <li>Value saved</li>
+          </ul>
+        </div>
+        <div style="flex:1">
+          <h3>Costs</h3>
+          <ul>
+            <li>False triggers</li>
+            <li>Fire-sales</li>
+            <li>Valuation cost</li>
+          </ul>
+        </div>
+      </div>
+      <p style="max-width:1040px;margin:.2em auto">Frameworks: <strong>Cost&ndash;Benefit Analysis</strong> (is the pie bigger?) and the <strong>Legal Incentives Model</strong> (the covenant curbs the gamble).</p>
+      <p style="margin-top:.3em"><a href="https://hsigstad.github.io/economic-analysis-of-law/book.html#exam-q-debt-distress-eq2" target="_blank" rel="noopener">Full solution in the book &rarr;</a></p>
+      <aside class="notes">Outline only — the full worked solution is the filed question (asset_cover_covenant.org, book id debt-distress-eq2). Plain-language core: offer it iff it increases total value (owner + lenders); the interest rate is a TRANSFER, so a competitive lender passes the net saving back and both end up better off — the owner therefore wants the efficient term. Benefits: caps the gamble-for-resurrection (Legal Incentives Model) → real value not burned. Costs: blunt trigger fires on bad luck too (forced fire-sale at the bottom) + the cost of valuing the rigs. Verdict is conditional: offer it when the value saved beats the forced-distress risk.</aside>
+    </section>
+    <!-- ===== PRACTICE EXAM QUESTION 3 — the controller's rescue (Seadrill 2017); self-contained for group work ===== -->
+    <!-- NB: former Q3 "Is the Court's Power Needed?" parked in docs/ch19_slide_plan.md (2026-10-18) -->
+    <!-- NB: former Q4 (controller rescue) is now Q3 after the court-power question was parked -->
+    <section>
+      <h2>Practice Exam Question: How Much May a Rescuer Take?</h2>
+      <p style="max-width:1060px;margin:0 auto .25em;font-size:.92em">Seadrill owes far more than its rigs are now worth. If it is <strong>closed and sold today</strong>, there is far too little to go round: the lenders <strong>secured on specific rigs</strong> would recover most of what they are owed, the <strong>bondholders</strong> (with no such security) very little, and the <strong>owners</strong> nothing.</p>
+      <p style="max-width:1060px;margin:.25em auto;font-size:.92em">The alternative is to <strong>keep operating</strong>, which needs an injection of <strong>new cash</strong>. <strong>Fredriksen's own company supplies that cash</strong> and takes the <strong>largest block of ownership</strong>; the bondholders give up their loans for a <strong>small stake</strong> — worth little, but still more than the very little they'd get in liquidation.</p>
+      <p class="eq" style="margin:.3em auto"><strong>The bondholders will accept anything better than liquidation, so Fredriksen can take almost the whole gain. Should he be allowed to — and what should limit his share?</strong></p>
+      <p style="margin-top:.2em"><em>Discuss using economic theory.</em></p>
+      <aside class="notes">Deliberately an EX-ANTE / normative question, because ex post the answer is trivial and misleading: the bondholders accept anything above liquidation (their outside option is terrible), so a conflicted controller can lowball them and extract almost the whole going-concern gain — ex post they are over a barrel, and the amount he takes does not change their accept decision. That is exactly WHY the interesting question is ex ante: should the law/norm let him extract like that? Answer via Cost–Benefit Analysis / ex-ante efficiency — anticipated expropriation raises the cost of capital for EVERY firm (the Q2 logic), but new money must still earn its competitive price or viable firms don't get rescued; so limit his take to the arm's-length price of the capital. Distinct from PS3 Q3a (plain accept-vs-liquidate, no conflicted funder). NB: realign the filed book question controller_funded_rescue.org to this stem.</aside>
+    </section>
+    <section class="center"><h2>Worked solution</h2></section>
+    <!-- Q3 answer: the fair price of the controller's capital = ex-ante efficiency → conditions → what Seadrill did -->
+    <section>
+      <h2>One Question: Ex-Ante Efficiency</h2>
+      <p style="max-width:1040px;margin:0 auto .3em">Ex post, the creditors accept anything above liquidation &mdash; so he could take almost all of it. That is <strong>not</strong> the test. Judge it <strong>ex ante</strong>, by the incentives before any firm is in distress:</p>
+      <div class="cols" style="align-items:flex-start;max-width:1060px;margin:.3em auto;text-align:left">
+        <div style="flex:1"><h3>Protect the creditors</h3><p>If the controller can <strong>expropriate</strong> them in a rescue, lenders foresee it → <strong>dearer credit for every firm</strong> (the Q2 logic).</p></div>
+        <div style="flex:1"><h3>…but fund rescues</h3><p>A viable firm needs <strong>new cash</strong>; reward it at its competitive price, or <strong>no one funds rescues</strong> and viable firms die.</p></div>
+      </div>
+      <p style="max-width:1040px;margin:.3em auto">So the controller may take only the <strong>competitive price</strong> of the new money and its risk — any more is <strong>taken from the creditors</strong>. He <strong>funds and controls</strong> the deal, so his consent proves nothing: the terms must be <strong>market-tested</strong>. The split itself is a <strong>transfer</strong>; "no one worse than liquidation" is a <strong>floor, not the goal</strong>.</p>
+      <aside class="notes">The one lens is ex-ante efficiency. Division matters only through incentives: (a) anticipated expropriation raises the cost of capital for all firms (ties to Q2); (b) new money must earn its competitive price or viable firms don't get rescued. The controller funds + writes + controls, so their consent doesn't signal efficiency (the Coasean benchmark breaks) → test the terms against arm's-length financing. The liquidation floor is a device limiting expropriation / holdout, not the criterion. Ex post, continue iff worth more alive — a conflicted controller may bias this toward continuation. (Full version: filed question controller_funded_rescue.org / eq4.)</aside>
+    </section>
+    <section>
+      <h2>Do the Terms Match the Market?</h2>
+      <p style="max-width:900px;margin:0 auto">A court can't <strong>price</strong> fairness — so it doesn't: it <strong>market-tests</strong> the plan against arm's-length financing.</p>
+      <ul style="max-width:860px;margin:.45em auto;text-align:left">
+        <li>An <strong>independent valuation</strong> of what the rigs and the plan are really worth.</li>
+        <li>Test the financing against an <strong>outside offer</strong> — would anyone else fund the rescue on better terms?</li>
+        <li><strong>Disinterested approval</strong> — the conflicted owner does not vote on his own deal.</li>
+      </ul>
+      <p>The controller is on both sides, so before accepting, the terms must be <strong>checked, not trusted</strong>.</p>
+      <aside class="notes">Key idea: a court cannot compute the "fair" price of distressed rigs or of the controller's capital — so it does not measure fairness, it REVEALS it through competition and process (market test / outside offer, independent valuation, disinterested approval). "Fair" = what the market would pay, exposed to competition. The tests check whether the controller's reward is the competitive price of the new money/risk or extraction his control lets him set. Honest limit: this works worst when the market is thin — few bidders, wildly uncertain distressed values — which is exactly the distress case, so controllers keep room (cf. Seadrill 2017). Conditional: approve if continuing beats closing and the financing survives these tests; otherwise modify or reject. Resisting the tests is itself a signal of extraction.</aside>
+    </section>
+    <section>
+      <h2>What Seadrill Did</h2>
+      <p style="max-width:960px;margin:0 auto"><strong>2017:</strong> Fredriksen's Hemen put in new money and came out the largest owner; the old shares were nearly wiped and the bondholders took a small stake. All disclosed — but no court or regulator found it wrongful.</p>
+      <p style="max-width:960px;margin:.4em auto"><strong>2021:</strong> it couldn't be refinanced a second time. This round the <strong>lenders took over</strong> — control passed to the creditors.</p>
+      <p class="src">Sources: Seadrill Chapter 11 filings &amp; Norwegian press, 2017 &amp; 2021.</p>
+      <aside class="notes">Teach as the QUESTION (efficient rescue vs extraction), not a verdict — the 2017 deal was disclosed, not proven wrongful; the 2021 round is the contrast (when the controller can't write the terms, the residual claimants take control). Could add `seadrill-headline-2021.png` here.</aside>
+    </section>
+
+    <!-- Reflective debate poll: should cram-down exist? (keep results hidden during discussion) -->
+    <section><div class="pollmount" data-poll="seadrill_cramdown"></div></section>
+
+    <!-- The two sides of the cram-down debate, reconciled by the liquidation floor (Coasean). -->
+    <section>
+      <h2>Should a Court Impose It?</h2>
+      <div class="cols" style="align-items:flex-start;max-width:1040px;margin:.4em auto;text-align:left">
+        <div style="flex:1"><h3>For</h3><p>Without it, <strong>holdouts</strong> block a value-creating deal &mdash; each refuses for a bigger share, so the firm dies for no good reason.</p></div>
+        <div style="flex:1"><h3>Against</h3><p>A deal that truly creates value can be split so <strong>everyone beats their outside option</strong>. If it can't, forcing it just <strong>redistributes</strong> &mdash; and overrides a real loss.</p></div>
+      </div>
+      <p style="max-width:1040px;margin:.3em auto">Reconcile them with the <strong>floor</strong>: impose it to beat the holdout, but only if <strong>no one ends up worse than in liquidation</strong>. That defeats the holdout without forcing a real loss on anyone.</p>
+      <aside class="notes">Framework: Transaction costs / the Coasean benchmark — with costless bargaining the parties would reach the efficient deal and all could be made better off, so no imposition would be needed. FOR cram-down: bargaining breaks down through strategic holdout (each rejects to extract a bigger share), so a value-creating plan can collapse. AGAINST: if a deal genuinely helps everyone it should be splittable so all beat their outside option and agree voluntarily; a refusal may signal it does NOT help that creditor, so forcing it expropriates them. Synthesis: cram-down bounded by the no-worse-than-liquidation floor overcomes strategic holdout while guaranteeing no one is made worse than their outside option — so it only overrides holdout, not a genuine loss.</aside>
+    </section>
+
+    <!-- ===== BONUS practice (posed only; grader sketches in the plan doc) ===== -->
+    <section class="center"><h2>More Practice</h2><p>One further question to try.</p></section>
+    <!-- Bonus — debt overhang / underinvestment -->
+    <!-- Bonus 1 — self-contained -->
+    <section>
+      <h2>Practice Exam Question: Why Walk Away?</h2>
+      <p style="max-width:980px;margin:0 auto .25em">A company is <strong>deep in debt</strong> and close to the point where it cannot pay. A new opportunity appears: put in a <strong>modest amount of cash now</strong>, and it would almost certainly return <strong>clearly more</strong> than that — a safe, profitable investment. The owners <strong>decline it</strong>.</p>
+      <p style="max-width:980px;margin:.25em auto">Why might the owners rationally turn down a safe, profitable investment? Who would have gained most if they had taken it? What does this suggest about how willing such a company is to invest — and about lending to firms already deep in debt?</p>
+      <p style="margin-top:.3em"><em>Discuss using economic theory.</em></p>
+      <aside class="notes">Self-contained for group work. Good-answer sketch (plan doc): gains go to the creditors (repaid first) while the owners put up the cash → they pass even on positive-value projects (underinvestment); distressed firms under-invest; lenders price it in / fund specific projects.</aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

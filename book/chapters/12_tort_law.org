@@ -1,0 +1,645 @@
+** Tort Law
+:PROPERTIES:
+:CUSTOM_ID: tort-law
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#legal-incentives-model][Legal Incentives Model]]
+- [[#cba][Cost–Benefit Analysis]]
+- [[#information-verifiability][Information and Verifiability]]
+
+*Learning goal:*
+apply the Legal Incentives Model to precaution and liability decisions.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- How should a firm decide how much to invest in safety and precaution?
+- When is strict liability preferable to negligence?
+- How should vague legal standards like "reasonable care" be interpreted?
+#+end_questionblock
+
+Consider an auditing firm deciding how thoroughly to review a client's accounts.
+Each additional check is costly, but reduces the risk that fraud or error goes
+undetected. If a problem later emerges, the auditor may be held liable for
+negligence. How much auditing is enough?
+
+This type of decision is common in economic life. Firms and professionals
+constantly choose how much to invest in safety, verification, and monitoring,
+knowing that accidents and mistakes are costly but prevention is also expensive.
+These choices are made ex ante and are shaped by expectations about legal
+responsibility and liability.
+
+Tort law plays a central role in structuring these incentives. From a private
+perspective, it affects how firms design production processes, how much they
+invest in precaution, and how detailed audits, inspections, and other safety
+measures should be. From a public perspective, it raises questions about
+deterrence, compensation, and how responsibility for harm should be allocated.
+
+A central feature of tort law is its reliance on open-ended standards such as
+"reasonable care" and "due care." Law and economics provides a way to interpret
+these standards systematically, by viewing negligence as a failure to take
+cost-justified precautions. This perspective is useful both for understanding
+private decision-making and for analyzing how negligence is argued and assessed
+in court.
+
+*** Tort Law and the Legal Incentives Model
+
+Tort law is a system of civil liability designed to address harmful behavior.
+Its most visible function is compensation: when an individual suffers harm, the
+injurer may be required to pay damages. From an economic perspective, however,
+the central role of tort law is not compensation itself, but the way liability
+rules affect behavior before harm occurs. Tort law operates through private
+enforcement: *victims* (/skadelidte/) initiate lawsuits, courts determine
+liability, and *damages* (/erstatning/) are paid to the injured party. Unlike
+criminal law, sanctions are compensatory rather than punitive, and enforcement
+does not rely on public prosecution.
+
+This chapter analyzes tort law with the Legal Incentives Model. The central
+insight is the same as in Chapter 6: actors choose behavior by comparing private
+costs against expected legal consequences. In the tort context, the agent
+chooses how much care to take, trading off the private cost of precaution against
+the expected legal cost of accidents, which depends on the liability rule in
+force. The baseline model used a binary choice—
+engage in a harmful action or refrain. Tort law extends this logic to precaution,
+where the same trade-off applies but can be analyzed first in binary form
+(careful vs. careless) and then refined to continuous care choices. Understanding
+these incentives means analyzing how potential *injurers* (/skadevoldere/)
+respond to the prospect of legal liability.
+
+*** The Efficient Level of Care
+
+Before comparing liability rules, we ask what level of care is socially
+efficient—the benchmark against which any rule is judged. Efficiency here means
+minimizing the total social cost of accidents: the cost of precaution plus the
+expected harm.
+
+**** Binary precaution: careful vs. careless
+
+We begin with the simplest version of the precaution problem: an actor faces a
+binary choice between being careful and being careless.
+
+An individual or firm must choose between two actions:
+- Take precaution (be "careful")
+- Do not take precaution (be "careless")
+
+Taking precaution is costly but reduces the probability of an accident.
+
+Let:
+- \(w\) = cost of taking precaution (cost of being careful)
+- \(p\) = probability of an accident if careless
+- \(q\) = probability of an accident if careful (where \(q < p\))
+- \(A\) = harm caused by an accident
+
+For simplicity, assume \(q = 0\): being careful eliminates accident risk
+entirely. This makes the comparison clearest.
+
+From society's standpoint, the expected cost is \(pA\) if the actor is careless
+and \(w\) if careful. It is efficient to take precaution when
+
+\[ w < pA \]
+
+—that is, when the cost of care is less than the expected harm it avoids.
+
+A numerical illustration of this binary choice is worked in Example 1 (Safety
+Inspection) in the [[#worked-examples-tort][Worked Examples]] section.
+
+**** Continuous precaution: choosing the level of care
+
+In many settings, precaution is not binary but continuous. Firms choose how much
+to invest in safety, professionals choose how thoroughly to review work, and
+drivers choose how cautiously to operate vehicles.
+
+We now extend the binary model to allow continuous choice of care level.
+
+An actor chooses a level of precaution \(x \geq 0\)—audit hours, safety checks,
+inspection effort. We track three quantities:
+
+- \(w\) = cost per unit of precaution, so total precaution cost is \(wx\) (here
+  \(w\) is a per-unit rate. In the binary example above it was the lump-sum cost
+  of the single precaution)
+- \(p(x)\) = probability of an accident at care level \(x\). More care lowers the
+  risk, but with *diminishing returns*: each extra unit of care buys less and
+  less additional risk reduction.
+- \(A\) = harm caused by an accident (assumed constant)
+
+The efficient level of care minimizes the total social cost—precaution cost plus
+expected harm:
+
+\[ \text{minimize} \quad wx + p(x)\,A \]
+
+**** Finding the optimum: marginal benefit vs. marginal cost
+
+To locate the best care level, think one unit at a time and weigh what one more
+unit of precaution costs against what it saves:
+
+- The *marginal cost* of one more unit of care is \(w\)—the same for every unit.
+- The *marginal benefit* of one more unit of care is the fall in expected harm it
+  produces: the reduction in accident probability from one more unit of care—which
+  we write \(-p'(x)\)—times the harm \(A\). In symbols, the marginal benefit is
+  \(-p'(x)\,A\).
+
+The rule is then simple:
+
+*The rule.* Keep adding precaution as long as one more unit lowers expected harm by
+more than it costs. Stop at the care level \(x^*\) where the marginal benefit of
+care has fallen to just equal its marginal cost \(w\).
+
+Because care has diminishing returns, marginal benefit starts high and falls as
+\(x\) rises, while marginal cost stays flat at \(w\). The first units of care
+easily pay for themselves. Past \(x^*\) they no longer do. The worked auditing
+example below shows this as a table—each row is one more unit of care—where the
+optimum is simply the last unit whose benefit still exceeds its cost.
+
+#+INCLUDE: "../figures/fig_marginal_general.html" export html
+
+#+begin_export latex
+\begin{center}
+\includegraphics[width=0.75\textwidth]{figures/fig_marginal_general.pdf}
+\end{center}
+#+end_export
+
+**** Comparative statics: how the efficient level responds
+
+The marginal-benefit-versus-cost rule shows how the efficient level of care
+shifts as the situation changes:
+
+- *Larger stakes.* A higher harm \(A\) raises the marginal benefit of care, so
+  optimal care rises. An auditor should review a large, high-value client more
+  thoroughly than a small one.
+- *More preventable risk.* When care is more effective at the margin—each extra
+  unit cuts the accident probability by more—the marginal benefit of care is
+  higher and optimal care rises. (If accidents are nearly unpreventable, so extra
+  care barely lowers the probability, little care is worth taking.) A client where
+  extra scrutiny catches proportionally more fraud warrants more audit hours.
+- *Cheaper precaution.* A lower cost of care (a smaller \(w\)—for example, cheaper
+  auditing technology) reduces the marginal cost of care, so optimal care rises.
+
+The auditing case that opened the chapter is worked numerically in Example 2
+(Auditor Precaution) in the [[#worked-examples-tort][Worked Examples]] section.
+
+*** Strict Liability
+
+We now ask whether a liability rule leads a private actor to choose the efficient
+level of care. Under *strict liability* (/objektivt ansvar/), the injurer pays
+damages \(A\) whenever an accident occurs.
+
+**** Injurer incentives under strict liability
+
+Because the injurer bears the full harm, their private incentives mirror the
+social benchmark. In the binary case they take care exactly when \(w < pA\)—the
+same condition as social efficiency.
+
+This is the baseline Legal Incentives Model of Chapter 6 applied to precaution.
+The sanction \(S\) is here the damages, which equal the harm \(A\), the
+expected sanction \(pS\) is the expected accident cost \(pA\), and the private
+benefit \(B\) of skipping precaution is the avoided care cost \(w\). Deciding
+to be careless when \(w > pA\) is exactly the Legal Incentives Model's rule "act
+when \(B > pS\)." The only difference is interpretation: here the "action" is
+taking precaution (avoiding harm) rather than engaging in harmful behavior.
+
+With continuous care, the injurer faces expected legal cost \(p(x)A\) and
+chooses \(x\) to minimize \(wx + p(x)A\)—exactly the social problem—so they
+choose the efficient level \(x^*\). *This is the economic rationale for strict
+liability: by making the injurer bear the full harm, it aligns their private
+cost-minimization exactly with society's.* Their care also responds to stakes,
+risk, and cost just as the efficient benchmark prescribes.
+
+**** Getting damages right
+
+So far we have treated the harm \(A\) as given. In practice, how damages are
+measured is central to whether liability produces efficient incentives.
+
+The economic principle is that damages should equal the victim's actual loss: the
+difference between the victim's position had the harm not occurred and their
+position given the harm. Setting damages at this level makes the injurer
+internalize the full social cost of the accident.
+
+In the auditing case, the investors' loss is measured against the counterfactual
+in which the auditor had detected the fraud immediately, so the investors would
+have placed their money elsewhere instead. The loss is the difference between
+what that alternative investment would have been worth and what the investors
+were actually left with. It is /not/ the fall in value at the moment the fraud
+was uncovered, and it does not include the paper gains investors enjoyed while
+the fraud inflated the firm's reported value—those gains reflected the fraud,
+not real value.
+
+The link to incentives is direct. When damages equal the harm \(A\), the injurer
+faces the full expected accident cost and chooses efficient care, as shown above. Damages set below the harm under-deter, inducing
+too little care. Damages above the harm over-deter, inducing wasteful excess
+precaution.
+
+*** Why Strict Liability Isn't Enough
+
+If strict liability already induces efficient care by the injurer, why use any
+other rule? The reason is that the injurer is rarely the only party who can
+reduce harm. Under strict liability the victim is fully compensated whenever an
+accident occurs, so the victim bears none of the residual harm and has no reason
+to take precautions of their own. When victim care matters, this is inefficient:
+strict liability motivates the injurer but switches off the victim.
+
+This is the problem negligence solves. By letting the injurer escape liability
+when they meet a standard of care, negligence shifts the residual loss back onto
+the victim—so both sides face incentives to take precaution.
+
+*** Negligence
+
+**** The due-care standard
+
+Under *negligence* (/uaktsomhet/):
+- Courts define a standard of care \(x^*\) (the "due care" level)
+- Injurer is liable only if care falls below this standard
+- If \(x \geq x^*\): no liability (even if accident occurs)
+- If \(x < x^*\): full liability for harm
+
+The damages actually owed depend on the care taken: the full harm \(A\) if care
+falls below the standard \(x^*\), and nothing if it meets it.
+
+Expected legal cost under negligence:
+
+\[ \text{Expected legal cost} = \begin{cases}
+p(x)A & \text{if } x < x^* \\
+0 & \text{if } x \geq x^*
+\end{cases} \]
+
+**** Injurer incentives under negligence
+
+The injurer chooses \(x\) to minimize total expected cost:
+
+\[ wx + \begin{cases}
+p(x)A & \text{if } x < x^* \\
+0 & \text{if } x \geq x^*
+\end{cases} \]
+
+If the standard \(x^*\) is set at the socially efficient level, the injurer has
+a strong incentive to meet it:
+- Below the standard: faces full liability
+- At or above the standard: avoids liability entirely
+
+Result: Injurer chooses \(x = x^*\) (meets the standard, does not exceed it).
+
+**** Reasonable care and the Hand formula
+
+Negligence relies on legal standards such as "reasonable care" or "*due care*" (/tilbørlig aktsomhet/).
+From an economic perspective, these standards can be interpreted using
+cost–benefit logic.
+
+Although "reasonable care" is an open-ended standard, courts do not verify care
+or effort directly. Instead, negligence determinations rely on verifiable
+proxies—such as observable precautions taken, compliance with industry
+standards, documented procedures, expert testimony, and the occurrence of
+harm—which allow courts to approximate cost-justified care while operating
+under evidentiary and institutional constraints (see Chapter 9 on
+observability and verifiability).
+
+An influential formulation in U.S. tort law is the *Hand formula*, named after Judge Learned Hand, which states that an
+actor is negligent if the cost of precaution is less than the expected harm it
+would prevent.
+
+Formally, in our notation the Hand formula says that care level \(x\) is
+negligent if:
+
+\[ wx' + p(x')A < wx + p(x)A \]
+
+for some higher care level \(x' > x\)—that is, if total cost (precaution plus
+expected harm) would be lower at \(x'\) than at \(x\).
+
+In other words, failing to increase care is negligent when the marginal cost of
+additional care is less than the marginal reduction in expected harm.
+
+This maps directly to the efficiency condition: reasonable care corresponds to
+socially efficient care.
+
+The Hand formula is how economic theory suggests "negligence" is best
+interpreted—as a failure to take cost-justified care—not necessarily how courts
+actually apply the standard. Whether courts do the exact balancing is debated,
+but the factors matter in the predicted directions: precaution cost, probability,
+and harm all shift negligence judgments as theory implies (Jaeger 2025).
+
+**** Both parties take care
+
+Under negligence, victims bear losses when the injurer meets the standard of
+care. This gives victims an incentive to take appropriate precaution.
+
+Result: Negligence can provide efficient incentives for both injurers and
+victims, while strict liability efficiently motivates only injurers. *This is the
+core economic rationale for negligence: unlike strict liability, it can make both
+injurer and victim internalize the harm and take care.*
+
+Rules like *comparative negligence* (/medvirkningsansvar/) extend this logic,
+apportioning the loss when both parties are at fault so each keeps an incentive
+to take care.
+
+*** Comparing Strict Liability and Negligence
+
+Both rules can, in principle, induce efficient injurer care. They differ in how,
+and in what they do beyond injurer care.
+
+*Shape of incentives.* Strict liability gives a continuous incentive: the injurer
+balances the marginal cost of care against the marginal reduction in risk at
+every level. Negligence gives a discrete incentive—a strong reason to reach the
+due-care standard \(x^*\), but none to exceed it.
+
+*Who can reduce risk.* Strict liability places the full accident cost on the
+injurer and does not motivate victim precaution. It works well when the injurer
+is the primary risk-reducer. Negligence can motivate both injurer and victim, so
+it works well when both parties can reduce risk—but it requires courts to assess
+care levels.
+
+*Vague standards and over-precaution.* The comparison so far assumed courts can
+identify the efficient standard of care. In practice the negligence standard is
+open-ended. When injurers are unsure exactly where the due-care line lies, they
+may take /more/ care than is efficient in order to be sure of avoiding
+liability—wasteful precaution bought against a vague standard.
+
+*Enforcement costs.* Negligence is also costly to enforce: establishing liability
+requires the court to reconstruct and evaluate the injurer's care, inviting
+expert testimony and lengthy litigation. Strict liability asks only whether the
+defendant caused the harm, not whether their care was reasonable, making it
+simpler and cheaper to administer.
+
+Which rule is better therefore depends on who is better placed to reduce risk,
+how vague the standard is, how costly care is to verify, and the administrative
+cost of enforcement.
+
+*** Tort Law in Perspective
+
+Tort law uses the prospect of liability to deter harmful behavior and encourage
+precaution. Its effectiveness depends on the ability of courts to observe harm
+and, in negligence cases, to evaluate care.
+
+When private enforcement works well and damages reflect harm, tort law can
+provide strong and finely tuned incentives. When these conditions fail—such as
+when harm is difficult to prove or injurers are judgment-proof—other legal
+responses may be required. On why public enforcement then takes over from private
+lawsuits, see [[#why-not-private-lawsuits][Why Not Rely on Private Lawsuits?]] in
+the criminal-law chapter.
+
+The analysis in this chapter demonstrates how the Legal Incentives Model extends
+from binary to continuous actions while preserving its core logic: private
+actors respond to legal rules by comparing the private cost of their choices
+against the expected legal consequences.
+
+*** Worked Examples
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-tort
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+**** Example 1: Safety Inspection   :ignore:
+
+#+ATTR_HTML: :data-title Safety Inspection
+#+begin_workedexample
+
+A manufacturing firm can conduct a thorough safety inspection at cost \(w =
+5000\). Without the inspection, there is a \(p = 0.10\) probability of a
+workplace accident causing harm \(A = 80000\).
+
+Under strict liability:
+- Expected cost without inspection: \(0.10 \cdot 80000 = 8000\)
+- Cost with inspection: \(5000\)
+
+The firm inspects, since \(5000 < 8000\).
+
+If the inspection cost were \(w = 10000\), the firm would not inspect, since
+\(10000 > 8000\).
+
+#+end_workedexample
+
+**** Example 2: Auditor Precaution   :ignore:
+
+#+ATTR_HTML: :data-title Auditor Precaution
+#+begin_workedexample
+
+Return to the auditing firm from the start of the chapter, now choosing how many
+of a client's bank accounts to verify. Each verified account costs \(w\) = €100 to
+check. Leaving a fraud undetected causes harm \(A\) = €1,000,000. Verifying
+more accounts lowers the probability of undetected fraud, but with diminishing
+returns—each extra account catches less. Assume this relationship is given by the
+"Prob. of undetected fraud" column of the table below: the probability falls as
+more accounts are verified, and by less with each additional account.
+
+We find the optimum by marginal reasoning, one account at a time. Verifying one
+more account always costs €100. Its benefit is the resulting fall in expected
+harm: the drop in fraud probability times \(A\) = €1,000,000. Keep verifying
+while that benefit exceeds the €100 cost.
+
+| Accounts verified | Fraud probability | Fall from one more | Benefit of one more | Cost of one more |
+| \(x\)             | \(p(x)\)          | \(-p'(x)\)         | \(-p'(x)\,A\)       | \(w\)            |
+|-------------------+-------------------+--------------------+---------------------+------------------|
+| 0                 | 5.0%              | 1.0 pp             | €10,000             | €100             |
+| 1                 | 4.0%              | 0.8 pp             | €8,000              | €100             |
+| 2                 | 3.2%              | 0.6 pp             | €6,000              | €100             |
+| 3                 | 2.6%              | 0.5 pp             | €5,000              | €100             |
+| 4                 | 2.1%              | 0.4 pp             | €4,000              | €100             |
+| ⋮                 | ⋮                 | ⋮                  | ⋮                   | ⋮                |
+| 20                | 0.061%            | 0.012 pp           | €120                | €100             |
+| 21                | 0.049%            | 0.0097 pp          | €97                 | €100             |
+
+Reading down the last two columns: verifying the 21st account still pays for
+itself (€120 benefit > €100 cost), but the 22nd does not (€97 < €100). The firm
+verifies *21 accounts*, the last unit of care whose benefit still covers its cost.
+The optimum is simply where the marginal benefit of care, which falls as more is
+done, drops through the flat marginal cost of €100.
+
+#+INCLUDE: "../figures/fig_marginal_care.html" export html
+
+#+begin_export latex
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/fig_marginal_care.pdf}
+\end{center}
+#+end_export
+
+The same optimum can be read off the total cost directly: precaution cost plus
+expected harm is lowest at exactly this \(x^*\).
+
+#+INCLUDE: "../figures/fig_optimal_care.html" export html
+
+#+begin_export latex
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/fig_optimal_care.pdf}
+\end{center}
+#+end_export
+
+Try adjusting the numbers yourself:
+
+#+begin_export html
+<div class="aw-widget">
+  <div class="aw-head">
+    <strong>Try it:</strong> drag the harm <em>A</em> and the audit cost <em>w</em>, and watch the optimum <em>x*</em> move. (The fraud-probability schedule <em>p(x)</em> is the one assumed in the table above.)
+  </div>
+  <svg class="aw-svg" viewBox="0 0 560 360" role="img" aria-label="Marginal benefit of one more account versus the flat cost w, crossing at x*."></svg>
+  <div class="aw-controls">
+    <div class="aw-ctl">
+      <span class="aw-lab">Harm from undetected fraud, <em>A</em> = <output id="aw-Aout">&euro;1m</output></span>
+      <input type="range" id="aw-A" min="1" max="10" step="1" value="1">
+    </div>
+    <div class="aw-ctl">
+      <span class="aw-lab">Cost of verifying an account, <em>w</em> = <output id="aw-wout">&euro;100</output></span>
+      <input type="range" id="aw-w" min="50" max="200" step="10" value="100">
+    </div>
+  </div>
+  <div class="aw-verdict" id="aw-verdict"></div>
+</div>
+
+<style>
+.aw-widget{border:1px solid #d6dbe0;border-radius:10px;padding:1em 1.1em 1.2em;margin:1.4em 0;background:#fbfcfd;}
+.aw-head{font-size:0.92em;color:#333;margin-bottom:0.5em;line-height:1.45;}
+.aw-svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;}
+.aw-controls{display:flex;flex-wrap:wrap;gap:0.9em 1.6em;margin:0.9em 0 0.2em;}
+.aw-ctl{display:flex;flex-direction:column;gap:0.3em;flex:1 1 240px;font-size:0.9em;}
+.aw-ctl .aw-lab{color:#333;}
+.aw-ctl output{font-weight:600;color:#1f6f66;font-variant-numeric:tabular-nums;}
+.aw-ctl input[type=range]{width:100%;accent-color:#2A9D8F;}
+.aw-verdict{margin-top:0.8em;font-size:0.92em;padding:0.55em 0.7em;border-radius:8px;background:#eef4f3;color:#234;line-height:1.45;}
+</style>
+
+<script>
+(function(){
+  var svg = document.querySelector('.aw-svg');
+  var sA = document.getElementById('aw-A'), sw = document.getElementById('aw-w');
+  var oA = document.getElementById('aw-Aout'), ow = document.getElementById('aw-wout');
+  var vb = document.getElementById('aw-verdict');
+  var PRIOR = 0.05, Q = 0.8;           // fake-account share fixed at 0.2 (1-Q); matches the table
+  var XMAX = 40, YMAX = 1000;
+  var L = 64, R = 16, T = 16, B = 44, W = 560-L-R, H = 360-T-B;
+  var ACC = '#E8A33D', COST = '#2A9D8F', DASH = '#444', AX = '#9aa3ab';
+
+  function pf(n){ var a = PRIOR*Math.pow(Q,n); return a/(a+(1-PRIOR)); }
+  function mb(x,A){ return A*(pf(x)-pf(x+1)); }               // benefit of the (x+1)-th account, in euros
+  function sx(x){ return L + (x/XMAX)*W; }
+  function sy(v){ return T + (1 - Math.max(0,Math.min(v,YMAX))/YMAX)*H; }
+  function ord(n){ var s=['th','st','nd','rd'], v=n%100; return n+(s[(v-20)%10]||s[v]||s[0]); }
+  function line(x1,y1,x2,y2,col,w,dash){
+    return '<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+
+           '" stroke="'+col+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="5 4"':'')+'/>';
+  }
+  function txt(x,y,s,anc,col,sz){
+    return '<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" text-anchor="'+anc+'" fill="'+(col||'#333')+
+           '" font-size="'+(sz||12)+'" font-family="inherit">'+s+'</text>';
+  }
+
+  function render(){
+    var A = (+sA.value)*1e6, w = +sw.value;
+    oA.innerHTML = '&euro;'+sA.value+'m';
+    ow.innerHTML = '&euro;'+w;
+
+    // optimal integer count N and continuous crossing x*
+    var N = 0; while (N < XMAX && mb(N,A) >= w) N++;      // accounts 1..N verified
+    var xstar = null, prev = mb(0,A) - w;
+    if (prev < 0) { xstar = 0; }
+    else {
+      for (var x = 0.1; x <= XMAX + 1e-9; x += 0.1){
+        var cur = mb(x,A) - w;
+        if (cur < 0){ xstar = x - 0.1 + 0.1*(prev/(prev-cur)); break; }
+        prev = cur;
+      }
+      if (xstar === null) xstar = XMAX;
+    }
+
+    var s = '';
+    // horizontal gridlines + y ticks
+    [0,250,500,750,1000].forEach(function(v){
+      var y = sy(v);
+      s += line(L, y, L+W, y, '#eef1f3', 1, false);
+      s += txt(L-8, y+4, '&euro;'+v, 'end', '#667', 11);
+    });
+    // x ticks (skip the numeric label nearest x* to avoid collision)
+    [0,10,20,30,40].forEach(function(v){
+      var x = sx(v);
+      s += line(x, T+H, x, T+H+4, AX, 1, false);
+      if (Math.abs(v - xstar) > 2.5) s += txt(x, T+H+18, ''+v, 'middle', '#667', 11);
+    });
+    // axes
+    s += line(L, T, L, T+H, AX, 1.2, false);
+    s += line(L, T+H, L+W, T+H, AX, 1.2, false);
+
+    // marginal-cost line (flat w)
+    var yw = sy(w);
+    s += line(L, yw, L+W, yw, COST, 2.4, true);
+    s += txt(L+W-2, yw-6, 'cost w = &euro;'+w, 'end', COST, 12);
+
+    // marginal-benefit curve (drawn only where on-scale, so no flat top artifact)
+    var d = '', started = false;
+    for (var xx = 0; xx <= XMAX + 1e-9; xx += 0.25){
+      var v = mb(xx,A);
+      if (v > YMAX) { started = false; continue; }
+      d += (started?'L':'M') + sx(xx).toFixed(1) + ' ' + sy(v).toFixed(1) + ' ';
+      started = true;
+    }
+    s += '<path d="'+d+'" fill="none" stroke="'+ACC+'" stroke-width="3"/>';
+    s += txt(L+6, T+14, 'benefit of one more account', 'start', ACC, 12);
+
+    // x* marker + label at the crossing (offset to clear the axis ticks)
+    if (xstar > 0.05 && xstar < XMAX){
+      s += line(sx(xstar), T+H, sx(xstar), yw, DASH, 1.2, true);
+      s += '<circle cx="'+sx(xstar).toFixed(1)+'" cy="'+yw.toFixed(1)+'" r="3.2" fill="'+DASH+'"/>';
+      s += txt(sx(xstar)+7, T+H+18, 'x*', 'start', DASH, 12);
+    }
+
+    svg.innerHTML = s;
+
+    // verdict
+    if (N > 0){
+      vb.innerHTML = '<strong>Optimal: verify '+N+' accounts.</strong> The '+ord(N)+
+        ' account’s benefit (&euro;'+Math.round(mb(N-1,A))+') still covers the &euro;'+w+
+        ' cost; the next account buys only &euro;'+Math.round(mb(N,A))+'.';
+    } else {
+      vb.innerHTML = '<strong>Optimal: verify 0 accounts.</strong> Even the first check’s benefit (&euro;'+
+        Math.round(mb(0,A))+') is below the &euro;'+w+' cost.';
+    }
+  }
+
+  sA.addEventListener('input', render);
+  sw.addEventListener('input', render);
+  render();
+})();
+</script>
+#+end_export
+
+#+end_workedexample
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-tort
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Tort law can be analyzed with the Legal Incentives Model applied to
+  precaution: an actor takes care when the private cost of care is below the
+  expected damages it avoids.
+- Under strict liability the injurer bears the full expected harm, so their
+  private cost-minimization coincides with the social problem and they choose
+  efficient care—responding continuously to costs and risks.
+- Under a negligence rule the injurer faces liability only below the due-care
+  standard, giving a discrete incentive to just meet it.
+- Strict liability efficiently motivates injurers but not victims. Negligence and
+  comparative negligence can give both parties efficient incentives.
+- The Hand formula reads "reasonable care" as cost-justified care: failing to add
+  precaution is negligent when its marginal cost is below the marginal reduction
+  in expected harm.
+- The choice of liability rule depends on who can reduce risk, on the courts'
+  ability to observe harm and assess care, and on enforcement costs.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-tort-law
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/tort_law/credit_card_fraud_liability_allocation.org"
+
+#+INCLUDE: "../questions/tort_law/auditor_wealth_judgment_proof.org"
+
+#+INCLUDE: "../questions/tort_law/auditor_big_four_dominance.org"
+
+#+INCLUDE: "../questions/tort_law/mcdonalds_coffee_negligence.org"
+
+#+INCLUDE: "../questions/tort_law/mcdonalds_coffee_strict_liability.org"

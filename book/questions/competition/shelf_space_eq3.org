@@ -1,0 +1,54 @@
+# 2027: migrate to § 11 abuse of dominance — this is the real Tine–Rema case, framed
+# under § 10 only because dominance is out of 2026 scope. See docs/plan_2027.md
+# ("Move the shelf-space question … to § 11 abuse of dominance in 2027"). Don't author
+# a second Tine–Rema for the § 11 section; this is it.
+#+ATTR_HTML: :data-question-id competition-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Paying for Shelf Space in the Cheese Market
+#+PROPERTY: chapters Competition (primary)
+#+PROPERTY: source Problem Set 4 (Competition) — graded assignment, Q2; stylized, based on Tine–Synnøve Finden / Rema 1000 (KT-2007-2V; HR-2011-1251-A, Tine ultimately cleared)
+#+PROPERTY: topics Vertical restraints, Shelf-space payments, Foreclosure, Harm to competition vs. competitor, Raising rivals' costs, Market Power, Efficiency defence
+#+PROPERTY: type Type 1
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-19
+
+**Question:**
+
+Tine — Norway's largest dairy producer — reaches an agreement with the grocery chain Rema 1000: Tine pays for the prime shelf space in Rema's stores, and as a result its smaller rival Synnøve Finden is left with little or no space on Rema's shelves.
+
+A competition authority is assessing the agreement under the prohibition on anti-competitive agreements (Article 101, /konkurranseloven/ § 10). Which factors determine whether it should be allowed? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Market Power and the Article 101(3) efficiency defence, but it should start from the right question. Paying for scarce shelf space is ordinary competition for a scarce input, and it necessarily hurts the rival that loses the space — so the issue is not whether Synnøve Finden is hurt as a firm (it plainly is) but whether *competition itself* is harmed, since competition law protects competition, not competitors. That turns on foreclosure: does losing Rema's shelves remove or weaken Synnøve as a competitor across the market — by pushing it below efficient scale — or merely cost it one customer whose sales it can replace elsewhere? The factors that decide this are how large a share of the route to market Rema represents, how much of Synnøve's access the agreement closes, whether Synnøve can keep efficient scale through other chains, and whether Tine is strong enough that weakening Synnøve entrenches it — i.e. market power, judged roughly rather than as formal dominance. The final move is to see that the efficiency side is thin: the payment is mostly a transfer (a scarcity rent to the retailer and sales taken from the rival), with only modest real benefits (better matching, product discovery) that the retailer's own competition for shoppers largely secures anyway — so if the agreement does foreclose and harm competition, there is little genuine efficiency to weigh against it under 101(3), and if it does not, it is benign and needs no efficiency justification. Either way the weight falls on the foreclosure question.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Market Power (/markedsmakt/) and the Article 101(3) efficiency exemption (/konkurranseloven/ § 10 tredje ledd), which operates as a cost–benefit analysis.
+
+*Object and counterfactual*
+
+The parties to the agreement are Tine and Rema 1000. The object is the arrangement by which Tine pays for the prime shelf space, with the result that Synnøve Finden loses space on Rema's shelves — assessed against the baseline of the same relationship without the payment, Synnøve free to compete for those shelves. The analysis turns on the agreement's effect on parties not at the table: the rival maker Synnøve Finden and, through it, consumers. The decisive first step is to be clear about what counts as harm: Synnøve plainly loses as a firm, but competition law protects competition, not competitors, so the question is whether the agreement harms *competition*, not merely a competitor. Which side proposed the payment does not matter. § 10 assesses the agreement's effect.
+
+*Incentives and behavioral responses*
+
+Paying for scarce shelf space is, in the first instance, ordinary competition for a scarce input: prime placement wins Tine sales, taken largely from Synnøve. That shift of sales hurts Synnøve as a firm — which is exactly why it complains — but by itself it is the normal working of competition, not a harm to it, and it is mostly a transfer (Tine captures sales and margin Synnøve would have had). The concern arises only if the agreement does more than this: if, by closing off Rema, it removes Synnøve or weakens it as a competitor across the whole market. The mechanism is scale. Because cheese reaches shoppers through only a handful of chains, shelf space in a large chain is a big, discrete block of the route to market. A rival shut out of it loses the volume those sales carried, and if the loss is large enough its remaining output is produced at a higher unit cost — it falls below efficient scale, so it is a weaker competitor everywhere, not just in Rema, and in the limit exits. Only then is competition, and not just a competitor, harmed.
+
+*Market power and competitive constraints*
+
+Whether the foreclosure actually bites turns on market power — concentrated in one party and judged roughly, not as a formal finding of dominance. The factors are: how large a share of the route to market Rema represents, so how big a block the agreement closes, how much of Synnøve's total access it forecloses, and whether Synnøve can keep efficient scale through the other chains — if it sells freely elsewhere at the same cost, little changes, and whether Tine is strong enough that weakening Synnøve entrenches its own position, with no comparable supplier left to discipline it. If these point to a small, replaceable loss, competition is unharmed. If to a large share closed, a rival pushed below scale, and Tine entrenched, competition is harmed.
+
+*Real costs and benefits*
+
+The cost–benefit analysis counts real resources and sets transfers aside.
+
+- Transfers (no social value in themselves): the payment from Tine to Rema is a scarcity rent for shelf space — often passed on to shoppers as lower prices through competition between chains — and the sales shifted from Synnøve to Tine are a reshuffling of sales between producers. Neither is a social gain or loss by itself.
+- Real benefits (thin): better matching and product discovery from good placement — shoppers find what they want faster, and more sell. But the retailer already has its own incentive to organise shelves to please shoppers, because it competes for them, so the payment adds little social benefit beyond that and mainly tilts prominence toward the payer.
+- Real costs (only if foreclosure bites): cheese produced at a higher cost as Synnøve loses scale (a productive loss), and foregone trades if Tine's entrenched position raises prices (an efficiency loss).
+
+Because the efficiencies are modest and largely secured by the retailer's own competition for shoppers anyway, there is little genuine efficiency to set against a real foreclosure. If the agreement harms competition, Article 101(3) has little with which to rescue it. If it does not, it is benign and needs no efficiency defence. Either way the weight of the analysis falls on the foreclosure question, not the efficiency one.
+
+*Conditional conclusion*
+
+The agreement should be allowed when it forecloses only a replaceable slice of Synnøve's access — Synnøve keeps efficient scale through the other chains — so that what looks like harm is competition for shelf space working as it should: Synnøve is hurt as a firm, but competition is intact. It should be restricted when Rema is a large enough share of the route to market, and Synnøve's remaining access small enough, that the agreement pushes Synnøve below efficient scale and entrenches Tine — harming competition and consumers — because then the thin efficiencies cannot justify it. The conclusion turns on the foreclosed share (Rema's size and Synnøve's alternatives), whether the rival keeps efficient scale, and Tine's resulting market power. Two cautions temper enforcement: hurting a competitor is not the same as harming competition, so the authority must establish the second and not merely the first, and the foreclosure must be shown — that the agreement, rather than the retailer's own choice of range, caused it, and that consumers were worse off — which is demanding. In the real episode this question is drawn from, the authority could not meet that burden and the producer was ultimately cleared.
+#+end_examplesolution
+#+end_examquestion

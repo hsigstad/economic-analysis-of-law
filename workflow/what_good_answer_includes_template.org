@@ -1,0 +1,157 @@
+#+TITLE: What a Good Answer Includes — Specification
+#+LANGUAGE: en
+#+OPTIONS: toc:nil num:nil
+
+* Purpose
+
+This file defines how to write the **"What a Good Answer Includes"** guidance paragraph
+that appears immediately before an example solution.
+
+The purpose of this paragraph is to **orient the reader to the economic reasoning
+that matters for this specific question**, without prescribing a rigid structure
+or implying that the example solution is the only correct approach.
+
+This is *question-specific guidance*, not a template, checklist, or grading rubric.
+
+---
+
+* Scope and placement
+
+** Where it is used
+
+- Used inside exam question blocks in:
+  - Standalone question bank files (=book/questions/=)
+  - End-of-chapter exam questions in application chapters
+- Appears immediately before the example solution
+- Must not be used elsewhere in the book
+
+** Position relative to the example solution
+
+#+begin_export org
+#+begin_examquestion
+#+TITLE: Question Title
+
+[Question text...]
+
+#+begin_goodanswer
+[Single descriptive paragraph about what a good answer includes]
+#+end_goodanswer
+
+#+begin_examplesolution
+[Example solution]
+#+end_examplesolution
+
+#+end_examquestion
+#+end_export
+
+---
+
+* Format requirements
+
+** Must be
+
+- A **single flowing paragraph** (not a list, not bullet points)
+- **Descriptive rather than prescriptive**
+  ("A good answer should explain..." rather than "First do X, then Y")
+- **Question-specific**
+  (references the actors, margins, or frameworks relevant to this question)
+- **Concise**
+  (typically 3–5 sentences, roughly 75–150 words)
+
+** Must NOT be
+
+- A step-by-step recipe or mini-template
+- General exam advice (writing style, assumptions, use of numbers)
+- A claim that the example solution is the only correct approach
+- An introduction to new theory, notation, or concepts
+
+---
+
+* Typical content elements (use as relevant)
+
+A strong "What a Good Answer Includes" paragraph will usually highlight
+**some subset** of the following elements, depending on the question type.
+
+These are *orienting cues*, not required components.
+
+** Economic framework or logic
+
+- Which economic framework(s) are most relevant to this question
+- Typically one, occasionally two
+- Framed descriptively:
+  - “A good answer should use…”
+  - “The analysis should apply…”
+
+** Relevant actors and decisions
+
+- Whose behavior or decision is central
+- What choice, margin, or strategy is being analyzed
+
+** Key comparison, margin, or decision problem
+
+- What is being compared (if applicable), *or*
+- What decision is being optimized (if applicable)
+
+Examples:
+- baseline vs. alternative rule,
+- clause A vs. clause B,
+- sue vs. settle,
+- comply vs. evade.
+
+** Critical determinants
+
+- The main factors the conclusion depends on (typically 2–4)
+- Stated conditionally:
+  - probabilities, costs, information, control, enforcement, risk, etc.
+
+The paragraph does *not* need to cover all elements above.
+It should emphasize only what is central for this question.
+
+---
+
+* Recommended phrasing
+
+Use direct, descriptive language such as:
+
+- “A good answer should…”
+- “The analysis should focus on…”
+- “A strong response will identify…”
+- “The key is to explain…”
+
+Avoid language that dictates order or format:
+- ✓ “...should explain how liability affects precaution incentives…”
+- ✗ “First identify the actors, then calculate expected costs…”
+
+---
+
+* Examples
+
+(Examples retained unchanged; they already reflect the desired flexibility and tone.)
+
+---
+
+* Writing checklist (for authors and AI assistants)
+
+Before finalizing, verify:
+
+- [ ] Single flowing paragraph (no lists or bullets)
+- [ ] Focuses on *this* question’s reasoning problem
+- [ ] Mentions relevant framework(s) only if they add clarity
+- [ ] Identifies the key actor(s), margin(s), or decision(s)
+- [ ] Highlights the main determinants of the conclusion
+- [ ] Uses descriptive, non-prescriptive language
+- [ ] Does not restate the example solution
+- [ ] Introduces no new theory or notation
+- [ ] Length roughly 75–150 words
+
+---
+
+* Block name in Org files
+
+Use:
+
+=#+begin_goodanswer=  
+=#+end_goodanswer=
+
+This block is styled distinctly in HTML and PDF output to signal
+**orientation and expectations**, not a model answer.

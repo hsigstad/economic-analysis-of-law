@@ -1,0 +1,66 @@
+** Market Power
+:PROPERTIES:
+:CUSTOM_ID: market-power
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- Competitive pressure
+- Market power
+
+*Used in:*
+- [[#competition][Competition]]
+
+#+end_foundationorientationbox
+
+
+# ============================================================================
+# SCOPE (2026-11-12, per HS): this chapter is deliberately trimmed to exactly what
+# the Competition chapter (ch 19) and its lecture deck (slides/reveal/competition.html)
+# need. When the Abuse-of-Dominance and Merger chapters go live (2027), expand it
+# back out. Material removed now, to restore then: substitution & market
+# boundaries; buyer power / monopsony (/kjøpermakt/); the standalone Entry-and-
+# persistence section (entry is kept here only as one clause of the benchmark).
+# Fixed-cost / natural-monopoly and the *dynamic* harm (innovation / X-inefficiency)
+# survive only as a short out-of-scope awareness box under the benchmark section —
+# develop them into full treatment in 2027. Earlier full version in git history.
+# ============================================================================
+
+
+This chapter introduces *market power*: why competition benefits customers, and why market power harms them.
+
+*** Competitive Pressure as a Benchmark
+
+The reference point for market power is an idealized competitive market: one with **many small sellers of the same good**. Because no single seller is large enough to move the going price, each takes it as given and will supply one more unit whenever the price covers the cost of producing it—so in equilibrium price is driven down to that cost, the good's /marginal cost/. A seller who tried to hold price higher would simply lose its customers to the others.
+
+#+begin_awarenessbox
+*When price cannot equal marginal cost: fixed costs and innovation.*
+
+The benchmark above treats the cost of supplying one more unit as all it takes to be in the market. Two important cases break this, and are left for later treatment:
+
+- *Large fixed or sunk costs.* Where serving a market requires heavy up-front investment—power grids, railways, developing a new drug—a price driven all the way to marginal cost would never recover that investment, so some margin above it is normal rather than a sign of market power. In the extreme—a /natural monopoly/, where a single firm supplies the whole market most cheaply—competition is not the right remedy, and such firms are typically /regulated/ rather than prosecuted.
+- *Innovation.* The prospect of /temporarily/ holding market power is itself part of what rewards investment. Patents grant it on purpose. Judging conduct only by its static effect on today's price therefore misses a dynamic trade-off that matters greatly in practice.
+
+Neither is examined in this course.
+#+end_awarenessbox
+
+*** What Is Market Power?
+
+Market power (/markedsmakt/) is the ability of a firm, or a group of firms acting together (/collective market power/), to sustain terms worse than the competitive benchmark above—a higher price, or lower output, choice, or quality—without being competed back toward it.
+
+Because competitive constraints cannot be measured precisely, market power is usually inferred rather than directly observed. Indicators such as market shares, concentration, switching costs, and entry conditions serve as proxies for how strong competitive pressure is likely to be.
+
+*** Why Market Power Is a Problem
+
+Market power matters because it weakens competitive pressure. When firms are insufficiently constrained by existing rivals or the threat of entry, they may be able to worsen the terms of exchange—by raising prices, reducing output, or limiting choice.
+
+The most familiar harm is a loss of mutually beneficial exchanges. The monopolist would like to charge each customer the most they would pay, but it cannot bargain with every buyer individually—the [[#transaction-costs][transaction costs]] are too high—so it just posts one high price. Some customers value the good above what it costs to make, but below that price. They do not buy, even though the trade would have made both sides better off, so those gains are lost—not transferred to anyone, simply gone. This *efficiency loss* is the standard cost of market power, and it is why market power can stop voluntary exchange from reaching an efficient outcome even when everyone is rational and contracts are enforceable.
+
+It is not the whole story, however. Suppose a monopolist could charge each customer exactly what they are willing to pay. No trade is lost, so there is no efficiency loss—but the firm keeps all the gains, and that still troubles us. This is the *distributional* harm: market power moves surplus from customers to the firm. On a large scale it makes the firm's owners much richer and its customers poorer. For total surplus this is only a transfer, not a loss (see [[#welfare-limits]]), so efficiency analysis is neutral about it. But we also care about inequality, not just the total amount of surplus. That is why competition law is usually aimed at protecting consumers: reducing this inequality is part of its purpose.
+
+*** Sources
+
+- The formal analysis of monopoly, and of how a firm with market power restricts output, originates with Cournot (1838).
+
+Full citations are in the [[#references][References]].

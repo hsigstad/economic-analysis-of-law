@@ -1,0 +1,55 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq8
+#+begin_examquestion
+#+EXAM_TITLE: Insurance Fraud Detection
+#+PROPERTY: chapter 15
+#+PROPERTY: source Norwegian course materials, innbo.org Q2
+#+PROPERTY: points 25
+
+The company *TryggBolig AS* offers home contents insurance to private individuals. In recent years, more customers have chosen to go without insurance, while the number of large claim payouts has increased. The industry also reports a growing incidence of insurance fraud, particularly involving alleged thefts and fire damage. Some customers have had claims rejected because the company believes the damages are insufficiently documented.
+
+The management of TryggBolig AS is now considering various measures to reduce fraud, strengthen profitability, and maintain trust in the company.
+
+TryggBolig AS discovers that some customers systematically exaggerate losses to receive higher compensation. Discuss how the insurance company should design its responses and control procedures to reduce the extent of such behavior.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Cost–Benefit Analysis. The key is to treat systematic exaggeration of losses as a choice driven by the private gain from inflation versus the expected consequence, and to explain how the insurer can change that comparison by raising the probability of detection \(p\), the sanction \(S\), and/or reducing the gain from exaggeration. A strong answer also recognizes that tighter control routines are costly and can deter honest customers or delay legitimate payouts, so the insurer should discuss targeted controls (screening, audits, documentation) versus blanket frictions. Finally, the answer should connect credibility and verifiability—what can be proven and enforced in practice—to which reactions are likely to work.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model, and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+TryggBolig AS must choose (i) reactions to detected exaggeration and (ii) control routines that make exaggeration harder and riskier. The counterfactual is a more lenient regime with weaker documentation and fewer audits, where claimants expect a low chance of being challenged and little downside if they inflate.
+
+*Actors and decision margin*
+The relevant actor is the insured customer filing a claim. The decision margin is how much to inflate the reported loss above the true loss (including whether to fabricate supporting information). The insurer chooses monitoring intensity and the menu of consequences when exaggeration is discovered.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, exaggeration is attractive when the private benefit \(B\) from inflating the claim exceeds the expected sanction \(pS\), where \(p\) is the probability the exaggeration is detected/proved and \(S\) is the consequence conditional on detection.
+
+- Increasing \(p\): stronger documentation requirements, random audits, specialized fraud investigation for flagged claims, and cross-checks (e.g., purchase receipts, serial numbers, fire reports) raise the chance that inflated amounts are detected and can be proven.
+- Increasing \(S\): credible reactions such as denying the inflated part (or the whole claim when exaggeration is material), requiring repayment, cancelling coverage, and placing the customer in a higher-risk premium category increase the downside of trying.
+- Reducing \(B\): contract design can reduce the marginal gain from exaggeration even when the claim is paid. For instance, higher deductibles and co-insurance mean an extra “invented” krone produces less extra payout, and payout caps or replacement-by-voucher policies narrow the scope for overstatement.
+
+A simple illustration: suppose inflating a claim yields \(B = 10{,}000\) (extra payout if not challenged). If TryggBolig only detects/proves exaggeration with \(p=0.10\) and the expected consequence is \(S=50{,}000\) (repayment and other penalties), then \(pS = 5{,}000 < B\), so exaggeration remains attractive. Deterrence can come from raising \(p\) (more audits) or \(S\) (clearer, tougher reactions), or by shrinking \(B\) (e.g., co-insurance so that the same inflation produces less extra payout).
+
+The insurer should also anticipate offsetting behavioral responses. Very strict routines can increase customer effort costs and delays, and can push honest, low-risk customers to go uninsured or to choose other insurers, weakening the risk pool and further harming profitability.
+
+*Real costs and benefits*
+- *Investigation and monitoring costs:* More audits, documentation checks, and specialist personnel increase real resource use relative to a lenient regime.
+- *Claim-processing delay and administrative burden:* Tighter routines can slow payouts and raise time/effort costs for both the insurer and honest customers (including repeated documentation requests).
+- *Wasteful fraud effort:* Stronger deterrence reduces resources spent by claimants on inflating claims (fabricating narratives, staging losses, searching for fake documentation).
+- *Risk-bearing and insurance-market participation:* Reducing systematic exaggeration can improve pricing and trust, which can increase take-up of insurance and reduce uninsured risk-bearing. Conversely, overly aggressive controls can reduce take-up and increase inefficient self-insurance.
+- *Dispute-resolution costs:* More denials and challenges can increase complaints and formal disputes, which are real costs even when the underlying payment is a transfer.
+
+Insurance payouts, premium changes, and repayments are transfers and are not counted as real social costs or benefits. They matter here because they shape incentives (\(B\) and \(S\)) and participation decisions.
+
+Overall, the efficient policy balances marginal deterrence gains from reduced fraud and reduced wasteful behavior against marginal monitoring, delay, and dispute costs. Targeted controls (focused on suspicious claims) often dominate blanket frictions because they raise \(p\) for high-risk cases while reducing burdens on honest claimants.
+
+*Verifiability and enforcement*
+Deterrence depends on whether exaggeration is verifiable: the insurer must be able to document the discrepancy using evidence that would withstand challenge. If proof is hard (e.g., cash purchases, no serial numbers, ambiguous fire causation), then raising \(p\) may be expensive and error-prone. In that setting, TryggBolig should rely relatively more on (i) contract terms that reduce \(B\) mechanically (deductibles/co-insurance/caps, replacement-value rules), and (ii) reactions that are enforceable without proving intent beyond the discrepancy (e.g., denying the unverifiable portion, requiring standardized proof for high-value items). Conversely, if documentation is feasible at low cost (digital receipts, standardized inventories, third-party reports), then investments that raise \(p\) through audits and verification can be cost-effective and allow a lower \(S\) while still achieving deterrence.
+
+*Conditional conclusion*
+TryggBolig should design a package that (1) raises the expected consequence of exaggeration \(pS\) and/or (2) reduces the gain \(B\), while minimizing burdens on honest claimants. If reliable verification is feasible, the company should emphasize higher \(p\) through targeted audits and documentation coupled with predictable, escalating sanctions (deny inflated amounts, repayment, cancellation/premium increases). If verification is inherently difficult or costly, the company should put more weight on reducing \(B\) via deductibles/co-insurance/caps and on simple, enforceable reactions tied to missing proof, because attempts to raise \(p\) in low-verifiability settings risk high monitoring costs and costly false positives that can drive good customers out of the pool.
+#+end_examplesolution
+#+end_examquestion

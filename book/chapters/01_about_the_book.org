@@ -1,0 +1,164 @@
+** About the Book
+:PROPERTIES:
+:CUSTOM_ID: about-the-book
+:END:
+
+This course book is the primary reading for the course. It covers the material taught in the lectures and can be used together with the lecture slides to prepare for the exam.
+
+*** What This Book Covers
+
+The book covers the full course: *foundations* (economic reasoning, transaction costs, information, self-enforcement), *sanctions and enforcement* (criminal law, tort law), *contracts* (why contracts exist, limits of private ordering, contract design), and *firms and markets* (corporate governance, competition). The treatment aligns closely with the lectures and what is tested on the exam.
+
+*** Why law and economics is useful
+
+Legal rules shape behavior, markets, and institutions long before any dispute
+reaches a court. They affect how firms invest, how contracts are written, how
+risks are managed, and how people respond to incentives in everyday economic
+activity. To understand law only as a set of commands or doctrines is therefore
+insufficient. What matters just as much is how people and organizations respond
+to legal rules in practice.
+
+Law and economics provides a systematic way to analyze these responses. By
+focusing on incentives, constraints, and trade-offs, it helps clarify why legal
+rules sometimes work as intended and why they sometimes produce unintended
+consequences. The same basic reasoning can be applied across many areas of law,
+from contracts and torts to criminal law, competition law, and corporate governance.
+
+The goal of this book is not to promote a particular legal ideology, but to
+provide a disciplined way of thinking about how law affects behavior and
+outcomes.
+
+*** Who this book is written for
+
+This book is written primarily for students at a business school who will work
+in firms, consulting, finance, or regulated industries, and who will regularly
+interact with legal rules as part of professional decision-making. Many readers
+will need to understand not only what the law requires, but how legal rules
+shape incentives, risks, and strategic choices.
+
+At the same time, the book is also intended for students who may work in public
+administration, regulatory agencies, courts, or policy-oriented roles, as well
+as for those who want to participate thoughtfully in public debate about law and
+regulation. Across these roles, the common need is an ability to reason about
+how legal rules influence real-world behavior.
+
+*** What this book helps you do
+
+The book aims to help you predict how individuals and firms are likely to respond
+to legal rules, to understand why some legal arrangements perform better than
+others, and to identify trade-offs involved in legal and regulatory design. It
+provides tools for analyzing both existing legal rules and proposed reforms,
+using economic reasoning to structure arguments and clarify consequences.
+
+Rather than offering answers to specific legal questions, the book offers a
+framework for thinking systematically about law.
+
+*** Business decisions and public decisions
+
+Law and economics is useful from both a private and a public perspective. From a
+private perspective, it helps firms think about contract design, compliance,
+and risk management. From a public perspective, it helps
+regulators, judges, and policymakers think about rule design, enforcement, and
+institutional structure.
+
+This book deliberately moves between these perspectives. Understanding how
+private actors respond to legal rules is essential for good public policy, just
+as understanding public enforcement and regulation is essential for informed
+private decision-making.
+
+*** How this book is designed
+
+The book emphasizes incentives and behavior rather than legal doctrine. It uses
+simple models and stylized examples to isolate key mechanisms, not to reproduce
+the complexity of real legal systems in full detail. A small set of analytical
+tools is introduced and reused across chapters to highlight common patterns
+across different areas of law.
+
+Simplification is a feature of this approach, not a flaw. Understanding the
+assumptions behind a model is often more important than the model's conclusions.
+
+*** How to Read the Structural Sections of Each Chapter
+
+Each application chapter in this book follows a fixed internal structure.
+Some sections are part of the analytical argument, while others play a
+structural and pedagogical role. Understanding this distinction will help you
+read more efficiently and prepare for the exam.
+
+The following sections appear repeatedly across chapters and always have the
+same meaning.
+
+**** Exam Question
+
+This section presents a representative exam-style question for the chapter.
+It shows the type of problem the chapter prepares you to solve and clarifies
+what kind of reasoning is expected under exam conditions.
+
+**** Worked Examples
+
+This section contains fully worked, exam-style examples.
+Worked examples demonstrate how to structure reasoning: how to state
+assumptions, apply the relevant models, and justify conclusions step by step.
+They are templates for reasoning, not facts to memorize.
+
+**** Assumptions and Robustness
+
+This section explains how the chapter's main conclusions depend on key
+assumptions and how conclusions change when those assumptions are relaxed or modified.
+This is exam-relevant: you are expected to be able to discuss how results depend
+on assumptions and how alternative assumptions would affect behavior or
+efficiency.
+
+Some material inside this section may be clearly marked as *Awareness*. Such
+material is included to broaden understanding but is not required for the exam.
+
+**** Takeaways
+
+This section summarizes what you should retain from the chapter.
+It states the core decision rules, mechanisms, and conclusions that you should
+be able to apply on the exam and in new contexts.
+
+**** Numbered sections vs. structural sections
+
+Numbered sections in each chapter form the analytical spine: they develop the
+economic argument step by step.
+The unnumbered structural sections described above provide scaffolding around
+that argument. They help you understand how to use the analysis, how to apply it
+on the exam, and how its conclusions depend on assumptions.
+
+*** The Pedagogy of the Book: Active and Interactive Learning
+
+This book is designed around a simple but strict pedagogical principle:
+
+You learn law and economics by actively reasoning, not by passively reading.
+
+Economic reasoning is a skill, not a body of facts. You do not learn to
+ride a bicycle by reading about it — you learn by practicing. The same
+applies here. If a concept does not click immediately from reading the
+chapter, that is normal. Understanding often comes from seeing the same
+idea applied across different examples and then trying to apply it yourself.
+
+For that reason, the book is not organized as a linear text to be read from start to finish. Instead, its structure is deliberately designed to enforce engagement, signal priorities, and make passive consumption harder. The goal is not efficiency in reading, but discipline in reasoning.
+
+**** Activation questions
+
+In activation mode, the book occasionally prompts you to activate relevant knowledge before you proceed, or to check whether you have understood what you have just read. These prompts are meant to support learning by forcing you to retrieve and apply concepts rather than simply recognizing them on the page.
+
+Activation questions are not assessments. They are tools for self-diagnosis. If you find them unhelpful or distracting, you can always turn activation mode off. However, using them as intended mirrors professional reasoning: good analysis starts by checking whether the necessary tools and concepts are actually in place.
+
+**** Boxes
+
+The book uses a small and fixed set of pedagogical boxes. These boxes are not summaries or decorative highlights. Each box type has a stable and precise meaning across the entire book.
+
+Some boxes explain why a result holds (Intuition). Others show how to reason step by step in an exam-style format (Worked Examples). Assumptions boxes identify the conditions on which conclusions depend. Awareness material is explicitly marked as non-exam and is included only to broaden understanding. Each chapter ends with a single Takeaways box, which defines what you are expected to retain and be able to apply.
+
+Learning to recognize these signals is part of learning how to read the book effectively.
+
+**** Foldability
+
+Many elements of the book are foldable in the HTML version, including sections and pedagogical boxes. This structure supports different reading strategies: a first pass focused on core logic, a second pass engaging with examples and extensions, and targeted review before the exam. By making these strategies explicit in the structure of the text, the book encourages active and purposeful reading rather than linear coverage.
+
+*** Work in Progress
+
+I will continuously improve this book throughout the semester. If you have comments on structure, content, or clarity, they are very welcome.
+
+You can [[./book.html][access the book online]] or download the HTML file for offline use.

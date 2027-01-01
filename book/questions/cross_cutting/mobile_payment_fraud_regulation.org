@@ -1,0 +1,46 @@
+#+ATTR_HTML: :data-question-id limits-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Mobile-Payment Fraud Regulation
+#+PROPERTY: chapter 14
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+The government is considering proposing new rules that assign banks greater responsibility in cases of mobile-payment fraud. The banks argue that the authorities should not intervene and regulate this. They claim that such interventions will only make digital banking services more expensive for customers, and that the banks themselves are best positioned to identify the most effective solutions. Discuss, on the basis of economic theory, under what conditions public regulation may nevertheless be justified.
+
+#+begin_goodanswer
+A good answer should use the Coasean benchmark. Good answers could also draw on Cost–Benefit Analysis. The core move is to treat the banks’ “leave it to us/contracting” argument as plausible when consent is genuinely informed and transaction costs are low, so that banks and customers can allocate fraud risk efficiently through pricing and contract terms. The answer then identifies concrete conditions under which that inference breaks: customers’ limited information and understanding of security quality and contract terms, high transaction costs that prevent efficient tailoring across heterogeneous customers, and third-party effects from reduced trust in the digital payment system. Under those conditions, shifting (some) fraud liability to banks can be justified because it changes incentives to invest in prevention and can internalize broader harms that private contracts may not capture.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Coasean benchmark, and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is a proposed public rule that increases banks’ responsibility for losses from mobile-payment fraud (e.g., requiring banks to reimburse customers more often). The counterfactual is private ordering: banks and customers remain free to allocate fraud risk through terms and pricing of digital banking services, with minimal government intervention.
+
+*Incentives and behavioral responses*
+Under the Coasean benchmark, voluntary contracts can be treated as evidence of efficiency when (i) agreements are truly voluntary, (ii) both parties are sufficiently informed and understand the terms, and (iii) relevant costs are not pushed onto outsiders. A Coasean intuition applies: if rights and liability are well-defined and tradeable and transaction costs are close to zero, the parties can bargain to an efficient risk allocation (for example, customers who prefer low fees accept more fraud risk, customers who value protection pay for it).
+
+If these conditions fail, private contracts may not deliver the efficient level of fraud prevention. A key mechanism is that liability affects who has the strongest incentive to invest in anti-fraud measures. If banks bear more of the loss when fraud succeeds, they have stronger incentives to invest in security design, monitoring, and friction-reducing but protective authentication. If customers bear most losses, banks may underinvest from a social perspective even if customers “agreed” in standard terms.
+
+A simple illustration: suppose better security costs the bank 10 per customer per year and reduces expected fraud losses by 50. If customers are left bearing the loss, the bank may not find it privately profitable to spend 10 (it can keep fees low and let customers absorb the 50). If the bank must reimburse, the bank now saves an expected 50 by spending 10, so it invests. This is an internalization logic: shifting responsibility can move behavior toward the efficient precaution level when the bank is the low-cost avoider.
+
+*Transaction costs and private ordering*
+Even if tailoring would be efficient in theory, Coase-style bargaining can be blocked by transaction costs and information problems. Individualized contracting is costly because banks serve many customers and would need to segment contracts: tech-savvy/low-risk customers could efficiently bear more responsibility, while elderly/less digital customers might efficiently be protected by the bank. In practice, asymmetric information makes such sorting difficult.
+
+A related problem is adverse selection. A customer who insists on strong fraud protection may thereby signal that they are high-risk, leading the bank to set a high price for protection. Then some moderate-risk customers who would be efficient to cover may opt out because the price reflects the pool’s risk, not their own. When this happens, private ordering can produce too little coverage and too weak incentives to invest in prevention. In such settings, a mandatory “standard contract” (a default or non-waivable rule) where banks bear more responsibility can be efficiency-enhancing even though individualized contracts could dominate in a frictionless world.
+
+*Real costs and benefits*
+- *Fraud losses (expected harm):* Regulation that makes banks responsible can reduce expected losses if it induces more effective prevention, faster detection, and better account controls. Without liability, banks may tolerate higher expected harm because customers absorb it.
+- *Precaution and compliance costs:* Banks may incur higher real costs from stronger authentication, monitoring, customer support, and fraud-response systems. Customers may also face more friction (time, failed transactions) if security tightens.
+- *Administrative and enforcement costs:* Public rules can require supervision, complaint handling, and dispute resolution. Banks may incur operational costs to document compliance and process reimbursements.
+- *Misallocation from distorted consumer choice:* If customers cannot evaluate security quality or contract terms, they may choose banks based on price while underweighting fraud risk, leading to inefficiently low demand for security and therefore inefficiently low supply.
+- *System-wide trust and usage benefits:* If reimbursement rules sustain trust in digital banking and payments, society can avoid real costs from reduced digital participation (e.g., reverting to slower/manual methods, extra verification steps across the economy).
+
+Any reimbursements, fines, or damages are largely transfers between banks and customers and are not counted as real resource costs or benefits. Their importance here is that they change incentives to prevent fraud and to take care in authentication and customer communication.
+
+Whether the benefits exceed the costs depends on (a) how responsive banks’ security investment is to increased responsibility, (b) how large the incremental prevention effect is relative to added compliance/friction costs, and (c) whether banks can reduce fraud at lower real cost than individual customers can through vigilance and self-protection.
+
+*Conditional conclusion*
+Public regulation that increases banks’ responsibility for mobile-payment fraud is most plausibly justified when private ordering is unlikely to be reliably efficient: customers have limited information and understanding of security quality and contract terms, transaction costs and asymmetric information block efficient tailoring (including adverse selection in “buying” protection), and fraud has important third-party effects through reduced trust in digital payments that banks do not fully internalize. By contrast, if customers are well-informed, can compare banks’ security and liability terms, and can cheaply contract for the preferred mix of price and protection without spillovers to outsiders, the Coasean benchmark points toward leaving responsibility allocation to contract and competition, since intervention would mainly add compliance and service-cost increases without offsetting behavioral gains.
+#+end_examplesolution
+#+end_examquestion

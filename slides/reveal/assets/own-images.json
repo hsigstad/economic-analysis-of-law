@@ -1,0 +1,193 @@
+{
+  "_about": "Images listed here are the instructor's OWN authored graphics (hand-made plots/figures, e.g. matplotlib charts of public factual data in the course's own styling). They are neither third-party (third-party-images.json, stripped from the public repo) nor AI-generated (ai-images.json): they stay as real pixels in the public repo. This file is a provenance record so the image audit does not re-flag them; it is not consumed by the build.",
+  "images": {
+    "optimal_auditing.png": {
+      "type": "own-plot",
+      "note": "matplotlib: expected social cost E(SC)=wx+p(x)A vs number of accounts verified; the course's auditing-applied optimal-precaution curve."
+    },
+    "seadrill-collapse.png": {
+      "type": "own-plot",
+      "note": "matplotlib: Brent crude / offshore day-rate collapse (debt-and-distress deck)."
+    },
+    "seadrill-debtwall.png": {
+      "type": "own-plot",
+      "note": "matplotlib: Seadrill debt-maturity wall bars (debt-and-distress deck)."
+    },
+    "seadrill-leverage.png": {
+      "type": "own-plot",
+      "note": "matplotlib: Seadrill debt/equity leverage bar (debt-and-distress deck)."
+    },
+    "wirecard_stock_price.png": {
+      "type": "own-plot",
+      "note": "matplotlib: Wirecard share price 2004-2019 (Yahoo Finance WDI.HM monthly close); replaced a third-party screenshot of the same filename."
+    },
+    "expected_cost_injurer.png": {
+      "type": "own-plot",
+      "note": "matplotlib: injurer's cost under a negligence rule (forbidden/permitted zone); course-authored, replaced a third-party figure of the same filename."
+    },
+    "fig_optimal_enforcement.png": {
+      "type": "own-plot",
+      "note": "matplotlib: expected harm, enforcement cost and total social cost vs enforcement effort (optimal enforcement)."
+    },
+    "margplot.png": {
+      "type": "own-plot",
+      "note": "matplotlib: marginal social benefit -p'(x)A vs marginal cost of audit w, optimal number of accounts verified (auditing deck)."
+    },
+    "margplot_10m.png": {
+      "type": "own-plot",
+      "note": "matplotlib marginal-auditing plot, harm A=10m variant."
+    },
+    "margplot_1pct_fraud.png": {
+      "type": "own-plot",
+      "note": "matplotlib marginal-auditing plot, 1% fraud-rate variant."
+    },
+    "margplot_25pct_fake1.png": {
+      "type": "own-plot",
+      "note": "matplotlib marginal-auditing plot, 25% fake variant (1)."
+    },
+    "margplot_25pct_fake2.png": {
+      "type": "own-plot",
+      "note": "matplotlib marginal-auditing plot, 25% fake variant (2)."
+    },
+    "margplot_wx50.png": {
+      "type": "own-plot",
+      "note": "matplotlib marginal-auditing plot, audit cost w=50 variant."
+    },
+    "optimal_audit_graph.png": {
+      "type": "own-plot",
+      "note": "matplotlib: optimal number of accounts to verify (auditing deck)."
+    },
+    "prob_fraud.png": {
+      "type": "own-plot",
+      "note": "matplotlib: probability a firm is fraudulent vs number of accounts verified (auditing deck)."
+    },
+    "strict_liability_graph.png": {
+      "type": "own-plot",
+      "note": "matplotlib: expected damages, cost of audit and total cost (strict-liability applied to auditing)."
+    },
+    "audited1_firm.png": {
+      "type": "own-figure",
+      "note": "matplotlib account-grid: one randomly verified account highlighted (auditing deck)."
+    },
+    "audited5_firm.png": {
+      "type": "own-figure",
+      "note": "matplotlib account-grid: five verified accounts highlighted (auditing deck)."
+    },
+    "fraud_firm.png": {
+      "type": "own-figure",
+      "note": "matplotlib account-grid with fraudulent accounts marked red (auditing deck)."
+    },
+    "honest_firm.png": {
+      "type": "own-figure",
+      "note": "matplotlib account-grid, all accounts honest/green (auditing deck)."
+    },
+    "unaudited_firm.png": {
+      "type": "own-figure",
+      "note": "matplotlib account-grid, no accounts verified (auditing deck)."
+    },
+    "tort-0.png": {
+      "type": "own-figure",
+      "note": "game tree: CEO steal/not-steal vs investor sue/not-sue with payoffs (tort/corporate deck)."
+    },
+    "fig_marginal_care.png": {
+      "type": "own-plot",
+      "note": "matplotlib (book/figures/): marginal benefit and marginal cost of care."
+    },
+    "fig_marginal_general.png": {
+      "type": "own-plot",
+      "note": "matplotlib (book/figures/): general marginal-benefit / marginal-cost curves."
+    },
+    "fig_optimal_care.png": {
+      "type": "own-plot",
+      "note": "matplotlib (book/figures/): optimal level of care at the total-cost minimum."
+    },
+    "app-icon.png": {
+      "type": "own-asset",
+      "note": "PWA app icon (MST 0035 wordmark); course-generated site chrome, not a slide image."
+    },
+    "app-qr.png": {
+      "type": "own-asset",
+      "note": "QR code to the course site; course-generated site chrome, not a slide image."
+    },
+    "agency-controlled.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): agency-controlled."
+    },
+    "agency-dispersed.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): agency-dispersed."
+    },
+    "course-map.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): course-map."
+    },
+    "fredriksen-ownership.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): fredriksen-ownership."
+    },
+    "no-ownership-concentration.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): no-ownership-concentration."
+    },
+    "tort-0.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): tort-0."
+    },
+    "tort_punitive.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): tort punitive."
+    },
+    "tort_punitive2.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): tort punitive2."
+    },
+    "tort_undetected.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): tort undetected."
+    },
+    "two-companies.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): two-companies."
+    },
+    "why_contract1.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract1."
+    },
+    "why_contract2.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract2."
+    },
+    "why_contract3.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract3."
+    },
+    "why_contract4.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract4."
+    },
+    "why_contract5.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract5."
+    },
+    "why_contract6.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract6."
+    },
+    "why_contract7.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): why contract7."
+    },
+    "knuseverk_map.svg": {
+      "type": "own-figure",
+      "note": "own-rendered stylized map (SVG) of the E6/railway corridor along Mjøsa with crushing sites A and B; drawn from OpenStreetMap geometry (map data © OpenStreetMap contributors, ODbL); replaces a Google Maps screenshot."
+    },
+    "knuseverk_site_map.svg": {
+      "type": "own-figure",
+      "note": "own-rendered stylized map (SVG): the actual crushing-site location north of Stange relative to the built E6 stretch; drawn from OpenStreetMap geometry (map data © OpenStreetMap contributors, ODbL); replaces a Google Maps screenshot."
+    },
+    "minnesund_kleverud_map.svg": {
+      "type": "own-figure",
+      "note": "own-rendered stylized map (SVG): Minnesund–Kleverud E6/railway corridor overview along Mjøsa; drawn from OpenStreetMap geometry (map data © OpenStreetMap contributors, ODbL); replaces a Google Maps screenshot."
+    }
+  }
+}

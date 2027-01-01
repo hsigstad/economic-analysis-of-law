@@ -1,0 +1,46 @@
+#+ATTR_HTML: :data-question-id controlling-owner-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Related-Party Charter Clauses
+#+PROPERTY: chapter 17
+#+PROPERTY: source Corp-gov deck "The Controlling Owner" (2026)
+#+PROPERTY: points 25
+
+SFL owns tankers and leases them to Frontline, which is its main customer. The same person controls both companies, and he owns a larger share of Frontline than of SFL. SFL raises equity from outside shareholders. He is drafting the company's articles of association (/vedtekter/) and is considering one of two clauses to govern charter deals between SFL and Frontline:
+
+(A) Every SFL–Frontline charter must settle at a published market index, with periodic true-up. No charter may be priced off the index.
+
+(B) Every SFL–Frontline charter must be approved by a majority of the shares not held by the controller before it takes effect.
+
+Which clause would you advise, and which factors determine your recommendation? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use the Legal Incentives Model and Cost–Benefit Analysis. It should see that the two clauses differ in how they curb the controller's incentive to extract value from the minority, and that clause B's bite depends on whether a dispersed, free-riding minority votes informed — which it will only if a blockholder or proxy advisor informs it. The central trade-off is the real cost of extraction — reduced value-creating investment, which matters only to the extent SFL needs outside capital — against each clause's monitoring cost (near zero for the mechanical rule A, deal-by-deal for B) and the efficient deals it blocks. Which is better depends on how heterogeneous the charters are and how concentrated the ownership is. A strong answer notes that fixing only the price (A) leaves volume and sourcing to be gamed, while a vote on the whole deal (B) reaches those too.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Legal Incentives Model, and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+Two clauses for the articles of association (/vedtekter/), against the baseline of the existing soft safeguards (board approval and disclosure). Clause A pins every related-party charter to a published market index with periodic true-up. Clause B requires each such charter to be approved by a majority of the shares not held by the controller. Both gate the deal before it takes effect — so both dominate a mere right to sue after the fact — and the real choice is between a mechanical price rule (A) and a standard applied by a gatekeeper, here the disinterested minority (B). Because the controller owns a larger share of Frontline than of SFL, he gains by moving value from SFL toward Frontline.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model the controller diverts when the private gain from shifting value to Frontline exceeds the expected sanction. Both clauses work by prevention, not deterrence, so the question is which blocks more of the diversion.
+
+Clause A fixes the price but not the other margins. With the rate pegged to the index, he still chooses how much SFL leases to Frontline and whether to route a charter through the related pair at all. When the index under-prices a charter (its true value is above the index) each unit leased moves value to Frontline, so he over-uses SFL. When the index over-prices it, he has Frontline charter from an unaffiliated owner instead, so SFL gets none of that business. He thus cherry-picks the deals where the fixed price favours him: every charter is "at index" and looks fair, yet the related-party book still bleeds SFL. The leakage grows with the gap between the index and a charter's true value, so A limits extraction well in a standardized, liquid market and poorly in a heterogeneous one.
+
+Clause B fixes nothing mechanically but subjects the whole deal — price, volume, and sourcing — to the judgment of the shareholders who lose from diversion, who can withhold approval on any of these margins. Its bite therefore depends on whether that vote is informed. A dispersed minority has little incentive to inform itself: each holder's stake is small, the benefit of a good vote is shared by all, and no single vote is pivotal, so rational apathy leads them to rubber-stamp — the same free-riding that makes a dispersed base decline to sue, moved to the ballot. The apathy is relieved when a blockholder is large enough to find monitoring worthwhile, or when a proxy advisor investigates once for all holders, but a proxy advisor is disciplined only by a thin reputation and may itself slack or be captured. So B limits extraction fully when the minority (or its agent) is informed and barely at all when it is not.
+
+Which clause limits extraction most thus depends on how well the index tracks a charter's true value and on how informed the minority's vote is.
+
+*Real costs and benefits*
+The value the controller would divert is a transfer between shareholders, not a real resource cost, so it is not counted directly. The real cost it generates is *reduced investment*: if investors expect to be expropriated they pay less for SFL equity or stay away, raising its cost of capital and shrinking the capital raised.
+- Increased investment (benefit of limiting extraction): the clause that limits extraction more raises investment more. The benefit is *not* the dollar amount invested — that is itself a transfer — but the value that investment creates. It is therefore large only to the extent SFL actually needs outside capital to fund value-creating projects, and small if the controller can self-fund or has few productive uses for the money. The controller, who needs the capital to expand, captures this gain.
+- Monitoring cost (cost): A needs only a published benchmark, checked once, so it is near zero. B requires the minority to inform itself deal by deal, either duplicated across holders or carried by a proxy-advisor apparatus.
+- Blocked efficient deals (cost): A's bright-line peg blocks efficient off-index charters outright — for example a charter whose true value is below the index: forced to settle at the index, Frontline would overpay, so it leases from an unaffiliated owner instead and an efficient SFL–Frontline charter at the true price never happens. B can approve such a deal when the minority is informed, but an uninformed minority both vetoes good deals and waves through bad ones, so B's error here is two-sided and depends on the same apathy.
+
+Weighing these, the choice turns on whether the extraction avoided — and hence the value-creating investment preserved — outweighs the monitoring cost plus the efficient deals lost. Because the investment cost bites only when outside capital is needed, and because A's leakage and B's mis-blocking both worsen as charter values scatter, the balance is conditional rather than categorical.
+
+*Conditional conclusion*
+Clause A (the index rule) is more likely right when the charter market is standardized and liquid, so the index tracks true value — it then limits extraction cheaply, leaves little room to game volume or sourcing, and blocks few efficient deals — and when ownership is so dispersed that a minority vote would be apathetic. Clause B (majority-of-minority) is more likely right when charters are varied and heterogeneous, so a mechanical index is both too blunt and most easily gamed, and when the float holds a motivated blockholder or a credible proxy advisor to make the vote informed. Either clause matters little if SFL does not need outside capital to create value, or if the controller's repeat-play reputation (Self-enforcement) already bonds him. The recommendation turns on how far charter values scatter around the index, the concentration of ownership (hence how informed the minority vote will be), and the extent to which value creation depends on outside investment.
+#+end_examplesolution
+#+end_examquestion

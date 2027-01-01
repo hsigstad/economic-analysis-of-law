@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Set 4 — Solutions</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* Deck-local cover tuning (PS4): reuse the competition lecture opener; pin the
+     title bottom-left over the quiet foreground, with a soft scrim for legibility. */
+  .reveal .slides > section.cover{ height:100%; top:0; padding:0; }
+  .reveal .cover .titlecard{ max-width:58%;
+    background:rgba(8,16,28,.46); padding:.55em .95em .72em; border-radius:12px;
+    backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px); }
+  .reveal .cover .titlecard h1{ font-size:1.7em; line-height:1.08; }
+  /* Benefits | Costs comparison table (the "Real costs & benefits" slides). */
+  .reveal table.cb{ width:92%; font-size:1em; }
+  .reveal table.cb th{ text-align:center; width:50%; }
+  .reveal table.cb td{ vertical-align:top; }
+  .reveal table.cb ul{ margin:0; padding-left:1.1em; }
+  /* Real-case slides: screenshot + holding side by side. */
+  .reveal .two{ display:flex; gap:1.1em; align-items:center; }
+  .reveal .two > div{ flex:1 1 50%; }
+  .reveal img.shot{ width:100%; border:1px solid var(--line); border-radius:8px;
+    box-shadow:0 6px 22px rgba(0,0,0,.14); }
+  .reveal blockquote.hold{ font-size:.92em; }
+  .reveal blockquote .attrib{ display:block; margin-top:.45em; font-size:.8em;
+    color:var(--muted); font-style:normal; }
+  .reveal .note{ color:var(--muted); font-size:.8em; margin-top:.5em; }
+  /* A/B clause chips on the Q1 divider. */
+  .reveal .qchip{ display:inline-block; background:var(--accent); color:#fff;
+    font-weight:800; border-radius:9px; padding:.02em .5em; margin-right:.45em; }
+  /* Quote-collection slide (real case, majority vs dissent). */
+  .reveal .qcols{ display:flex; gap:1.1em; align-items:stretch; margin-top:.2em; }
+  .reveal .qcols > div{ flex:1 1 50%; display:flex; flex-direction:column; gap:.55em; }
+  .reveal .qhead{ font-weight:800; font-size:.82em; letter-spacing:.01em; }
+  .reveal .qhead.maj{ color:#2d6cb3; } .reveal .qhead.dis{ color:#b3261e; }
+  .reveal .qcard{ border-left:4px solid var(--line); background:rgba(0,0,0,.025);
+    padding:.4em .7em; border-radius:0 6px 6px 0; font-size:.74em; line-height:1.3; }
+  .reveal .qcard.maj{ border-left-color:#2d6cb3; }
+  .reveal .qcard.dis{ border-left-color:#b3261e; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- ============================================================================
+     Problem Set 4 — SOLUTION walkthrough (Competition: price-parity clauses on a
+     booking platform · paying for shelf space in the cheese market).
+
+     RELEASED after the PS4 deadline (2026-11-18): lives in slides/reveal/ so the
+     site build publishes it; presented in the competition review session (~S14).
+     Wire into docs/course.json (the session's `solution` field + slides_extra/
+     deck_order point at decks/ps4_solution.html) when scheduled.
+
+     Content tracks problem_sets/4competition_solution.org (the authoritative
+     solution). Frameworks: Cost–Benefit Analysis + Market Power. English-term-
+     first with the Norwegian legal term in parentheses, matching ps4.html.
+
+     SLIDES ARE DELIBERATELY TERSE — cue-card bullets only; Henrik narrates. The
+     full argument lives in 4competition_solution.org. Real-case material:
+     Booking.com search-results screenshot (captured 2026-11; in the private repo) + the CJEU
+     holding in C-264/23 (19 Sept 2024); the Tine / Synnøve Finden episode
+     (Konkurransetilsynet 2007 → Høyesterett acquittal 2011). The Tine card states
+     the holding (paraphrase, attributed), not a verbatim Norwegian quote.
+     No "Common mistakes" slides yet (add after grading, as on ps1_solution).
+     ============================================================================ -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/ps4-solution-opener.png"
+             data-background-size="cover" data-background-position="center"
+             aria-label="Two kinds of prime placement: a supermarket chiller filled with one brand's cheese (a rival's two packs stranded in the corner) beside a smartphone showing hotel listings with the top result spotlighted.">
+      <div class="titlecard tc-bl" style="left:15%;bottom:3%;max-width:46%">
+        <div class="course">Problem Set 4 · Solutions</div>
+        <h1>Competition</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 1 — Price-parity clauses on a booking platform
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 1: Price-Parity Clauses</h1>
+      <p>A platform charges hotels a commission per booking; hotels list on several platforms and sell direct. It is considering two clauses:</p>
+      <div style="display:inline-block;text-align:left;margin:.3em 0 .55em;font-size:.95em;line-height:1.75">
+        <div><span class="qchip">A</span> a hotel may not undercut the platform <em>on its own website</em></div>
+        <div><span class="qchip">B</span> a hotel may not undercut on <em>any</em> channel, including rival platforms</div>
+      </div>
+      <p><strong>Which, if either, restricts competition unlawfully under Article 101 (<em>konkurranseloven</em> § 10)?</strong></p>
+    </section>
+
+    <section>
+      <h2>Clause A: a hotel may not undercut the platform on its own website</h2>
+      <div class="two" style="justify-content:center;gap:1.4em">
+        <figure style="margin:0;text-align:center">
+          <figure class="img-omitted" data-file="booking-card-ps4.jpg" aria-label="Booking.com search results listing Scandic Karl Johan at NOK 3,530, with a notice that commission paid on bookings may affect property rankings."><figcaption>Image omitted in the open version · Screenshot: Booking.com</figcaption><!--teach:img <img class="shot" style="max-height:440px;width:auto" src="assets/booking-card-ps4.jpg" alt="Booking.com search results listing Scandic Karl Johan at NOK 3,530, with a notice that commission paid on bookings may affect property rankings."> --></figure>
+          <figcaption style="margin-top:.4em;font-size:1em;color:var(--muted)">Platform site — Booking.com</figcaption>
+        </figure>
+        <figure style="margin:0;text-align:center">
+          <figure class="img-omitted" data-file="scandic-own-ps4.jpg" aria-label="Scandic Karl Johan on Scandic's own website, with the Scandic logo and its own booking bar — the direct channel."><figcaption>Image omitted in the open version · Screenshot: Scandic</figcaption><!--teach:img <img class="shot" style="max-height:440px;width:auto" src="assets/scandic-own-ps4.jpg" alt="Scandic Karl Johan on Scandic's own website, with the Scandic logo and its own booking bar — the direct channel."> --></figure>
+          <figcaption style="margin-top:.4em;font-size:1em;color:var(--muted)">Hotel's own site — scandichotels.com</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Incentive to post a lower price on the hotel's own site</h2>
+      <svg viewBox="0 0 1000 478" style="width:100%;max-height:478px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <defs>
+          <marker id="d1A" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#12508f"/></marker>
+          <marker id="d1M" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9aa0b0"/></marker>
+        </defs>
+        <!-- 1: find the hotel on the platform -->
+        <line stroke-linecap="round" x1="475" y1="74" x2="475.0" y2="139.0" stroke="#9aa0b0" stroke-width="3.5" marker-end="url(#d1M)"/>
+        <text x="360" y="118" text-anchor="end" font-size="17" fill="#5c6070">① finds the hotel</text>
+        <!-- 2: book direct, bypassing the platform -->
+        <path stroke-linecap="round" d="M 565,60 C 812,112 812,352 650,374" fill="none" stroke="#12508f" stroke-width="5" marker-end="url(#d1A)"/>
+        <text x="842" y="222" font-size="18" font-weight="700" fill="#12508f">② books direct</text>
+        <text x="842" y="248" font-size="18" font-weight="700" fill="#12508f">at €90</text>
+        <!-- platform loses -->
+        <text x="300" y="212" text-anchor="end" font-size="17" font-weight="700" fill="#b3261e">did the match,</text>
+        <text x="300" y="236" text-anchor="end" font-size="17" font-weight="700" fill="#b3261e">earns €0</text>
+        <!-- Travellers -->
+        <rect x="400" y="22" width="200" height="52" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="54" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">Travellers</text>
+        <!-- Booking.com -->
+        <rect x="330" y="148" width="340" height="140" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="182" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Booking.com</text>
+        <line stroke-linecap="round" x1="360" y1="196" x2="640" y2="196" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="500" y="224" text-anchor="middle" font-size="19" fill="#1a1a1a">Room €100 · commission €20</text>
+        <text x="500" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €80 if booked here</text>
+        <!-- Scandic -->
+        <rect x="330" y="378" width="340" height="86" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="408" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">Scandic — own site</text>
+        <text x="500" y="438" text-anchor="middle" font-size="19" font-weight="700" fill="#12508f">Room €90 · hotel keeps €90</text>
+      </svg>
+      <p class="src">A higher commission tempts more direct-booking — so free-riding disciplines the commission <strong>even with no rival platform</strong>; clause A removes that check.</p>
+    </section>
+
+    <section>
+      <h2>Incentive to compete on commissions</h2>
+      <svg viewBox="0 0 1000 452" style="width:100%;max-height:470px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <defs>
+          <marker id="aA" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#12508f"/></marker>
+          <marker id="aM" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9aa0b0"/></marker>
+        </defs>
+        <!-- travellers book on both; hotel lists on both -->
+        <line stroke-linecap="round" x1="470" y1="78" x2="308.3" y2="146.5" stroke="#12508f" stroke-width="4" marker-end="url(#aA)"/>
+        <line stroke-linecap="round" x1="530" y1="78" x2="691.7" y2="146.5" stroke="#12508f" stroke-width="4" marker-end="url(#aA)"/>
+        <line stroke-linecap="round" x1="470" y1="366" x2="308.3" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#aM)"/>
+        <line stroke-linecap="round" x1="530" y1="366" x2="691.7" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#aM)"/>
+        <!-- travellers -->
+        <rect x="400" y="24" width="200" height="54" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="57" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">Travellers</text>
+        <!-- Booking.com -->
+        <rect x="150" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="290" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Booking.com</text>
+        <line stroke-linecap="round" x1="178" y1="199" x2="402" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="290" y="227" text-anchor="middle" font-size="19" fill="#1a1a1a">Room €100</text>
+        <text x="290" y="254" text-anchor="middle" font-size="19" fill="#1a1a1a">Commission €20</text>
+        <text x="290" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €80</text>
+        <!-- Hotels.com -->
+        <rect x="570" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="710" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Hotels.com</text>
+        <line stroke-linecap="round" x1="598" y1="199" x2="822" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="710" y="227" text-anchor="middle" font-size="19" fill="#1a1a1a">Room €100</text>
+        <text x="710" y="254" text-anchor="middle" font-size="19" fill="#1a1a1a">Commission €20</text>
+        <text x="710" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €80</text>
+        <!-- Scandic -->
+        <rect x="370" y="366" width="260" height="64" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="393" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">Scandic Hotel</text>
+        <text x="500" y="416" text-anchor="middle" font-size="16" fill="#5c6070">lists its room at €100</text>
+      </svg>
+      <p class="src">Both platforms charge €20 — the hotel nets €80 either way, and travellers split between them.</p>
+    </section>
+
+    <section>
+      <h2>Without a clause: the rival undercuts</h2>
+      <svg viewBox="0 0 1000 452" style="width:100%;max-height:470px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <defs>
+          <marker id="bA" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9aa0b0"/></marker>
+          <marker id="bT" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f9d78"/></marker>
+          <marker id="bM" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9aa0b0"/></marker>
+        </defs>
+        <!-- travellers pull toward Hotels.com -->
+        <line stroke-linecap="round" x1="470" y1="78" x2="318.2" y2="146.3" stroke="#c9d2e0" stroke-width="2" marker-end="url(#bA)"/>
+        <line stroke-linecap="round" x1="530" y1="78" x2="691.7" y2="144.6" stroke="#0f9d78" stroke-width="6" marker-end="url(#bT)"/>
+        <text x="760" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#0f9d78">travellers move</text>
+        <line stroke-linecap="round" x1="470" y1="366" x2="308.3" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#bM)"/>
+        <line stroke-linecap="round" x1="530" y1="366" x2="691.7" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#bM)"/>
+        <rect x="400" y="24" width="200" height="54" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="57" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">Travellers</text>
+        <rect x="150" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="290" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Booking.com</text>
+        <line stroke-linecap="round" x1="178" y1="199" x2="402" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="290" y="227" text-anchor="middle" font-size="19" fill="#1a1a1a">Room €100</text>
+        <text x="290" y="254" text-anchor="middle" font-size="19" fill="#1a1a1a">Commission €20</text>
+        <text x="290" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €80</text>
+        <rect x="570" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#0f9d78" stroke-width="3"/>
+        <text x="710" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Hotels.com</text>
+        <line stroke-linecap="round" x1="598" y1="199" x2="822" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="710" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#12508f">Room €95</text>
+        <text x="710" y="254" text-anchor="middle" font-size="19" font-weight="700" fill="#12508f">Commission €10</text>
+        <text x="710" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €85</text>
+        <rect x="370" y="366" width="260" height="64" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="393" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">Scandic Hotel</text>
+        <text x="500" y="416" text-anchor="middle" font-size="16" fill="#5c6070">posts €95 on Hotels.com</text>
+      </svg>
+      <p class="src">The €10 lower commission becomes a €95 room → travellers move → Booking.com must cut its commission to keep them. <strong>Platforms compete on commissions.</strong></p>
+    </section>
+
+    <section>
+      <h2>With clause B: the pull disappears</h2>
+      <svg viewBox="0 0 1000 452" style="width:100%;max-height:470px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <defs>
+          <marker id="cA" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#12508f"/></marker>
+          <marker id="cM" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="1.5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9aa0b0"/></marker>
+        </defs>
+        <line stroke-linecap="round" x1="470" y1="78" x2="308.3" y2="146.5" stroke="#12508f" stroke-width="4" marker-end="url(#cA)"/>
+        <line stroke-linecap="round" x1="530" y1="78" x2="691.7" y2="146.5" stroke="#12508f" stroke-width="4" marker-end="url(#cA)"/>
+        <text x="710" y="122" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">no extra travellers</text>
+        <line stroke-linecap="round" x1="470" y1="366" x2="308.3" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#cM)"/>
+        <line stroke-linecap="round" x1="530" y1="366" x2="691.7" y2="297.5" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#cM)"/>
+        <rect x="400" y="24" width="200" height="54" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="57" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">Travellers</text>
+        <rect x="150" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="290" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Booking.com</text>
+        <line stroke-linecap="round" x1="178" y1="199" x2="402" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="290" y="227" text-anchor="middle" font-size="19" fill="#1a1a1a">Room €100</text>
+        <text x="290" y="254" text-anchor="middle" font-size="19" fill="#1a1a1a">Commission €20</text>
+        <text x="290" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €80</text>
+        <rect x="570" y="150" width="280" height="144" rx="14" fill="#fff" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="710" y="185" text-anchor="middle" font-size="23" font-weight="800" fill="#12508f">Hotels.com</text>
+        <line stroke-linecap="round" x1="598" y1="199" x2="822" y2="199" stroke="#e3e5ea" stroke-width="2"/>
+        <text x="710" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#b3261e">Room €100 <tspan font-size="14">(clause)</tspan></text>
+        <text x="710" y="254" text-anchor="middle" font-size="19" fill="#1a1a1a">Commission €10</text>
+        <text x="710" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#0f9d78">Hotel keeps €90</text>
+        <rect x="370" y="366" width="260" height="64" rx="14" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="500" y="393" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">Scandic Hotel</text>
+        <text x="500" y="416" text-anchor="middle" font-size="16" fill="#5c6070">must post €100 everywhere</text>
+      </svg>
+      <p class="src">Same price everywhere → the €10 cut wins no travellers → no reason to cut → <strong>commissions stay €20</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Market power — can hotels route around the clause?</h2>
+      <svg viewBox="0 0 1000 300" style="width:100%;max-height:430px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <!-- legend -->
+        <rect x="300" y="12" width="22" height="22" rx="5" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/>
+        <text x="330" y="29" font-size="17" fill="#1a1a1a">has the clause</text>
+        <rect x="560" y="12" width="22" height="22" rx="5" fill="#e9f6f1" stroke="#0f9d78" stroke-width="2.5"/>
+        <text x="590" y="29" font-size="17" fill="#1a1a1a">no clause</text>
+        <!-- row 1 -->
+        <rect x="67"  y="64" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="167" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Booking.com</text>
+        <rect x="289" y="64" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="389" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Hotels.com</text>
+        <rect x="511" y="64" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="611" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">RoomRush.com</text>
+        <rect x="733" y="64" width="200" height="56" rx="12" fill="#e9f6f1" stroke="#0f9d78" stroke-width="2.5"/><text x="833" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">StayNordic.com</text>
+        <!-- row 2 -->
+        <rect x="67"  y="134" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="167" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">FjordBeds.com</text>
+        <rect x="289" y="134" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="389" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">CityNest.com</text>
+        <rect x="511" y="134" width="200" height="56" rx="12" fill="#e9f6f1" stroke="#0f9d78" stroke-width="2.5"/><text x="611" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Overnatta.com</text>
+        <rect x="733" y="134" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="833" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">BedPanda.com</text>
+        <!-- row 3 -->
+        <rect x="67"  y="204" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="167" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">GoRooms.com</text>
+        <rect x="289" y="204" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="389" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Hotellet.com</text>
+        <rect x="511" y="204" width="200" height="56" rx="12" fill="#e9f6f1" stroke="#0f9d78" stroke-width="2.5"/><text x="611" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Losji.com</text>
+        <rect x="733" y="204" width="200" height="56" rx="12" fill="#fbeceb" stroke="#b3261e" stroke-width="2.5"/><text x="833" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">NightOwl.com</text>
+      </svg>
+      <p>If enough portals <em>without</em> the clause reach enough travellers, a hotel can simply refuse to list on the ones that impose it. → <strong>The harm depends on the collective market power of the portals that have the clause.</strong></p>
+    </section>
+
+    <section>
+      <h2>Real costs &amp; benefits</h2>
+      <table class="cb">
+        <thead><tr><th>Benefit (both clauses)</th><th>Cost</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Better matches &amp; lower search costs — platform earns on the matches it makes, so keeps investing in matchmaking
+                <ul><li><em>depends on the amount of free-riding</em></li></ul>
+              </li>
+            </ul></td>
+            <td><ul>
+              <li><strong>Forgone trades</strong> from higher hotel prices — clause A: own channel; clause B (wider): every channel
+                <ul><li><em>but if no clause → no platform, less comparison could raise prices</em></li></ul>
+              </li>
+              <li><strong>More-efficient rivals shut out</strong> — clause B</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Conclusion — Question 1</h2>
+      <ul>
+        <li><strong>Clause A (narrow)</strong> — a trade-off, not harmless: it props up the commission &amp; price. Lawful <em>only if</em> free-riding would otherwise lower matchmaking quality</li>
+        <li><strong>Clause B (wide)</strong> — likely unlawful: adds the harm to platform competition, shuts out cheaper rivals, <strong>no added efficiency over A</strong></li>
+      </ul>
+      <blockquote class="hold">
+        An agreement is exempt only if it does not "impose … restrictions which are <strong>not indispensable</strong> to the attainment of these objectives."
+        <span class="attrib">— Article 101(3)(a) · <em>konkurranseloven</em> § 10 tredje ledd</span>
+      </blockquote>
+    </section>
+
+    <section>
+      <h2>Booking.com (C-264/23) — what the Court said</h2>
+      <blockquote class="hold">
+        "The provision of online hotel reservation services by platforms such as Booking.com has had a neutral, or even positive, effect on competition" — enabling consumers "to … compare those offers simply and quickly" and providers "to acquire greater visibility".
+      </blockquote>
+      <blockquote class="hold">
+        "So far as concerns wide parity clauses … such clauses … are liable to reduce competition between the various hotel reservation platforms, carry the risk of ousting small platforms and new entrants."
+      </blockquote>
+      <blockquote class="hold">
+        "The same is true of narrow parity clauses. Although those … are intended to address the risk of free-riding, they do not appear to be objectively necessary to ensure the economic viability of the hotel reservation platform."
+      </blockquote>
+      <p class="src">— Court of Justice of the EU, <em>Booking.com</em>, C-264/23 (19 Sept 2024)</p>
+      <aside class="notes">
+        <p><strong>Value → harm → not necessary.</strong> Quote 1: the Court concedes the platform service is pro-competitive (search, visibility). Quote 2: wide clauses reduce competition <em>between platforms</em> and risk ousting entrants. Quote 3: even narrow clauses aren't "objectively necessary to ensure the economic viability" — the platform runs fine where they've been banned, so losing them costs <em>profit, not survival</em>.</p>
+        <p><strong>Scope — crucial caveat.</strong> The Court decided only that the clauses must be <em>assessed</em> under Article 101 (they are not ancillary restraints that escape it) — not whether they are ultimately allowed. The § 10(3) efficiency weighing (our analysis) it left to the national court. That is why the German court, next slide, is where the actual competitive-harm verdict lives.</p>
+      </aside>
+    </section>
+
+    <!-- The CJEU left the competitive-harm weighing to the national court; the German
+         Bundesgerichtshof (KVR 54/20, 18 May 2021) actually ran it, and condemned even
+         the NARROW clause via the direct-channel mechanism our §A sentence states. -->
+    <section>
+      <h2>German courts held even Clause A unlawful</h2>
+      <blockquote class="hold">
+        The clause "deprives the hotels of the obvious opportunity to take into account the average commission of 10% to 15% of the room price not incurred on their own distribution channels when setting their prices, and to use these savings to offer lower prices in order to gain customers."
+      </blockquote>
+      <blockquote class="hold">
+        "Since the narrow price parity clause is no longer used by Booking.com, the vast majority of hotels offer significantly better (i.e. five to ten percent cheaper) prices … on their own website than on booking.com."
+      </blockquote>
+      <blockquote class="hold">
+        "Any advantages associated with combating free riding do not, by any means, balance out its anti-competitive effects in the form of a significant impediment to the hotels' own online distribution."
+      </blockquote>
+      <p class="src">— Bundesgerichtshof (German Federal Court of Justice), KVR 54/20 (18 May 2021)</p>
+      <aside class="notes">
+        <p><strong>Mechanism (quote 1).</strong> Unlike the CJEU, the German court actually ran the competitive assessment — and condemned even the <em>narrow</em> clause. The clause stops the hotel passing the 10–15% commission it saves on a direct booking into a lower direct price: the commission-free direct channel is the discipline on the commission, and the clause removes it. The court calls this a restriction of intra-brand competition (own channel vs platform) that also blunts inter-brand competition between hotels; its effect is "comparable to imposing minimum sales prices … a hardcore restriction".</p>
+        <p><strong>Evidence cuts both ways (quote 2).</strong> Once the clause went, the vast majority of hotels undercut Booking by 5–10% on their own sites. That shows the clause <em>binds</em> — but it is also the free-ride itself, so the number alone settles nothing.</p>
+        <p><strong>Viability settles it (quote 3).</strong> Free-riding justifies the clause only if, without it, the service is under-provided — but the platform keeps operating where the clause is banned (Booking is still "practically indispensable" for 64.5% of hotels). So the free-riding is rent, not rescue; at § 10(3) its benefits don't balance out the harm → ban upheld. Germany thus resolved our open question against the clause, where our answer leaves the verdict conditional on exactly that viability question.</p>
+      </aside>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 2 — Paying for shelf space in the cheese market
+         ======================================================================= -->
+    <section>
+      <h2 style="text-align:center">Question 2: Should this be allowed?</h2>
+      <img class="shot" style="max-height:470px;width:auto;display:block;margin:0 auto" src="assets/ps4-tine.png" alt="A supermarket chiller filled with one producer's cheese on every lit prime shelf, while a rival producer's two packs sit in the dim bottom corner.">
+      <p style="text-align:center;margin-top:.5em">Tine pays Rema 1000 for prime shelf space</p>
+    </section>
+
+    <section>
+      <h2>Why paying for shelf-space can increase efficiency</h2>
+      <div class="two" style="align-items:center;gap:1.4em">
+      <div style="flex:1 1 58%">
+      <svg viewBox="0 0 580 540" style="width:100%;max-height:520px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <!-- legend (compact 2x2) -->
+        <rect x="60" y="12" width="20" height="20" rx="4" fill="#2d6cb3"/><text x="88" y="28" font-size="17" fill="#1a1a1a">consumer surplus</text>
+        <rect x="300" y="12" width="20" height="20" rx="4" fill="#e0982f"/><text x="328" y="28" font-size="17" fill="#1a1a1a">Rema's margin</text>
+        <rect x="60" y="44" width="20" height="20" rx="4" fill="#0f9d78"/><text x="88" y="60" font-size="17" fill="#1a1a1a">maker's margin</text>
+        <rect x="300" y="44" width="20" height="20" rx="4" fill="#cdd4df"/><text x="328" y="60" font-size="17" fill="#1a1a1a">cost</text>
+        <!-- baseline €0 -->
+        <line x1="60" y1="470" x2="510" y2="470" stroke="#c9d2e0" stroke-width="2"/>
+        <!-- Tine bar (x90-240): €1 = 30px, baseline y=470 -->
+        <rect x="90" y="350" width="150" height="120" fill="#cdd4df"/><text x="165" y="417" text-anchor="middle" font-size="20" font-weight="700" fill="#5c6070">cost €4</text>
+        <rect x="90" y="230" width="150" height="120" fill="#0f9d78"/><text x="165" y="297" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€4</text>
+        <rect x="90" y="200" width="150" height="30" fill="#e0982f"/><text x="165" y="222" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">€1</text>
+        <rect x="90" y="110" width="150" height="90" fill="#2d6cb3"/><text x="165" y="162" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€3</text>
+        <text x="165" y="100" text-anchor="middle" font-size="18" fill="#5c6070">valued €12</text>
+        <text x="165" y="500" text-anchor="middle" font-size="22" font-weight="800" fill="#1a1a1a">Tine</text>
+        <text x="165" y="525" text-anchor="middle" font-size="17" fill="#5c6070">total value €8</text>
+        <!-- Synnøve bar (x330-480) -->
+        <rect x="330" y="320" width="150" height="150" fill="#cdd4df"/><text x="405" y="402" text-anchor="middle" font-size="20" font-weight="700" fill="#5c6070">cost €5</text>
+        <rect x="330" y="290" width="150" height="30" fill="#0f9d78"/><text x="405" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">€1</text>
+        <rect x="330" y="230" width="150" height="60" fill="#e0982f"/><text x="405" y="266" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€2</text>
+        <rect x="330" y="170" width="150" height="60" fill="#2d6cb3"/><text x="405" y="206" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€2</text>
+        <text x="405" y="160" text-anchor="middle" font-size="18" fill="#5c6070">valued €10</text>
+        <text x="405" y="500" text-anchor="middle" font-size="22" font-weight="800" fill="#1a1a1a">Synnøve</text>
+        <text x="405" y="525" text-anchor="middle" font-size="17" fill="#5c6070">total value €5</text>
+        <!-- price lines (consumer/Rema boundary): Tine €9, Synnøve €8 -->
+        <line x1="82" y1="200" x2="248" y2="200" stroke="#5c6070" stroke-width="2" stroke-dasharray="7 5"/>
+        <text x="250" y="205" font-size="16" font-weight="700" fill="#5c6070">price €9</text>
+        <line x1="322" y1="230" x2="488" y2="230" stroke="#5c6070" stroke-width="2" stroke-dasharray="7 5"/>
+        <text x="492" y="235" font-size="16" font-weight="700" fill="#5c6070">price €8</text>
+      </svg>
+      </div>
+      <div style="flex:1 1 42%">
+        <ul>
+          <li>Here Rema earns <strong>€2</strong> from selling Synnøve and <strong>€1</strong> from selling Tine</li>
+          <li>So unpaid it puts <strong>Synnøve</strong> on the prime shelf</li>
+          <li>But this is <strong>worse for total welfare</strong></li>
+          <li>Let Tine <strong>pay</strong> for the shelf space → shoppers, Tine and Rema all gain by more than Synnøve loses</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Incentives — the other motive</h2>
+      <p style="margin:.1em 0 .3em">Tine may pay not to win this sale, but to <strong>weaken Synnøve as a rival</strong>:</p>
+      <svg viewBox="0 0 1180 215" style="width:100%;max-height:300px" xmlns="http://www.w3.org/2000/svg" font-family="inherit">
+        <defs>
+          <marker id="chev" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" refX="2" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5c6070"/></marker>
+        </defs>
+        <!-- 4 boxes, left→right -->
+        <rect x="20"  y="55" width="250" height="110" rx="12" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="145" y="104" text-anchor="middle" font-size="21" fill="#1a1a1a">Tine pays for</text>
+        <text x="145" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">prime shelves</text>
+
+        <rect x="315" y="55" width="250" height="110" rx="12" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="440" y="104" text-anchor="middle" font-size="21" fill="#1a1a1a">Synnøve denied</text>
+        <text x="440" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">the volume it needs</text>
+
+        <rect x="610" y="55" width="250" height="110" rx="12" fill="#eef2f8" stroke="#c9d2e0" stroke-width="2"/>
+        <text x="735" y="104" text-anchor="middle" font-size="21" fill="#1a1a1a">Synnøve weakened</text>
+        <text x="735" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#1a1a1a">as a rival</text>
+
+        <rect x="905" y="55" width="255" height="110" rx="12" fill="#fbe9e7" stroke="#e0b4ab" stroke-width="2"/>
+        <text x="1032" y="95"  text-anchor="middle" font-size="21" fill="#b3261e">Less competition →</text>
+        <text x="1032" y="122" text-anchor="middle" font-size="21" font-weight="700" fill="#b3261e">higher prices</text>
+        <text x="1032" y="149" text-anchor="middle" font-size="21" font-weight="700" fill="#b3261e">market-wide</text>
+
+        <!-- arrows -->
+        <line x1="275" y1="110" x2="312" y2="110" stroke="#5c6070" stroke-width="3.5" marker-end="url(#chev)"/>
+        <line x1="570" y1="110" x2="607" y2="110" stroke="#5c6070" stroke-width="3.5" marker-end="url(#chev)"/>
+        <line x1="865" y1="110" x2="902" y2="110" stroke="#5c6070" stroke-width="3.5" marker-end="url(#chev)"/>
+      </svg>
+    </section>
+
+    <section>
+      <h2>Real costs &amp; benefits</h2>
+      <table class="cb">
+        <thead><tr><th>Benefit</th><th>Cost</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Slot moves to its <strong>most valuable use</strong> → more total value from the same shelf</li>
+            </ul></td>
+            <td><ul>
+              <li>Slot moves the <strong>wrong way</strong> → less total value from the shelf</li>
+              <li>Weaker Synnøve → less competition → Tine charges higher prices → <strong>foregone sales</strong></li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Conclusion — Question 2</h2>
+      <p>The factors weigh efficiency against the harm of shutting a rival out.</p>
+      <table class="cb">
+        <thead><tr><th>Efficiency stronger when…</th><th>Costs high when…</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Rema, on its own margin, would otherwise stock the slot worse</li>
+            </ul></td>
+            <td><ul>
+              <li>Rema controls most of Synnøve's route to market</li>
+              <li>Synnøve has strong <strong>scale economies</strong> — lost volume raises its costs</li>
+              <li>Synnøve is Tine's main rival — few others to discipline prices</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Real case — Tine / Synnøve Finden</h2>
+      <div class="two">
+        <div>
+          <ul>
+            <li><strong>2004–05:</strong> Tine alleged to have paid Rema 1000 to drop Synnøve Finden's cheese</li>
+            <li><strong>2007:</strong> Konkurransetilsynet fines Tine <strong>NOK 30m</strong> for abuse of dominance (<em>misbruk av dominerende stilling</em>, § 11)</li>
+            <li><strong>2011:</strong> Høyesterett <strong>acquits</strong> Tine</li>
+          </ul>
+          <blockquote class="hold">
+            Høyesterett (22 June 2011): Tine had <strong>not</strong> abused its dominant position in the competition for shelf space — the foreclosure of Synnøve Finden was not established.
+            <span class="attrib">— holding, Norwegian Supreme Court (2011)</span>
+          </blockquote>
+        </div>
+        <div>
+          <img class="shot" src="assets/ps4-tine.png" alt="A supermarket chiller filled with one producer's cheese on every lit prime shelf, while a rival producer's two packs sit in the dim bottom corner.">
+          <p class="note">Real case ran under abuse-of-dominance (§ 11); the exercise frames it as an agreement (§ 10).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Real case — in the judges' words (3–2)</h2>
+      <div class="qcols">
+        <div>
+          <div class="qhead maj">Majority — acquits Tine</div>
+          <div class="qcard maj">
+            It is <strong>competition</strong> that must be protected, not competitors as such.
+            <!-- NO original (§ 73): «det er konkurransen som skal beskyttes, ikke konkurrenter» -->
+          </div>
+          <div class="qcard maj">
+            What is decisive is whether Tine <strong>competed on the merits</strong>, or used unacceptable means.
+            <!-- NO original (§ 76): «om Tine har konkurrert på ytelser, eller om det er brukt uakseptable virkemidler» -->
+          </div>
+          <div class="qcard maj">
+            Twice Rema invited Tine to pay for an <strong>exclusive-dealing deal</strong> — both times Tine declined. Using Tine alone was <strong>Rema's own choice</strong>.
+            <!-- NO original (§ 81): «… avslått av Tine … var Remas valg» -->
+          </div>
+        </div>
+        <div>
+          <div class="qhead dis">Dissent — would uphold the fine</div>
+          <div class="qcard dis">
+            Shutting rivals out of <strong>17.5%</strong> of the market — with only one, newly-established, financially weak competitor — makes the conduct abusive.
+            <!-- NO original (§ 108): «utestengningen av andre aktører fra 17,5 prosent av markedet …» -->
+          </div>
+          <div class="qcard dis">
+            Through the deal Tine became Rema's <strong>sole hard-cheese supplier</strong> — a de facto exclusive-dealing arrangement, which a dominant firm may not impose.
+            <!-- NO original (§§ 93, 95): «Tine reelt ble den eneste leverandøren av harde oster til Rema» — cf. Hoffmann-La Roche § 89 -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Common-mistakes slides: add after grading (see ps1_solution.html). -->
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+
+  // On-screen speaker notes: this vendored reveal build has no RevealNotes plugin,
+  // so press S to toggle the current slide's <aside class="notes"> on the same screen.
+  // Gated so students on the PUBLIC site never get it: enabled only when serving
+  // locally (localhost / file://), or on a machine where you ran ?notes=on once
+  // (persisted in localStorage; ?notes=off clears it).
+  (function () {
+    var h = location.hostname;
+    var local = location.protocol === 'file:' || h === '' || h === 'localhost' ||
+      h === '127.0.0.1' || h === '0.0.0.0';
+    var q = new URLSearchParams(location.search).get('notes');
+    try {
+      if (q === 'on') localStorage.setItem('mst_notes', '1');
+      if (q === 'off') localStorage.removeItem('mst_notes');
+    } catch (e) {}
+    var unlocked = false;
+    try { unlocked = localStorage.getItem('mst_notes') === '1'; } catch (e) {}
+    if (!local && !unlocked) return;  // public site: no speaker-notes UI at all
+
+    var box = document.createElement('div');
+    box.id = 'notesOverlay';
+    box.style.cssText = 'position:fixed;left:0;right:0;bottom:0;max-height:40%;overflow:auto;' +
+      'background:rgba(16,19,26,.94);color:#f0f0f0;font:400 19px/1.55 system-ui,-apple-system,sans-serif;' +
+      'padding:18px 26px;z-index:10000;display:none;box-shadow:0 -4px 24px rgba(0,0,0,.5);';
+    document.body.appendChild(box);
+    function render() {
+      var s = Reveal.getCurrentSlide();
+      var n = s && s.querySelector('aside.notes');
+      box.innerHTML = n ? n.innerHTML : '<em style="opacity:.55">No notes on this slide.</em>';
+    }
+    var revealEl = document.querySelector('.reveal');
+    if (revealEl) revealEl.addEventListener('slidechanged', function () {
+      if (box.style.display === 'block') render();
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 's' || e.key === 'S') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        var showing = box.style.display === 'block';
+        box.style.display = showing ? 'none' : 'block';
+        if (!showing) render();
+        e.preventDefault();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

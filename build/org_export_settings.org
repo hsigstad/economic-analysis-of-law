@@ -1,0 +1,4 @@
+#+TITLE: Org Export Settings
+#+DATE: [Academic Year]
+
+# This file contains shared export settings and configuration for org-mode documents.

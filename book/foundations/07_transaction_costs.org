@@ -1,0 +1,83 @@
+** Transaction Costs
+:PROPERTIES:
+:CUSTOM_ID: transaction-costs
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- Transaction costs
+- Coasean benchmark
+
+*Used in:*
+- [[#why-contracts][Why Contracts Exist]]
+- [[#limits-private-order][Limits of Private Ordering]]
+- [[#designing-contracts][Designing Good Contracts]]
+- [[#corporate-governance][The Controlling Owner]]
+
+#+end_foundationorientationbox
+
+
+Many legal institutions can be understood as responses to transaction costs—the costs that prevent parties from reaching efficient agreements on their own. This chapter introduces transaction costs as a unifying concept and explains how law helps overcome them.
+
+*** What Are Transaction Costs?
+
+Transaction costs (/transaksjonskostnader/) are the costs of identifying trading partners, negotiating agreements, monitoring performance, and enforcing obligations. When transaction costs are low, parties can often resolve conflicts and allocate rights through private agreement. When transaction costs are high, mutually beneficial agreements may fail to occur.
+
+In business settings, transaction costs arise from uncertainty, information asymmetries, bargaining difficulties, and enforcement problems.
+
+*** Transaction Costs and Legal Rules
+
+When transaction costs are positive, the initial allocation of legal rights matters. Legal rules influence behavior by determining who bears risk, who must take precautions, and who has the right to act or to be compensated.
+
+From an economic perspective, legal rules can be evaluated based on how well they reduce transaction costs or mitigate their consequences. This includes:
+- providing clear default rules,
+- lowering enforcement costs,
+- reducing information problems, and
+- facilitating coordination among parties.
+
+*** The Coasean benchmark
+:PROPERTIES:
+:CUSTOM_ID: coasean-benchmark
+:END:
+
+The Coasean benchmark, named after economist Ronald Coase, provides a
+useful theoretical point of comparison for analyzing legal rules. It
+asks how outcomes would be determined if parties could bargain at zero
+cost.
+
+Under the Coasean benchmark, if transaction costs were zero and legal
+rights were clearly defined and tradable, parties would bargain to
+efficient outcomes regardless of the initial allocation of rights.
+Efficiency would be achieved through private agreement, and the law
+would matter only for how surplus is distributed, not for whether
+value is created.
+
+The importance of the Coasean benchmark does not lie in its realism.
+Transaction costs are rarely zero, and bargaining is often costly or
+impossible. Rather, the benchmark serves as a *diagnostic tool*. It
+clarifies when legal rules affect behavior and outcomes, and when
+private ordering can be relied upon instead.
+
+Throughout the book, the Coasean benchmark is used as a reference
+point. In later chapters, it is applied to evaluate when voluntary
+agreement can be treated as evidence of efficiency, and to identify
+the institutional and informational conditions under which this logic
+breaks down.
+
+*** Applications Across Legal Domains
+
+Transaction costs and the limits of private bargaining help explain the structure of many business-relevant legal institutions:
+- In contract law, default rules and formal requirements reduce negotiation and enforcement costs.
+- In tort law, liability rules substitute for costly private bargaining.
+- In corporate law, governance structures address coordination and monitoring problems.
+- In competition law, rules limit strategic behavior that exploits bargaining and coordination failures.
+
+Throughout the book, transaction costs provide a lens for understanding why legal rules differ across contexts and why private ordering sometimes fails.
+
+*** Sources
+
+- The Coasean benchmark — the idea that transaction costs determine when private bargaining reaches an efficient outcome — comes from Coase (1960), building on Coase (1937).
+- Williamson (1985) originated transaction-cost economics, showing how transaction costs shape the institutions that govern exchange.
+
+Full citations are in the [[#references][References]].

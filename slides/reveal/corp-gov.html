@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Corporations?</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/corp-gov-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Corporate Governance</div>
+        <h1>Why Corporations?</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#why-corporations">Chapter 17: Why Corporations Exist</a></h2></section>
+
+    <!-- The scenario: establish the boat before the vote -->
+    <section>
+      <h2>Kari Wants to Buy a Fishing Boat</h2>
+      <img src="assets/kari-boat.png" alt="A Norwegian coastal fishing boat (sjark), about ten metres with a white-and-blue hull, wheelhouse, deck crane and crab pots, moored at a small harbour quay with red boathouses behind." style="max-height:460px">
+      <p class="caption">A NOK 4 million coastal boat with a bank loan secured on the hull.</p>
+    </section>
+
+    <!-- One boat: self-contained ENK-vs-AS argument poll -->
+    <section><div class="pollmount" data-poll="boat_form_args"></div></section>
+
+    <!-- The bank: limited liability is just a contract term against anyone who consents -->
+    <section>
+      <h2>Limited Liability Does Not Require a Corporation</h2>
+      <ul>
+        <li>Kari can ask for a <strong>non-recourse loan</strong> (lån uten personlig heftelse): the bank may take only the boat, never her house. Boat sinks &rarr; she walks away.</li>
+        <li>That is limited liability &mdash; one clause in a loan contract, no AS needed.</li>
+      </ul>
+    </section>
+
+    <!-- Ch 15 argument: the guarantee is the efficient contract (incentives) -->
+    <section>
+      <h2>And the Bank Will Probably Ask for a Personal Guarantee Anyway</h2>
+      <ul>
+        <li>Under non-recourse the bank bears the downside, so Kari has weaker reason to maintain the boat and fish prudently (moral hazard).</li>
+        <li>But Kari is the party best able to control that risk &mdash; she can reduce it at lowest cost, just by being careful.</li>
+        <li>So letting her bear it, through a personal guarantee (personlig kausjon), raises the <strong>total surplus</strong> of the deal &mdash; a bigger pie.</li>
+        <li>The <strong>interest rate</strong> then can be adjusted to divide the gain &mdash; a lower rate &mdash; so <em>both</em> are better off (<a class="bookref" href="../book.html#designing-contracts">Chapter 15</a>).</li>
+      </ul>
+      <p class="caption">Caveat: if Kari is <a class="bookref" href="../book.html#assumptions">risk averse</a>, the insurance value of non-recourse can still make it the better deal &mdash; incentives traded off against risk-bearing costs.</p>
+    </section>
+
+    <!-- The tort victim -->
+    <section>
+      <h2>Tort Victims</h2>
+      <img src="assets/kari-collision.png" alt="Kari's fishing boat has collided with a smaller recreational motorboat on a fjord; the motorboat is holed and listing, with debris and a life-ring in the water." style="max-height:300px">
+      <p>But limited liability could protect Kari from tort victims.</p>
+    </section>
+
+    <!-- Insurance: same photo, the claim flips -->
+    <section>
+      <h2>But Insurance Is Mandatory</h2>
+      <img src="assets/kari-collision.png" alt="Kari's fishing boat has collided with a smaller recreational motorboat on a fjord; the motorboat is holed and listing, with debris and a life-ring in the water." style="max-height:300px">
+      <p>Limited liability only matters for what such insurance does not cover.</p>
+    </section>
+
+    <!-- Zoom out: the Coasean benchmark, verbatim from the ch17 intro -->
+    <section class="center">
+      <h2><a class="bookref" href="../book.html#coasean-benchmark">The Coasean Benchmark</a></h2>
+      <blockquote class="big">Where property rights are well defined and tradable and transaction costs are zero, private parties can reach any efficient business arrangement by contract alone.</blockquote>
+    </section>
+
+    <!-- A whole modern economy — could all be run on contracts between individuals (narrate the benchmark) -->
+    <section class="cover" data-background-image="assets/coasean-economy.png" data-background-size="cover" data-background-position="center" aria-label="An isometric panorama of a complex modern economy: a car-assembly factory, a logistics warehouse, a container port, a high-rise construction site, office towers, a research lab, a fishing harbour, a quarry, a lumber yard, a power plant, wind turbines, farms, rail, highways and an airport — joint operations and solo producers alike.">
+      <div class="titlecard">
+        <h1>All of this could be done without companies</h1>
+      </div>
+      <aside class="notes">
+        None of this needs a firm. In the Coasean world a single owner could run that factory alone: hire each worker by contract, rent the machines, buy the inputs, borrow from a bank to build the plant, and sell the output — all by contract. Production at scale is just one person contracting with everyone else. So the puzzle: why do we bundle people into firms at all?
+      </aside>
+    </section>
+
+    <!-- =========================================================================
+         Factory thought experiment: the sharpest "just use contracts" proposal.
+         Three owners, one line. Two-beat break: (1) hold-up / incomplete contracts
+         -> unify ownership; (2) even one owner is not enough -> asset partitioning
+         needs law. This block OWNS the "separate legal person / entity shield" step;
+         the downstream Kari/Daniel block then owns limited liability + transferable
+         shares + the governance bridge (see "What Daniel Changes").
+         ========================================================================= -->
+
+    <!-- The concrete proposal: dispersed ownership of complementary assets -->
+    <section>
+      <h2>Three Machines, Three Owners</h2>
+      <img src="assets/factory-three-owners.png" alt="An isometric cutaway of a single factory production line: three large industrial machines standing in a row, linked by one conveyor belt, each machine a different colour. Beside each machine stands a different owner — three distinct people in work clothes, each resting a hand on their own machine, a small deed-and-key icon floating above each person — making clear each machine belongs to a separate individual, yet all three feed one line." style="max-height:440px">
+      <p class="caption">One production line. Each machine owned by a different person — tied together only by contracts to run them jointly. No firm, just ownership and contract.</p>
+    </section>
+
+    <!-- Open the floor: why don't we see this? -->
+    <section><div class="pollmount" data-poll="factory_contracts_why_not"></div></section>
+
+    <!-- Beat 1: the transaction costs of pure contract over complementary assets -> pool ownership.
+         Framed as the named Transaction Costs foundation; hold-up is one instance of it. -->
+    <section>
+      <h2>Transaction Costs</h2>
+      <ul>
+        <li>The machines are <strong>specialised to this line</strong> — little worth apart, a lot together. Running it on contracts alone carries heavy <a class="bookref" href="../book.html#transaction-costs">transaction costs</a>:</li>
+        <li><strong>Hold-up.</strong> Owner 2 can threaten to pull machine 2 unless paid more — so no one dares invest.</li>
+        <li><strong>Incomplete contracts.</strong> No contract foresees every such moment; the gaps are renegotiated again and again.</li>
+        <li><strong>Coordination.</strong> A web of bilateral deals to keep aligned and policed.</li>
+      </ul>
+    </section>
+
+    <!-- Visual payoff of beat 1: the pooled, jointly-owned line -->
+    <section>
+      <h2>So They Own the Line Together</h2>
+      <img src="assets/factory-coowned.png" alt="The same three factory machines and three owners as before, but now the three people stand together as a group in front of the line, a single shared title document stamped with three keys floats above the whole line, and the whole line is enclosed in one dashed outline — signifying that all three jointly own the entire line rather than one machine each." style="max-height:440px">
+      <p class="caption">One pooled asset, owned by the three together — no more separate machines, no more individual veto.</p>
+      <aside class="notes">
+        If asked "why not have one of them own the whole line and hire the others?": then that one person must finance the entire line — and he hits exactly the wall Kari meets when she scales up (the bank will not fund it; moral hazard and adverse selection). So the residual is shared — the three own it together.
+      </aside>
+    </section>
+
+    <!-- Poll: why a company rather than a bare sameie? tees up the entity shield (beat 2) -->
+    <section><div class="pollmount" data-poll="factory_company_vs_sameie"></div></section>
+
+    <!-- Beat 2: joint ownership by contract (sameie) still leaks -> asset partitioning needs law -->
+    <section>
+      <h2>Why a Separate Legal Person</h2>
+      <ul>
+        <li>Co-own it as a <em>sameie</em> and each owner's <strong>private creditors can seize his share</strong> — one owner's bankruptcy or divorce breaks the line apart.</li>
+        <li>The pool must answer to the <strong>business's</strong> creditors first, and survive an owner leaving.</li>
+        <li>Contract alone <strong>cannot</strong> do this — it would have to bind creditors who never signed. Only a <strong>separate legal person</strong> can.</li>
+      </ul>
+    </section>
+
+    <!-- Escalation: a vessel she cannot finance alone -->
+    <section>
+      <h2>Kari Scales Up</h2>
+      <img src="assets/kari-trawler.png" alt="A large modern Norwegian ocean-going fishing vessel — a steel pelagic trawler around 70-80 metres with a tall wheelhouse and net drums — on open coastal water under overcast Nordic light." style="max-height:430px">
+      <p class="caption">Her sjark paid off. Now she wants a NOK 80 million ocean-going vessel.</p>
+    </section>
+
+    <!-- Why can't she self-finance? surface the transaction-cost reason -->
+    <section><div class="pollmount" data-poll="boat_big_alone"></div></section>
+
+    <!-- The bank won't lend it: tie the obvious conclusion to transaction costs -->
+    <section>
+      <h2>Why That Would Be a Bad Idea</h2>
+      <ul>
+        <li><strong>The loan is dear &mdash; if the bank lends at all.</strong> With almost none of her own money at stake, Kari would be gambling with the bank's; it prices that in with a steep rate (<a class="bookref" href="../book.html#adverse-selection-moral-hazard">moral hazard, adverse selection</a>), or declines.</li>
+        <li><strong>She would risk everything.</strong> To borrow at all she must pledge all she owns as security &mdash; the vessel and her house. One bad season and she loses the lot.</li>
+      </ul>
+      <p class="caption">She needs others to put up capital and share the risk &mdash; not more debt.</p>
+    </section>
+
+    <!-- Enter Daniel: a passive capital co-investor -->
+    <section>
+      <h2>Enter Daniel</h2>
+      <img src="assets/kari-daniel.png" alt="A Norwegian harbour quay under overcast light, snowy mountains behind. Kari, in orange fishing bib-overalls, a wool sweater and cap, stands at the hull of a large ocean-going trawler, turning toward a man approaching along the wet quay: Daniel, a Norwegian of Vietnamese descent in a dark wool overcoat carrying a leather bag — a city investor, clearly not dressed for fishing, coming to the boat rather than of it." style="max-height:450px">
+      <p class="caption">Daniel, a city investor, brings the capital Kari and the bank cannot &mdash; but will not run the boat.</p>
+    </section>
+
+    <!-- Structuring poll: ANS vs AS isolates limited liability (entity shield already settled by the factory) -->
+    <section><div class="pollmount" data-poll="boat_daniel_form"></div></section>
+
+    <!-- The factory settled the entity shield; Daniel adds the genuinely new element: passivity -> LL.
+         (The boat "Separate Legal Person" slide was dropped here — the factory beats now own that
+         step, so re-teaching it with the boat only duplicated it.) -->
+    <section>
+      <h2>What Daniel Changes</h2>
+      <ul>
+        <li>An ANS or an AS would <em>both</em> make the boat a <strong>separate legal person</strong> — the entity shield the factory already settled: the boat answers to the firm's creditors, not an owner's private ones, and survives an owner leaving.</li>
+        <li>So the choice turns on Daniel. He is a <strong>passive investor</strong> — he will not run the boat and cannot watch it.</li>
+        <li>He will not stake his whole fortune on a boat he cannot watch: his loss must be capped at what he puts in.</li>
+        <li>The missing piece is a cap on his loss: <strong>limited liability</strong> &mdash; he can lose only what he puts in.</li>
+      </ul>
+    </section>
+
+    <!-- Challenge: could ANS + a contractual recourse cap mimic the AS's limited liability?
+         Callback to the earlier non-recourse slide. Sets up the "why AS exists" poll. -->
+    <section>
+      <h2>Couldn't a Contract Do It?</h2>
+      <ul>
+        <li>Set up an <strong>ANS</strong> &mdash; the boat is already a separate firm, safe from each owner's private creditors.</li>
+        <li>Then in every loan, supply, and charter contract, add a clause: <strong>Daniel's liability is capped at his stake</strong>; creditors look only to the firm and Kari.</li>
+        <li>Against the bank that is just the <strong>non-recourse</strong> idea from earlier &mdash; now in every contract.</li>
+        <li>On paper, ANS + contracts gives Daniel the same cap as an AS. So why does the AS exist?</li>
+      </ul>
+    </section>
+
+    <!-- Poll: why does statutory limited liability (AS) exist if ANS + contracts can mimic it? -->
+    <section><div class="pollmount" data-poll="why_as_exists"></div></section>
+
+    <!-- Feature 2: limited liability — resolves the poll as a clean transaction-cost story
+         (completeness + monitoring + exit). Tort/VAT non-signer point demoted to a speaker note. -->
+    <section>
+      <h2>Limited Liability</h2>
+      <ul>
+        <li>A contractual cap protects Daniel only where it is written in — so he would need it in <strong>every obligation the firm ever takes on</strong>; one gap exposes his whole fortune.</li>
+        <li>He would have to <strong>monitor every deal</strong> to keep the clause in place — the opposite of being a passive investor.</li>
+        <li>And to <strong>sell out</strong>, every creditor must agree to release him and accept the buyer — a fresh negotiation each time.</li>
+        <li>The AS replaces the whole web with one legal fact: the cap holds against every creditor automatically, and the stake sells as it stands.</li>
+      </ul>
+      <aside class="notes">The tort story from earlier is the other half: some creditors Daniel cannot contract with at all — tort victims (covered by mandatory insurance) and public claims such as unpaid tax and VAT (not insurable). Contract cannot reach a non-signer; only statutory limited liability can.</aside>
+    </section>
+
+    <!-- Feature 3: transferable shares -->
+    <section>
+      <h2>Transferable Shares</h2>
+      <ul>
+        <li>A share's worth depends on the firm, not on who holds it &mdash; so it has one market price, and a buyer need check only the firm.</li>
+        <li>Daniel can sell his whole stake in a single transaction.</li>
+        <li>He gets out by <em>selling</em>, not by pulling capital out &mdash; so no owner can force the boat sold to cash himself out.</li>
+      </ul>
+    </section>
+
+    <!-- The two features are a package: free transfer is safe only under limited liability.
+         The dump-on-a-judgment-proof-buyer image is the "otherwise" counterexample.
+         (NB: not "stråmann" — that means a nominee/front, not a judgment-proof buyer.) -->
+    <section>
+      <h2>Unlimited Liability and Free Transfer of Shares Cannot Coexist</h2>
+      <img src="assets/daniel-dump.png" alt="On the quay, with the fishing trawler capsizing and sinking behind him, Daniel hurriedly hands a share-transfer document, a pen and a small envelope of cash to an ordinary young man who shrugs and signs — Daniel paying someone to take over his stake and the firm's debts the moment it fails." style="max-height:430px">
+      <p class="caption">Otherwise Daniel could escape the debts by dumping his shares on someone with nothing to seize.</p>
+      <aside class="notes">Historical case: the City of Glasgow Bank (1878) — publicly traded, transferable shares, but shareholders unlimitedly liable. It collapsed, and the calls ruined almost all of its ~1,800 shareholders (creditors were paid in full); the disaster brought limited liability to banks in the Companies Act 1879. The dump-dodge was blocked just as here: boards could refuse to register a transfer, and a seller stayed liable for a year after selling ("B-list contributories") — so free transfer never really existed under unlimited liability.</aside>
+    </section>
+
+    <!-- Extension: going public -> ownership vs control (bridge to ch18) -->
+    <section>
+      <h2>Going Public: AS or ASA</h2>
+      <ul>
+        <li>To <strong>offer shares to the general public</strong>, or to <strong>list on the stock exchange</strong>, the firm must become an <strong>ASA</strong> &mdash; a deep pool of capital and liquid, tradable shares, at the price of disclosure, governance rules, and higher minimum capital.</li>
+        <li>Those rules protect the <strong>outside investors who do not control the firm</strong> &mdash; the conflict between them and whoever controls it is the <strong>next chapter</strong>.</li>
+      </ul>
+    </section>
+
+    <!-- Recap: the three separable features as a modular bundle (before the cost/choice wrap-up) -->
+    <section>
+      <h2>Three Features, One Form</h2>
+      <ul>
+        <li><strong>Separate legal person</strong> — the assets are the firm's, beyond each owner's private creditors, and survive an owner leaving. <em>Needs more than one owner.</em></li>
+        <li><strong>Limited liability</strong> — each owner's loss is capped at the stake. <em>Needs passive investors who cannot monitor.</em></li>
+        <li><strong>Transferable shares</strong> — sell out without unwinding the firm. <em>Needs owners who may want liquidity.</em></li>
+      </ul>
+      <p class="caption">sameie: none &middot; ANS: + separate legal person &middot; AS: + limited liability &amp; transferable shares</p>
+    </section>
+
+    <!-- The cost side / synthesis -->
+    <section>
+      <h2>Choosing a Form</h2>
+      <ul>
+        <li>Every feature costs: register, put up capital, keep separate accounts, and run the firm as genuinely separate.</li>
+        <li>The benefits grow with the venture; the costs stay roughly fixed.</li>
+        <li>More owners, more passive capital, larger uninsurable risk &rarr; the features start to pay.</li>
+        <li>Take the least elaborate form that gives what the venture needs &mdash; no more.</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+
+  // On-screen speaker notes: this vendored reveal build has no RevealNotes plugin,
+  // so press S to toggle the current slide's <aside class="notes"> on the same screen.
+  // Gated so students on the PUBLIC site never get it: enabled only when serving
+  // locally (localhost / file://), or on a machine where you ran ?notes=on once
+  // (persisted in localStorage; ?notes=off clears it).
+  (function () {
+    var h = location.hostname;
+    var local = location.protocol === 'file:' || h === '' || h === 'localhost' ||
+      h === '127.0.0.1' || h === '0.0.0.0';
+    var q = new URLSearchParams(location.search).get('notes');
+    try {
+      if (q === 'on') localStorage.setItem('mst_notes', '1');
+      if (q === 'off') localStorage.removeItem('mst_notes');
+    } catch (e) {}
+    var unlocked = false;
+    try { unlocked = localStorage.getItem('mst_notes') === '1'; } catch (e) {}
+    if (!local && !unlocked) return;  // public site: no speaker-notes UI at all
+
+    var box = document.createElement('div');
+    box.id = 'notesOverlay';
+    box.style.cssText = 'position:fixed;left:0;right:0;bottom:0;max-height:40%;overflow:auto;' +
+      'background:rgba(16,19,26,.94);color:#f0f0f0;font:400 19px/1.55 system-ui,-apple-system,sans-serif;' +
+      'padding:18px 26px;z-index:10000;display:none;box-shadow:0 -4px 24px rgba(0,0,0,.5);';
+    document.body.appendChild(box);
+    function render() {
+      var s = Reveal.getCurrentSlide();
+      var n = s && s.querySelector('aside.notes');
+      box.innerHTML = n ? n.innerHTML : '<em style="opacity:.55">No notes on this slide.</em>';
+    }
+    var revealEl = document.querySelector('.reveal');
+    if (revealEl) revealEl.addEventListener('slidechanged', function () {
+      if (box.style.display === 'block') render();
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 's' || e.key === 'S') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        var showing = box.style.display === 'block';
+        box.style.display = showing ? 'none' : 'block';
+        if (!showing) render();
+        e.preventDefault();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

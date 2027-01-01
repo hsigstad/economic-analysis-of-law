@@ -1,0 +1,140 @@
+#+TITLE: Glossary
+#+DATE: [Academic Year]
+
+This file contains definitions of key terms used in law and economics.
+
+** Core Concepts
+
+*** Law and Economics
+An approach to legal analysis that uses economic theory to understand how legal rules affect behavior. Also known as the economic analysis of law or /rettsøkonomi/ in Norwegian.
+
+*** Positive Analysis
+Understanding and predicting how people respond to legal rules. Example: How does a higher probability of detection affect criminal behavior?
+
+*** Normative Analysis
+Evaluating and designing legal rules. Example: Does a liability rule encourage socially desirable behavior?
+
+** Welfare and Efficiency
+
+*** Total Surplus
+The sum of benefits minus costs across all affected parties. (Also called /economic surplus/.)
+
+*** Efficiency
+A rule or outcome is efficient if no alternative could generate higher total surplus.
+
+*** Externality
+Costs or benefits imposed on others that are not reflected in market prices or private payoffs. Legal rules often aim to internalize externalities.
+
+*** Internalization
+When a legal rule changes private incentives so that decision-makers bear costs they would otherwise impose on others. A rule that internalizes external costs aligns private decision-making with social costs.
+
+*** Cost–Benefit Analysis (CBA)
+A structured method for evaluating legal rules by comparing expected benefits to expected costs, accounting for behavioral responses and enforcement costs.
+
+** Incentives and Enforcement
+
+*** Principal
+A party whose payoff depends on actions taken by another party (the agent). Used throughout the course to describe relationships where one party delegates decisions or tasks to another.
+
+*** Agent
+A party who takes actions that affect the principal's payoff. The agent's behavior may diverge from the principal's interests when actions are difficult to observe or verify.
+
+*** Sanction
+A legal or institutional consequence that affects an individual's payoff. May include damages, fines, imprisonment, loss of employment, or reputational harm.
+
+*** Deterrence
+The influence of legal sanctions on behavior before harmful actions occur. Deterrence depends on both the magnitude of sanctions and the probability they are imposed.
+
+*** Expected Sanction
+The probability of a sanction multiplied by its magnitude: \(pS\).
+
+*** Enforcement
+The process through which legal rules are applied, including detection, litigation, and adjudication.
+
+** Strategic Interaction
+
+*** Strategic Interaction
+Situations where each party's optimal action depends on the anticipated behavior of others.
+
+*** Backward Induction
+A method for analyzing sequential games by reasoning from the end backward to the beginning.
+
+*** Credible Threat
+A threat that is optimal to carry out when the time comes. Non-credible threats do not influence behavior.
+
+*** Nash Bargaining
+A framework for analyzing negotiated outcomes based on total surplus and parties' outside options.
+
+*** Outside Option
+The payoff a party receives if bargaining fails. Shapes bargaining power and negotiated terms.
+
+** Transaction Costs
+
+*** Transaction Costs
+The costs of identifying trading partners, negotiating agreements, monitoring performance, and enforcing obligations.
+
+*** Coasean benchmark
+A reference point used in law and economics to evaluate when private
+bargaining can be relied upon to produce efficient outcomes and when
+legal rules matter.
+
+In its limiting form, the Coasean benchmark states that if transaction
+costs were zero and rights were well defined and tradable, parties
+would bargain to efficient outcomes regardless of the initial
+allocation of rights.
+
+In practice, the benchmark is used diagnostically. Voluntary agreement
+can be treated as evidence of efficiency only when transaction costs
+are sufficiently low, relevant information is observable or
+verifiable, all materially affected parties are represented, and
+consent is meaningful. When these conditions fail, private ordering
+may not internalize all relevant costs and benefits, and legal
+intervention may improve welfare.
+
+** Market Power and Competition
+
+*** Market Power
+The ability of a firm or group of firms to sustain terms of exchange worse than strong competition would produce, without being disciplined back toward the competitive benchmark. A capability defined against that benchmark, not a particular price. Prices above the cost of an additional sale are not themselves market power where they fund fixed or sunk costs.
+
+*** Unilateral Market Power
+Market power exercised by a single firm.
+
+*** Collective Market Power
+Market power arising when several firms coordinate behavior to weaken competitive pressure.
+
+** Information
+
+*** Asymmetric Information
+When one party knows something relevant that another party does not.
+
+*** Adverse Selection
+Information asymmetry about characteristics existing /before/ a transaction. Example: sellers knowing product quality better than buyers.
+
+*** Moral Hazard
+Information asymmetry about actions taken /after/ a transaction when those actions are imperfectly observed. Example: hidden effort or care.
+
+*** Observable
+Information that relevant parties can see or infer.
+
+*** Verifiable
+Information that can be demonstrated to a court using admissible evidence and applied legal standards.
+
+*** Disclosure
+Requiring one party to reveal information to another.
+
+*** Screening
+Designing choices that induce informed parties to reveal information through their behavior.
+
+*** Signaling
+Voluntarily taking a costly action to convey information. Credible when less costly for high-quality parties.
+
+** Private Ordering
+
+*** Self-Enforcement
+Behavior disciplined through private mechanisms such as reputation and repeated interaction rather than formal legal sanctions.
+
+*** Reputation
+A summary of past behavior that affects access to future transactions.
+
+*** Relational Contract
+Informal agreements sustained by repeated interaction and relationship value, often more flexible than formal contracts.

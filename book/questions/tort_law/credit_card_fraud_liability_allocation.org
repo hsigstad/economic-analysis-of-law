@@ -1,0 +1,62 @@
+#+ATTR_HTML: :data-question-id tort-law-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Credit-Card Fraud Liability Allocation
+#+PROPERTY: chapter 12
+#+PROPERTY: source Question bank
+#+PROPERTY: points 30
+
+The number of credit-card fraud cases has risen sharply. Fraudsters pose as the bank or an online merchant and trick victims into revealing their card details or approving a payment. The funds are then spent or moved onward so they are hard to recover. It is unclear who should bear the loss. Banks argue that customers must take responsibility for misuse of their own card, and that greater bank liability would make services more expensive. Consumer organizations argue that banks should bear the main responsibility, since they are better placed to detect and stop fraud.
+
+Which factors determine who should bear the costs of credit-card fraud? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model. The core is to compare alternative liability allocations (customer liability, bank liability, shared liability, and negligence-style rules) by how they change the customer’s and the bank’s incentives to take fraud-reducing precautions, given that both face different precaution costs and different ability to reduce the probability of loss. Strong answers identify that the relevant “benefit” of liability is reduced expected fraud losses (including broader social costs where relevant), while the relevant “cost” is real resource spending on security, customer time and effort, and enforcement and dispute-resolution costs. A complete discussion also flags risk-bearing considerations (customers may be more risk-averse than diversified banks). A brief distributional remark — bank liability shifts losses toward the (typically wealthier, diversified) bank, but a less efficient liability rule is usually a weak way to redistribute compared with taxes and transfers — earns credit but is not required.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model, focusing on how different liability rules change the expected cost of fraud for customers and banks and therefore their incentives to take precautions.
+
+*Object and counterfactual*
+The object is the legal/institutional allocation of losses from credit-card fraud (who bears the loss when a fraudster induces a customer to reveal card details or approve a payment). The counterfactual is an alternative allocation: bank bears the loss, customer bears the loss, or some form of shared/negligence-based allocation.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, each party compares the private cost of precautions to the reduction in their expected loss. If a party does not bear the loss, that party’s incentive to take costly preventive actions is weak.
+
+Consider the instructor’s numerical illustration. A fraud loss of NOK 80,000 occurs with probability 1% if neither side acts. The customer can reduce the probability to 0.2% at cost 150 (by being careful). The bank can reduce the probability to 0.3% at cost 120 (by improving detection/stopping systems). If both act, probability is 0.1%.
+
+- If the bank bears the entire loss, the bank internalizes the expected savings from prevention. It invests because reducing fraud probability from 1% to 0.3% saves expected payouts of
+  \[
+  80{,}000 \times (0.01-0.003)=560>120.
+  \]
+  The customer does not bear the fraud loss and therefore does not spend 150 to be careful. Outcome: only bank effort, so fraud probability 0.3%.
+
+- If the customer bears the entire loss, the customer internalizes the expected savings and is careful (reducing probability from 1% to 0.2%). The bank, not bearing the loss, has no reason to spend 120 on detection. Outcome: only customer effort, so fraud probability 0.2%.
+
+This makes clear the central efficiency question: which party can reduce expected fraud losses more cheaply (per unit of probability reduction), and how does the liability rule assign incentives accordingly?
+
+*Real costs and benefits*
+- *Expected real social cost of fraud:* Lower fraud probability reduces expected real losses tied to fraud (e.g., resources spent by fraudsters, investigation and remediation, disruption and precautionary frictions). The NOK 80,000 the fraudster captures is essentially a transfer from the victim: it shapes the liable party’s private incentive but is not itself a social loss, so the efficiency comparison counts the real social harm instead, assumed here to be NOK 250,000 per event. Expected fraud cost is therefore \(250{,}000 \times p\).
+- *Bank prevention costs:* Real resources spent on fraud detection, authentication, monitoring, and process improvements. Bank liability tends to increase these investments relative to customer liability.
+- *Customer precaution/compliance costs:* Customer time, inconvenience, and effort (e.g., extra verification steps, learning, delays). Customer liability tends to increase these efforts relative to bank liability.
+- *Dispute-resolution and administration costs:* Costs of investigating claims, allocating liability, and processing reimbursements. More complex shared/negligence regimes can raise these costs.
+
+Using the instructor’s numbers:
+- Bank-liability regime: fraud probability 0.3%, bank spends 120. Total social cost (given the 250,000 social cost assumption) is
+  \[
+  250{,}000 \times 0.003 + 120 = 870.
+  \]
+- Customer-liability regime: fraud probability 0.2%, customer spends 150. Total social cost is
+  \[
+  250{,}000 \times 0.002 + 150 = 650.
+  \]
+So, under these particular assumptions, customer liability is more efficient than bank liability.
+
+*Verifiability and enforcement*
+A key constraint is whether the legally relevant behaviors are verifiable: for example, whether the customer was “careful” (or negligent) and whether the bank’s systems met some standard. If care is hard to prove in court, a rule that conditions liability on care levels may be costly or error-prone, weakening incentives. Enforcement also depends on detection: stopping fraud requires monitoring and investment, and raising the effective probability of detection is costly for banks (systems, staff, false positives) and may reduce usability. These verifiability limits help determine whether simple strict-liability style allocation or more tailored negligence-style rules are feasible.
+
+*Conditional conclusion*
+Who should bear the costs depends on comparative prevention costs and effectiveness. Customer liability is more attractive when (i) the customer’s precaution is low-cost and (ii) it has a large effect on fraud probability. Bank liability is more attractive when (iii) bank prevention is low-cost and (iv) has a large effect. Shared liability can, in principle, give both parties incentives, but if each bears only part of the loss, each party’s private gain from reducing fraud is smaller, so incentives can be weaker than optimal. A negligence-style rule (customer bears losses only if negligent, otherwise the bank bears them) can combine incentives if negligence is reasonably verifiable. Finally, risk-bearing matters: customers may be more risk-averse than a diversified bank, which favors more bank responsibility for large, low-probability losses.
+
+What about distribution? Bank liability also shifts losses from individual customers — often less wealthy than a diversified bank, and bearing a large fraud personally — toward the bank, which can look appealing on equity grounds. But if customer liability is the efficient rule, bank liability is a weak way to pursue that goal: the gain accrues to whoever happens to be defrauded rather than to those most in need, and the bank will largely pass the expected cost back to customers through higher fees, so much of the apparent transfer is undone. Taxes and transfers (or targeted consumer protection) would redistribute more directly and without the efficiency cost.
+#+end_examplesolution
+#+end_examquestion

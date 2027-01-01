@@ -1,0 +1,98 @@
+#+TITLE: Assignment 2
+#+SUBTITLE: Contracts
+#+DATE: Deadline: Oct 21 2026
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* Background: ArcticAI and NordVentures
+
+ArcticAI AS is a Norwegian startup developing an AI-based logistics
+optimization system for mid-sized shipping companies. The founder,
+Ingrid, has developed a working prototype with two pilot customers.
+
+The venture capital fund NordVentures is considering investing in
+ArcticAI. The product still requires further engineering development,
+expansion of the sales team, and regulatory compliance work for
+international markets. Ingrid estimates that:
+
+- With NOK 20 million, the company can complete the product and attempt moderate growth in Norway.
+- With NOK 60 million, the company can scale aggressively across Europe.
+- With NOK 100 million, the company can attempt rapid global expansion and build significant data infrastructure early.
+
+Greater capital increases the company's probability of large-scale
+success. However, NordVentures indicates that a larger investment
+would require a lower valuation — meaning Ingrid must give up more
+ownership per krone invested.
+
+Ingrid will remain CEO after investment. Her effort, strategic focus,
+and long-term commitment are critical to the company's success.
+
+\clearpage
+
+* 1. How Much Should the Founder Raise?
+
+Ingrid must decide how much capital to raise in the first investment round.
+Which factors determine how much capital she should raise?
+Discuss using economic theory.
+
+* 2. Board Control
+
+Assume NordVentures invests NOK 60 million in ArcticAI. As part of
+the investment contract, NordVentures demands majority control of
+ArcticAI's board of directors. This means NordVentures can outvote
+Ingrid on major company decisions, such as approving the annual budget
+and deciding whether to sell the company. The board can also replace
+Ingrid as CEO.
+
+Should Ingrid accept this clause? Discuss using economic theory.
+
+* COMMENT Unused clause questions (kept for possible future use)
+
+** Tranche clause (NordVentures' perspective)
+
+NordVentures proposes releasing the NOK 60 million investment in three
+installments ("tranches") of NOK 20 million each. Each installment is
+conditional on ArcticAI reaching a specific performance target
+("milestone"). If a milestone is not met, NordVentures may withhold
+the next installment.
+
+From NordVentures' perspective, should the VC propose this clause?
+Analyze using economic theory.
+
+** Vesting clause (Ingrid's perspective)
+
+NordVentures requires that Ingrid does not receive all her founder
+shares (30% of the company) at once. Instead, she earns them
+gradually over four years — a mechanism called "vesting." After one
+year, she earns 25% of her shares (this first threshold is called the
+"cliff"). The remaining shares are earned monthly over the next three
+years. If Ingrid leaves the company before all shares have been
+earned, she loses the shares she has not yet earned.
+
+Should Ingrid accept this clause? Explain using economic theory.
+
+* 3. Non-Compete Clauses
+
+Assume that ArcticAI hires several engineers and data scientists to
+develop its software. As part of their employment contracts, the
+company requires employees to sign a non-compete clause. The clause
+prevents them, for two years after leaving ArcticAI, from working for a
+competing firm developing similar logistics software. Ingrid argues
+that the clause is necessary: ArcticAI will invest heavily in training
+employees and sharing proprietary algorithms, customer insights, and
+product plans, and without the clause employees could immediately take
+this knowledge to a competitor.
+
+Norwegian policymakers are currently discussing whether non-compete
+clauses should be more strictly limited or banned. Critics argue that
+such clauses restrict labor mobility and make it harder for new
+companies to enter the market. They point to technology clusters such
+as Silicon Valley, where non-compete clauses have historically been
+largely unenforceable, as evidence that innovation can thrive without
+them.
+
+Using economic theory, discuss whether the state should ban or restrict
+non-compete clauses.

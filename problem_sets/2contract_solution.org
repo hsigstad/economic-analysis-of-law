@@ -1,0 +1,202 @@
+#+TITLE: Assignment 2
+#+SUBTITLE: Solution Example
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* 1. How Much Should the Founder Raise?
+
+#+begin_questiontext
+ArcticAI AS is a Norwegian startup developing an AI-based logistics
+optimization system for mid-sized shipping companies. The founder,
+Ingrid, has developed a working prototype with two pilot customers.
+
+The venture capital fund NordVentures is considering investing in
+ArcticAI. The product still requires further engineering development,
+expansion of the sales team, and regulatory compliance work for
+international markets. Ingrid estimates that:
+
+- With NOK 20 million, the company can complete the product and attempt moderate growth in Norway.
+- With NOK 60 million, the company can scale aggressively across Europe.
+- With NOK 100 million, the company can attempt rapid global expansion and build significant data infrastructure early.
+
+Greater capital increases the company's probability of large-scale
+success. However, NordVentures indicates that a larger investment
+would require a lower valuation — meaning Ingrid must give up more
+ownership per krone invested.
+
+Ingrid will remain CEO after investment. Her effort, strategic focus,
+and long-term commitment are critical to the company's success.
+
+Ingrid must decide how much capital to raise in the first investment round.
+Which factors determine how much capital she should raise?
+Discuss using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The central economic content is the trade-off between (i) the real productivity gains from additional funding (faster development, hiring, compliance, and a higher probability of scaling success) and (ii) the real efficiency loss from weakening Ingrid's incentives when she keeps a smaller ownership share and her effort is hard to contract on. A strong answer also recognizes that "dilution" is not itself a social cost (it is a transfer), while still explaining how ownership affects behavior. Good answers may also bring in the flexibility of staging the investment — raising less now and committing more once uncertainty about the product, customers, and regulation resolves — as a cost–benefit consideration weighed against the value of scaling fast. Finally, answers may note that asymmetric information about startup quality can make round size a signal that affects deal terms and the likelihood of getting funded (most naturally, retaining more equity as a signal of confidence). Strong answers need not resolve the direction of that signal.
+
+** Example Solution
+
+To answer this question we will use Cost–Benefit Analysis and Moral hazard, focusing on how the size of the round changes both the firm's production possibilities and Ingrid's incentives to supply high effort.
+
+*Object and counterfactual*
+
+The object is Ingrid's choice of how much capital to raise now (NOK 20m vs 60m vs 100m) given that larger rounds come with a lower valuation (more equity given up per krone). The counterfactual is raising a smaller amount (or not raising) and therefore scaling more slowly, with Ingrid retaining a larger ownership share.
+
+*Actors and decision margin*
+
+The key actors are Ingrid (founder/CEO) and NordVentures (investor). The decision margin is round size, which mechanically affects (i) how many real resources the firm can deploy and (ii) Ingrid's post-money ownership share and therefore her private incentives to exert effort and remain committed.
+
+*Incentives and behavioral responses*
+
+Raising more capital relaxes resource constraints. The firm can hire engineers, build sales capacity, and do regulatory compliance, which should increase the probability of large-scale success. But because NordVentures requires a lower valuation for a larger check, Ingrid's equity stake falls faster when she raises more. If Ingrid's effort, focus, and long-term commitment are critical inputs, a smaller stake can weaken her private return from creating value. Since her effort is not fully contractible, this can reduce effort and strategic discipline, lowering the expected company value. How much her incentives actually fall — if at all — depends on how many kroner she personally gains by making the company more valuable, not simply on the percentage she owns: a smaller slice of a much larger company can leave her just as motivated. The size of this incentive loss is therefore itself one of the factors to weigh.[fn::What motivates effort is how many kroner Ingrid personally gains when the company becomes more valuable — roughly her ownership share times the extra value her effort creates — not the percentage she owns on its own. A larger round lowers her percentage but is spent in a larger firm, so the two can offset. For example, a 10% stake in a NOK 10m firm and a 1% stake in a NOK 100m firm both leave her with a NOK 1m stake. If her effort lifts firm value proportionally (say by 10%), each gives the same private return to effort (NOK 100,000), so raising more need not weaken her incentives. But if her effort instead adds a fixed amount regardless of firm size (say NOK 2m of value), the 10%-of-10m founder captures NOK 200,000 while the 1%-of-100m founder captures only NOK 20,000 — there dilution does weaken incentives. /NB:/ I would not expect this distinction on the exam.]
+
+There is also an information problem: NordVentures cannot perfectly observe ArcticAI's underlying quality, so the size of the round can act as a signal — though its direction is not obvious. Choosing a smaller round and keeping more equity can signal confidence, since a founder who expects high success is reluctant to sell much equity cheaply (and here a larger round comes at a lower valuation). But in a scalable venture the signal can run the other way: a confident founder may raise aggressively precisely because she expects the capital to compound into a much larger firm, whereas a weaker founder would not want to pour NOK 100m into a doubtful idea.
+
+How much to raise also interacts with uncertainty over time, and this is a straightforward cost–benefit consideration. Much of ArcticAI's risk — whether the product works, whether pilot customers convert, whether regulatory approval comes — will resolve over the next year or two. Raising a smaller round now and scaling in steps keeps Ingrid flexible: she can commit more capital once this uncertainty has resolved, rather than sinking NOK 100m into aggressive global expansion before she knows the product and the market. That flexibility is itself valuable — it is the option to adapt the investment to information she does not yet have — and raising a large round now gives it up. Against it stands the cost of moving too slowly in a competitive market, where a rival that scales first may capture it. So part of the decision is a trade-off between the value of waiting-and-learning (favouring smaller, staged rounds) and the value of scaling fast (favouring a larger round now).
+
+*Real costs and benefits*
+
+- *Real investment resources (engineering, sales, compliance, infrastructure):* Raising NOK 60m or 100m lets ArcticAI use more real inputs than NOK 20m. This is a real resource cost (those inputs have an opportunity cost elsewhere), but it can be efficient if it generates sufficiently large additional expected value.
+- *Expected value from a higher probability of large-scale success:* More capital can increase the chance that the product is completed, sold widely, and scaled effectively. This is the main benefit channel and is naturally evaluated in expected-value terms.
+- *Incentive/effort loss from weaker ownership (moral hazard):* If Ingrid's reduced ownership weakens effort, focus, or willingness to stay through difficult periods, expected firm value falls. This is a real efficiency loss because it changes behavior and outcomes, not just who gets paid.
+- *Potential surplus effect from signaling and deal feasibility:* If "raising less" improves credibility and reduces investors' perceived risk, it can increase the likelihood of obtaining funding and/or reduce time spent fundraising. These are real effects if they change whether funding happens or how quickly the company can proceed.
+- *Flexibility from staging (value of waiting under uncertainty):* Raising less now and scaling in steps lets Ingrid commit more capital only after key uncertainty (product, pilot customers, regulation) resolves, avoiding capital sunk into expansion that a bad outcome would waste. This flexibility is a real benefit of smaller rounds. Its counterpart is the real cost of slower scaling when speed matters competitively.
+
+Dilution itself (the shifting of equity from Ingrid to NordVentures) is a transfer and therefore is not counted as a real cost or benefit in the cost–benefit sense. It matters indirectly through incentives (and through whether the deal is acceptable to both parties).
+
+A simple illustration: suppose "large-scale success" creates NOK 1,000m of value (net of operating costs once successful). With NOK 20m the success probability might be 10% (expected value NOK 100m). With NOK 60m it might be 20% (expected value NOK 200m), an incremental expected benefit of NOK 100m for an extra NOK 40m of resources. But if the larger round and lower valuation meaningfully reduce Ingrid's effort so success probability is only 15%, expected value is NOK 150m. Then the incremental expected benefit falls to NOK 50m. Whether NOK 60m is "worth it" depends on how big the true probability gain is and how large the incentive-induced probability loss is.
+
+*Verifiability and enforcement*
+
+The key input—Ingrid's effort, strategic focus, and long-term commitment—is difficult to verify to a court or third party. That is why the equity share matters: it substitutes for direct enforcement by aligning Ingrid's private payoff with firm value. The weaker the ability to write and enforce a contract on effort, the larger the efficiency role of ownership incentives and credible signals.
+
+*Conditional conclusion*
+
+Ingrid should raise more capital up to the point where the marginal expected benefit of additional funding (higher probability of valuable success) is at least as large as (i) the marginal real resource cost of deploying additional capital and (ii) the marginal expected value loss, if any, from weakened founder incentives due to reduced ownership. If ArcticAI's probability of success is very sensitive to speed and early investment (engineering, sales, compliance, data infrastructure), raising NOK 60m or even NOK 100m can be efficient despite dilution. If success is highly sensitive to Ingrid's personal effort and commitment and that effort cannot be effectively verified or enforced, a smaller round (e.g., NOK 20m) that preserves stronger incentives is more likely to maximize total surplus. Raising less also preserves flexibility: when much uncertainty about the product, customers, and regulation will resolve soon, staging the investment and committing more only once she has learned is valuable, and this pushes toward a smaller first round unless speed is competitively decisive. Finally, if investors are uncertain about quality, round size may affect terms and the likelihood of closing through signaling, but the direction of that effect is ambiguous — raising less can signal confidence, yet in a scalable venture raising more can signal it instead — so it does not point cleanly toward either a larger or a smaller round.
+
+
+* 2. Board Control
+
+#+begin_questiontext
+Assume NordVentures invests NOK 60 million in ArcticAI. As part of
+the investment contract, NordVentures demands majority control of
+ArcticAI's board of directors. This means NordVentures can outvote
+Ingrid on major company decisions, such as approving the annual budget
+and deciding whether to sell the company. The board can also replace
+Ingrid as CEO.
+
+Should Ingrid accept this clause? Discuss using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The central move is to treat board majority control as a governance instrument that changes Ingrid's incentives and NordVentures' ability to intervene, and then compare the resulting change in expected firm value to the real resource costs of oversight and slower decision-making. Strong answers highlight that the main benefit is mitigating hidden-action problems when founder effort and focus are hard to contract on, while the main cost is time and resources spent on monitoring, reporting, and potential delays. A good answer also notes the signaling role of accepting oversight and the separability of efficiency and distribution: if the clause increases total surplus, Ingrid can seek compensation through valuation or other terms.
+
+** Example Solution
+
+To answer this question we will use Cost–Benefit Analysis, informed by Moral hazard.
+
+*Object and counterfactual*
+
+Object: a venture capital investment term giving NordVentures majority control of ArcticAI's board, letting it outvote Ingrid on major decisions (including CEO replacement, budgets, and sale).
+Counterfactual: Ingrid retains board control (or at least does not face an investor majority), so NordVentures cannot unilaterally impose those decisions.
+
+*Actors and decision margin*
+
+The key actor is Ingrid as CEO. The relevant margin is her effort, strategic focus, and long-term commitment, which are critical to success but difficult to specify and verify in a contract. NordVentures' relevant margin is how intensively it monitors and how credibly it can intervene (including replacing Ingrid) if performance is poor.
+
+*Incentives and behavioral responses*
+
+Board majority control addresses a moral hazard problem: Ingrid's effort and focus are partly "hidden actions," so without strong governance she may capture private benefits (e.g., choosing projects she prefers, conserving effort, delaying hard decisions) while investors bear much of the downside. If NordVentures can monitor and—importantly—can credibly replace the CEO, Ingrid's expected personal cost of underperformance rises. That tends to increase her incentive to exert effort and to align decisions with firm value.
+
+The clause can also have a signaling function. A founder who expects to work hard has less to fear from oversight and may accept investor control to demonstrate confidence and commitment. Conversely, refusing the clause can itself signal that Ingrid places a high value on retaining unchecked discretion — which is exactly what a founder who intends to shirk or extract private benefits would want to protect — so the signaling pressure runs toward accepting. (Unlike the round-size signal in Question 1, this one points in a fairly definite direction, because accepting monitoring is cheap for a founder who intends to perform and costly mainly for one who does not.) That can make the deal more likely to happen (a real surplus effect if funding enables scaling that otherwise would not occur) and can also improve Ingrid's contractual terms (e.g., higher valuation), which is mainly distributional.
+
+*Verifiability and enforcement*
+
+Ingrid's effort and many strategic choices are not verifiable to a court, so they cannot be reliably enforced through a simple performance clause. Board control is a substitute enforcement mechanism inside the firm: the board uses observable proxies (milestones, budgets, customer traction) and the threat of intervention to discipline behavior. This enforcement is itself costly, because monitoring requires time, information production (reports), and deliberation, and may slow decisions in fast-moving markets.
+
+*Real costs and benefits*
+
+- Reduced expected value loss from moral hazard (benefit): stronger monitoring and a credible replacement threat can increase Ingrid's effort and reduce value-destroying choices, raising expected firm value relative to the counterfactual.
+- Higher likelihood and quality of financing and scaling decisions (benefit): accepting oversight can make NordVentures more willing to invest and can improve coordination on budgets and hiring, which can be a real surplus gain if the NOK 60 million enables growth that otherwise would not happen.
+- Monitoring, reporting, and delay costs (cost): board oversight uses real resources (time in meetings, preparation of materials, management distraction) and may delay high-speed decisions (hiring, product pivots, market entry), which can reduce value in a startup setting.
+
+Whether the clause is efficient turns on magnitudes. If the incremental increase in expected firm value from better incentives is large, the monitoring and delay costs are worth paying. For example, if stronger governance raises expected firm value by NOK 20 million through higher effort and better discipline, while the real monitoring and delay burden is NOK 5 million, total surplus rises and the clause is efficient. If instead monitoring and loss of agility are large relative to the incentive benefit, the clause can lower surplus.
+
+Any valuation change or ownership dilution used to "pay" Ingrid for accepting the clause is a transfer, not a real resource effect. It matters for Ingrid's private payoff and bargaining position, but not for the cost–benefit accounting of total surplus.
+
+*Conditional conclusion*
+
+Ingrid should accept the board-majority clause if (i) her effort and commitment are indeed hard to contract on, (ii) investor control materially improves incentives and decision quality (large moral hazard reduction), and (iii) the resulting gain in expected firm value exceeds the real monitoring and delay costs. If those conditions hold, efficiency and distribution are separable: Ingrid can rationally accept the efficient governance structure and negotiate compensation through other terms (for example, a higher valuation or other founder-protective provisions). If, however, the expected monitoring and loss-of-speed costs are high and the incremental incentive benefit is small (for instance because Ingrid is already strongly motivated and aligned), then the clause may reduce total surplus and Ingrid should resist it.
+
+
+* 3. Non-Compete Clauses
+
+#+begin_questiontext
+Assume that ArcticAI hires several engineers and data scientists to
+develop its software. As part of their employment contracts, the
+company requires employees to sign a non-compete clause. The clause
+prevents them, for two years after leaving ArcticAI, from working for
+a competing firm developing similar logistics software. Ingrid argues
+that the clause is necessary: ArcticAI will invest heavily in training
+employees and sharing proprietary algorithms, customer insights, and
+product plans, and without the clause employees could immediately take
+this knowledge to a competitor.
+
+Norwegian policymakers are currently discussing whether non-compete
+clauses should be more strictly limited or banned. Critics argue that
+such clauses restrict labor mobility and make it harder for new
+companies to enter the market. They point to technology clusters such
+as Silicon Valley, where non-compete clauses have historically been
+largely unenforceable, as evidence that innovation can thrive without
+them.
+
+Using economic theory, discuss whether the state should ban or restrict
+non-compete clauses.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use the Coasean benchmark. Good answers could also draw on Cost–Benefit Analysis. The core move is to treat the non-compete as a privately chosen contract term that is evidence of efficiency when the benchmark's conditions hold, and then ask whether they do here. A good answer recognises the clause's rationale — it can protect the firm's investment in training and knowledge-sharing, and so raise the joint surplus of firm and employee — and then works through the conditions under which such a private agreement may nonetheless be socially inefficient: whether the parties are sufficiently sophisticated to understand what they sign, whether the clause imposes costs on third parties who are not at the bargaining table (other employers and entrants, and ultimately consumers, through reduced mobility, entry, and innovation), and whether consent is meaningful. Strong answers weigh the investment-protection benefit against these external costs, consider whether narrower instruments could protect the firm's interest at lower cost to mobility.
+
+** Example Solution
+
+To answer this question we will use the Coasean benchmark and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+
+The object is a legal rule that bans or restricts post-employment non-compete clauses like ArcticAI's two-year restriction. The counterfactual is enforcing such clauses as written (freedom of contract).
+
+*Incentives and behavioral responses*
+
+The clause is meant to protect ArcticAI's investment in sharing proprietary know-how with the people who build its product. Suppose giving an engineer access to ArcticAI's methods and data raises what she can produce from 70 to 100. The difficulty is that an engineer who now carries that know-how is attractive to rivals, who may hire her away. Anticipating that she could leave and take the know-how to a competitor, ArcticAI will not share it in the first place — so without some protection the gain (70 to 100) is never realised. A non-compete removes that fear: ArcticAI can share the know-how and capture the gain, passing some of it to the engineer through pay. So the clause can raise the joint surplus of firm and employee and let a valuable investment happen — whether it is socially efficient depends on the benchmark conditions, which we now check.
+
+*Transaction costs and private ordering*
+
+Under the Coasean benchmark, a voluntary agreement between informed parties that does not affect outsiders is evidence of efficiency, so the starting point is no intervention. The agreement here is voluntary — no one is forced to sign — so meaningful consent is not the issue. Two of the benchmark's other conditions, however, could be violated.
+
+- /No external harm./ The clause keeps the engineer — and the know-how she now carries — away from every other firm. Rivals and entrants that could employ her are denied access, and the knowledge does not spread through the industry. That lost mobility and diffusion falls on firms, and ultimately consumers, who are not party to the contract, so ArcticAI and the engineer do not weigh it when they sign. This is the central external cost, and it must be set against the benefit the clause produces — the know-how sharing it makes possible (the 70-to-100 gain). The clause is socially inefficient when the value of the foregone access and diffusion exceeds that sharing benefit.
+- /Sophistication./ A non-compete binds the engineer for two years, before she can know the offers it will bar. Even a skilled employee may not fully understand or price this when she signs. To the extent she does not, her signature is a weak signal that the clause leaves her better off. One rationale for banning non-competes is thus if workers often sign such contracts against their interest without understanding what they sign.
+
+
+*Real costs and benefits*
+
+We compare the object — banning or restricting the clause — with the counterfactual of enforcing it.
+
+- *Benefit — better allocation of talent:* workers are no longer locked in, so they can move to the employers where they are most productive, and higher-value matches are realised.
+- *Benefit — entry, competition, and diffusion:* other firms and entrants gain access to skilled, experienced workers, and know-how spreads through the industry, supporting entry, competition, and innovation.
+- *Cost — weaker investment in and sharing of ideas:* unable to protect its know-how by blocking departures, the firm may develop fewer ideas or share them less fully with its employees, lowering productivity. How large this cost is depends on how easily the firm can protect its ideas by other means — NDAs, trade-secret and confidentiality law, garden leave: it is small where those tools work, and bites only where a genuine secret cannot be protected any other way.
+
+
+*Conditional conclusion*
+
+The case for banning or restricting non-competes is stronger the larger are the blocked-mobility and entry/innovation effects, and the weaker the firm's genuine need for the clause and where employees are unlikely to understand what they sign. It is weaker where the clause protects a genuine trade secret that cannot be safeguarded by narrower means, employees are sophisticated, and third-party effects are small.
+
+#+begin_quote
+/Aside — beyond what the question requires. I would not have expected this on the exam./ If the clause only protects ordinary training, it is probably a bad idea even for ArcticAI — provided the worker can buy her way out. Suppose a much better job comes along. Letting her take it creates value everyone can share: she (or her new employer) pays ArcticAI to release her, so ArcticAI still recoups the training and the worker still moves to the better job. A clause that simply blocks the move throws that shared value away. Secrets are different. A worker's time can be priced and paid for. A secret cannot — to show a buyer what it is worth, ArcticAI would have to reveal it, and once revealed it is given away. So ArcticAI cannot be paid for letting a secret out: the only way to keep its value is to keep the worker. That is why a non-compete can make sense for a secret but not for training. And because a training clause is not even in ArcticAI's own interest, there is little need to ban it: firms will mostly not use it in the first place. The one exception is the sophistication worry — if workers can be talked into signing clauses they do not understand, firms might impose them anyway, and then limiting such clauses protects the workers.
+#+end_quote

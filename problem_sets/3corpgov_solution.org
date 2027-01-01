@@ -1,0 +1,486 @@
+#+TITLE: Assignment 3 (Corporations)
+#+SUBTITLE: Solution Example
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* 1. A Separate Company?
+
+#+begin_questiontext
+Sofies Kaffe AS runs 24 cafés in Oslo, Bergen and Trondheim. Sofie
+founded the chain and owns 80 %. The other 20 % is held by outside
+investors who put in NOK 25 million in 2023 to finance the rollout.
+Today each café buys its bread, cakes and sandwiches from local
+third-party bakeries, with uneven quality and thin margins.
+
+Sofie sees an opportunity: a single central kitchen (a bakery and
+cook-chill facility) supplying all 24 cafés every morning. It would
+cost about NOK 40 million to build and equip, could cut the chain's
+food cost and raise quality, and would have spare capacity to sell to
+other café chains, hotels and grocery stores. It is capital-intensive
+and carries its own risks: food-safety liability, and a workforce and
+lease that must be paid whether or not the cafés are busy, so its
+profit depends on hitting volume.
+
+Either way she will finance it the same way: NOK 24 million of her own
+money and NOK 16 million of fresh equity from outside investors. What
+she has to decide is where the kitchen sits. She could build it inside
+Sofies Kaffe AS, issuing the new shares there — the outside money buys
+into the whole chain, and her own stake falls below 80 %. Or she could
+set it up as a new company, Sentralkjøkken AS, which she would control
+with about 60 % while the outside investors hold about 40 %, and which
+would sell food to Sofies Kaffe at a wholesale price Sofie sets.
+
+Which should Sofie do — build the kitchen inside Sofies Kaffe, or in a
+separate company she controls? What determines the answer? Discuss
+using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis and Transaction costs. The
+organizing question is whether a separate company raises the total surplus Sofie
+and the outside investors share — if it does, the terms on which they invest
+can be adjusted so both are better off, so the design question is simply which
+structure
+makes their joint pie biggest. A separate entity earns its keep only where it
+saves a real transaction cost — here by sparing a financier of one business the cost
+of assessing the other, insulating each from the other's distress, and shifting the
+kitchen's downside onto a cheaper bearer. But selling to
+the chain at a price Sofie sets creates a transaction cost of its own:
+controlling both firms and with more at stake in the chain than in the kitchen,
+she can underprice those sales and divert value from the kitchen's outside
+investors, who must then monitor the price while she spends to reassure them. A
+strong answer sees the whole question as a weighing of transaction costs — the
+savings separation brings against the cost of controlling that transfer-pricing
+conflict. Answers may also discuss the extent to which the decision signals Sofie's intentions
+(adverse selection).
+
+** Example Solution
+
+To answer this question we will use Transaction costs and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+
+The object is organising the kitchen as a separate company that Sofie controls
+and that sells to Sofies Kaffe at a price she sets. The counterfactual is building
+it inside Sofies Kaffe AS — one company, with no internal price between the
+kitchen and the cafés. The financing is the same either way, so the comparison is
+about the organisational boundary alone.
+
+Sofie and the outside investors are choosing this structure together, so the
+efficient choice is the one that maximises their joint surplus: the terms on which
+the investors come in can be adjusted to split any gain, leaving both better off,
+so the
+question is simply which structure makes the pie biggest — exactly the
+cost–benefit test for a contract clause.
+
+*Incentives and behavioral responses*
+
+A separate kitchen that sells to the chain at a price Sofie sets puts her on both
+sides of that trade. Because she owns more of the chain than of the kitchen, a low
+price pays her: shifting NOK 1 of profit from the kitchen to the chain costs her
+60 øre as a kitchen owner but gains her 80 øre as a chain owner, a net 20 øre —
+paid for by the kitchen's 40 % outside investors. So she has an incentive to
+underprice the kitchen's sales to the chain, draining the company her outside
+investors helped fund.
+
+*Real costs and benefits*
+
+The real benefits of a separate company are:
+- A kitchen financier need not assess the cafés: someone financing the kitchen
+  can assess the kitchen alone — its equipment and supply contracts — rather than
+  the whole café chain and whatever it owes. These
+  reduced transaction costs are real savings that can be passed on as better terms
+  of financing for the kitchen.
+- No contagion of distress: suppose the kitchen has NOK 30m in debt, and there
+  is a 10 % chance a catastrophe leaves it worthless and unable to pay. As a
+  separate company it simply goes bankrupt, and the unpaid debt stops with its
+  own creditors. Inside the chain, that NOK 30m is the chain's own debt. Paying
+  it can bankrupt the whole company — for instance, the café business might be
+  worth NOK 50m as a going concern but, sold off in pieces, only NOK 10m. This
+  destruction of NOK 40m happens only in the combined firm, so separation saves
+  it.
+- Efficient risk allocation: a separate company allows Sofie to diversify her
+  risks. Under one company the same catastrophe can wipe out her capital in the
+  cafés too. With a separate company she does not risk her café capital — her
+  loss is limited to the kitchen, and the rest falls on the kitchen's lenders.
+  Sofie is risk-averse and nearly all her wealth is tied up in this one business,
+  so carrying this risk herself is costly to her, while a bank that has spread
+  its money across many borrowers carries the same risk more cheaply. Moving the
+  risk to the cheaper bearer is a real gain.
+- Escaping tort victims: behind limited liability a separate kitchen can shed the
+  part of a food-safety disaster that is both uninsured and beyond its own assets
+  onto the victims. This can increase the pie for Sofie and the investors, and by
+  adjusting the terms both can be made better off. But they gain only by pushing the
+  loss onto third parties who never agreed to bear it, and the shield also weakens
+  Sofie's incentive to prevent harm, so the social cost plausibly exceeds the private
+  gain — privately profitable but socially undesirable, which is why the law requires
+  liability insurance.
+
+The real costs of a separate company are:
+- Policing and understanding the transfer-pricing arrangement: because Sofie can
+  drain the kitchen by underpricing its sales to the cafés, anyone putting money
+  into the kitchen must grasp the setup and guard against it, and it is hard to know
+  whether the price she sets is reasonable. The investors' monitoring and Sofie's efforts to
+  reassure them are a transaction cost the combined firm would not incur.
+- Duplicated administration: two companies to run, account for and govern instead
+  of one. Coordinating the kitchen and the cafés now also runs through a contract
+  rather than internal direction — negotiating, pricing and enforcing the supply
+  arrangement and adjusting it as conditions change, which one firm would do
+  internally at no such cost. (This is the ordinary cost of dealing at arm's length,
+  separate from the conflict-policing cost above.)
+- A cap on the kitchen's outside financing: outsiders must be compensated for the
+  value they expect Sofie to siphon, so they demand a bigger share for their money.
+  For instance, if they anticipate she can siphon 15% of the kitchen's value, the
+  investors who put in NOK 16 million need that stake to be worth 16 million out of a
+  post-siphon 0.85 × 40 = NOK 34 million, so they require a 16/34 ≈ 47% stake instead
+  of the 40% of capital they contribute. Giving up a
+  larger ownership is, however, not a direct loss for Sofie since she recoups that by
+  siphoning off the 15%. The real cost
+  is that this caps how much she can ever raise. With her own NOK 24 million in, that
+  limit is NOK 136 million of outside money (0.85 × (24 + 136) = 136), capping the
+  kitchen at NOK 160 million. Beyond
+  that she has no equity left to sell, so however valuable a further expansion would
+  be, it is foregone — the empire is capped.
+
+*Asymmetric information and signaling*
+
+The choice of structure could convey information to the investors. A separate
+company is what creates the diversion option in the first place, and that option is
+worth more to a controller who means to use it: an honest Sofie gains only the
+genuine savings from separating, whereas one who intends to underprice gains those
+and the value of the diversion. So pressing for the separate structure — with Sofie
+setting the price — leans towards signalling that she values that option, while
+keeping everything in one company signals that she does not. This is thus an
+argument for keeping everything in one company.
+
+*Conditional conclusion*
+
+Sofie should build the kitchen wherever total surplus is highest — weighing the
+separation savings (cheaper financing, insulation from contagion, and risk shifted
+to a cheaper bearer) against the cost of policing the transfer-pricing conflict.
+
+\clearpage
+
+* 2a. A Directed Share Issue
+
+#+begin_questiontext
+A company listed on the Oslo Stock Exchange needs about NOK 225 million
+to fund an expansion. Its shares trade at about NOK 4.00. Its largest
+shareholder ("the dominant owner") holds 45 % and effectively controls
+the board. The remaining 55 % is spread among many small investors.
+
+Instead of a rights issue open to all shareholders, the board resolves
+a directed share issue (/rettet emisjon/): it sets aside the
+shareholders' pre-emption rights (/fortrinnsrett/) and places 70
+million new shares at NOK 3.20 — a 20 % discount to the market price —
+with a small group of investors. The dominant owner, together with two
+investment funds he has worked with before, takes up most of the new
+shares. His stake rises to about 53 % and the existing minority is
+diluted from 55 % to roughly 40 %. The board justifies the directed
+form by the need to raise the money quickly and with certainty and to
+bring in committed, informed investors. It adds that a smaller repair
+offering (/reparasjonsemisjon/) of up to 7 million shares at the same
+NOK 3.20 may be offered later to the shareholders left out, "subject to
+market conditions."
+
+The minority shareholders are unhappy. Should the board have been
+allowed to raise capital in this way? Explain why a directed issue like
+this can be problematic, and why the law gives existing shareholders a
+pre-emption right to take part in new share issues — a right the
+company can set aside only by a two-thirds majority and only for a
+legitimate business reason (/saklig grunn/). Discuss using economic
+theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis. The organizing question is whether
+the pre-emption rule raises total surplus. The dilution is mainly a transfer from
+the
+minority to the controller, not a social cost. Its real cost is ex ante — fearing
+such dilution, outside investors pay less or stay away, so the firm's cost of
+capital rises and value-creating investment goes unfunded. A pre-emption right
+removes the controller's gain from underpricing and restores investors'
+willingness to fund — a real gain that a strong answer weighs against the cost of
+blocking directed issues that genuinely create value.
+
+** Example Solution
+
+To answer this question we will use Cost–Benefit Analysis.
+
+*Object and counterfactual*
+
+The object is the pre-emption rule: the default that existing shareholders may buy
+a share of any new issue in proportion to what they already own (pro rata), at the
+issue price. The counterfactual is no such rule: the board may place new shares
+with whomever it chooses at whatever price it sets.
+
+*Incentives and behavioral responses*
+
+The controller places the discounted shares with himself because it pays: he takes
+the action when its private benefit exceeds what it costs him, and without a
+pre-emption right he is free to do it. Rational investors foresee this.
+
+*Real costs and benefits*
+
+The loss the minority suffers — the discount on the shares issued to others,
+which the dominant owner, sitting on both sides of the issue, mostly captures — is
+a transfer from them to him, not a real resource cost. Note that the fall from
+55 % to 40 % is not itself the loss — a smaller slice of a company whose new shares
+were fairly priced would cost the minority nothing. The transfer does
+not enter the surplus comparison directly. It matters only through the behavior it
+induces before investment, and as a distributional conflict. The real costs and benefits
+are these:
+
+- Real cost the rule prevents: anticipating dilution, outside investors
+  lower the price they will pay for shares, or decline to invest. The firm's cost
+  of outside equity rises and some value-creating projects go unfunded. That
+  foregone investment is a real loss of total surplus — and it is what the
+  pre-emption rule removes, by letting shareholders match any issue price so the
+  controller gains nothing from underpricing.
+- Real cost of the rule itself: if pre-emption were absolute it would block
+  directed issues that genuinely create value (a fast rescue, a committed
+  strategic investor whose speed or certainty an issue open to all existing
+  shareholders cannot match).
+  Losing those is a real surplus loss — which is why the right is a default that
+  can be set aside for a legitimate business reason, not a prohibition.
+
+*Transaction costs and private ordering*
+
+Couldn't the shareholders just agree this protection themselves? With a few
+owners they would, in a shareholder agreement (/aksjonæravtale/). But on a public
+market the owners are too many and too fluid to bargain with, so transaction costs
+rule that out and the market leans on public law instead. A company can also
+commit through its articles of association (/vedtekter/), which bind every present
+and future holder — but the articles can be amended by the same two-thirds
+majority the minority needs protecting from. Public law's advantage is a
+requirement that majority cannot vote away: a directed issue must still have a
+legitimate business reason and treat shareholders equally.
+
+*Conditional conclusion*
+
+On net the pre-emption rule raises surplus: its ex-ante benefit — cheaper outside
+equity and more value-creating investment funded — is a real gain, while its only
+cost falls on the value-creating directed issues it would otherwise block, and
+that is contained by letting the right be set aside for a legitimate reason. The
+minority's complaint is well founded — a large discount taken mostly
+by the controller, with no offsetting value, is exactly the abuse the rule exists
+to catch.
+
+\clearpage
+
+* 2b. A Directed Share Issue
+
+#+begin_questiontext
+Directed issues are about 90 % of all the capital raised on the Oslo
+Stock Exchange. At present, shareholders who are left out are protected
+only by the voluntary repair offering that a company may or may not
+make, together with the general legitimate-business-reason requirement.
+Should the law instead make a repair offering mandatory after every
+directed issue, or keep the current regime? Discuss using economic
+theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis and Transaction costs. The
+organizing question is whether making a repair offering mandatory raises total
+surplus relative to the current regime. Its benefit is real and ex ante: by
+guaranteeing the repair in the cases a controller would otherwise skip it, it
+lessens the fear of expropriation, so outside equity is cheaper and more
+value-creating investment gets funded. Its cost is the transaction cost of a repair after
+every issue and the possible deterrence of legitimate value-creating directed
+issues.
+
+** Example Solution
+
+To answer this question we will use Cost–Benefit Analysis and Transaction costs.
+
+*Object and counterfactual*
+
+The object is a legal rule requiring a repair offering after every directed
+issue, letting excluded shareholders buy in afterwards on the same terms. The
+counterfactual is the current regime: a voluntary repair offering plus the
+requirement that a directed issue have a legitimate business reason, with
+disclosure to the market.
+
+*Incentives and behavioral responses*
+
+A repair offering undoes the transfer analysed in 2a: those left out can buy
+shares at the issue price and so recover the discount. Under the voluntary
+regime the controller chooses whether to offer it — and his incentive to skip,
+shrink or delay it is strongest exactly when the discount is largest, because
+that is when the repair costs him the most. So the repair offering is
+under-supplied precisely in the cases that most need it. A mandate removes that discretion and
+guarantees the repair in the bad cases.
+But it also binds every other directed issue, including the many that are
+legitimate.
+
+*Real costs and benefits*
+
+- *Benefit:* curbing the worst cases lessens investors' fear of expropriation, so
+  outside equity is cheaper and more value-creating investment is funded. The dilution a repair
+  reverses is itself a transfer, not a real cost. The real gain is the
+  value-creating investment that now gets funded.
+- *Cost:* the transaction cost of running a repair offering after every
+  directed issue — the process, documentation and time it consumes.
+- *Cost:* a mandate can deter or slow value-creating directed issues — the
+  fast rescue, the committed strategic investor — whose speed and certainty were
+  the reason for going directed. How much it deters depends on the first cost: a
+  repair that is cheap and quick to run deters little.
+
+*Conditional conclusion*
+
+Whether a blanket mandate raises surplus depends on how often controllers abuse
+the voluntary regime, weighed against the transaction cost of the extra repair
+offerings the market would not run on its own and the value lost from any
+value-creating directed issues the mandate deters.
+
+\clearpage
+
+* 3a. A Distressed Airline
+
+#+begin_questiontext
+A Norwegian airline listed on the Oslo Stock Exchange is hit by a
+sudden collapse in demand and can no longer service its debt. It now
+owes far more than its aircraft and other assets are worth. Its main
+creditors are a bank and several aircraft-leasing companies. The
+airline proposes a restructuring (/rekonstruksjon/): convert most of
+the debt into equity — the creditors become the new owners — and keep
+flying, leaving the existing shareholders with only a small stake. The
+alternative is for the creditors to refuse, enforce their claims, and
+have the airline liquidated — its aircraft and other assets sold off.
+
+Which factors determine whether the bank should agree to the
+debt-for-equity restructuring, rather than push to liquidate the
+airline? Discuss using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Transaction costs. Selling the assets recovers little
+when the market
+is depressed, buyers are few and the assets are specialised. Running the company
+is costly when the creditors lack the
+expertise to operate it, or when there are so many of them that agreeing on and
+managing it is hard. Which route is better turns on which of these costs is
+smaller.
+
+** Example Solution
+
+The bank is choosing between two ways to get its money back: accept the
+restructuring — take equity and let the creditors keep the airline flying — or
+refuse and have the assets sold in liquidation. It will compare its own recovery
+under each.
+
+The two routes realise the firm's value in different ways. Selling the assets
+turns the aircraft into cash, but specialised assets sold into a sudden demand
+collapse — few buyers, everyone selling at once — fetch far less than their value
+in use. In addition there are the direct transaction costs connected to the sale.
+Keeping the airline flying preserves its going-concern
+value, but the creditors who would then own it — a bank and several leasing
+companies — may lack the expertise to run an airline and be many to coordinate.
+Those are transaction costs that eat into that value.
+
+So the bank is more likely to accept the larger the fire-sale discount and the
+cheaper it is for the creditors to run the airline, and more likely to liquidate
+when the assets sell well or the creditors cannot run the business.
+
+\clearpage
+
+* 3b. A Distressed Airline
+
+#+begin_questiontext
+The bank had lent on ordinary terms and found itself forced into the
+choice in (a). When it lends to such a company in future, it wants to
+protect itself: it is considering an automatic conversion clause — its
+loan would convert into equity if the airline runs into trouble,
+recapitalising the firm before matters reach the point in (a), instead
+of leaving the bank to accept or liquidate. It must decide what should
+set the clause off. It is weighing three candidate triggers:
+
+- the airline misses a payment on the loan.
+- the airline's assets fall below its debts (its equity is wiped out).
+- the airline's assets fall below 110 % of its debts (a thin equity cushion remains).
+
+Which trigger should the bank choose, and what determines the answer?
+Discuss using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost–Benefit Analysis. The bank and the borrower design
+this clause together at the outset, so the right trigger is the one that maximises
+their joint surplus
+— the interest rate can then be adjusted to split the gain, leaving both better
+off. At any moment control sits with one side or the other, each with a cost. If
+the shareholders run it, the cost is the value they destroy gambling with the
+creditors' money — growing as their equity shrinks toward zero. If the creditors
+run it, the cost is that they may lack the expertise and be many to coordinate.
+Control should pass once the cost of the shareholders running the firm exceeds the
+cost of the creditors running it.
+
+** Example Solution
+
+To answer this question we will use Cost–Benefit Analysis.
+
+*Object and counterfactual*
+
+The object is the event that triggers automatic conversion of the bank's loan
+into equity. The three candidates are a missed payment, assets falling below
+debts, and assets falling below 110 % of debts. The counterfactual for each is
+leaving control with the shareholders until a later trigger fires.
+
+*Incentives and behavioral responses*
+
+Why convert at all: as the airline approaches insolvency the owners' equity is
+nearly worthless, and they keep the upside while creditors bear the downside.
+That gives them an incentive to take excessive risk — to gamble on a long-shot
+recovery with the creditors' money — and to keep the firm limping along,
+draining value, rather than hand it over. This is the risk-shifting incentive of
+limited liability: the owners choose the action that maximises their own payoff,
+and with only the upside left to gain they take excessive risk, destroying value
+for the creditors. For example, a safe plan is worth 100 for certain, while a
+gamble pays 120 with probability 0.5 and 0 otherwise — an expected 60, so it
+destroys 40 of value. Whether the shareholders take it depends on how far the firm
+is underwater. With debt of 50 they keep 50 by playing safe but only 0.5 · (120 −
+50) = 35 from the gamble, so they play safe. With debt of 100 the safe plan leaves
+them nothing, while the gamble still gives them 0.5 · (120 − 100) = 10, so they
+gamble and destroy the 40. The incentive is therefore worse the closer the firm is
+to insolvency — the less equity the shareholders have left to protect — and the
+larger and more skewed the gambles available, since a big enough upside tempts them
+even while some equity remains. Converting the bank's debt to equity before the firm fails puts the
+residual claim, and control, with a party that bears the downside, which removes
+the incentive to gamble. The trigger decides when that transfer of control happens.
+
+*Real costs and benefits*
+
+The best clause is the one that maximises total surplus, since the terms of the
+loan can then be adjusted to make both parties better off. The clause shifts
+control from the shareholders to the creditors, so the trade-off is between the
+cost of each running the company:
+
+- Real cost of the creditors running the company: lacking the expertise to run an
+  airline, the creditors who take over make worse operating decisions that destroy
+  value, and, being several, are costly to coordinate.
+- Real cost of the shareholders running the company: the value destroyed by
+  gambling for resurrection — with their equity nearly wiped out they keep only the
+  upside, so they take value-destroying risks with the creditors' money. This cost
+  grows the less equity is left: the closer to insolvency, the stronger the
+  incentive to gamble.
+
+Control should pass to the creditors once the cost of the shareholders running the
+company exceeds the cost of the creditors running it.
+
+*Conditional conclusion*
+
+The missed-payment trigger fires only after the gambling has done its damage, so
+the real choice is between the two balance-sheet triggers. The earlier one (the
+110 % cushion) is better the worse the gambling problem and the more reliable the
+asset values. A trigger at insolvency is better when premature conversion is
+costly or asset values are easily manipulated — and whichever is chosen should
+rest on the hardest-to-manipulate measure available.

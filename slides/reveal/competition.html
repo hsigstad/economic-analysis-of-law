@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competition — Agreements (Art 101)</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  .lawbox{max-width:34em;margin:.3em auto 0;text-align:left;font-size:.62em;line-height:1.35;
+    border-left:3px solid #888;padding:.2em 0 .2em .8em}
+  .lawbox ol{margin:.25em 0 .25em 1.2em;padding:0}
+  .lawbox li{margin:.1em 0}
+  .eqnote{font-size:.6em;color:#666;margin-top:.5em}
+</style>
+</head>
+<body>
+<!-- ====================================================================================
+     COMPETITION DECK — LIVE (2026-11-12 lecture). Redesign pulled forward to 2026 (Henrik 2026-11-08):
+     this file WAS competition_2027_draft.html; it is now the wired competition.html (the old cartels+
+     leniency deck was moved to competition_cartels_ele-draft.html for its ELE migration).
+     SCOPE (plan_2027): the "Competition" chapter is organised around konkurranseloven §10/§11/§16
+     (= TFEU 101/102 + the EU Merger Reg SIEC test; same content). THIS YEAR'S single lecture covers
+     **Art 101 (agreements between firms) ONLY**, taught deep; **Art 102 (dominance) + mergers are
+     deferred to next year (v2)** — their slides are parked, commented-out, in the "NEXT YEAR" appendix
+     at the bottom of this file (un-comment to expand into a 2–3 session block).
+     Method: the law states the prohibition; economic theory (market power + CBA + third-party harm +
+     error costs) applies it. No repeated games; cartel DYNAMICS stay in ELE (this is the static
+     effects / efficiency-defence assessment).
+     English/EU legal language (TFEU) ≡ EØS art. 53/54 ≡ konkurranseloven §§10/11/16.
+     ⚠️ VERIFY the verbatim Article text vs EUR-Lex (CELEX 12016E101 / 12016E102) + EU Merger Reg
+        139/2004 Art 2(3) before teaching.
+     Spine (amendment 2026-11-01b/c/d, see docs/competition_101_doctrine_map.md): the open question
+     "competitors cooperate: under which conditions should this be allowed? Discuss using economic theory",
+     taught as TWO labelled practice exam questions (+ lead-up), all static / NO repeated games:
+       Q1 SKI TAXI (joint bidding, HR-2017-1229-A) — cleanest harm: more bidders → lower price, so a
+          joint bid removes a competitor (restriction BY OBJECT) UNLESS they couldn't bid alone. The
+          competitive-pressure primitive + the "could they do it alone?" test.
+       Q2 FORD/VW production JV (Commission 93/49/EEC, upheld Matra Hachette) — restriction + the §101(3)
+          EFFICIENCY DEFENCE. Channel = CO-OWNERSHIP: half-owning the JV blunts each firm's reason to
+          undercut → softer price competition (collective market power Ch8); transfer price is the
+          conduit (even an honest one links their profits), NOT the premise. Weigh vs scale/new-product
+          efficiency (CBA Ch5).
+     DECK IS JUST THESE TWO + lead-up (verbatim Art 101(1)/(3), "the law asks an economic question",
+     forms-of-coordination w/ grocery info-exchange demoted) + a one-slide takeaway. The joint-purchasing /
+     BUYER-POWER treatment and the collaboration-spectrum + vertical/Coty slides were REMOVED 2026-11-01:
+     joint purchasing briefly became PS4 Q2, then was retired entirely 2026-11-12 — PS4 Q2 is now a
+     shelf-space / Tine–Rema foreclosure question (problem_sets/4competition.org), discussed via the
+     decks/ps4.html hints deck. Buyer power (NOT a mirror of seller power — transfer, often pro-consumer;
+     harms only via under-investment/foreclosure/downstream power) is now out of scope, in neither deck nor PS.
+     Toolkit coverage: Coasean/externality (Ch7, the mechanism = internalising the inter-firm rivalry
+     externality) + collective market power (Ch8) + CBA/§101(3) (Ch5). Real anchors verified 2026-11-01.
+     EU §101(3) book precedents: Ford/VW 93/49, SPAR/Intergroup 75/482, Nat. Sulphuric Acid 80/917, CECED 2000/475.
+     Grocery price-info exchange DEMOTED to a forms-of-coordination/concerted-practice classify slide
+     (its mechanism = tacit collusion = repeated games = ELE).
+            [v2] §102 → Google Shopping (+ Telenor; Tine–Rema contrast); §16 → Coop–ICA + DNB–Sbanken.
+==================================================================================== -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/competition-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Lecture 13 · Competition</div>
+        <h1>Competition</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#competition">Chapter 20: Competition</a></h2></section>
+
+    <!-- ===== MOTIVATING HOOK: why antitrust at all? (asphalt cartel — STATIC HARM only; the dynamics/leniency race → ELE) ===== -->
+    <section>
+      <h2>A Cartel in the Asphalt Market</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <ul>
+            <li>Two of Norway's largest contractors — <strong>NCC and Veidekke</strong> — secretly <strong>divided the market and coordinated their bids</strong> on asphalt contracts in Mid-Norway (2005–2008).</li>
+            <li>The buyers were <strong>public road authorities</strong> — so the overcharge fell on taxpayers.</li>
+          </ul>
+          <p class="src">Konkurransetilsynet KT-2013-3V · Borgarting LB-2014-76039.</p>
+        </div>
+        <div style="flex:0 0 40%;text-align:center">
+          <img src="assets/asphalt_paving.png" alt="Road asphalting in progress: an asphalt paver laying fresh black asphalt with a road roller and hi-vis workers" style="width:100%;height:auto;border-radius:6px">
+        </div>
+      </div>
+    </section>
+
+    <section><div class="pollmount" data-poll="cmp_asphalt_why"></div></section>
+
+    <!-- ===== WHEN SHOULD THE STATE INTERVENE? (framework — near-verbatim from limits_private_ordering.html) ===== -->
+    <section>
+      <h2>When should the state intervene?</h2>
+      <p class="muted" style="margin:.1em 0 .35em">Private agreements raise <strong>total surplus</strong> as long as:</p>
+      <ul style="font-size:.92em;max-width:32em;margin:.2em auto">
+        <li><strong>Sophisticated parties</strong> — each side can understand what it's signing (and isn't misled)</li>
+        <li><strong>No third-party harm</strong> — no uncompensated cost on outsiders</li>
+        <li><strong>Meaningful consent</strong> — a real outside option; no coercion or urgency</li>
+      </ul>
+      <p class="big"><strong>Intervention is justified only if one of these fails.</strong></p>
+      <div class="src"><a class="bookref" href="../book.html#when-intervene">when should law intervene?</a> (Ch 14)</div>
+    </section>
+
+    <!-- ===== SAME SLIDE, APPLIED TO THE CARTEL — strike the two it satisfies, highlight the one it fails ===== -->
+    <section>
+      <h2>When should the state intervene?</h2>
+      <p class="muted" style="margin:.1em 0 .35em">Private agreements raise <strong>total surplus</strong> as long as:</p>
+      <ul style="font-size:.92em;max-width:32em;margin:.2em auto">
+        <li style="color:var(--muted);text-decoration:line-through">Sophisticated parties — each side can understand what it's signing (and isn't misled)</li>
+        <li style="background:#fdf3c8;border-radius:4px"><strong>No third-party harm</strong> — no uncompensated cost on outsiders</li>
+        <li style="color:var(--muted);text-decoration:line-through">Meaningful consent — a real outside option; no coercion or urgency</li>
+      </ul>
+      <p class="big"><strong>Intervention is justified only if one of these fails.</strong></p>
+      <div class="src">a cartel: both firms sophisticated, both consent — it fails only on <strong>third-party harm</strong></div>
+    </section>
+
+    <!-- ===== EFFICIENCY LOSS MADE CONCRETE: the marginal road left unpaved ===== -->
+    <section>
+      <h2>A Cartel Has Real Costs</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <p style="max-width:30em"><strong>Assume:</strong></p>
+          <ul style="max-width:30em">
+            <li>the cost of paving is <strong>50</strong></li>
+            <li>the municipality is willing to pay <strong>60</strong></li>
+            <li>the cartel overprices at <strong>70</strong></li>
+          </ul>
+          <p style="max-width:30em;margin-top:.5em">Under full <strong>competition</strong> → it <strong>will be done</strong>.</p>
+          <p style="max-width:30em">Under the <strong>cartel</strong> → it <strong>remains unpaved</strong>.</p>
+        </div>
+        <div style="flex:0 0 40%;text-align:center">
+          <img src="assets/potholes.png" alt="A neglected two-lane road with cracked asphalt and water-filled potholes, in need of resurfacing" style="width:100%;height:auto;border-radius:6px">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CBA: transfer vs efficiency loss across a population of roads ===== -->
+    <section class="center">
+      <h2>The cartel gains less than buyers lose</h2>
+      <p style="max-width:42em;margin:.1em auto .35em">100 roads, each costs <strong>50</strong> to pave — 90 are worth <strong>70</strong> to the municipality, 10 are worth <strong>60</strong>.</p>
+      <table style="font-size:.92em">
+        <thead>
+          <tr>
+            <th></th>
+            <th style="text-align:right">Competition<br><span style="font-weight:400;color:var(--muted)">price 50</span></th>
+            <th style="text-align:right">Cartel<br><span style="font-weight:400;color:var(--muted)">price 70</span></th>
+            <th style="text-align:right">Change</th>
+          </tr>
+        </thead>
+        <tbody style="font-variant-numeric:tabular-nums">
+          <tr><td>Buyers' surplus</td><td style="text-align:right">1900</td><td style="text-align:right">0</td><td style="text-align:right">−1900</td></tr>
+          <tr><td>Cartel's profit</td><td style="text-align:right">0</td><td style="text-align:right">1800</td><td style="text-align:right">+1800</td></tr>
+          <tr style="font-weight:700"><td>Total surplus</td><td style="text-align:right">1900</td><td style="text-align:right">1800</td><td style="text-align:right;color:var(--bad)">−100</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" style="max-width:44em;margin:.4em auto 0;font-size:.82em">The extra <strong>1800</strong> the cartel earns is a <em>transfer</em> from buyers — zero-sum. But the higher price leaves the <strong>10 roads worth building (60 &gt; 50)</strong> unbuilt: that <strong>100</strong> is lost to everyone (<strong>efficiency loss</strong>). The cartel's gain is always smaller than buyers' loss.</p>
+    </section>
+
+    <!-- ===== INEQUALITY: the transfer harm — the robber-baron archetype ===== -->
+    <section class="center">
+      <h2>Inequality</h2>
+      <div class="cols" style="justify-content:center;align-items:center;gap:22px">
+        <div style="flex:0 0 17%"><img src="assets/rockefeller.jpg" alt="Portrait of John D. Rockefeller, 1914" style="width:100%;height:auto;border-radius:6px"></div>
+        <div><img src="assets/standard_oil_octopus.jpg" alt="The 1904 'Next!' cartoon: the Standard Oil monopoly drawn as an octopus, tentacles gripping industry, a statehouse and the US Capitol" style="max-height:36vh;width:auto;max-width:100%;border-radius:6px"></div>
+      </div>
+      <p style="max-width:46em;margin:.3em auto 0;font-size:.9em">John D. Rockefeller's <strong>Standard Oil</strong> monopoly amassed enormous wealth and political power in the 1880s — prompting the first anti-monopoly laws (the US <strong>Sherman Act, 1890</strong>).</p>
+      <p style="max-width:46em;margin:.3em auto 0;font-size:.9em">Competition law weights <strong>consumers above producers</strong>, not just total surplus. Limiting <strong>inequality</strong> is thus part of its purpose.</p>
+    </section>
+
+    <!-- ===== VERBATIM LEGAL LANGUAGE (Art 101) ===== -->
+    <section class="center">
+      <h2>Art 101(1) TFEU — agreements</h2>
+      <div class="lawbox">
+        "The following shall be prohibited as incompatible with the internal market: all agreements between undertakings, decisions by associations of undertakings and concerted practices which may affect trade between Member States and which have as their <strong>object or effect</strong> the prevention, restriction or distortion of competition within the internal market, and in particular those which:
+        <ol type="a">
+          <li>directly or indirectly fix purchase or selling prices or any other trading conditions;</li>
+          <li>limit or control production, markets, technical development, or investment;</li>
+          <li>share markets or sources of supply;</li>
+          <li>apply dissimilar conditions to equivalent transactions with other trading parties, thereby placing them at a competitive disadvantage;</li>
+          <li>make the conclusion of contracts subject to acceptance … of supplementary obligations which … have no connection with the subject of such contracts."</li>
+        </ol>
+      </div>
+      <div class="eqnote">≈ EØS art. 53 ≈ konkurranseloven § 10. Same content.</div>
+    </section>
+
+    <!-- =================== Q1: SKI TAXI (joint bidding) — the cleanest harm =================== -->
+    <section>
+      <h2>A joint bid</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <p>Two taxi firms submit a <strong>single joint tender</strong> for a public patient-transport contract, through a jointly-owned company.</p>
+          <p style="margin-top:.5em"><strong>Under which conditions does this reduce competition?</strong></p>
+          <div class="src"><a class="bookref" href="https://lovdata.no/dokument/HRSIV/avgjorelse/hr-2017-1229-a" target="_blank" rel="noopener">Ski Taxi &amp; Follo Taxi</a></div>
+        </div>
+        <div style="flex:0 0 40%;text-align:center">
+          <img src="assets/taxi_joint_bid.jpg" alt="Two Norwegian taxis parked side by side" style="width:100%;height:auto;border-radius:6px">
+        </div>
+      </div>
+    </section>
+
+    <section><div class="pollmount" data-poll="cmp_taxi_joint_bid"></div></section>
+
+    <section>
+      <h2>Count the competitors</h2>
+      <p style="max-width:34em">Compare to what would have happened <strong>without</strong> the agreement — does it <strong>add</strong> or <strong>remove</strong> competitive bids?</p>
+      <ul style="max-width:34em">
+        <li>If <strong>neither could have bid alone</strong> → the agreement <em>adds</em> a bid → <strong>pro-competitive</strong>.</li>
+        <li>If <strong>both would have bid</strong> → the agreement <em>removes</em> a competitor → <strong>anti-competitive</strong>.</li>
+      </ul>
+    </section>
+
+    <!-- ===== HØYESTERETT VERBATIM (Ski Taxi), avsnitt 44–45 — court decisions are non-copyright (åndsverkloven §14) ===== -->
+    <section class="center">
+      <h2>In the Supreme Court's words</h2>
+      <blockquote style="max-width:40em;text-align:left;font-size:.82em;margin:.3em auto">«Når to aktører hver for seg har mulighet til … å inngi tilbud til en oppdragsgiver i en anbudskonkurranse, vil de utsette hverandre for et <strong>konkurransepress</strong>. … Dette konkurransepresset <strong>bortfaller</strong> dersom de to aktørene i stedet slår seg sammen og inngir et felles tilbud.»</blockquote>
+      <p class="muted" style="max-width:36em;font-size:.9em;margin:.4em auto 0">Two bidders able to tender on their own discipline each other — and that pressure falls away when they combine into a single joint bid.</p>
+      <div class="src"><a class="bookref" href="https://lovdata.no/dokument/HRSIV/avgjorelse/hr-2017-1229-a" target="_blank" rel="noopener">Ski Taxi &amp; Follo Taxi — HR-2017-1229-A</a>, avsnitt 44–45</div>
+    </section>
+
+    <!-- =================== The joint-market-power dial: gravel joint venture (by effect) =================== -->
+    <section>
+      <h2>Two Gravel Pits, One Order Desk</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <ul>
+            <li>Two gravel pits (grustak) sell <strong>identical gravel</strong>. It is costly to truck, so each serves only buyers nearby.</li>
+            <li>To save on sales and haulage they form a <strong>joint sales venture</strong> and sell together at <strong>the same price</strong>.</li>
+          </ul>
+          <p class="src">A real cooperation with a cost rationale — so we judge it by its <em>effect</em>, not by object.</p>
+        </div>
+        <div style="flex:0 0 40%;text-align:center">
+          <img src="assets/gravel_pit.png" alt="A gravel pit: stockpiles of crushed stone, a conveyor, and a wheel loader filling a dump truck" style="width:100%;height:auto;border-radius:6px">
+        </div>
+      </div>
+    </section>
+
+    <section><div class="pollmount" data-poll="cmp_gravel_restrict"></div></section>
+
+    <section><div class="pollmount" data-poll="cmp_gravel_when"></div></section>
+
+    <section>
+      <h2>When does the joint venture actually lower competition — and when not?</h2>
+      <div class="cols" style="align-items:start;gap:48px">
+        <div style="flex:1;text-align:center">
+          <svg viewBox="0 0 300 210" style="width:100%;max-width:320px" role="img" aria-label="Only the two cooperating gravel pits in range">
+            <rect x="6" y="6" width="288" height="198" rx="16" fill="none" stroke="#d6dae2" stroke-width="2"/>
+            <rect x="104" y="87" width="92" height="36" rx="18" fill="#cdebe0"/>
+            <circle cx="122" cy="105" r="15" fill="#0f9d78"/><circle cx="178" cy="105" r="15" fill="#0f9d78"/>
+          </svg>
+          <p style="margin:.3em 0 0"><strong style="color:var(--bad)">It lowers competition when …</strong></p>
+          <p class="muted" style="margin:.1em 0 0;font-size:.92em">… the two are buyers' only realistic option — <strong>joint market power high</strong>, so buyers have nowhere else to go.</p>
+        </div>
+        <div style="flex:1;text-align:center">
+          <svg viewBox="0 0 300 210" style="width:100%;max-width:320px" role="img" aria-label="Fifteen gravel pits in range; the two cooperating ones highlighted">
+            <rect x="6" y="6" width="288" height="198" rx="16" fill="none" stroke="#d6dae2" stroke-width="2"/>
+            <rect x="26" y="40" width="92" height="36" rx="18" fill="#cdebe0"/>
+            <circle cx="44" cy="58" r="15" fill="#0f9d78"/><circle cx="100" cy="58" r="15" fill="#0f9d78"/>
+            <circle cx="156" cy="58" r="15" fill="#b4b9c4"/><circle cx="212" cy="58" r="15" fill="#b4b9c4"/><circle cx="268" cy="58" r="15" fill="#b4b9c4"/>
+            <circle cx="44" cy="108" r="15" fill="#b4b9c4"/><circle cx="100" cy="108" r="15" fill="#b4b9c4"/><circle cx="156" cy="108" r="15" fill="#b4b9c4"/><circle cx="212" cy="108" r="15" fill="#b4b9c4"/><circle cx="268" cy="108" r="15" fill="#b4b9c4"/>
+            <circle cx="44" cy="158" r="15" fill="#b4b9c4"/><circle cx="100" cy="158" r="15" fill="#b4b9c4"/><circle cx="156" cy="158" r="15" fill="#b4b9c4"/><circle cx="212" cy="158" r="15" fill="#b4b9c4"/><circle cx="268" cy="158" r="15" fill="#b4b9c4"/>
+          </svg>
+          <p style="margin:.3em 0 0"><strong style="color:var(--good)">It does not when …</strong></p>
+          <p class="muted" style="margin:.1em 0 0;font-size:.92em">… many rivals remain in range — <strong>joint market power low</strong>, so buyers just go to one of the other 13.</p>
+        </div>
+      </div>
+      <p class="src" style="margin-top:.6em">EU <a class="bookref" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023XC0721(01)" target="_blank" rel="noopener">Horizontal Guidelines</a> (2023/C 259/01): a joint commercialisation agreement is unlikely to restrict competition below a <strong>~15%</strong> combined market share.</p>
+    </section>
+
+    <!-- ===== MARKET POWER — definition adapted (shortened, self-contained) from book/foundations/08_market_power.org ===== -->
+    <section class="center">
+      <h2>Market power <span style="font-weight:400;color:var(--muted)">(markedsmakt)</span></h2>
+      <blockquote style="max-width:40em;text-align:left;font-size:.8em;margin:.3em auto">Market power is the ability of a firm, or a group of firms, to <strong>sustain terms worse than competition would produce</strong>—a higher price, or lower output, choice, or quality—<strong>without being competed back toward it</strong>.</blockquote>
+      <p class="muted" style="max-width:38em;font-size:.9em;margin:.4em auto 0">It can't be measured directly — in practice <strong>market shares</strong>, concentration, switching costs and entry conditions serve as <strong>proxies</strong>.</p>
+      <div class="src"><a class="bookref" href="../book.html#market-power">Foundations · Market Power (Ch 8)</a></div>
+    </section>
+
+    <!-- ===== DIVIDER: pivot to the §101(3) efficiency defence ===== -->
+    <section class="center">
+      <h2>When may an anti-competitive agreement be allowed?</h2>
+      <p style="max-width:30em;margin:.4em auto 0">Even an agreement that restricts competition can be exempt — if its <strong>efficiencies</strong> outweigh the harm.</p>
+    </section>
+
+    <!-- ===== VERBATIM LEGAL LANGUAGE (Art 101(3)) ===== -->
+    <section class="center">
+      <h2>Art 101(3) TFEU — the efficiency exemption</h2>
+      <div class="lawbox">
+        "The provisions of paragraph 1 may … be declared inapplicable in the case of any agreement … which <strong>contributes to improving the production or distribution of goods or to promoting technical or economic progress, while allowing consumers a fair share of the resulting benefit</strong>, and which does not:
+        <ol type="a">
+          <li>impose … restrictions which are not indispensable to the attainment of these objectives;</li>
+          <li>afford … the possibility of eliminating competition in respect of a substantial part of the products in question."</li>
+        </ol>
+      </div>
+      <div class="eqnote">≈ konkurranseloven § 10 tredje ledd. A cost–benefit test, written into the statute.</div>
+    </section>
+
+    <!-- ===== ONE CAR, THREE BADGES — the Ford/VW JV product (real photos, Wikimedia CC BY-SA) ===== -->
+    <section class="center">
+      <h2>One car, three badges</h2>
+      <div class="cols" style="gap:24px;justify-content:center;align-items:flex-start">
+        <div style="flex:1;text-align:center">
+          <img src="assets/ford_galaxy.jpg" alt="First-generation Ford Galaxy, front three-quarter" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px">
+          <p style="margin:.25em 0 0"><strong>Ford Galaxy</strong></p>
+        </div>
+        <div style="flex:1;text-align:center">
+          <img src="assets/vw_sharan.jpg" alt="First-generation Volkswagen Sharan, front three-quarter" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px">
+          <p style="margin:.25em 0 0"><strong>VW Sharan</strong></p>
+        </div>
+        <div style="flex:1;text-align:center">
+          <img src="assets/seat_alhambra.jpg" alt="First-generation SEAT Alhambra, front three-quarter" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px">
+          <p style="margin:.25em 0 0"><strong>SEAT Alhambra</strong></p>
+        </div>
+      </div>
+      <p style="max-width:40em;margin:.45em auto 0">The <strong>same vehicle</strong>, built together at one plant — sold by rival brands.</p>
+      <p class="src">Photos via Wikimedia Commons: Galaxy © LanjuM98 · Sharan © heb · Alhambra © Vauxford (CC BY-SA)</p>
+    </section>
+
+    <!-- =================== Q2: FORD/VW (production JV) — restriction + efficiency defence =================== -->
+    <section>
+      <div class="course">Practice exam question</div>
+      <h2>A joint venture</h2>
+      <ul style="max-width:40em">
+        <li>Two large car makers, normally <strong>rivals</strong>, jointly develop and build a <strong>new people-carrier</strong> at a single plant they <strong>own together</strong>. Neither currently makes such a vehicle; alone, each would reach the market <strong>more slowly and at higher cost</strong>.</li>
+        <li>Each sells its <strong>own badged version</strong> through its own dealers and sets its <strong>own retail price</strong> — but both buy the finished vehicle from the joint venture at, in principle, the <strong>same price</strong>.</li>
+      </ul>
+      <p style="max-width:40em;margin:.5em 0 0"><strong>Which factors determine whether this agreement should be allowed? Discuss using economic theory.</strong></p>
+      <div class="lawbox" style="margin-top:.4em">
+        <em>Art 101(3) — recall:</em> an agreement is exempt where it <strong>"contributes to improving production … while allowing consumers a fair share of the benefit"</strong>, its restrictions are <strong>indispensable</strong>, and it does <strong>not eliminate competition</strong>.
+      </div>
+      <div class="src" style="text-align:right">EU · Commission 93/49/EEC (Ford/Volkswagen)</div>
+    </section>
+
+    <section><div class="pollmount" data-poll="cmp_ford_vw_jv"></div></section>
+
+    <!-- the solution: cost-commonality / partial-merger logic + the four conditions -->
+    <section>
+      <h2>Cooperation can work like a partial merger</h2>
+      <p style="max-width:35em;margin:0 auto .3em">Because they <strong>co-own</strong> the plant, competing hard to win the rival's sales now hurts a company they <em>half-own</em> — so each has <strong>less reason to undercut</strong>: price competition softens. Weigh that against the § 101(3) efficiency defence:</p>
+      <ul>
+        <li><strong>Efficiency</strong> — a new product + scale neither would reach alone. ✓</li>
+        <li><strong>Pass-through</strong> — how much of the saving reaches consumers depends on remaining competition.</li>
+        <li><strong>Indispensable</strong> — no wider than needed: keep competing elsewhere, limited term.</li>
+        <li><strong>Competition left</strong> — do rivals remain to discipline them?</li>
+      </ul>
+      <p class="src">Ford/VW: <strong>exempted</strong> — genuine new product + scale, parents kept competing (separate badges), rivals remained (Renault's Espace, others). Upheld by the Court (<em>Matra Hachette</em>, 1994).</p>
+    </section>
+
+    <!-- ===== IN THE COMMISSION'S WORDS — verbatim §101(3) reasoning (Decision 93/49/EEC, EUR-Lex) ===== -->
+    <section class="center">
+      <h2>Neither could do it alone</h2>
+      <p style="max-width:28em;margin:.7em auto 0;font-size:1.15em;line-height:1.55">"The partners, each acting on its own, could not develop and produce the MPV in the same conditions so rapidly and efficiently in Portugal as their cooperation will enable them to do."</p>
+      <div class="src" style="margin-top:.8em">Commission 93/49/EEC (Ford/Volkswagen), recital 29 · <a class="bookref" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993D0049" target="_blank" rel="noopener">EUR-Lex</a></div>
+    </section>
+
+    <section class="center">
+      <h2>Consumers must get their share</h2>
+      <p style="max-width:28em;margin:.7em auto 0;font-size:1.15em;line-height:1.55">"Ford and VW will be forced to pass on the benefits to the consumer, because … there will be increased competitive pressure on all suppliers…"</p>
+      <div class="src" style="margin-top:.8em">Commission 93/49/EEC (Ford/Volkswagen), recital 37 · <a class="bookref" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993D0049" target="_blank" rel="noopener">EUR-Lex</a></div>
+    </section>
+
+    <section class="center">
+      <h2>Competition must survive</h2>
+      <p style="max-width:28em;margin:.7em auto 0;font-size:1.15em;line-height:1.55">"The cooperation between Ford and VW will not lead to an elimination of competition … it will, on the contrary, stimulate competition through the creation of an additional choice…"</p>
+      <div class="src" style="margin-top:.8em">Commission 93/49/EEC (Ford/Volkswagen), recital 37 · <a class="bookref" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993D0049" target="_blank" rel="noopener">EUR-Lex</a></div>
+    </section>
+
+    <section class="center">
+      <h2>Rivals — despite one price</h2>
+      <p style="max-width:30em;margin:.7em auto 0;font-size:1.1em;line-height:1.55">"…the product differentiation and profit margins … will leave sufficient scope for a certain degree of competition between Ford and VW despite the fact that they will purchase their versions of the MPVs from the JV, in principle, at the same price."</p>
+      <div class="src" style="margin-top:.8em">Commission 93/49/EEC (Ford/Volkswagen), recital 38 · <a class="bookref" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993D0049" target="_blank" rel="noopener">EUR-Lex</a></div>
+    </section>
+
+    <!-- Removed 2026-11-01: the joint-purchasing / buyer-power beat (briefly PS4 Q2, then
+         retired 2026-11-12 — PS4 Q2 is now the shelf-space / Tine–Rema question), the
+         collaboration-spectrum slide, and the vertical/Coty slide — per Henrik, the deck
+         carries only the TWO exam questions (Ski Taxi, Ford/VW) + lead-up. -->
+
+    <!-- =================== BEYOND THIS COURSE — important omissions (static-only scope) =================== -->
+    <section>
+      <h2>Beyond This Course</h2>
+      <p>Important topics this course does not cover:</p>
+      <ul style="display:inline-block;text-align:left;max-width:35em">
+        <li><strong>Competition vs innovation</strong> — the static–dynamic trade-off.</li>
+        <li><strong>Large fixed costs and natural monopoly</strong> — regulated, not prosecuted.</li>
+        <li><strong>Abuse of dominance</strong> (Art 102 ≈ § 11) <strong>and mergers</strong> (SIEC ≈ § 16).</li>
+        <li><strong>How cartels form and hold together</strong> — the dynamics of collusion.</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.06,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+
+  // On-screen speaker notes: this vendored reveal build has no RevealNotes plugin,
+  // so press S to toggle the current slide's <aside class="notes"> on the same screen.
+  // Gated so students on the PUBLIC site never get it: enabled only when serving
+  // locally (localhost / file://), or on a machine where you ran ?notes=on once
+  // (persisted in localStorage; ?notes=off clears it).
+  (function () {
+    var h = location.hostname;
+    var local = location.protocol === 'file:' || h === '' || h === 'localhost' ||
+      h === '127.0.0.1' || h === '0.0.0.0';
+    var q = new URLSearchParams(location.search).get('notes');
+    try {
+      if (q === 'on') localStorage.setItem('mst_notes', '1');
+      if (q === 'off') localStorage.removeItem('mst_notes');
+    } catch (e) {}
+    var unlocked = false;
+    try { unlocked = localStorage.getItem('mst_notes') === '1'; } catch (e) {}
+    if (!local && !unlocked) return;  // public site: no speaker-notes UI at all
+
+    var box = document.createElement('div');
+    box.id = 'notesOverlay';
+    box.style.cssText = 'position:fixed;left:0;right:0;bottom:0;max-height:40%;overflow:auto;' +
+      'background:rgba(16,19,26,.94);color:#f0f0f0;font:400 19px/1.55 system-ui,-apple-system,sans-serif;' +
+      'padding:18px 26px;z-index:10000;display:none;box-shadow:0 -4px 24px rgba(0,0,0,.5);';
+    document.body.appendChild(box);
+    function render() {
+      var s = Reveal.getCurrentSlide();
+      var n = s && s.querySelector('aside.notes');
+      box.innerHTML = n ? n.innerHTML : '<em style="opacity:.55">No notes on this slide.</em>';
+    }
+    var revealEl = document.querySelector('.reveal');
+    if (revealEl) revealEl.addEventListener('slidechanged', function () {
+      if (box.style.display === 'block') render();
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 's' || e.key === 'S') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        var showing = box.style.display === 'block';
+        box.style.display = showing ? 'none' : 'block';
+        if (!showing) render();
+        e.preventDefault();
+      }
+    });
+  })();
+</script>
+
+<!-- ============================================================================================
+     NEXT YEAR (v2) — Art 102 (dominance) + mergers. Parked here; move these <section>s up into
+     <div class="slides"> (and add their verbatim-law slides) to expand into the 2–3 session block.
+     Material + cases are also in plan_2027.md and chapters/{dominance,merger}_2027_draft.org.
+
+     <section class="center"><h2>Art 102 TFEU — abuse of dominance</h2>
+       <div class="lawbox">"Any abuse by one or more undertakings of a dominant position … shall be prohibited …
+       Such abuse may, in particular, consist in: (a) imposing unfair prices or trading conditions;
+       (b) limiting production, markets or technical development to the prejudice of consumers;
+       (c) applying dissimilar conditions to equivalent transactions …; (d) tying."</div>
+       <div class="eqnote">≈ EØS art. 54 ≈ konkurranseloven § 11.</div></section>
+
+     <section class="center"><h2>Google Shopping</h2>
+       <p>Google favoured its own comparison-shopping service and demoted rivals in general search.
+       €2.42bn; upheld GC 2021 / CJEU 2024.</p>
+       <div class="src">self-preferencing / leveraging — Art 102</div></section>
+     <section class="center"><h2>Discuss</h2><p>Abuse — or competition on the merits?</p></section>
+     <section><h2>Applying Art 102</h2><ul>
+       <li>Leveraging dominance in one market to foreclose rivals in an adjacent one.</li>
+       <li>Line: foreclose rivals / harm consumers vs efficiency that benefits consumers.</li>
+       <li>Error-cost caution: intervene on durable exclusionary effects, don't chill hard competition.</li></ul></section>
+     <section class="center"><h2>Contrast — Tine–Rema</h2>
+       <p>Tine (dominant in dairy) paid Rema for prime shelf space, squeezing out rival Synnøve Finden;
+       Høyesterett ACQUITTED (2011). Hurting a competitor is not the same as harming competition —
+       foreclosure must be shown.</p><div class="src">HR-2011-1251-A · the § 11 home of PS4 Q2</div></section>
+
+     <section class="center"><h2>Mergers — the SIEC test</h2>
+       <div class="lawbox">"A concentration which would significantly impede effective competition … in particular
+       as a result of the creation or strengthening of a dominant position, shall be declared incompatible …"
+       — EU Merger Regulation (139/2004), Art 2(3).</div>
+       <div class="eqnote">≈ konkurranseloven § 16 ("i betydelig grad … hindre effektiv konkurranse").</div></section>
+     <section class="center"><h2>Two grocery-era mergers</h2><ul>
+       <li>Coop–ICA Norge (2015): cleared WITH divestitures — 43 stores to Bunnpris, 50 to Norgesgruppen (~90 local markets).</li>
+       <li>DNB–Sbanken (2021): BLOCKED — fund distribution.</li></ul>
+       <div class="src">KT-2015-24V · KT-2021-13V</div></section>
+     <section><h2>Applying the SIEC test</h2><ul>
+       <li>Market definition (product + local) drives the harm story.</li>
+       <li>Unilateral effects + lost-maverick counterfactual.</li>
+       <li>Efficiencies vs loss of competition → remedy (divest) vs prohibition, under error costs.</li></ul></section>
+============================================================================================ -->
+</body>
+</html>

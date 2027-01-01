@@ -1,0 +1,48 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq9
+#+begin_examquestion
+#+EXAM_TITLE: Burden of Proof Criminal vs Civil
+#+PROPERTY: chapter 11
+#+PROPERTY: source Eksamensøving 1, Question 3
+#+PROPERTY: points 25
+
+In criminal cases, the standard of proof is “guilt beyond any reasonable doubt,” whereas in civil cases it is “preponderance of the evidence.” Use economic theory to explain why the standard of proof is higher in criminal cases than in civil cases.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model to connect evidentiary standards to deterrence through the expected likelihood of sanction. The core comparison is how changing the proof threshold trades off more wrongful convictions (punishing an innocent) against more wrongful acquittals (failing to sanction a guilty party), and why the welfare stakes of those errors differ across criminal and civil cases. Strong answers identify that criminal sanctions (especially imprisonment) impose large real resource costs and large private liberty losses, so the social cost of false positives is high. In ordinary civil damages cases, by contrast, the “sanction” is largely a transfer between parties, so the incremental real cost of imposing liability is lower, making a lower proof threshold more attractive.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, with the Legal Incentives Model to link outcomes to deterrence.
+
+*Object and counterfactual*
+The object is the evidentiary standard (high: “beyond reasonable doubt” in criminal cases, lower: “preponderance of the evidence” in civil cases). The counterfactual is applying the same proof threshold in both systems. The economic question is which standard minimizes total social costs once we account for deterrence and error.
+
+*Incentives and behavioral responses*
+A conviction or liability finding can deter harmful behavior because potential wrongdoers anticipate an expected sanction. But deterrence is driven by convicting (or holding liable) actual wrongdoers. Convicting innocents does not directly deter the targeted behavior and can distort behavior in other ways (e.g., costly avoidance). A higher proof requirement reduces the chance that an innocent party is sanctioned, but it also increases the chance that a guilty party escapes sanction. This weakens deterrence. Therefore, the optimal standard depends on how costly the sanction is to impose and how valuable additional deterrence is in the relevant setting.
+
+*Verifiability and enforcement*
+A proof standard is a response to imperfect information: courts do not observe “guilt” directly and must infer it from evidence. Increasing the proof requirement typically also requires more investigative effort and more litigation resources to reach the higher level of certainty, so a higher standard is not only a different decision rule. It can also be more expensive to administer. The key point for the criminal–civil contrast, however, is that the welfare cost of a wrong decision is very different when the imposed consequence is imprisonment versus a money transfer.
+
+*Real costs and benefits*
+- *Criminal cases (imprisonment as the typical sanction):*
+  - Deterrence benefit: increases when more guilty defendants are convicted, because only convictions of guilty parties generate the intended deterrence effect.
+  - Public resource costs of punishment: operating prisons and administering criminal sanctions uses real resources (staff, facilities).
+  - Private liberty loss: imprisonment is a real welfare loss to the convicted individual (not a transfer to someone else).
+  - Error costs from false positives: punishing an innocent produces the prison resource cost plus a large liberty loss with no corresponding deterrence gain tied to the targeted wrongdoing.
+
+  Because the sanction in criminal law can be very costly (both socially and for the individual), Cost–Benefit Analysis implies that conviction should be reserved for cases where the expected deterrence gain is very high—i.e., where it is very likely that the defendant is guilty. This supports a high evidentiary standard (“beyond reasonable doubt”).
+
+- *Civil cases (ordinary damages as the typical outcome):*
+  - Deterrence benefit: imposing damages on actual injurers can improve precaution incentives.
+  - Real resource costs: administering the civil system (courts/lawyers) uses resources, but the damages payment itself is not a real social cost.
+  - Transfer nature of damages: the defendant’s loss is (typically) the plaintiff’s gain. Societally this largely nets to zero (a transfer, not a resource cost).
+  - Error costs: a false positive mainly misallocates money between parties (plus any associated litigation costs), rather than imposing a large non-transfer welfare loss like incarceration.
+
+  Since the “sanction” in typical civil cases is not itself a costly real resource use, Cost–Benefit Analysis implies that we should impose liability whenever doing so is more likely than not to be correct and yields positive deterrence effects. This aligns with the “preponderance of the evidence” threshold: if the probability of liability exceeds 50%, the expected-value criterion favors liability.
+
+A simple illustration: suppose the deterrence benefit from correctly sanctioning a guilty party is \(B=100\). In a criminal case, let the real cost of punishment (prison operations plus liberty loss) be \(S=150\). Then conviction is attractive only if \(pB>S\), i.e. \(p>1.5\), which is impossible—capturing the intuition that when sanctions are extremely costly, we require very high confidence and may still be cautious. In a civil damages case, the real resource component of the “sanction” is close to zero because the payment is a transfer, so the decision turns mainly on which state (liable vs. not liable) is more likely. This supports a 50% threshold.
+
+*Conditional conclusion*
+The higher proof requirement in criminal cases is explained by the much higher real social costs of imposing criminal punishment, especially imprisonment (public resource costs and large liberty losses), which makes false positives very expensive relative to the marginal deterrence gains from convicting in borderline cases. In ordinary civil damages cases, the payment is largely a transfer, so imposing liability has lower incremental real costs, and a lower proof threshold (“more likely than not,” \(>50\%\)) is more consistent with maximizing surplus. If civil liability involves large non-transfer consequences (e.g., severe collateral effects) or criminal sanctions are unusually low-cost, the gap between the optimal proof standards would shrink.
+#+end_examplesolution
+#+end_examquestion

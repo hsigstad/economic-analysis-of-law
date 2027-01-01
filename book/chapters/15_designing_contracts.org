@@ -1,0 +1,792 @@
+** Designing Good Contracts
+:PROPERTIES:
+:CUSTOM_ID: designing-contracts
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#cba][Cost–Benefit Analysis]]
+- [[#transaction-costs][Transaction Costs]]
+- [[#information-verifiability][Information and Verifiability]]
+- [[#risk-aversion][Risk Aversion]]
+
+*Learning goal:*
+apply cost–benefit analysis to the design and interpretation of contractual clauses under real-world constraints.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- Should clause X be included in the contract?
+- How should an incomplete contract be interpreted by courts?
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id designing-contracts-prereq :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: In cost–benefit analysis, which costs and benefits should be included when evaluating whether an action increases total surplus?
+
+#+OPTION: a
+Only the costs and benefits to the decision-maker
+
+#+OPTION: b
+Only the costs and benefits that can be easily measured in monetary terms
+
+#+OPTION: c :correct t
+All real resource costs and benefits, regardless of who bears them
+
+#+OPTION: d
+Only the costs and benefits that occur within the first year
+
+#+CORRECT_EXPLANATION:
+Correct! Cost–benefit analysis includes all real resource costs and benefits (production, effort, harm prevented, etc.) regardless of who bears them. Pure transfers between parties are excluded because they don't affect total surplus—they just redistribute existing resources.
+
+#+INCORRECT_EXPLANATION:
+Not quite. Cost–benefit analysis aims to measure total surplus, which requires including all real resource costs and benefits to all parties. Pure transfers (payments from one party to another) don't affect total surplus and should be excluded.
+#+end_activationquestion
+
+Many of the most important economic transactions in modern economies are governed
+by complex contracts. Mergers and acquisitions, large construction and
+infrastructure projects, shipping and energy contracts, and long-term supply
+agreements often involve large investments, multiple parties, and significant
+uncertainty about future events. Small contractual details can have large
+economic consequences.
+
+Many students reading this book will find themselves working on such contracts,
+whether as managers, advisors, consultants, lawyers, or regulators. Even when
+contracts are drafted by legal specialists, business decisions about risk
+allocation, incentives, and enforcement play a central role in shaping their
+content. Understanding contracts therefore requires more than knowing legal
+doctrine. It requires understanding how contractual terms affect behavior and
+outcomes.
+
+These contracts often run to hundreds of pages and include detailed
+provisions on liability, payment, termination, delay, force majeure,
+warranties, and dispute resolution.  Law and economics provides a way
+to cut through this complexity. By focusing on incentives,
+information, and risk, it offers a simple framework for thinking
+systematically about why contracts are written the way they are and
+how they can be improved.
+
+This chapter uses economic reasoning to analyze how contractual clauses allocate
+risk, create incentives, and deal with uncertainty. The goal is to evaluate contract
+terms using economic efficiency as a benchmark, while accounting for incentive,
+information, and enforcement constraints. The aim is not to teach contract
+drafting, but to provide a general method for assessing whether contractual clauses
+are likely to work well in practice.
+
+Once you understand the logic developed in this chapter, you should be able to
+analyze almost any contractual clause using economic theory and assess whether it
+is likely to work well in practice. This is also how contract problems are assessed
+in this course: on the exam, you are expected to analyze an unfamiliar contract
+clause using the analytical method developed here.
+
+#+ATTR_HTML: :data-activation-id designing-contracts-prediction :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: A construction contract for a road project includes a clause: "The contractor must pay €50,000 for each day of delay beyond the agreed completion date." Should this clause be included in the contract?
+
+#+OPTION: a :correct t
+Yes, if the clause causes the contractor to internalize the social cost of delay and choose efficient timing
+
+#+OPTION: b
+Yes, because penalties always improve contractor performance
+
+#+OPTION: c
+No, because penalties are unfair to contractors who face unexpected difficulties
+
+#+OPTION: d
+No, because the cost of delay should be borne by the buyer who benefits from timely completion
+
+#+CORRECT_EXPLANATION:
+Correct! A delay penalty should be included if it aligns the contractor's private incentives with the social cost of delay, leading to efficient decisions about timing and effort. The key question is whether the behavioral change induced by the clause increases total surplus. You'll learn the systematic framework for analyzing such clauses in this chapter.
+
+#+INCORRECT_EXPLANATION:
+Good attempt! The answer depends on whether the clause changes behavior in a way that increases total surplus. This chapter will teach you a systematic method for analyzing contractual clauses by examining their incentive effects, costs, and benefits. Try applying that framework once you've learned it.
+#+end_activationquestion
+
+*** What Does It Mean to Design a "Good" Contract?
+
+From a legal perspective, a contract is often understood as a document
+that specifies rights, obligations, and remedies in the event of breach.
+From a law and economics perspective, a contract is something more: it is
+a device for shaping behavior.
+
+The central question in contract design is not only what happens if
+something goes wrong, but how the contract affects behavior before
+anything goes wrong. Well-designed contracts encourage the parties to
+take desirable actions ex ante, such as effort, quality, timing, and
+information revelation.
+
+*** Efficiency as the Guiding Principle of Contract Design
+
+To evaluate whether a contractual clause is good or bad, we need a clear
+normative benchmark. In this chapter, that benchmark is economic
+efficiency: does the contract maximize total surplus?
+
+Total surplus is the sum of all benefits generated by the contractual
+relationship minus all real resource costs. A contractual clause is
+efficient if it increases total surplus, even if it makes one party worse
+off before prices, fees, or other transfers are adjusted.
+
+A key implication of this perspective is that efficiency and
+distribution can be analyzed separately. Transfers between the parties
+affect who gets what, but they do not affect whether a clause is socially
+desirable. As long as a clause increases total surplus, the parties can
+in principle adjust prices or other terms to divide the gains from trade.
+
+This separation allows us to focus on the content of contracts—what
+clauses should be included—without taking a position on bargaining
+power, fairness, or legal entitlements. Those considerations matter for
+distribution, not for efficiency.
+
+In practice, however, parties care about both. A clause that increases
+total surplus determines the size of the pie, but the design of the
+clause can also affect how the pie is split. In particular, clauses that
+signal private information—such as a warranty that signals product
+quality, or a founder retaining a large equity stake to signal
+confidence—can improve the signaling party's bargaining position. This
+does not change the efficiency analysis, but it means that in practice
+a surplus-increasing clause may be even more attractive to the party
+whose signal it strengthens.
+
+Efficiency therefore provides the benchmark for evaluating contractual
+clauses. The next step is to develop a practical method for determining
+whether a specific clause increases total surplus.
+
+*** Cost–Benefit Analysis of Contract Clauses
+
+Once efficiency is established as the normative benchmark, the next
+question is how to evaluate whether a specific contractual clause is
+efficient. The central analytical tool is cost–benefit analysis (CBA).
+
+In contract design, the purpose of cost–benefit analysis is not to decide
+how much one party should pay the other. Instead, it is to determine
+whether a clause should be included at all—namely, whether it increases
+total surplus.
+
+Contractual clauses create value only by changing behavior. They do not
+generate surplus directly, but by inducing one or both parties to act
+differently. Cost–benefit analysis makes this logic explicit by tracing
+how a clause affects real resource costs and benefits through its
+incentive effects.
+
+At a high level, a cost–benefit analysis of a contractual clause asks:
+
+1. How does the clause change behavior?
+2. What real resource costs does this behavioral change create?
+3. What real resource benefits does it create?
+
+A clause is efficient if the benefits from the induced behavioral changes
+exceed the associated costs.
+
+Pure transfers between the parties should be ignored. If a clause merely
+shifts money from one party to the other, this affects distribution but
+not efficiency.
+
+Finally, cost–benefit analysis must be applied to how a clause works
+in practice. Incentive effects depend on information, observability,
+and enforcement. The relevant question is therefore not whether a
+clause would be efficient in an idealized setting with perfect
+information and enforcement, but whether it increases total surplus
+given the institutional constraints under which it operates.
+
+*** Efficient Allocation of Tasks and Risks
+
+A central problem in contract design is how to allocate tasks, risks, and
+responsibilities between contracting parties. Different allocations can
+lead to very different real resource costs, even when contracts are clear
+and enforceable.
+
+From an economic perspective, efficient contract design assigns tasks and
+risks to the party that can carry them out or bear them at the lowest
+total cost. Throughout this book, we refer to this idea as the efficient
+allocation principle.
+
+For practical purposes, the principle can be stated as a simple question:
+
+#+begin_quote
+Who can reduce the relevant cost—through lower direct expense, better
+control, or improved behavior—at the lowest total cost?
+#+end_quote
+
+This principle applies both to productive tasks and to the management of
+risks. When risks are controllable, efficiency favors assigning
+responsibility to the party best placed to influence outcomes. When risks
+are uncontrollable, contracts may trade off incentives against risk
+bearing, leading to partial rather than full allocation.
+
+The efficient allocation of tasks and risks provides a unifying lens for
+analyzing many contractual clauses. The specific mechanisms through which
+contracts implement this principle are examined in the examples and
+applications that follow.
+
+*** Asymmetric Information
+
+The analysis so far has assumed that relevant information about costs,
+risks, and behavior is effectively shared between the parties. In many
+contracts, however, one party knows more than the other—either before
+the contract is signed or after it is performed.
+
+Asymmetric information does not prevent contracting, but it creates
+incentive problems that can distort behavior and reduce total surplus.
+The two canonical cases are adverse selection (private information
+before contracting) and moral hazard (hidden actions after contracting).
+
+From a law and economics perspective, contractual clauses such as
+warranties, guarantees, disclosure obligations, and cost-sharing rules
+are best understood as responses to these problems. Their purpose is not
+to eliminate informational asymmetries, but to manage their
+consequences.
+
+As elsewhere in this chapter, the relevant question is whether such
+clauses increase total surplus. The answer depends on a cost–benefit
+analysis of how they change behavior: improved incentives or information
+revelation must be weighed against costs such as weaker effort
+incentives, distorted choices, or reduced insurance.
+
+Efficient contracts therefore often rely on partial rather than full
+insurance, or on imperfect screening and disclosure mechanisms. The
+specific tools used, and the trade-offs they involve, are examined in
+the examples that follow.
+
+#+begin_quote
+Efficient contracts do not eliminate asymmetric information. They manage
+its consequences by using clauses whose incentive benefits outweigh
+their incentive costs.
+#+end_quote
+
+*** Verifiability and Enforcement
+
+Efficiency provides a benchmark for what parties would like to achieve
+through a contract. Whether those goals can be achieved in practice,
+however, depends on limits of verifiability and enforcement.
+
+A contractual clause can condition rights, obligations, or remedies only
+on facts that a court can verify using admissible evidence. Incentive
+effects therefore depend not only on what the parties observe, but on
+what can be proven ex post.
+
+Many economically relevant variables—such as effort, care, diligence, or
+intent—are observable to the parties but difficult to verify in court.
+Anticipating this, contracts often avoid conditioning directly on such
+judgments.
+
+Instead, contracts rely on verifiable proxies: delivery dates,
+quantities, documented procedures, certifications, test results, or other
+measurable milestones. These proxies are imperfect, but enforceable.
+
+From an economic perspective, efficient contract design therefore trades
+off precision against enforceability. A coarse but verifiable clause
+may dominate a more precise clause that cannot be reliably enforced.
+
+The role of verifiability is not to change the efficiency benchmark, but
+to constrain which incentive schemes can be implemented in practice.
+These constraints play a central role in evaluating contractual clauses
+and are examined further in the examples that follow.
+
+#+begin_quote
+Efficient contract design trades off precision against enforceability,
+using verifiable proxies when direct conditioning on behavior or intent
+is not feasible.
+#+end_quote
+
+*** A General Recipe for Analyzing Contract Clauses
+:PROPERTIES:
+:CUSTOM_ID: contract-clause-recipe
+:END:
+
+Most contract-law questions ask whether a particular clause should be included.
+A good answer follows a simple comparative logic.
+
+
+1. *Clause and counterfactual:*
+   State the clause under consideration and the relevant counterfactual contractual arrangement it is compared to (the baseline).
+
+2. *Key assumptions:*
+   State the key assumptions that are relevant for the analysis.
+
+3. *Incentive and behavioral effects:*
+   Explain how behavior differs between the clause and the baseline (including whether a contract is made), under the stated assumptions.
+
+4. *Welfare effects:*
+   Compare total surplus with and without the clause, focusing on real resource costs and benefits rather than transfers.
+
+5. *Verifiability:*
+   Assess whether the clause can work in practice given what courts can verify.
+
+6. *Conditional conclusion:*
+   Conclude whether the clause increases total surplus relative to the baseline, and under which assumptions this result holds.
+   If the clause increases total surplus, it should be included, since the contract price or other transfers can in principle be adjusted to make both parties better off.
+
+
+This structure is intentionally generic and reused verbatim in example solutions.
+
+*** Common Pitfalls When Analyzing Contract Clauses
+:PROPERTIES:
+:CUSTOM_ID: contract-pitfalls
+:END:
+
+The recipe above describes how contract clause analysis *should* be done. In practice, exam answers tend to fail in a small number of predictable ways.
+
+Many of these mistakes are special cases of the general pitfalls discussed in Common Pitfalls When Using CBA. However, contract clause questions pose a distinctive *design problem*: choosing among alternative private instruments under enforcement and verifiability constraints. As a result, some pitfalls occur with particular frequency and are worth flagging explicitly here.
+
+**** Ignoring verifiability
+
+Students often propose clauses that look efficient on paper but cannot work in practice because courts cannot verify the relevant facts.
+
+A clause conditioning on concepts such as “best efforts”, “good faith”, or “high-quality performance” may be ineffective if effort or quality is not verifiable. If a court cannot tell whether the condition has been met, the clause will not change behavior and therefore cannot improve efficiency.
+
+Always ask whether the clause can be enforced given informational and evidentiary constraints.
+
+**** Treating transfers as costs or benefits
+
+Many contract clauses change who pays whom, when, or under which circumstances. A common mistake is to treat the payment itself as a social cost or benefit.
+
+Transfers between the contracting parties cancel out in a welfare analysis. What matters is whether the clause changes behavior in ways that affect total surplus—for example by improving incentives, reducing risk-bearing costs, or avoiding inefficient breach.
+
+**** Ignoring behavioral responses
+
+Contract clauses change incentives, and parties respond.
+
+A penalty clause may reduce breach, but it may also discourage contract formation if it makes the contract too risky for one party. A warranty may improve product quality, but it may also raise costs and prices.
+
+Strong answers trace through *all* relevant behavioral effects, including participation, effort, precaution, and breach decisions.
+
+**** Confusing efficiency with individual preferences over clauses
+
+A very common mistake is to argue that because a clause makes one party worse off *in isolation*, that party should oppose the clause.
+
+This reasoning is incorrect. If a clause increases total surplus, the parties can in principle adjust the contract price or other terms so that *both* parties are better off. The relevant question is therefore not whether a clause hurts one party holding prices fixed, but whether it expands the size of the pie.
+
+Distributional effects matter for bargaining and acceptance, but they do not determine whether a clause is efficient.
+
+**** Jumping to conclusions without stating assumptions
+
+Conclusions about the efficiency of a contract clause almost always depend on assumptions about information, risk attitudes, enforcement, and outside options.
+
+Weak answers state a bottom-line conclusion (“the clause is good” or “the clause is bad”) without explaining what it depends on. Strong answers make key assumptions explicit and briefly note how the conclusion would change if those assumptions fail.
+
+Being clear about assumptions is often more important than reaching a particular conclusion.
+
+#+ATTR_HTML: :data-activation-id designing-contracts-understanding :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: A contract includes a clause requiring the buyer to pay a €10,000 penalty if they cancel the order. When analyzing whether this clause increases total surplus, what should you focus on?
+
+#+OPTION: a
+Whether €10,000 is a fair amount for the buyer to pay
+
+#+OPTION: b
+Whether the seller benefits from receiving the €10,000
+
+#+OPTION: c :correct t
+Whether the clause changes behavior in ways that affect real resource costs and benefits
+
+#+OPTION: d
+Whether the buyer can afford to pay €10,000
+
+#+CORRECT_EXPLANATION:
+Correct. The €10,000 transfer itself is just a redistribution between parties—it does not affect total surplus. What matters is how the clause changes behavior: Does it reduce inefficient cancellations? Does it discourage efficient ones? Does it affect the buyer's willingness to enter the contract? Focus on behavioral effects and real resource consequences, not on the transfer itself.
+
+#+INCORRECT_EXPLANATION:
+Not quite. The payment itself is a transfer between parties and cancels out in a surplus analysis. The key question is whether the clause changes behavior in ways that create or destroy real value—for example, by reducing wasteful cancellations or by discouraging mutually beneficial contracts from forming.
+#+end_activationquestion
+
+*** Breach, Remedies, and Efficient Performance
+
+Contracts specify not only what must be done, but also what happens if
+it is not done. *Breach* (/kontraktsbrudd/) occurs when a party fails to perform. From a law and economics perspective, remedies matter
+because they shape incentives before performance decisions are made.
+
+The central question is whether remedies induce efficient performance
+decisions.
+
+Performance is efficient when the value created exceeds the cost.
+Breach is efficient when performance would destroy value. An efficient
+remedy structure should therefore induce parties to perform when
+performance is efficient and to breach when performance is inefficient.
+
+The standard remedy in contract law is *expectation damages* (/positiv kontraktsinteresse/), which
+require the breaching party to compensate the promisee for the loss from
+non-performance. Economically, this forces the promisor to compare the
+cost of performance with the cost of breach, leading to the logic of
+efficient breach.
+
+From this perspective, remedies are part of contract design: they specify
+the cost of non-performance and determine whether parties internalize the
+consequences of breach.
+
+#+begin_quote
+Efficient remedies induce performance when it is efficient and breach
+when it avoids waste.
+#+end_quote
+
+*** Interpreting Incomplete Contracts
+
+Even carefully designed contracts are *incomplete* (/ufullstendige/). It is often too costly
+or impossible for the parties to specify in advance how every possible
+contingency should be handled. As a result, courts are frequently asked
+to interpret contracts that contain gaps, ambiguities, or internal
+inconsistencies.
+
+From a law and economics perspective, the central question is how
+contracts should be interpreted in order to promote efficient behavior
+ex ante.
+
+Contracts may be incomplete for many reasons—uncertainty about future
+events, high drafting and negotiation costs, limited foresight, or
+strategic ambiguity. Importantly, incompleteness does not imply failure.
+Leaving issues unresolved can itself be an efficient choice.
+
+The economic approach to contract interpretation starts from a simple
+premise: rational parties would like their contract to be efficient. This
+leads to the following interpretive principle:
+
+#+begin_quote
+When a contract is incomplete, courts should impute the term that the
+parties would have agreed to ex ante if they had bargained over the
+issue.
+#+end_quote
+
+This principle focuses on efficiency rather than fairness or bargaining
+power. The court asks which allocation of risk or responsibility would
+minimize total expected costs, given the parties’ positions and available
+information.
+
+A crucial insight is that judicial interpretation affects incentives
+before disputes arise. If parties can predict how courts will fill gaps
+or resolve ambiguities, they will adjust their behavior accordingly. In
+this sense, contract interpretation is itself a form of contract design.
+
+Interpreting contracts in an efficiency-oriented way therefore serves two
+functions: it resolves the dispute at hand and shapes incentives in
+future contractual relationships.
+
+#+begin_quote
+Judicial interpretation that promotes efficiency today improves
+contractual behavior tomorrow.
+#+end_quote
+
+*** Assumptions and Robustness
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: assumptions
+:HTML_CONTAINER_CLASS: structural-section assumptions-section
+:END:
+
+#+ATTR_HTML: :data-title Risk Aversion
+#+begin_assumptionbox
+The baseline analysis in this chapter assumes parties are risk neutral (evaluate outcomes based on expected values). When parties are **risk averse**, efficient contracts trade off incentives against risk-bearing costs. This leads to partial risk allocation rather than full assignment: the party best able to control a risk bears some but not all of it, balancing improved incentives against insurance costs.
+#+end_assumptionbox
+
+#+ATTR_HTML: :data-title Insurance and the Incentive–Insurance Tradeoff
+#+begin_awarenessbox
+When parties are risk averse, **insurance** is a natural response to contractual risk. By reducing the downside borne by the insured party, insurance lowers risk-bearing costs. However, insurance also weakens incentives to reduce the probability or severity of harm.
+
+For this reason, efficient arrangements rarely rely on full insurance. Instead, insurance contracts typically include:
+- Deductibles (insured bears first €X of loss)
+- Co-insurance (insured bears Y% of loss above deductible)
+- Exclusions (certain risks not covered)
+- Monitoring requirements (insurer can inspect or audit)
+
+These features preserve some exposure to loss, maintaining incentives for care while reducing risk-bearing costs. This illustrates how the incentive–insurance tradeoff created by risk aversion is managed in practice.
+#+end_awarenessbox
+
+*** Worked Examples
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+**** Example 1: Furniture Assembly :ignore:
+
+#+ATTR_HTML: :data-title Furniture Assembly
+#+begin_workedexample
+
+Consider the purchase of a desk sold by a furniture retailer. The seller's
+standard offer is a fully assembled desk delivered to the buyer at a
+price of 3000. Under this arrangement, the seller assembles the desk
+before delivery.
+
+Suppose the seller's real resource cost of assembling the desk is 800,
+using tools and standardized processes. However, shipping and storing an
+assembled desk is costly: it takes up more space, requires careful
+handling, and increases transport costs. Assume that storage and delivery
+costs for an assembled desk are 700.
+
+Now consider an alternative contractual clause: flat-pack delivery. Under
+this option, the buyer assembles the desk at home. Suppose the buyer
+values the time and effort required for assembly at 900. Flat-pack
+delivery is cheaper to store and transport, with logistics costs of 200.
+
+Total real resource costs under the two arrangements are therefore:
+- Assembled delivery: 800 (seller assembly) + 700 (assembled logistics) = 1500
+- Flat-pack delivery: 900 (buyer assembly) + 200 (flat-pack logistics) = 1100
+
+Flat-pack delivery reduces total real costs by 400 relative to the
+seller's standard assembled offer. From an economic perspective, this
+means that offering a flat-pack option can increase total surplus.
+
+Whether both parties prefer the flat-pack clause depends on the price
+adjustment. Let \(P\) denote the price of the flat-pack option.
+
+- The buyer prefers flat-pack if:
+  \[
+  P + 900 < 3000 \quad \Leftrightarrow \quad P < 2100.
+  \]
+
+- The seller prefers flat-pack if:
+  \[
+  P - 200 > 1500 \quad \Leftrightarrow \quad P > 1700.
+  \]
+
+There is therefore a range of prices—any \(P\) between 1700 and 2100—for
+which both parties prefer flat-pack delivery. This range exists because
+flat-pack delivery increases total surplus by 400, and the contract price
+can be adjusted to divide that surplus.
+
+The key point is that whether assembly should be included in the contract
+depends on total real resource costs, not on any single margin in
+isolation.
+
+#+end_workedexample
+
+**** Example 2: Defect Liability   :ignore:
+
+#+ATTR_HTML: :data-title Defect Liability
+#+begin_workedexample
+
+In the furniture example, allocating a task affected costs but not
+behavior. In many contracts, however, allocating responsibility also
+affects how parties behave. Defect liability provides a simple and
+important illustration.
+
+One of the most common problems in contract design is how to ensure
+adequate quality. In many contractual relationships, one party chooses
+the quality of performance while another party bears part of the
+consequences of low quality.
+
+Consider a contractor who can choose between producing high quality and
+low quality. High quality requires higher upfront costs but reduces the
+expected costs of future repairs. Low quality is cheaper to produce but
+leads to higher expected repair costs.
+
+If the contractor does not bear the cost of repairs, they have an
+incentive to choose low quality even when high quality is socially
+cheaper. Assigning responsibility for defects to the contractor changes
+this allocation of responsibility and, as a result, changes behavior.
+
+Suppose:
+- High quality costs 100 to produce and leads to expected repair costs of 10.
+- Low quality costs 90 to produce but leads to expected repair costs of 30.
+
+From a social perspective:
+- High quality: 100 + 10 = 110
+- Low quality: 90 + 30 = 120
+
+High quality is therefore efficient.
+
+Without defect liability, the contractor compares only production costs
+and chooses low quality. With defect liability, the contractor internalizes
+expected repair costs and chooses high quality. Production costs rise by
+10, but expected repair costs fall by 20, increasing total surplus.
+
+Any increase in the contract price to compensate the contractor is a
+transfer and does not affect efficiency.
+
+This example also illustrates an important limitation. Some defects arise
+from factors outside the contractor's control, such as poor maintenance
+after delivery. Efficient contracts therefore limit defect liability to
+construction defects and leave responsibility for maintenance-related
+defects with the party who controls maintenance.
+
+#+end_workedexample
+
+**** Example 3: Tunnel Construction and Geological Risk   :ignore:
+
+#+ATTR_HTML: :data-title Tunnel Construction and Geological Risk
+#+begin_workedexample
+
+Consider a public authority that tenders the construction of a road
+tunnel. The cost of construction depends critically on underground
+geological conditions. Before tendering the project, the authority
+conducts geological surveys and has better information about the
+likelihood of difficult ground conditions than potential contractors.
+
+If contractors suspect that the authority's information is incomplete or
+overly optimistic, they may respond by inflating their bids to protect
+themselves against the risk of unexpected cost overruns. This can lead
+to inefficiently high prices or, in extreme cases, deter participation
+altogether. The underlying problem is asymmetric information: the party
+with better information does not fully bear the consequences of
+inaccurate or misleading disclosure.
+
+One contractual response is a clause under which the authority bears the
+cost of additional excavation or reinforcement if actual geological
+conditions turn out to be worse than indicated by the survey. By shifting
+this risk to the informed party, the clause changes incentives before
+the contract is signed. The authority now internalizes the cost of
+providing inaccurate information and has stronger incentives to conduct
+careful surveys and disclose information truthfully. Contractors, in
+turn, can bid more aggressively when they trust the information provided.
+
+From a cost–benefit perspective, the benefit of the clause is improved
+information revelation and reduced bid padding, which can lower expected
+procurement costs and increase the likelihood that efficient projects
+are undertaken.
+
+The clause also imposes costs. By insulating the contractor from
+geological risk, it weakens incentives for cost control and efficient
+adaptation once construction begins. Contractors may exert less effort
+to minimize overruns when additional costs are borne by the authority.
+As a result, some inefficiencies may shift from the bidding stage to the
+performance stage.
+
+Whether the clause increases total surplus therefore depends on a
+trade-off. It is more likely to be efficient when information asymmetries
+are severe and inaccurate disclosure would otherwise lead to large bid
+distortions, and less likely to be efficient when cost control during
+construction is crucial and largely under the contractor's control.
+This explains why such clauses are often limited in scope, combined with
+monitoring requirements, or paired with cost-sharing rules rather than
+providing full insurance against geological risk.
+
+#+end_workedexample
+
+**** Example 4: Delay Penalties   :ignore:
+
+#+ATTR_HTML: :data-title Delay Penalties
+#+begin_workedexample
+
+Consider a large infrastructure project that must be completed by a
+target date. Delays impose real social costs, such as traffic congestion
+and coordination problems for other projects. The contractor controls
+the pace of work, but the buyer and third parties cannot observe the
+contractor's effort directly. The completion date, however, is
+observable and verifiable.
+
+Suppose that delaying completion by one day imposes a social cost of
+2 million. Avoiding delay requires additional effort by the contractor.
+
+Assume the following for the purpose of analysis:
+- If the contractor finishes on time, the cost of performance is
+  1,500 million.
+- If the contractor finishes 100 days late, the cost of performance is
+  1,450 million.
+- Each day of delay imposes a congestion cost of 2 million.
+
+From a social perspective:
+- Finishing on time costs 1,500 million.
+- Finishing 100 days late costs 1,450 + (100 × 2) = 1,650 million.
+
+Timely completion therefore minimizes total social cost.
+
+Without a delay penalty, the contractor compares only its private
+performance costs and chooses to finish late, saving 50 million. The
+costs imposed by delay are borne by others and do not affect the
+contractor's decision.
+
+Now suppose the contract includes a delay penalty of 2 million per day
+of delay. The contract price is adjusted so that the expected surplus is
+shared between the parties.
+
+Under this clause, delaying completion reduces the contractor's
+performance costs but triggers a penalty equal to the cost imposed by
+delay. The contractor therefore compares:
+- the cost of accelerating completion, and
+- the penalty avoided by doing so.
+
+With this clause in place, the contractor chooses to finish on time,
+because delaying would increase total costs. The delay penalty aligns
+the contractor's incentives with the effects of delay on total surplus.\medskip
+
+*Force Majeure and Uncontrollable Delay*
+
+The analysis above assumes that delay is fully under the contractor's
+control. In many real-world projects, some delays are caused by
+uncontrollable events such as extreme weather, regulatory decisions, or
+supply-chain disruptions.
+
+When contractors are risk averse, penalizing delays caused by such
+events imposes risk-bearing costs without improving incentives. Even if
+the expected penalty can be priced into the contract, exposing the
+contractor to penalties for bad luck reduces total surplus by shifting
+risk to the party least able to insure against it.
+
+Force majeure clauses respond to this problem by excusing delays caused
+by specified uncontrollable events. By removing penalties for outcomes
+that effort cannot influence, these clauses preserve the incentive
+effects of delay penalties on controllable behavior while avoiding
+inefficient risk shifting.
+
+In this sense, force majeure clauses reflect the same economic logic as
+other contractual responses to moral hazard: incentives should be tied
+to outcomes that the relevant party can affect, while uncontrollable risk
+is efficiently allocated or excused.\medskip
+
+*Multidimensional Effort*
+
+The analysis above assumes that the contractor's effort affects only the
+timing of completion. In many real-world projects, effort affects several
+dimensions at once, such as speed, quality, safety, or future maintenance
+costs. A delay penalty therefore targets only one margin of behavior:
+strong incentives to finish quickly may reduce effort along other,
+unpriced dimensions, increasing costs elsewhere. From a cost–benefit
+perspective, higher delay penalties strengthen timing incentives but may
+distort behavior on other margins, which explains why efficient contracts
+often combine delay penalties with additional clauses—such as defect
+liability, quality standards, or monitoring—rather than relying on a
+single high-powered incentive.
+
+#+end_workedexample
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Include a contractual clause if the behavioral changes it induces create real resource benefits that exceed real resource costs (ignore pure transfers between parties)
+- Allocate tasks, risks, and responsibilities to the party that can handle them at lowest total cost (efficient allocation principle / least-cost avoider)
+- Contractual responses to asymmetric information (warranties, guarantees, cost-sharing) trade off improved incentives or information revelation against incentive distortions or reduced insurance
+- Use verifiable proxies when direct conditioning on behavior or intent is not feasible (trade-off between precision and enforceability)
+- Expectation damages induce efficient breach decisions when the breaching party internalizes the harm caused to the other party
+- When interpreting incomplete contracts, impute the term that minimizes total expected costs (typically assigns responsibility to the least-cost avoider)
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-designing
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+
+#+INCLUDE: "../questions/contracts/carbon_capture_liability_clause.org"
+
+#+INCLUDE: "../questions/contracts/carbon_capture_performance_clauses.org"
+
+#+INCLUDE: "../questions/contracts/battery_supply_damages.org"
+
+#+INCLUDE: "../questions/contracts/workshop_damages_uncertain_cost.org"
+
+#+INCLUDE: "../questions/contracts/bareboat_charter_maintenance_responsibility.org"
+
+#+INCLUDE: "../questions/contracts/bareboat_charter_accident_liability.org"
+
+#+INCLUDE: "../questions/contracts/ma_warranties_indemnities.org"
+
+#+INCLUDE: "../questions/contracts/insurance_fraud_detection.org"
+
+#+INCLUDE: "../questions/contracts/insurance_security_requirement.org"
+
+#+INCLUDE: "../questions/contracts/electricity_pricing_structure.org"
+
+#+INCLUDE: "../questions/contracts/vc_capital_raising.org"
+
+#+INCLUDE: "../questions/contracts/vc_board_control.org"
+
+#+INCLUDE: "../questions/contracts/vc_non_compete.org"
+
+

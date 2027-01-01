@@ -1,0 +1,2016 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:42,285 --> 00:00:52,031
+about what is a good audit, what is a good enough audit. And that's an 
+important question because we want to know eventually whether Ernst &
+
+3
+00:00:52,091 --> 00:01:02,817
+Young can be held liable or not for this Wirecard scandal. Did they not do 
+a good job or not? Of course it's up to the German judges to decide, but
+
+4
+00:01:02,857 --> 00:01:06,480
+we're going to think about that from an economic perspective.
+
+5
+00:01:13,675 --> 00:01:25,402
+So I think last time you had a chance to guess or sort of share your 
+intuition about how many of these 1,000 bank accounts a good auditor
+
+6
+00:01:25,703 --> 00:01:34,228
+should check. We also discussed a little bit about what are the factors 
+that maybe determines that number. And one of the factors was the cost.
+
+7
+00:01:34,828 --> 00:01:45,524
+If it's very... easy to check everything. Maybe you should check 
+everything. But if it's costly, maybe not all of them. That's already an
+
+8
+00:01:45,584 --> 00:01:58,194
+economic factor that should ideally influence what is considered a 
+good enough audit or not. If it's very cheap to check all the
+
+9
+00:01:58,235 --> 00:02:07,522
+transactions of a company, then let's do it. But if it's very costly, 
+then maybe we shouldn't require auditors to check everything. So
+
+10
+00:02:07,542 --> 00:02:14,989
+that's going to be one factor that determines what the optimal audit is 
+going to look like. And we're going to have different factors as well.
+
+11
+00:02:18,812 --> 00:02:25,677
+And to think about what is a good audit, we're going to use the 
+cost-benefit analysis, which is what we're going to do always in this
+
+12
+00:02:25,737 --> 00:02:36,287
+course. We're going to think about the cost of doing an audit procedure 
+against the benefit, which is, in this case, we're going to think about
+
+13
+00:02:36,327 --> 00:02:47,447
+that in terms of the reduced loss for the investor. This is a bit... I 
+mean, this is not really a complete cost-benefit analysis taking into
+
+14
+00:02:47,467 --> 00:02:55,234
+account all the benefits and costs in society. This is going to only take 
+into account the cost and the benefit for the auditor and the investors.
+
+15
+00:02:56,695 --> 00:02:57,295
+Or basically...
+
+16
+00:02:59,798 --> 00:03:03,761
+Or the auditor or the company who pays for the audit, basically.
+
+17
+00:03:06,463 --> 00:03:17,215
+So it's not really going to be a complete cost-benefit analysis. Why? 
+Because... We already discussed that the cost of the fraud is really
+
+18
+00:03:17,315 --> 00:03:26,179
+misallocation of capital, lack of trust in capital markets leading to 
+misallocation of capital. People are not going to be willing to invest
+
+19
+00:03:26,619 --> 00:03:31,561
+in companies if frauds like this go on. We're not going to count that 
+cost.
+
+20
+00:03:35,207 --> 00:03:45,374
+so it's not going to be really a complete cost-benefit analysis, and 
+we're also not going to count the benefit for the CEO who embezzles the
+
+21
+00:03:45,394 --> 00:03:46,915
+money.
+
+22
+00:03:48,596 --> 00:03:50,057
+Why do we do this? Because...
+
+23
+00:03:53,333 --> 00:04:03,159
+It's going to simplify things and it's going to sort of map onto the 
+economic theory of tort law, where typically in this very simple
+
+24
+00:04:03,179 --> 00:04:11,904
+theory, one thinks only about the one who commits the injury and the 
+victim. and we don't think about people outside.
+
+25
+00:04:15,226 --> 00:04:23,551
+So it's going to be much more complicated once you think about, well, 
+there might be third parties affected by this, which is why we just
+
+26
+00:04:23,771 --> 00:04:29,874
+disregard this. But it's... I mean, it's not... It's not...
+
+27
+00:04:34,043 --> 00:04:47,378
+It's not like a complete cost-benefit analysis in that sense. But by 
+looking at this limited, only this benefit, we're going to be able to get
+
+28
+00:04:47,438 --> 00:05:00,392
+some results, and we're going to get some results that sort of seem to 
+align with how the law is in this area so it doesn't seem like tort law is
+
+29
+00:05:01,493 --> 00:05:11,580
+actually targeting this like misallocation of capital which is sort of 
+like things these are consequences that are outside the parties
+
+30
+00:05:11,660 --> 00:05:25,470
+involved and we sort of already argued that criminal law is more it's 
+like often the right target here Because people who, this will affect
+
+31
+00:05:25,530 --> 00:05:40,758
+like everyone in the market, but they cannot sue Ernst & Young because 
+the Wirecard scandal led them to trust less the capital markets. And so
+
+32
+00:05:40,798 --> 00:05:46,921
+this is like more appropriate for criminal law. Okay. Okay.
+
+33
+00:05:51,106 --> 00:06:02,350
+So let's make it very concrete. I'm going to give you all the assumptions 
+so you can, if you want, mathematically solve what is the optimal audit.
+
+34
+00:06:02,871 --> 00:06:11,474
+You don't have to do this on the exam, but this is sort of to give you all the 
+assumptions you need in order to do this completely mathematically.
+
+35
+00:06:14,192 --> 00:06:26,438
+The math is not so easy, so you don't have to actually do it, but I want my 
+arguments to be completely rigorous on this. So let's assume that you
+
+36
+00:06:26,498 --> 00:06:39,185
+audit a firm's financial statement. You know that investors are going 
+to invest 1 million euros if you issue an unqualified opinion. So if...
+
+37
+00:06:40,102 --> 00:06:50,668
+investors think that this statement can be trusted, they're going to 
+invest a large amount of money. But if this firm is a fraud, their
+
+38
+00:06:51,128 --> 00:07:01,850
+investments are going to be lost. You know that 5% of firms are frauds. I 
+mean, this is probably, hopefully, higher than the actual true rates
+
+39
+00:07:02,370 --> 00:07:13,093
+but let's assume that um assume also that the firm claims it has this one 
+billion in assets divided equally across the thousand bank accounts um
+
+40
+00:07:14,934 --> 00:07:26,668
+and you know that if the firm is the fraud 20 of these are going to be fake 
+and the question is how many are you going to check what is a careful
+
+41
+00:07:26,768 --> 00:07:39,353
+enough audit in this case. And the problem is that there's a cost, 100 
+euros, to verify one account. And the question is, should you check all
+
+42
+00:07:39,373 --> 00:07:40,333
+of them? Should you check 10, 100?
+
+43
+00:07:43,247 --> 00:07:57,735
+and so on. I'm not going to ask you for your guess, but I could have done it. 
+Well, actually, I'm going to ask for your guess here. To actually do this
+
+44
+00:07:57,775 --> 00:08:10,239
+mathematically, it's a bit complicated. So instead of trying to solve 
+this mathematically, you can try just guess what you think. Is the right
+
+45
+00:08:10,339 --> 00:08:17,447
+amount of bank accounts to check now that you have all the assumptions 
+that you need? So talk to your neighbors before you answer.
+
+46
+00:08:51,807 --> 00:08:52,870
+Thank you.
+
+47
+00:09:49,026 --> 00:09:56,654
+OK, so you can try to submit your answers if you like. I don't know why it 
+only allows you up to 30.
+
+48
+00:10:24,088 --> 00:10:35,414
+All right. So now you have time to think about it. I'm not going to ask for 
+your reasons. But this is actually, once you know that you're going to do
+
+49
+00:10:35,454 --> 00:10:45,317
+a cost-benefit analysis and you have all these numbers, you can 
+actually do the cost-benefit analysis and figure out when what kind of
+
+50
+00:10:45,437 --> 00:10:56,699
+audit is increasing the benefit at the minimum cost or reducing the 
+total cost in this case. So you have to take into account the cost for the
+
+51
+00:10:56,739 --> 00:11:06,082
+investors if there's a fraud and also the cost for the auditor to 
+actually do the audit. And you can find a number of bank accounts to check
+
+52
+00:11:06,102 --> 00:11:13,914
+that minimizes this total cost. And that's going to be the optimal audit 
+according to economic theory.
+
+53
+00:11:17,777 --> 00:11:28,947
+So this is how it would look like. So if the firm is a fraud, then 20% of the 
+accounts, they have nothing. The others have 1 million. Okay.
+
+54
+00:11:30,828 --> 00:11:41,775
+If it's honest, then the money is going to be in all the accounts. And you 
+want to know if a firm, you haven't checked any of the accounts yet, you
+
+55
+00:11:41,815 --> 00:11:53,723
+want to know if it's an honest firm or a fraud. Let's assume you check one 
+account. And you find that the money is there.
+
+56
+00:11:56,930 --> 00:12:05,818
+How sure are you then that the firm is not a fraud, that this is an honest 
+firm? So this is, again, a math question. You don't have to actually do
+
+57
+00:12:05,838 --> 00:12:15,526
+the math. You can just, based on your gut feeling, answer it. You don't 
+have to discuss a lot, but you can, of course.
+
+58
+00:12:42,078 --> 00:12:42,600
+Thank you.
+
+59
+00:13:11,875 --> 00:13:12,155
+Okay.
+
+60
+00:13:15,077 --> 00:13:26,342
+So 95% sure. Some of you answered that. So just if you go back here, we know 
+already that 5% of the firms are fraud. So we already, without checking
+
+61
+00:13:26,442 --> 00:13:38,780
+any account, we know that it's 95% sure that it's an honest firm. So it has 
+to be higher than 95%. Because knowing that one account... is not empty
+
+62
+00:13:39,340 --> 00:13:47,583
+gives us some information and some more, some stronger belief to think 
+that this is not a fraud. But of course it could have been a fraud and it
+
+63
+00:13:47,603 --> 00:13:56,586
+could be that we were just lucky and we checked, or we were unlucky and 
+checked the one where the money was actually there.
+
+64
+00:13:59,067 --> 00:14:13,029
+The true answer is B, 96. So you're getting a bit more sure. but not 99% 
+sure. So you need to probably check more.
+
+65
+00:14:16,170 --> 00:14:26,913
+Okay, so assuming that you check five accounts, then you start to be more 
+and more sure that this is actually not a fraud, because you would expect
+
+66
+00:14:27,153 --> 00:14:30,814
+that once you check five accounts, if it's a fraud, that one of them at 
+least would be empty.
+
+67
+00:14:33,786 --> 00:14:39,752
+So here is the formula. You don't have to derive it. You don't have to 
+remember this, but this is just to keep this mathematically coherent.
+
+68
+00:14:40,472 --> 00:14:50,441
+This is the formula you can use to sort of estimate the probability it's a 
+fraud after checking n number of accounts. And then we can sort of
+
+69
+00:14:51,401 --> 00:15:01,464
+calculate that probability. So in the beginning, after checking 0, you 
+know that 5% are frauds. After checking 1, the number goes down to 4%. You
+
+70
+00:15:01,644 --> 00:15:12,806
+check 2, it's 3.2% chance that this is a fraud. And you see, the more you 
+check, the lower is the probability that this is a fraud. When you check
+
+71
+00:15:13,747 --> 00:15:17,828
+5, it's less than 2% chance it's a fraud, but it can still be a fraud.
+
+72
+00:15:22,487 --> 00:15:32,654
+So you see, the more accounts you check, the lower is the likelihood that 
+the firm is a fraud, and this is how it looks like. And what you see here is
+
+73
+00:15:32,674 --> 00:15:42,341
+that, well, after checking five accounts, it's 2% still. But if you're 
+down to, say, 20, if you're up to 20 accounts,
+
+74
+00:15:43,782 --> 00:15:45,924
+you're pretty close to zero.
+
+75
+00:15:50,322 --> 00:15:56,548
+So you see, in this case, you don't actually have to check that many to be 
+quite sure it's not a fraud.
+
+76
+00:16:00,291 --> 00:16:03,234
+But how sure do you want to be in this case?
+
+77
+00:16:07,557 --> 00:16:16,903
+um okay so to think about that you need to think about the benefit of 
+checking one more and the benefit of checking one more that is that that
+
+78
+00:16:16,923 --> 00:16:28,429
+you're becoming more sure it's not a fraud so when you check the fifth 
+bank account your 0.3 percentage points more sure it's not a fraud and
+
+79
+00:16:28,469 --> 00:16:35,313
+that's the benefit because then investors can sort of trust more that 
+this is not a fraud and they're less likely to lose their money
+
+80
+00:16:42,370 --> 00:16:52,939
+So to transform this lower probability of fraud into a number, a 
+monetary number, you need to think about, well, what will investors
+
+81
+00:16:53,059 --> 00:17:01,827
+lose if there is a fraud? So you need to think about how much are the 
+investors going to invest? In this case, they're going to invest one
+
+82
+00:17:01,887 --> 00:17:05,189
+million. So one million times... 0.3%
+
+83
+00:17:09,017 --> 00:17:22,442
+probability chance of a fraud is €3,000. So if the probability of a fraud 
+is decreasing by this amount, then the benefit for the investors is
+
+84
+00:17:22,542 --> 00:17:30,185
+€3,000 in expectation because that's the reduction in their expected 
+loss from fraud.
+
+85
+00:17:34,525 --> 00:17:44,967
+And then we have to compare that to the cost of checking one more account, 
+which is 100. So you see the benefit here is still higher than the cost. So
+
+86
+00:17:45,027 --> 00:17:53,229
+we want to continue to check more than five.
+
+87
+00:17:53,609 --> 00:18:06,932
+Here is down to 11. The benefit is still 900 euros. I mean, it's not a big 
+benefit, but compared to the cost, it's higher. So you want to continue
+
+88
+00:18:07,713 --> 00:18:12,136
+checking more all the way down to, in this case, 21.
+
+89
+00:18:13,837 --> 00:18:20,441
+After you have checked 21, then the chance that the firm is a fraud is 
+0.05%, extremely small.
+
+90
+00:18:23,935 --> 00:18:35,764
+And if you check one more, you can reduce that probability by 0.001 
+percentage points. I mean, you could be made even more sure, but the gain
+
+91
+00:18:38,206 --> 00:18:48,473
+here is not sufficient. Even when you multiply this with one million, 
+the gain is less than 100. And that's when you should stop. So in this
+
+92
+00:18:48,513 --> 00:19:03,662
+case, after checking 21 accounts, you've done the optimal audit. It's 
+the audit that reduces the cost of audit plus the potential loss for the
+
+93
+00:19:03,702 --> 00:19:08,444
+investors. The cost of the audit is 21 times 100, so it's 2,100. The 
+potential loss for the investors is... 0.05%
+
+94
+00:19:21,631 --> 00:19:27,472
+of 1 million, which I can't do in my head, but pretty low.
+
+95
+00:19:31,333 --> 00:19:41,055
+So the point here is that, well, with these numbers at least, you don't 
+have to check all the 1,000 or even 100 accounts. Even when you start in
+
+96
+00:19:41,095 --> 00:19:54,589
+the... with the likelihood of 5% of a firm being a fraud, you don't have to 
+check that many in order to convince yourself. So typically an audit
+
+97
+00:19:55,530 --> 00:19:58,674
+only requires you to sample a small amount of transactions
+
+98
+00:20:01,791 --> 00:20:14,782
+And it's not really a good idea to check everything because it's going to 
+be a very costly audit. And once you have checked a random sample of some
+
+99
+00:20:14,982 --> 00:20:20,846
+transactions and assets, you can be pretty sure that it's not a fraud. 
+But of course, it depends on the numbers here.
+
+100
+00:20:24,995 --> 00:20:38,478
+if the firm so this is kind of easy to detect in this case because we assume 
+that 20 are empty but if maybe if if it's only five percent or one percent
+
+101
+00:20:39,098 --> 00:20:51,718
+that are empty then um you need to check more in order to be sure that 
+that's not the case but If only 1% of the bank accounts are empty, then
+
+102
+00:20:52,178 --> 00:21:00,762
+that's not such a big loss for investors in any case, right? So for the 
+really big frauds, you probably don't need to check that much if you do it
+
+103
+00:21:00,922 --> 00:21:11,490
+carefully and randomly. Of course, if you don't do it randomly, if you 
+just check whatever is easiest to check, then you're probably sure that
+
+104
+00:21:12,970 --> 00:21:19,591
+the fraudsters, they have hidden this loss somewhere where it's hard 
+for you to check.
+
+105
+00:21:24,413 --> 00:21:34,195
+Okay, so I'm not an auditor, so take all of this with a grain of salt. But at 
+least this is what economic theory would suggest that a good audit would
+
+106
+00:21:34,215 --> 00:21:34,495
+look like.
+
+107
+00:21:41,865 --> 00:21:43,966
+Okay, any questions so far?
+
+108
+00:21:50,271 --> 00:21:52,172
+So in the book, we have a little bit of notation.
+
+109
+00:21:54,774 --> 00:21:59,757
+On the exam, if you rather want to put up a table like this instead of using
+
+110
+00:22:03,955 --> 00:22:18,500
+equations like this you're fine too but you can also set this up as a 
+formula the total cost of the total social cost is going to be the cost of
+
+111
+00:22:18,541 --> 00:22:29,020
+the audit which is here w times x W is the cost of checking one more 
+account, and X is the number of accounts that you check. And you have to
+
+112
+00:22:29,420 --> 00:22:42,685
+add up the probability there's a fraud and A, what investors are going to 
+lose if there is a fraud. And the economic theory would suggest that the
+
+113
+00:22:42,785 --> 00:22:50,768
+aim of the audit will be to reduce this total amount because we care about 
+reducing the cost in society.
+
+114
+00:22:54,555 --> 00:23:04,830
+And if you want, you can draw a graph like this. The cost of checking is 
+going to be constantly increasing the more you check. 100 euros per
+
+115
+00:23:05,511 --> 00:23:18,041
+account you check. But the benefit is going to go down. because once you 
+are pretty sure it's not a fraud, the benefit of checking more is going to
+
+116
+00:23:19,201 --> 00:23:33,587
+be less. So at one point, the total cost of checking and the cost of the 
+accidents, which here is the fraud, is going to be the lowest possible.
+
+117
+00:23:34,468 --> 00:23:45,122
+If you do a much more careful audit, the total cost is going to go up The 
+frauds are going to go down, but the increase in the cost of the audit is
+
+118
+00:23:45,142 --> 00:23:51,288
+going to be more than that decrease. So the total cost is going to go up.
+
+119
+00:23:59,096 --> 00:24:11,519
+So we can also do this so you... might remember derivatives. So when you 
+maximize this kind of function, you take derivatives and
+
+120
+00:24:13,800 --> 00:24:20,782
+you stop when the marginal cost equals the marginal benefit of checking 
+one more. And this is exactly what we did.
+
+121
+00:24:23,832 --> 00:24:33,042
+Here, we're checking the marginal cost, the cost of checking one more 
+against the marginal benefit, which is the benefit of checking one
+
+122
+00:24:33,062 --> 00:24:37,306
+more. And once those two numbers are equal, then you stop.
+
+123
+00:24:42,452 --> 00:24:54,662
+And we can draw that like this if you want. So the cost of checking one more 
+account is always 100. The benefit is going down. And at one point, in
+
+124
+00:24:54,702 --> 00:25:07,376
+this case for 21 accounts, the two lines cross, and this is the optimal 
+number of accounts to check. All
+
+125
+00:25:07,396 --> 00:25:08,117
+right, any questions?
+
+126
+00:25:15,765 --> 00:25:25,971
+So now I'm going to check if you understood something here. So talk to 
+your neighbors about this question. Assume that instead of investing
+
+127
+00:25:26,332 --> 00:25:34,977
+$1 million, the investors are considering to invest $10 million. 
+Should you then verify fewer accounts, the same number, or more?
+
+128
+00:25:56,598 --> 00:25:57,218
+Thank you.
+
+129
+00:26:26,722 --> 00:26:27,262
+Thank you.
+
+130
+00:26:56,253 --> 00:27:07,101
+All right. So most of you think more. Can anyone try to explain to me why 
+they think you should check more accounts and do a more careful audit in
+
+131
+00:27:07,121 --> 00:27:07,482
+this case?
+
+132
+00:27:11,185 --> 00:27:11,305
+Yes.
+
+133
+00:27:22,406 --> 00:27:33,809
+Excellent. So the benefit of avoiding a fraud is higher the bigger that 
+fraud is. So if the investors stand to lose 10 million, that's a much
+
+134
+00:27:34,389 --> 00:27:48,252
+bigger loss than if they just stand to lose 1 million. So that means that 
+the benefit of checking more is higher because you multiply that
+
+135
+00:27:48,312 --> 00:27:59,119
+reduction in the probability of a fraud with the amount that investors 
+are going to lose. So this is kind of an interesting result that maybe you
+
+136
+00:27:59,159 --> 00:28:08,608
+wouldn't think about without economic theory that if there is more 
+money to be invested, then you should have a better audit.
+
+137
+00:28:11,590 --> 00:28:22,676
+You probably see that that bigger companies have better audits. And the 
+rules for what a good audit is and what is required of auditing is
+
+138
+00:28:22,736 --> 00:28:33,964
+probably in some way increasing with the size of the company, I assume. 
+But I don't know exactly whether that's true or not. But we would expect
+
+139
+00:28:34,985 --> 00:28:45,092
+that auditors do a more careful job when there is more at risk for the 
+investors. Okay.
+
+140
+00:28:50,324 --> 00:28:51,685
+So the reason is that
+
+141
+00:28:54,487 --> 00:29:03,654
+the cost of verifying one more account is still 100. The decrease in the 
+fraud probability is the same, but you multiply that with 10 million
+
+142
+00:29:03,694 --> 00:29:19,407
+instead of 1 million, and you get something that is 10 times as big for the 
+benefit. And in this case, you should check 32 accounts. compared to 21
+
+143
+00:29:20,067 --> 00:29:30,614
+so it's not like you have to check 10 times as many accounts once the 
+amount of money is 10 times higher you have to check in this case 10 more
+
+144
+00:29:30,715 --> 00:29:31,015
+accounts
+
+145
+00:29:36,378 --> 00:29:45,145
+because at one point you're so sure that it's not a fraud that even when 
+the amount that investors are going to invest is so high it's not worth it
+
+146
+00:29:45,425 --> 00:29:58,534
+anymore In this case, you push the probability of a fraud to 0.004%. It's 
+like that probability is so small. It's like one in... Okay, I
+
+147
+00:30:07,721 --> 00:30:13,726
+can't translate this, but it's like less than one in 10,000 at least.
+
+148
+00:30:19,472 --> 00:30:29,858
+Okay, so we can look at the graph, and you can see, well, if the benefit 
+here is going up, then, of course, the point where the benefit and the
+
+149
+00:30:30,098 --> 00:30:32,959
+cost lines cross is going to be at a higher point.
+
+150
+00:30:38,322 --> 00:30:49,647
+Okay, so a different question. Assume that the cost of verifying 
+accounts suddenly decreased to 50%. instead of 100. Should you verify
+
+151
+00:30:49,708 --> 00:30:53,752
+more accounts, the same number, or fewer accounts?
+
+152
+00:31:42,921 --> 00:31:49,996
+Okay. So, more accounts? is your answer can anyone explain the logic yes
+
+153
+00:32:21,532 --> 00:32:32,381
+Excellent. Perfect. So in this case, the benefit of checking is the 
+same, but the cost is lower, which means that you should do a more careful
+
+154
+00:32:32,461 --> 00:32:43,109
+audit. So this is the point that you already had without seeing the 
+economic theory that what is a good audit depends on how costly it is. So
+
+155
+00:32:43,249 --> 00:32:56,134
+if it's very hard to do an audit, then we should in a way accept more 
+frauds. if it's very expensive to do audits. Because then we can't push
+
+156
+00:32:56,174 --> 00:33:07,319
+the probability of fraud down that cheaply, so we should accept to live 
+with more frauds in society. But if it's very cheap to check and make sure
+
+157
+00:33:07,379 --> 00:33:21,724
+it's not a fraud, then we should do more of it. So this is like the perfect 
+economic logic. if auditors follow that idea or not. I don't know.
+
+158
+00:33:24,626 --> 00:33:35,875
+But note one perhaps important thing. It doesn't necessarily mean 
+that, well, if you have the chance, if you have the option of checking the
+
+159
+00:33:36,516 --> 00:33:49,584
+bank accounts of the firm and then checking the debt of the firm and you I 
+think it's very hard to check the debt of the firm, if that's correct or
+
+160
+00:33:49,624 --> 00:33:58,309
+not. But it's easy to check if what they have in the bank is correct. Then 
+you should just check the easy thing and not the hard thing.
+
+161
+00:34:01,931 --> 00:34:11,696
+Maybe you should do more of the cheaper thing, but you should be sure to 
+also check what is hard to check, because that's exactly where you
+
+162
+00:34:11,716 --> 00:34:12,657
+expect the fraud to be.
+
+163
+00:34:19,249 --> 00:34:31,837
+OK, so here is the same idea here. The one thing that changes is that the 
+cost of verifying goes to 50. And now the benefit of checking the 22nd is
+
+164
+00:34:32,418 --> 00:34:40,303
+97 euros. So the benefit is higher than the cost. So you should continue 
+checking all the way down to 24 in this case. So I mean, the difference is
+
+165
+00:34:40,343 --> 00:34:51,068
+not that big in the end. It's not that you have to check twice as many 
+because the benefit goes down quite quickly.
+
+166
+00:34:56,593 --> 00:35:05,060
+So in terms of decreasing the cost of, so it's not like decreasing the 
+cost of audits by a half should mean that you should
+
+167
+00:35:08,023 --> 00:35:17,367
+check twice as many accounts. which you might think, but actually in 
+this case, it's not that much more. And the net result is that the cost of
+
+168
+00:35:17,407 --> 00:35:21,531
+the audit is going to be much cheaper because you're not checking twice 
+as many.
+
+169
+00:35:29,007 --> 00:35:38,653
+Okay, here is a more tricky one. So we assume that 5% of firms were frauds. 
+What if the probability of fraud is 1%
+
+170
+00:35:42,515 --> 00:35:49,399
+before you check anything? How many accounts should you verify in that 
+case? Fewer, the same number, or more?
+
+171
+00:36:35,356 --> 00:36:36,357
+Thank you.
+
+172
+00:37:11,532 --> 00:37:19,793
+OK, so most of you think fewer. Can anyone explain the intuition behind 
+that? Yes.
+
+173
+00:37:32,036 --> 00:37:36,056
+Since we're beginning
+
+174
+00:37:36,136 --> 00:37:36,476
+on the problem
+
+175
+00:37:40,173 --> 00:37:44,939
+The probability of the firm being in fraud is 1%, so the more sure
+
+176
+00:38:03,136 --> 00:38:11,104
+Excellent. So you start already from a low probability of fraud, then 
+the benefit of checking, which is the reduction in that probability,
+
+177
+00:38:11,144 --> 00:38:18,771
+can't be that high. I mean, if you start from a very high probability of 
+fraud, then the benefit of checking, especially in the beginning, is
+
+178
+00:38:18,811 --> 00:38:30,380
+very high because you went from 5% to 4%. In this case, checking one firm 
+is going to mean that the probability of a fraud goes from 1% to 0.8%. And
+
+179
+00:38:30,400 --> 00:38:36,682
+that benefit is much lower. Yep. In a way, we can visualize it as we're 
+beginning from a bank accounts verified at 17 or thereabouts.
+
+180
+00:38:45,646 --> 00:38:47,867
+Excellent. So you can think about we already...
+
+181
+00:38:50,820 --> 00:39:00,666
+we're already around here, right? We're already down here at 18, which 
+is 1%. So you don't have to do all the first, so you're already starting at
+
+182
+00:39:00,706 --> 00:39:09,851
+this baseline, in a sense. It's not exactly that, but it's a good idea. 
+Okay.
+
+183
+00:39:20,052 --> 00:39:28,079
+So before we had that the benefit was very high in the beginning. Now we 
+start with the benefit being quite low or much lower, and it sort of
+
+184
+00:39:29,240 --> 00:39:36,106
+faster crosses this threshold. So in this case, we only check 14 
+accounts and not 21.
+
+185
+00:39:39,530 --> 00:39:49,743
+So this is interesting because it's I mean, if you buy this theory, then 
+it should suggest that auditors, they could take into account that,
+
+186
+00:39:49,803 --> 00:39:58,208
+well, the probability of a fraud in this firm is probably quite low in the 
+beginning, so we don't do as careful audit as in the firm where we think
+
+187
+00:39:58,268 --> 00:39:59,109
+there might be a fraud.
+
+188
+00:40:05,673 --> 00:40:14,046
+And say in a country where fraud is not so common, then you do less 
+auditing than in a country where fraud is more common. And maybe this is
+
+189
+00:40:14,066 --> 00:40:22,112
+something Ernst & Young could use in their defense, saying that, well, 
+there's the likelihood of fraud in Germany in publicly listed German
+
+190
+00:40:22,172 --> 00:40:34,781
+companies was so low, so that's why we didn't do a good audit. And it's 
+sort of justified by this theory, in a sense. I'm not sure if they're
+
+191
+00:40:34,841 --> 00:40:35,622
+making that defense.
+
+192
+00:40:38,561 --> 00:40:49,768
+because they should probably have realized that the likelihood of this 
+specific firm being a fraud was quite high because there was already
+
+193
+00:40:49,848 --> 00:41:01,984
+reporting in the media about potential problems. But this suggests 
+that the auditor should take into account whatever is people's prior
+
+194
+00:41:02,024 --> 00:41:08,429
+probability or the likelihood that there is a fraud or not in the company 
+to determine what is a good enough audit.
+
+195
+00:41:15,215 --> 00:41:25,382
+Okay, the last one is the most tricky one. So we assume that the 
+fraudulent firms have 20% fake accounts. What if the fraudulent firms
+
+196
+00:41:25,402 --> 00:41:26,663
+have more than 20% fake accounts?
+
+197
+00:41:30,303 --> 00:41:38,610
+fraudulent accounts, which means that basically if there's a fraud, 
+the fraud is bigger. Does that mean that you should investigate fewer,
+
+198
+00:41:38,630 --> 00:41:41,873
+the same number, or more accounts? This is the hardest one.
+
+199
+00:41:55,304 --> 00:41:55,444
+Yep.
+
+200
+00:41:58,963 --> 00:41:59,404
+Thank you.
+
+201
+00:42:57,986 --> 00:42:59,526
+Okay, so this one is not so easy.
+
+202
+00:43:02,363 --> 00:43:07,806
+Something fewer, something more. Can I hear any arguments for any of the 
+directions?
+
+203
+00:43:13,528 --> 00:43:21,032
+I think one can make argument for both A and C here. So, yeah. Yeah.
+
+204
+00:43:26,107 --> 00:43:28,088
+Excellent.
+
+205
+00:43:29,168 --> 00:43:40,671
+So imagine there were 100% of the accounts were fake in the fraud firms. 
+You only have to check one account to make sure it's not a fraud. So
+
+206
+00:43:41,131 --> 00:43:50,574
+this in a way makes it easier to detect fraud, and you should check fewer. 
+So that's the argument for fewer. Excellent. Can anyone think about the
+
+207
+00:43:50,634 --> 00:43:51,294
+argument for more?
+
+208
+00:43:56,810 --> 00:43:56,970
+Yep.
+
+209
+00:44:03,638 --> 00:44:05,160
+Yep. Is this the answer or the question?
+
+210
+00:44:08,685 --> 00:44:10,707
+Yeah. So excellent. So it's sort of if...
+
+211
+00:44:14,090 --> 00:44:21,096
+I mean, here we sort of assume that the investors are going to lose 
+everything in any case, but probably the more fake accounts, the more
+
+212
+00:44:21,116 --> 00:44:33,639
+they will lose. So if you have much more fake accounts in a firm, then 
+maybe it's more likely that that investors are going to lose a higher
+
+213
+00:44:33,679 --> 00:44:44,768
+share of their investments. So that would sort of count towards doing 
+more careful audit. Which of the two forces dominate? I'm not sure.
+
+214
+00:44:48,631 --> 00:44:58,733
+But certainly in the case of 100% being fake, it's still sufficient to 
+check only one. And then you can the investors can be confident that they
+
+215
+00:44:58,773 --> 00:45:11,997
+won't lose anything. But for 25%, I'm not sure exactly how the math will 
+turn out. In my answer, I say fewer accounts because I sort of assume that
+
+216
+00:45:12,017 --> 00:45:19,160
+they still lose everything in any case. But that was my assumption, and 
+maybe you don't like that assumption.
+
+217
+00:45:22,681 --> 00:45:24,882
+So here is how it looks like.
+
+218
+00:45:28,262 --> 00:45:38,471
+Actually, this is not the perfect picture because what is happening is 
+that in the beginning, the benefit of checking is much higher, but it's
+
+219
+00:45:38,651 --> 00:45:47,839
+all the way up here. So the benefit of checking is very high in the 
+beginning, but then very fast you go down to low likelihood of fraud. So
+
+220
+00:45:47,859 --> 00:45:59,735
+you can reduce the probability of fraud very fast in the beginning, and 
+you reach this threshold much faster. All right. Yeah, so here you see
+
+221
+00:46:00,075 --> 00:46:07,965
+the crossing. All right, so we're going to have a break, and I'll see you 
+all in 15 minutes.
+
+222
+01:01:18,054 --> 01:01:28,778
+Okay, so in the case where fraudulent firms have more fake accounts, 
+it's going to be easier to detect them and you need to do a less careful
+
+223
+01:01:28,878 --> 01:01:29,138
+audit
+
+224
+01:01:32,039 --> 01:01:32,499
+in this case.
+
+225
+01:01:39,061 --> 01:01:49,722
+Okay, let's do this one. This is the last one. So assume that you find one 
+fake account among the 21 you tried to verify. what should the auditor
+
+226
+01:01:49,782 --> 01:02:02,411
+do? Should the auditor say, write an adverse audit opinion saying we 
+can't verify this statement? Or just tell the firm to remove one million
+
+227
+01:02:02,451 --> 01:02:12,859
+because that was what they found that was wrong and then report the 
+remaining as their assets and then write an unqualified opinion on the
+
+228
+01:02:12,899 --> 01:02:15,821
+remaining? Or should you audit more accounts?
+
+229
+01:02:22,820 --> 01:02:24,220
+Thank you.
+
+230
+01:02:53,614 --> 01:02:53,995
+Thank you.
+
+231
+01:03:32,266 --> 01:03:35,368
+Okay, so two responses for A.
+
+232
+01:03:38,902 --> 01:03:41,543
+B is certainly wrong because
+
+233
+01:03:44,924 --> 01:03:50,685
+the fact that you found among the first 21 that one was fake probably 
+means that
+
+234
+01:03:56,927 --> 01:04:00,368
+if we believe all the assumptions, if you find one, then it means that 20% 
+are fake, right?
+
+235
+01:04:04,566 --> 01:04:12,450
+Even if that's not the exact model, then finding one among 21 probably 
+means that there are much more fake, or likely means that there are much
+
+236
+01:04:12,490 --> 01:04:12,890
+more fake.
+
+237
+01:04:15,771 --> 01:04:27,268
+If it's just inside this model, then we already know it's a fraud from 
+having one fake account, right? So then A is correct. In reality, maybe
+
+238
+01:04:27,388 --> 01:04:36,773
+it was just an accident or like they didn't, it's not a big fraud. It was 
+just like one accounting mistake or something. So maybe in reality,
+
+239
+01:04:36,813 --> 01:04:40,874
+maybe audit more accounts and see if it's big or not. Yeah.
+
+240
+01:04:46,230 --> 01:04:51,734
+And again, I'm not an auditor, so I don't know exactly what the auditors 
+will do, but they certainly wouldn't do me.
+
+241
+01:04:57,378 --> 01:04:57,638
+All right.
+
+242
+01:05:00,970 --> 01:05:13,638
+Well, this is something you can play around with. This is the last slide. 
+Here you can vary different numbers to make sure you understand what's
+
+243
+01:05:13,658 --> 01:05:33,058
+going on. If you say the cost of verifying an account goes up, then you see 
+the optimal accounts go down. If you check 14, then the benefit is higher
+
+244
+01:05:33,078 --> 01:05:41,387
+than the cost to check more. If you want to understand better the model, 
+this is a way to play around with it if you want.
+
+245
+01:05:48,125 --> 01:05:59,435
+Any questions? We're going to continue now talking about auditing, but 
+from the tort law perspective. So when would the auditor be liable? So
+
+246
+01:05:59,475 --> 01:06:10,464
+far we have talked about what is an optimal audit, what would economic 
+theory suggest that a good audit will do. We're going to now move on to
+
+247
+01:06:10,544 --> 01:06:20,388
+talking about what kinds of incentives will tort law provide tort 
+liability give to the auditor? And what is a good tort law system?
+
+248
+01:06:35,550 --> 01:06:44,439
+So let's jump right into this. So this is going to be, in a way, quite easy 
+now that we have set up everything. So...
+
+249
+01:06:51,265 --> 01:07:01,754
+When we're thinking about tort law, we typically think about 
+accidents, or in the case of auditing, the accident is a fraud that was
+
+250
+01:07:01,794 --> 01:07:12,203
+not discovered. In other cases, it could be something like fires,
+
+251
+01:07:15,326 --> 01:07:27,894
+traffic accidents. and so on. And the key part here is that typically 
+both the injurer and the victim is going to have some possibility to make
+
+252
+01:07:28,074 --> 01:07:38,933
+these accidents less likely. We're going to think mostly today about 
+the incentives of the injurer, the one who is imposing this cost
+
+253
+01:07:39,373 --> 01:07:48,019
+directly. But next lecture, we're going to also think about the victim, 
+that the victim might sometimes be able to avoid the accident by being
+
+254
+01:07:48,059 --> 01:07:48,540
+more careful.
+
+255
+01:07:52,102 --> 01:08:03,178
+So what we're going to talk about now is going to apply to all kinds of tort 
+cases. We're going to continue to use the auditing case. But on the exam,
+
+256
+01:08:03,238 --> 01:08:06,563
+you might see all kinds of tort law cases.
+
+257
+01:08:11,107 --> 01:08:20,272
+So this is the more, in general, beyond the auditing case. We can think 
+about the optimal level of precaution to avoid these kinds of
+
+258
+01:08:20,393 --> 01:08:31,119
+accidents. We can think about some cost, W, of engaging in precaution to 
+avoid an accident. This could be like drive slowly to avoid traffic
+
+259
+01:08:31,199 --> 01:08:39,840
+accidents. There's going to be some probability of the accident, which 
+is going to go down the more careful you are. If you drive slower, the
+
+260
+01:08:39,880 --> 01:08:48,502
+probability of an accident is going to go down. And then there's going to 
+be the harm of the accident.
+
+261
+01:08:51,402 --> 01:09:01,604
+And in our case, the harm was the loss for the investor due to a fraud. But 
+in general, it could be any kind of harm. And
+
+262
+01:09:10,396 --> 01:09:20,859
+the economic idea is going to be similar for any kind of tort, that it's 
+probably optimal to minimize, to not only minimize the accident and the
+
+263
+01:09:20,879 --> 01:09:30,542
+cost of the accident, but that plus the cost of taking precautions. We 
+need to take into account the cost of actually being, taking
+
+264
+01:09:30,582 --> 01:09:38,785
+precautions, and we might accept that sometimes accidents happen. 
+Because preventing accidents at all costs is going to be very costly for
+
+265
+01:09:38,825 --> 01:09:46,385
+society. So in the auditing case, we have to accept that sometimes there 
+might be a fraud that is not detected.
+
+266
+01:09:58,513 --> 01:10:10,656
+So in the auditing case, we can put in the numbers here, 100 is the W, and 
+the investors are going to invest one million. And we want to minimize
+
+267
+01:10:10,696 --> 01:10:20,939
+that sum. We looked at the case of checking bank accounts, but of course 
+there are many other ways in which an auditor can do a more careful audit
+
+268
+01:10:21,899 --> 01:10:29,819
+beyond checking bank accounts. There could be many ways in which you do a 
+more careful audit.
+
+269
+01:10:35,381 --> 01:10:42,764
+We've seen this picture. We want to minimize the sum of the precaution 
+costs and the expected cost of the harm.
+
+270
+01:10:45,965 --> 01:10:50,947
+And there is some optimal level of precaution, which is, in our case, 21 
+accounts.
+
+271
+01:10:54,129 --> 01:11:06,506
+Now, the question is, what does tort law provide in terms of incentives 
+to actually do that optimal audit. We're going to start thinking about
+
+272
+01:11:06,606 --> 01:11:12,432
+strict liability because it's a simpler case. So in Norwegian .
+
+273
+01:11:13,353 --> 01:11:24,295
+Strict liability means that the one who causes the accident has to 
+compensate the victim no matter the amount of carefulness. For
+
+274
+01:11:24,455 --> 01:11:37,943
+auditing, this is not the case. So the auditor will only be liable if the 
+audit was not of a sufficiently good standard. So it's a negligence
+
+275
+01:11:38,443 --> 01:11:52,968
+standard in auditing. But let's start thinking about, well, what if you 
+have strict liability? The auditor will have to pay the investors if
+
+276
+01:11:52,988 --> 01:12:03,314
+they lost any money due to a bad audit or due to a fraud that they could have 
+detected, even though the auditor did a good job.
+
+277
+01:12:12,943 --> 01:12:20,465
+So typically, with strict liability, the rule is compensation. So if 
+you cause an accident, you compensate the victim.
+
+278
+01:12:23,666 --> 01:12:35,769
+So A is the cost of the accident, and S is the compensation. So the amount 
+you pay is equal to the cost of the accident. So we're going to compensate
+
+279
+01:12:35,929 --> 01:12:36,289
+the victim.
+
+280
+01:12:42,331 --> 01:12:48,774
+In the case of the auditor, the auditor will have to compensate the 
+investors for whatever they lost due to the fraud.
+
+281
+01:12:52,836 --> 01:13:06,583
+Okay, so first interesting question, how would we calculate this 
+amount? What is the correct level of compensation? This is an economic
+
+282
+01:13:06,643 --> 01:13:11,525
+question that is often not obvious. And in this case, it's not so 
+obvious.
+
+283
+01:13:14,656 --> 01:13:27,101
+So assume that there was an investor that had 100 shares in Wirecard 
+since 2017. In 2020, the stock price was collapsing from 150 per share to
+
+284
+01:13:27,161 --> 01:13:35,924
+zero. How much should the investor receive in damages from Ernst & 
+Young, assuming that Ernst & Young is held liable in this case?
+
+285
+01:13:38,762 --> 01:13:49,746
+So the damages are going to compensate the investor. The question is, 
+how much would the investor need in order to be compensated for the
+
+286
+01:13:49,786 --> 01:13:59,029
+fraud? So discuss with your neighbor. Think a little bit. This is not 
+entirely obvious. And then answer.
+
+287
+01:14:19,732 --> 01:14:20,392
+Thank you.
+
+288
+01:14:48,675 --> 01:14:49,556
+Thank you very much.
+
+289
+01:15:23,748 --> 01:15:28,330
+Okay. Any ideas on how to think about this?
+
+290
+01:15:36,733 --> 01:15:45,677
+What would be the right amount of compensation in this case? Yes. I'm
+
+291
+01:15:47,818 --> 01:15:52,180
+not sure, but does it matter that...
+
+292
+01:16:04,326 --> 01:16:16,469
+Good question. I'm not
+
+293
+01:16:16,489 --> 01:16:22,111
+sure exactly how to think about that, but it's not going to be a part of my 
+answer.
+
+294
+01:16:32,271 --> 01:16:40,257
+So, of course, if the investor had realized them and sold them before the 
+stock price collapsed, then there wouldn't be a loss, right?
+
+295
+01:16:46,562 --> 01:16:54,608
+But should you blame the investor for not having done that? That's not 
+clear that you want to say that, well, you should have sold it before the
+
+296
+01:16:54,628 --> 01:16:59,412
+crash. So I'm not sure exactly how to think about that.
+
+297
+01:17:05,114 --> 01:17:05,855
+More thoughts? Yes.
+
+298
+01:17:22,315 --> 01:17:36,538
+I mean, I'm not a lawyer, so maybe I'm wrong, but my understanding is that 
+typically in tort law, you get compensation as damages, except, for
+
+299
+01:17:36,578 --> 01:17:43,560
+instance, in the United States, sometimes you have punitive damages, 
+something they call punitive damages. You get more in compensation
+
+300
+01:17:43,600 --> 01:17:43,800
+than
+
+301
+01:17:47,581 --> 01:18:00,023
+the actual cost. In Norway or in Germany, that doesn't exist. So maybe 
+you're thinking about the United States.
+
+302
+01:18:06,628 --> 01:18:23,253
+Any more ideas? So it's kind of tempting to say B because... The investor 
+lost, went from having 150 to zero, and you multiply that with 100, and
+
+303
+01:18:24,013 --> 01:18:30,875
+that's how you get 15,000, right? But B is wrong here for a particular 
+reason.
+
+304
+01:18:34,277 --> 01:18:38,138
+Does anyone see why B is wrong? Yes. Yes.
+
+305
+01:18:50,736 --> 01:18:57,880
+No, it is 15,000. So you just add two more zeros here and you get it.
+
+306
+01:19:02,923 --> 01:19:10,547
+But there is a good reason why this shouldn't be the compensation.
+
+307
+01:19:13,089 --> 01:19:18,232
+And the correct answer to me is less than that.
+
+308
+01:19:22,748 --> 01:19:35,976
+Okay,
+
+309
+01:19:36,016 --> 01:19:36,616
+can you repeat?
+
+310
+01:19:42,179 --> 01:19:46,061
+Yeah, we assume that the auditor is under strict liability, yeah. Yeah.
+
+311
+01:20:03,484 --> 01:20:14,170
+Yeah, so I guess that's a very good point. Ernst & Young should probably 
+ideally only be liable for whatever was the fraud that happened after
+
+312
+01:20:14,210 --> 01:20:24,054
+they took over as auditor. If there was another auditor before, then 
+they shouldn't be liable for fraud that was committed during that time
+
+313
+01:20:24,074 --> 01:20:30,516
+because they couldn't have avoided that. That's a very good point. I 
+don't remember in this case if Wirecard had a different auditor
+
+314
+01:20:32,157 --> 01:20:41,247
+earlier, but if that's the case, then that would be an argument for less 
+than $1,500. But there's another argument that I'm waiting for,
+
+315
+01:20:44,128 --> 01:20:48,670
+which means that this is much likely too much to give in compensation.
+
+316
+01:20:52,031 --> 01:21:01,995
+I'm going to give you a last chance. No? Yeah.
+
+317
+01:21:03,295 --> 01:21:03,435
+Yeah.
+
+318
+01:21:12,639 --> 01:21:26,072
+Perfect, yes. So that's the exact answer I was waiting for. So here is, I 
+mean, you don't know this picture, but in 2017, the stock price was quite
+
+319
+01:21:26,112 --> 01:21:38,567
+low. And then there was a big surge in the stock price because of the fake 
+profits. I mean, Wirecard had these amazing profits that were all fake,
+
+320
+01:21:39,487 --> 01:21:48,689
+and the investors believed in that, and that's why you got this rise in 
+the stock price. But that rise is all, in a way, it's a benefit of the fraud
+
+321
+01:21:48,929 --> 01:21:52,570
+for the investors. And then it tanked down here.
+
+322
+01:21:55,569 --> 01:22:04,253
+But these were all paper money in a sense. This wasn't real. I mean, of 
+course, if they had sold their shares on the top here, they could have
+
+323
+01:22:04,273 --> 01:22:05,534
+gained. But
+
+324
+01:22:08,415 --> 01:22:13,858
+if there hadn't been for the fraud, they wouldn't have gotten there. So, 
+yeah.
+
+325
+01:22:21,794 --> 01:22:35,143
+So it's not necessarily about whether the valuation is fair or not. It's 
+about what... The way to think about it is what the investor lost due to
+
+326
+01:22:35,203 --> 01:22:45,426
+the bad audit. So you have to think about what would have happened if 
+Ernst & Young had done a good audit. here before they invested. What
+
+327
+01:22:45,446 --> 01:22:55,608
+would have happened in that case? The investor would not have invested 
+in Wirecard but somewhere else because they would have known about the
+
+328
+01:22:55,648 --> 01:23:04,571
+fraud here because remember the fraud took place over a decade. So they 
+would not have invested in Wirecard, they wouldn't have gotten this
+
+329
+01:23:04,931 --> 01:23:14,132
+amazing return, they would have gotten more reasonable return on it. So 
+to think about the cost for the investor due to the fraud, you have to
+
+330
+01:23:14,172 --> 01:23:24,500
+think about, well, what would they have gained had it not been for the 
+fraud? And that's maybe some, like, moderate return. So...
+
+331
+01:23:32,165 --> 01:23:45,651
+So say the investor could have invested this 5,000 in 2017 somewhere 
+else... and let's assume 10% return, quite good, they would have gotten
+
+332
+01:23:45,751 --> 01:23:52,993
+6,000 euros. And they lost all this 5,000 because the stock price went to 
+zero.
+
+333
+01:23:55,734 --> 01:24:00,795
+And once you take into account the interest rate that they could have 
+gotten, the compensation is more like 6,000 and not 15,000.
+
+334
+01:24:10,058 --> 01:24:11,419
+So any questions?
+
+335
+01:24:14,921 --> 01:24:24,087
+So you see that calculating damages is not necessarily that easy. You 
+have to think about, well, what was the damage that was actually, what
+
+336
+01:24:24,147 --> 01:24:36,115
+was the amount of loss due to the act, which in this case was doing a bad 
+audit. And you have to think about what would have happened if it weren't
+
+337
+01:24:36,155 --> 01:24:37,896
+for this bad audit.
+
+338
+01:24:42,388 --> 01:24:52,757
+So you might on the exam get a question like, how would you calculate the 
+damages in this case? And sometimes you need some economic reasoning to
+
+339
+01:24:53,077 --> 01:24:53,577
+get it right.
+
+340
+01:24:58,441 --> 01:24:59,682
+So the correct answer is less than $15,000.
+
+341
+01:25:12,385 --> 01:25:15,186
+Oh, let me skip this one.
+
+342
+01:25:19,048 --> 01:25:22,230
+Let's now talk about a more interesting question that I was going to
+
+343
+01:25:26,252 --> 01:25:31,735
+talk about, which is, what kinds of incentives does this strict 
+liability give the auditor?
+
+344
+01:25:36,477 --> 01:25:41,059
+So assume, again, strict liability. The auditor will have to 
+compensate the investors.
+
+345
+01:25:44,118 --> 01:25:57,584
+There's some probability, PX, that there is a fraud that is undetected, 
+in which case the auditor needs to pay one million, which is what we
+
+346
+01:25:57,624 --> 01:26:09,243
+assume that the investor is investing in this case. The auditor also has 
+to pay for the cost of the audit. So they decide how careful audit to take.
+
+347
+01:26:09,783 --> 01:26:18,631
+It's very hard to write in a contract with an auditor how much effort they 
+should put into the audit. So they probably have a lot of discretion on
+
+348
+01:26:18,671 --> 01:26:28,640
+how much effort to actually put in. And the question is, assuming that 
+the auditor is sort of maximizing their own profits,
+
+349
+01:26:32,051 --> 01:26:42,940
+how many bank accounts will they verify? We know that the optimal number 
+is 21. And the question is whether strict liability gives the auditor
+
+350
+01:26:42,980 --> 01:26:57,511
+incentives to audit exactly 21 or more or less. So talk together and 
+think about whether you think this is going to give the auditor
+
+351
+01:26:57,531 --> 01:27:04,634
+incentives incentives to do exactly what is socially optimal. Maybe it 
+gives them too high incentives because they might have to pay these
+
+352
+01:27:04,694 --> 01:27:07,535
+enormous damages, or maybe too low incentives.
+
+353
+01:27:30,078 --> 01:27:30,538
+Thank you.
+
+354
+01:27:56,342 --> 01:27:56,823
+Thank you.
+
+355
+01:28:33,631 --> 01:28:34,251
+Thank you.
+
+356
+01:29:04,858 --> 01:29:05,659
+Okay, let's see.
+
+357
+01:29:35,133 --> 01:29:47,103
+Couple of seconds left to respond before I reveal the answers. All
+
+358
+01:29:47,123 --> 01:30:03,116
+right, so it's quite spread out. Any arguments for any of the options 
+here? Yes.
+
+359
+01:30:06,182 --> 01:30:17,176
+It's going on the auditor personally. Then you're going to be ruined 
+financially if you make a mistake. So then you're going to be more
+
+360
+01:30:17,777 --> 01:30:31,560
+careful than the social optimal. Okay, very good. So here is kind of 
+written in a way that the auditor is personally liable. In which case,
+
+361
+01:30:31,600 --> 01:30:40,463
+that is probably very much true. So individual persons are 
+risk-averse. So you take into account this is extremely risky. I'm
+
+362
+01:30:40,483 --> 01:30:55,388
+going to be much more careful than maybe what I need. Okay. In reality, of 
+course, these are companies like KPMG or Ernst & Young that are doing
+
+363
+01:30:55,408 --> 01:31:05,877
+this, especially for these big companies. And maybe there's a good 
+reason why auditors operate in firms and not as individual persons
+
+364
+01:31:07,078 --> 01:31:07,878
+because of this risk.
+
+365
+01:31:11,501 --> 01:31:14,664
+But very good point. Any more thoughts?
+
+366
+01:31:26,511 --> 01:31:33,054
+So if the auditor is risk neutral, then the answer is 21.
+
+367
+01:31:36,916 --> 01:31:38,016
+The reason is very simple.
+
+368
+01:31:42,778 --> 01:31:53,765
+Because the auditor wants to maximize their profits, or minimize their 
+cost, because minimizing the cost of the audit plus the cost of damages
+
+369
+01:31:53,806 --> 01:32:02,849
+is going to increase the profits of the audit firm. They're going to 
+minimize the cost of the audit plus the probability that they have to pay
+
+370
+01:32:02,889 --> 01:32:06,131
+the damages times the damages.
+
+371
+01:32:07,171 --> 01:32:21,696
+We know that the optimal audit for whatever, for society or for the 
+investors plus the auditors is going to be the cost of the audit plus the
+
+372
+01:32:21,816 --> 01:32:27,279
+cost of the accident, which is the cost of the loss for the investors.
+
+373
+01:32:30,058 --> 01:32:39,747
+under perfect compensation, the compensation that the auditor has to 
+pay equals the loss for the investors. So these two terms are exactly the
+
+374
+01:32:39,787 --> 01:32:52,378
+same. So the idea is that once you have strict liability, you have to pay 
+compensation, you're going to have incentives to actually minimize
+
+375
+01:32:52,418 --> 01:33:02,078
+this, which is the same as minimizing this total cost. So the auditor, by 
+having strict liability, is given incentives to actually do the
+
+376
+01:33:02,198 --> 01:33:13,664
+optimal audit. And that is sort of the idea, that is sort of the economic 
+explanation for tort law, is to get people to internalize the cost that
+
+377
+01:33:13,684 --> 01:33:19,907
+they, the harms that they cause to others, so that we minimize the total 
+cost in society.
+
+378
+01:33:22,909 --> 01:33:32,589
+So if the auditor didn't have to pay any compensation, then they would 
+just care about doing a cheap audit and will do something that is not
+
+379
+01:33:32,629 --> 01:33:41,372
+good. But once they have to pay damages, they take into account that if 
+they do a bad audit, they cause a loss to the investors. And the reason
+
+380
+01:33:41,392 --> 01:33:49,575
+they take that into account is very simple because they have to actually 
+compensate. So the idea that you have to compensate people for the harm
+
+381
+01:33:49,595 --> 01:34:02,379
+you cause is sort of easy to explain with economics because it's sort of 
+decreases the total cost in society and makes it such that people take
+
+382
+01:34:02,399 --> 01:34:14,051
+into account that they impose some cost to other people, and so they 
+become more careful. But they don't become too much careful because
+
+383
+01:34:14,091 --> 01:34:19,277
+they only take into account the actual cost they cause.
+
+384
+01:34:26,031 --> 01:34:35,963
+We can set up a very similar picture. The auditor is going to have to pay 
+for the actual auditing, and they have to pay damages with some
+
+385
+01:34:35,983 --> 01:34:43,472
+probability. You sum these two lines up, and you get that 21 is the number 
+of accounts that minimizes this.
+
+386
+01:34:47,386 --> 01:34:54,570
+And you can set up the very same picture. This is exactly the same as we saw 
+for the optimal audit because
+
+387
+01:34:57,492 --> 01:35:06,236
+the auditor here is actually going to have to pay the compensation for 
+the investor, so the benefit is going to be exactly the same as we had
+
+388
+01:35:07,017 --> 01:35:07,237
+before.
+
+389
+01:35:14,281 --> 01:35:17,143
+Okay. So
+
+390
+01:35:19,985 --> 01:35:30,730
+let's think about whether strict liability gives the auditor the right 
+incentives to be more careful when we know it should be more careful and
+
+391
+01:35:30,790 --> 01:35:39,354
+so on. So assume that the auditor reads in the Financial Times that there 
+is some indications of fraud at Wirecard.
+
+392
+01:35:42,376 --> 01:35:52,762
+We know from before that the optimal audit is that they should 
+investigate Wirecard more. The question here is, will strict
+
+393
+01:35:52,802 --> 01:36:11,255
+liability give them that incentive? So talk a little bit with your 
+neighbor. Thank
+
+394
+01:36:13,176 --> 01:36:16,378
+you.
+
+395
+01:36:17,516 --> 01:36:18,357
+Thank you.
+
+396
+01:36:40,889 --> 01:36:41,249
+Thank you.
+
+397
+01:37:14,555 --> 01:37:26,503
+All right, so you seem to believe that the auditor is going to do a more 
+careful audit exactly as we hope in this case. So can anyone explain to me
+
+398
+01:37:26,623 --> 01:37:36,329
+why actually strict liability gives you that incentive to be more 
+careful if the likelihood of a fraud is higher?
+
+399
+01:37:46,380 --> 01:38:00,766
+If the standard percentage of fraudsters are 5%, then this would 
+indicate that this isn't a run and draw. So this is like not 5%, it's
+
+400
+01:38:00,826 --> 01:38:01,946
+probably higher.
+
+401
+01:38:04,948 --> 01:38:15,432
+And then if the likelihood that this fraud is higher, then it would 
+affect the expected damages
+
+402
+01:38:23,455 --> 01:38:34,359
+Excellent. So this information suggests that there's a higher 
+likelihood that this is actually a fraud. Ernst & Young should realize
+
+403
+01:38:34,419 --> 01:38:42,684
+that then they have to, it's more likely that they're going to have to pay 
+damages if they don't do a good,
+
+404
+01:38:45,185 --> 01:38:55,391
+because they will have to compensate the investors if they lose money. 
+And then they will try to do a very careful audit in order to not have to pay
+
+405
+01:38:55,812 --> 01:39:06,387
+those damages. Because if they do a very careful audit and they discover 
+the fraud, then they won't be held liable because the investors are not
+
+406
+01:39:06,407 --> 01:39:12,455
+going to invest. So once they learn this information, they kind of have 
+incentives to
+
+407
+01:39:15,679 --> 01:39:30,789
+dig more. Of course, in this case, maybe they didn't want people to know 
+about the fraud because it has been going on for so long time. So even if
+
+408
+01:39:30,829 --> 01:39:44,939
+they discovered it now, they would be liable for compensating past 
+investors. That's a complication that is not here. But... at least if
+
+409
+01:39:44,959 --> 01:39:53,531
+this is a fresh client of them and they learn there's a high chance of a 
+fraud, then they have high incentives to actually do a careful audit.
+
+410
+01:39:57,076 --> 01:40:00,481
+Which is probably why we saw that in this case that
+
+411
+01:40:04,108 --> 01:40:17,173
+when KPMG took over, they did a much more careful audit than Nurse & Young 
+because KPMG wouldn't be held liable for the past fraud, but for future
+
+412
+01:40:17,213 --> 01:40:21,235
+fraud. So they were actually doing a good job.
+
+413
+01:40:27,478 --> 01:40:37,107
+Okay. So similarly, one can show that strict liability gives the 
+auditor incentives to do a more careful audit. If the investors are
+
+414
+01:40:37,127 --> 01:40:47,272
+going to invest more, so they potentially have to pay more damages. If 
+the likelihood of fraud is high, if the cost of auditing is low, then they
+
+415
+01:40:47,312 --> 01:40:58,477
+have incentives to do a better audit because It's cheaper for them to 
+avoid to pay damages in that way, and so on. So strict liability is going
+
+416
+01:40:58,517 --> 01:41:04,882
+to give the auditor the exact incentives to do the optimal audit that we 
+discussed.
+
+417
+01:41:10,746 --> 01:41:16,831
+So it's sort of a magic bullet that makes sure that auditors actually do a 
+good job.
+
+418
+01:41:20,979 --> 01:41:31,642
+Next week, we're going to discuss, well, why don't we have strict 
+liability for auditors then? Why are auditors only liable if they don't
+
+419
+01:41:31,682 --> 01:41:40,284
+do a good enough audit? And it's up to a judge to decide if the audit is good 
+enough or not. Yep. For the talk, that's like the last question about
+
+420
+01:41:40,304 --> 01:41:43,184
+auditing.
+
+421
+01:41:44,044 --> 01:41:49,146
+Do you expect us to write this in the next...
+
+422
+01:41:55,908 --> 01:42:05,316
+So you don't have to write it before the deadline. And I postponed the 
+deadline, I think, to 26th, right? Or no, 24th, maybe. 22.
+
+423
+01:42:15,694 --> 01:42:25,960
+So you still have time to write it up. I was thinking we're going to 
+discuss it briefly now. We have a couple of minutes, so maybe let's...
+
+424
+01:42:28,742 --> 01:42:29,182
+Let me see.
+
+425
+01:42:32,284 --> 01:42:42,287
+Yeah, let's briefly discuss this now. I'm going to give you one hint, and 
+then we're going to talk about the last question in the next... lecture.
+
+426
+01:42:42,947 --> 01:42:52,910
+Okay, so talk to your neighbors briefly about this. Well, actually, 
+we're running out of time. I don't think we have time for this. Let's
+
+427
+01:42:53,110 --> 01:43:02,172
+instead do this next week in the beginning, and you can still think about 
+it until then, and then we're going to discuss it in the beginning of next
+
+428
+01:43:02,232 --> 01:43:05,253
+week's lecture, and we can take two minutes early break.
+

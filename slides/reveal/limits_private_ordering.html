@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limits of private ordering</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* ch-14 inline concept diagrams (theme palette) */
+  .dia{max-width:1140px;margin:.3em auto;font-size:.60em;line-height:1.3}
+  .dia .row{display:flex;gap:.5em;align-items:stretch;justify-content:center}
+  .dia .box{flex:1;background:#f6f7f9;border:1px solid #d8dce3;border-radius:10px;padding:.55em .7em;text-align:left}
+  .dia .box h4{margin:0 0 .3em;color:#12508f;font-size:1.05em}
+  .dia .box.good{border-color:#0f9d78;background:#eafaf4}
+  .dia .box.bad{border-color:#b3261e;background:#fdeeed}
+  .dia .bnd{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#b3261e;font-weight:700;padding:0 .35em;font-size:.9em}
+  .dia .bnd .l{border-left:3px dashed #b3261e;flex:1;margin:.15em 0;min-height:22px}
+  .dia .guards{margin-top:.5em;color:#5c6070;text-align:center;font-size:.92em}
+  .dia .tag{display:inline-block;background:#12508f;color:#fff;border-radius:6px;padding:.02em .4em;font-size:.82em;font-weight:600}
+  .dia .tag.good{background:#0f9d78}.dia .tag.bad{background:#b3261e}
+  /* cross-reference links (book sections + lovdata statutes) inherit local colour, subtle underline */
+  .reveal a.bookref{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:rgba(18,80,143,.45)}
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ==================== COVER ==================== -->
+    <section class="center">
+      <img src="assets/ch14/ai_cover_oslo.png" alt="Oslo apartment blocks, rising rents" style="max-height:56vh;border-radius:8px">
+      <h1 style="margin-top:.3em">When may the state step into a contract?</h1>
+      <div class="course">Limits of private ordering · Henrik Sigstad</div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#limits-private-order">Chapter 14: Limits of Private Ordering</a></h2></section>
+
+    <!-- ==================== ACT 1 — SET THE STAGE ==================== -->
+    <section>
+      <div class="imgrow imgrow-fill"><figure class="img-omitted" data-file="ch14/nrk_barnefamilie_leiesmell.png" aria-label="NRK: a family facing a large, legal rent increase"><figcaption>Image omitted in the open version · Source: NRK</figcaption><!--teach:img <img src="assets/ch14/nrk_barnefamilie_leiesmell.png" alt="NRK: a family facing a large, legal rent increase" style="max-height:560px"> --></figure></div>
+      <p class="caption" style="margin:.3em 0 0"><strong>«Something must now be done in the rental market.»</strong></p>
+      <p class="caption" style="margin:.1em 0">A family's rent jumps ~10% next year — completely legal.</p>
+    </section>
+
+    <section class="center"><h2>Almost doubling of rents since 2012</h2>
+      <figure class="img-omitted" data-file="ch14/ssb_oslo_rent_over_time.png" aria-label="Oslo rent over time"><figcaption>Image omitted in the open version · <a href="https://www.ssb.no/">Source: Statistics Norway (SSB)</a></figcaption><!--teach:img <img src="assets/ch14/ssb_oslo_rent_over_time.png" alt="Oslo rent over time"> --></figure></section>
+
+    <!-- ==================== ACT 2 — THE POLICY ON THE TABLE ==================== -->
+    <section>
+      <div class="imgrow imgrow-fill"><figure class="img-omitted" data-file="ch14/e24_makspris_husleie.png" aria-label="E24: Vil ha makspris på husleie"><figcaption>Image omitted in the open version · Source: E24</figcaption><!--teach:img <img src="assets/ch14/e24_makspris_husleie.png" alt="E24: Vil ha makspris på husleie"> --></figure></div>
+      <p class="caption">“Want a maximum rent” — a legal cap on what a landlord may charge.</p>
+      <div class="src">E24</div>
+    </section>
+
+    <section><div class="pollmount" data-poll="lpo_rentcap"></div></section>
+
+    <!-- ==================== ACT 3 — THE CAP: WHY IT COSTS (3 slides) ==================== -->
+    <section><h2 class="center">Below the market price → a shortage</h2>
+      <div class="imgrow" style="align-items:center;justify-content:center;gap:24px">
+        <figure class="img-omitted" data-file="ch14/sr_stockholm_photo.png" aria-label="Sveriges Radio: a Stockholm apartment block — first-hand rentals mean queuing"><figcaption>Image omitted in the open version · Source: Sveriges Radio</figcaption><!--teach:img <img src="assets/ch14/sr_stockholm_photo.png" alt="Sveriges Radio: a Stockholm apartment block — first-hand rentals mean queuing" style="max-height:350px;border-radius:6px"> --></figure>
+        <figure class="img-omitted" data-file="ch14/sr_stockholm_headline.png" aria-label="Sveriges Radio: finding a rental in Sweden without 10 years in the queue — ~9-year average wait"><figcaption>Image omitted in the open version · Source: Sveriges Radio</figcaption><!--teach:img <img src="assets/ch14/sr_stockholm_headline.png" alt="Sveriges Radio: finding a rental in Sweden without 10 years in the queue — ~9-year average wait" style="max-height:350px;border-radius:6px"> --></figure>
+      </div>
+      <div class="src">Sveriges Radio</div>
+      <p class="big" style="margin-top:.25em">Demand &gt; supply → flats get <em>rationed</em> — and need not go to whoever values them most.</p></section>
+
+    <section class="center"><h2>A willing tenant. A willing landlord. No deal.</h2>
+      <div class="dia" style="max-width:900px"><div class="row">
+        <div class="box good"><h4>Tenant</h4>would happily pay <b>15 000 kr</b> for the flat</div>
+        <div class="box good"><h4>Landlord</h4>won't let it for less than <b>15 000 kr</b></div>
+      </div></div>
+      <p class="big">Cap = <b>11 000 kr</b> → the landlord takes the flat off the market.</p>
+      <p>A deal they <em>both</em> wanted never happens — that lost trade is the efficiency cost of the cap.</p>
+      <div class="src">the lost <a class="bookref" href="../book.html#efficiency">gains from trade</a> — total surplus falls</div></section>
+
+    <section class="center"><h2>Capping rents is an inefficient way to redistribute</h2>
+      <p class="big">A cap only helps whoever already <em>holds</em> a lease — and makes it harder for everyone else to rent.</p>
+      <p>Arguably there are more efficient ways to help struggling tenants, like <strong>housing benefits (bostøtte)</strong>.</p>
+      <div class="src"><a class="bookref" href="../book.html#redistribution-contract-law">redistribute through taxes &amp; transfers, not the price</a> (Ch. 14) · <a class="bookref" href="../book.html#welfare-limits">limits of the welfare framework</a> (Ch. 5)</div></section>
+
+    <!-- ==================== ACT 4 — THE SITTING TENANT ==================== -->
+    <section><h2 class="center">A cap on rent rises inside the tenancy relationship</h2>
+      <blockquote style="font-size:.72em;max-width:1000px;margin:.3em auto;text-align:left">
+        <b><a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-2" target="_blank" rel="noopener">§ 4-2</a>. Index adjustment of the rent.</b> Either party may demand the rent changed, without terminating the lease, subject to the following limits:
+        <ul style="margin:.35em 0 0">
+          <li>(a) the change must not exceed the change in the <b>consumer price index</b> since the rent was last set;</li>
+          <li>(b) it may take effect at the earliest <b>one year</b> after the last rent-setting; and</li>
+          <li>(c) the other party must be given <b>written notice at least one month</b> before it takes effect.</li>
+        </ul>
+      </blockquote>
+      <p class="caption">After ~3 years, either party may instead have the rent reset to «gjengs leie» — the going rate for similar flats (<strong><a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-3" target="_blank" rel="noopener">§ 4-3</a></strong>).</p>
+      <div class="src">husleieloven <a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-2" target="_blank" rel="noopener">§ 4-2</a>, <a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-3" target="_blank" rel="noopener">§ 4-3</a> (translated)</div></section>
+
+    <section><div class="pollmount" data-poll="lpo_sitting_args"></div></section>
+
+    <section class="center"><h2>The hold-up</h2>
+      <img src="assets/ch14/ai_locked_in_family.png" alt="A family who has just moved into a rented flat" style="max-height:56vh;border-radius:8px">
+      <p class="big">After the tenant has moved in, the cost of moving is high — so the landlord can squeeze them.</p></section>
+
+    <section class="center"><h2>The hold-up</h2>
+      <div class="dia" style="max-width:960px;font-size:.72em"><div class="row">
+        <div class="box"><h4>The setup</h4>Market rent <b>15 000 kr/mo</b> — the tenant signed at the fair price. Moving to an identical flat costs <b>24 000 kr</b> (one-time).</div>
+        <div class="box bad"><h4>At renewal</h4>The tenant stays as long as the extra rent is cheaper than moving → they swallow up to <b>24 000 kr</b> before it's worth leaving.</div>
+      </div></div>
+      <p class="big">Say they'd otherwise stay one more year: the hike can be up to <b>2 000 kr/mo</b> (24 000 ÷ 12) — rent <b>15 000 → 17 000</b>, and they still can't refuse.</p>
+      <p class="muted">The landlord captures the tenant's 24 000 kr moving cost — that's the hold-up.</p></section>
+
+    <section class="center"><h2>Why not just write it into the contract?</h2>
+      <p class="big">The tenant could insist the lease says the landlord <em>cannot</em> raise the rent — problem solved.</p></section>
+
+    <section><div class="pollmount" data-poll="lpo_why_intervene"></div></section>
+
+    <section>
+      <p class="muted" style="margin:.1em 0 .35em">In general, contracts increase <strong>total surplus</strong> — as long as:</p>
+      <ul style="font-size:.92em">
+        <li><strong>Sophisticated parties</strong> — each side can understand what it's signing (and isn't misled)</li>
+        <li><strong>No third-party harm</strong> — no uncompensated cost on outsiders</li>
+        <li><strong>Meaningful consent</strong> — a real outside option; no coercion or urgency</li>
+      </ul>
+      <p class="big"><strong>State intervention into private contracts is justified if any of these conditions fail.</strong></p>
+      <div class="src">the three failure modes — <a class="bookref" href="../book.html#when-intervene">when should law intervene?</a> (Ch. 14)</div></section>
+
+    <section class="center"><h2>A signature isn't always consent</h2>
+      <img src="assets/ch14/cartoon_tracks_signing.png" alt="A cartoon villain in a pinstripe suit holds out a contract and pen to a man tied to railroad tracks as a train approaches" style="max-height:60vh;border-radius:8px">
+      <aside class="notes">A contract signed under a physical threat tells us nothing about surplus — a signature exists, but consent is meaningless. The threat works by wrecking the outside option: refusing means the train. Real cases are subtler but do the same thing — lock-in, urgency, or no real alternative all make “not signing” unbearable, so agreement no longer signals mutual gain. (Book: meaningful consent, Ch. 14 → book.html#when-intervene)</aside></section>
+
+    <section><div class="pollmount" data-poll="lpo_intervene_justification"></div></section>
+
+    <section><h2 class="center">The law supplies the contract they'd have written</h2>
+      <div class="dia"><div class="row">
+        <div class="box good"><h4>Terms that could be explained by economic efficiency</h4>
+          <ul style="margin:.2em 0 0;padding-left:1.1em">
+            <li>indefinite by default (<a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A79-1" target="_blank" rel="noopener">§9-1</a>)</li>
+            <li>rent rises only by CPI (<a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-2" target="_blank" rel="noopener">§4-2</a>); gjengs leie every 3 yr (<a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A74-3" target="_blank" rel="noopener">§4-3</a>)</li>
+            <li>minimum term (<a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A79-3" target="_blank" rel="noopener">§9-3</a>); termination needs saklig grunn</li>
+          </ul>
+        </div>
+        <div class="box bad"><h4>Why <em>mandatory</em>, not just a default?</h4>An unsophisticated tenant could be induced to sign the protection away — so it is <strong>non-waivable</strong>. Commercial parties understand what they sign → for them it stays a default.</div>
+      </div></div></section>
+
+    <section class="center">
+      <p class="big">If a party's <em>lack of sophistication</em> is the reason to regulate a contract, we should expect <strong>no intervention</strong> in contracts between sophisticated parties. Do we see that?</p></section>
+
+    <section><h2 class="center">Yes</h2>
+      <blockquote style="font-size:.68em;max-width:1050px;margin:.3em auto;text-align:left">
+        <b><a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A71-2" target="_blank" rel="noopener">§ 1-2</a>. Mandatory nature (ufravikelighet).</b>
+        <ul style="margin:.35em 0 0;list-style:none;padding-left:0">
+          <li><b>(1)</b> Terms less favourable to the <b>tenant</b> than those following from the provisions of this Act cannot be agreed or enforced.</li>
+          <li style="margin-top:.3em"><b>(2)</b> In the <b>lease of premises [commercial], the Act may be departed from by agreement</b>, except for §§ 1-1 to 1-4, 4-1, 4-4, 4-6, 9-7, 9-8, 9-10, 12-3 and 12-4 and chapter 13.</li>
+        </ul>
+      </blockquote>
+      <p class="caption"><strong>Residential = mandatory rule (ufravikelig) · commercial = default rule (deklaratorisk).</strong></p>
+      <div class="src">husleieloven <a class="bookref" href="https://lovdata.no/lov/1999-03-26-17/%C2%A71-2" target="_blank" rel="noopener">§ 1-2</a> (translated)</div></section>
+
+    <section class="center"><h2>Professionals just negotiate it — and go unregulated</h2>
+      <img src="assets/ch14/ai_commercial_lease_negotiation.png" alt="A commercial tenant and a landlord's agent negotiating and signing a lease as equals" style="max-height:34vh;border-radius:8px">
+      <p class="big" style="margin-top:.2em">Commercial tenants <em>bargain</em> these very terms — fixed term, renewal options, indexation, a priced break clause. Where a party can protect itself, the law leaves the contract <strong>unregulated</strong>.</p></section>
+
+    <section class="center"><h2>Example Commercial Lease Contracts: Rent Changes (leieregulering)</h2>
+      <blockquote style="font-size:.8em;max-width:1000px;margin:.3em auto;text-align:left">
+        <p style="margin:0">“The rent is adjusted every 1 January in line with any change in Statistics Norway's consumer price index …”</p>
+        <p style="margin:.35em 0 0">“The <em>original contract index</em> is the index for […]. The adjustment is based on the change from the original contract index to the last known index at the time of adjustment.”</p>
+      </blockquote>
+      <div class="src"><a class="bookref" href="https://www.lawinsider.com/nb/contracts/3AwVH6MH4UP" target="_blank" rel="noopener">Standard leieavtale for næringslokaler (Norsk Eiendom meglerstandard), pkt. 9</a></div></section>
+
+    <section class="center"><h2>Example Commercial Lease Contracts: Duration (varighet)</h2>
+      <div class="dia"><div class="row">
+        <div class="box"><h4>Tidsubestemt — indefinite</h4>“The tenancy starts (date): … The <b>notice period</b> runs from the first day of the following month and is (number of months): …”</div>
+        <div class="box"><h4>Tidsbestemt — fixed</h4>“The tenancy starts (date): … The tenancy <b>ends without notice</b> (date): …”</div>
+      </div></div>
+      <div class="src"><a class="bookref" href="https://www.gjensidige.no/files/bedrift/kontraktsmaler/Leieavtale%20N%C3%A6ringslokaler.pdf" target="_blank" rel="noopener">Leieavtale næringslokale, pkt. 4.1</a> (Gjensidige)</div></section>
+
+    <section class="center"><h2>Example Commercial Lease Contracts: Renewal (forlengelse)</h2>
+      <div class="dia"><div class="row">
+        <div class="box good"><h4>Alternativ A — same terms</h4>“The tenant has the right to extend the lease period by […] years <b>on the same terms</b> as in this lease.”</div>
+        <div class="box bad"><h4>Alternativ B — reset to market</h4>“… <b>on the same terms</b> …, but such that <b>the rent shall be adjusted to market rent</b>.”</div>
+      </div></div>
+      <div class="src"><a class="bookref" href="https://www.lawinsider.com/nb/contracts/3AwVH6MH4UP" target="_blank" rel="noopener">Standard leieavtale for næringslokaler (Norsk Eiendom meglerstandard) — tilleggstekst, forlengelse (pkt. 7)</a></div></section>
+
+    <section class="center">
+      <img src="assets/ch14/ai_roeggen_pensioner_bank.png" alt="An elderly consumer (Røeggen) across a desk from a bank adviser" style="max-height:42vh;border-radius:8px">
+      <p class="big" style="margin-top:.2em">“Consumers dealing with professional actors enjoy special protection.”</p>
+      <div class="src">— Supreme Court, Røeggen (Rt-2013-388), para. 61</div></section>
+    <section class="center">
+      <img src="assets/ch14/ai_equal_firms_deal.png" alt="Two roughly equal business executives shaking hands after a negotiated deal (HR-2025)" style="max-height:42vh;border-radius:8px">
+      <p class="big" style="margin-top:.2em">“An individually negotiated agreement between professional, roughly equal parties … the threshold for revision is very high — it takes <em>qualified unreasonableness</em> (kvalifisert urimelighet).”</p>
+      <div class="src">— Supreme Court, HR-2025-251-A, para. 49</div></section>
+
+    <!-- ==================== ECONOMIC REASONING IN THE LAW ITSELF ==================== -->
+    <section class="center"><h2>Economic reasoning in law-making</h2>
+      <figure class="img-omitted" data-file="ch14/nou2024_19_masthead.png" aria-label="NOU 2024:19 Ny boligleielov — title masthead"><figcaption>Image omitted in the open version · <a href="https://www.regjeringen.no/">Source: NOU 2024:19 «Ny boligleielov» (Regjeringen)</a></figcaption><!--teach:img <img src="assets/ch14/nou2024_19_masthead.png" alt="NOU 2024:19 Ny boligleielov — title masthead" style="max-width:70%;border-radius:8px;margin-top:.4em"> --></figure></section>
+
+    <section class="center">
+      <p class="big">“[Modern, tenancy-based] rent regulation … does not aim to solve social problems, but to reduce various forms of <strong>market failure</strong> in the rental market and <strong>promote efficiency</strong>.”</p>
+      <div class="src">— NOU 2024:19 Ny boligleielov, ch. 7.5 (p. 60)</div></section>
+
+    <section class="center">
+      <p class="big">“If there is no underlying market failure, direct financial transfers to vulnerable households are a <strong>more efficient instrument</strong> … distributional challenges should be solved through <strong>tax and welfare policy</strong>.”</p>
+      <div class="src">— NOU 2024:19 Ny boligleielov, ch. 7.5 (p. 60) · cites Tobin 1970</div></section>
+
+    <!-- ==================== ACT 5 — TESTING YOUR UNDERSTANDING ==================== -->
+    <section class="center"><h2>Testing your understanding</h2></section>
+    <section><div class="pollmount" data-poll="lpo_airbnb"></div></section>
+    <section class="center"><h2>Missing Affected Parties</h2>
+      <img src="assets/ch14/ai_airbnb_neighbours.png" alt="A short-term-let party disturbing the neighbours next door late at night" style="max-height:40vh;border-radius:8px">
+      <p class="big" style="margin-top:.2em">A <em>real</em> third-party harm justifies intervention — even between sophisticated parties.</p>
+      <div class="src"><a class="bookref" href="../book.html#internalization">Ch. 5 — externality &amp; internalization</a></div></section>
+    <!-- TODO: add back a slide explaining why affecting others through a rise in the price of
+         housing is NOT an inefficiency — a pecuniary externality is a transfer (it cancels in
+         total surplus), unlike a real resource cost. (Removed 2026-09-24 pending rewrite.) -->
+
+    <section class="center"><h2>Ny husleielov — a right to extension?</h2>
+      <div class="imgrow imgrow-fill"><figure class="img-omitted" data-file="ch14/ovgj_ny_husleielov_forslagene.png" aria-label="Summary of the proposed new rental law (NOU 2024:19)"><figcaption>Image omitted in the open version · Screenshot: Øverbø Gjørtz (law firm)</figcaption><!--teach:img <img src="assets/ch14/ovgj_ny_husleielov_forslagene.png" alt="Summary of the proposed new rental law (NOU 2024:19)" style="max-height:40vh"> --></figure></div>
+      <p class="caption">Among its proposals, NOU 2024:19 would give the tenant a <strong>right to demand extension</strong> of the lease (forlengelsesrett).</p>
+      <div class="src">NOU 2024:19 Ny boligleielov</div></section>
+
+    <section><div class="pollmount" data-poll="lpo_extension"></div></section>
+
+    <section><h2 class="center">Answer Outline</h2>
+      <ul style="font-size:.9em">
+        <li><strong>Benefit:</strong> kills the renewal hold-up → tenant safely invests in settling in</li>
+        <li><strong>Cost:</strong> landlord loses flexibility — can't sell vacant, reclaim for own use, or replace a bad tenant → fewer flats offered</li>
+        <li>Good iff <strong>exploitation prevented</strong> &gt; <strong>cost of less flexible contracting</strong></li>
+        <li>Inflexibility cost = <strong>how often the rule misfits a pair</strong> × <strong>loss when it does</strong></li>
+        <li><strong>Equity:</strong> helps (poorer) tenants — a free bonus if the rule is efficient; only a weak reason to keep it if not <span class="muted">(vs housing benefit / taxes)</span></li>
+      </ul>
+      <p class="caption" style="margin-top:.3em"><a class="bookref" href="../book.html#exam-q-contracts-lease-extension-right">→ full question &amp; worked answer in the book</a></p>
+      <div class="src"><a class="bookref" href="../book.html#commitment-problem">The Commitment Problem</a> (Ch. 13) · <a class="bookref" href="../book.html#facilitative-role">The Facilitative Role of Contract Law</a> (Ch. 14)</div></section>
+
+    <section><h2 class="center">Factors that matter for the answer</h2>
+      <ul style="font-size:.9em">
+        <li>How often tenants are actually <strong>misled or squeezed</strong> <span class="muted">(vs able to protect themselves)</span></li>
+        <li>Size of the tenant's <strong>sunk investment</strong></li>
+        <li>How much <strong>flexibility the landlord loses</strong> <span class="muted">(sale, own use, bad tenants)</span></li>
+        <li>Whether the rule allows <strong>exceptions</strong> <span class="muted">(own use, sale)</span></li>
+      </ul>
+      <div class="src">NOU 2024:19 Ny boligleielov</div></section>
+    <!-- ==================== FINALE — the facilitative role ==================== -->
+    <section class="center"><h2><a class="bookref" href="../book.html#facilitative-role">The Facilitative Role of Contract Law</a></h2></section>
+
+    <section class="center"><h2>The Normative Coasean Design Principle</h2>
+      <p class="big">Structure legal rules to remove the impediments to private agreement — reducing the costs of contracting and enforcement so mutually beneficial agreements can occur.</p>
+      <div class="src">sometimes called the <em>normative Coase theorem</em> · <a class="bookref" href="../book.html#facilitative-role">the facilitative role of contract law</a> (Ch. 14)</div></section><!-- lint-ok: coase-theorem -->
+
+    <section><h2 class="center">Norwegian contract law through the Coasean lens</h2>
+      <p class="muted" style="margin:.1em 0 .3em">Much of contract law does exactly what the facilitative role prescribes — it lowers the barriers to private agreement:</p>
+      <ul style="font-size:.64em;line-height:1.32">
+        <li><strong>Freedom of contract</strong> — the parties set the terms themselves (they know their own values best)</li>
+        <li><strong>No general form requirement</strong> — even oral contracts bind, so contracting is cheap</li>
+        <li><strong>Default terms “off the shelf”</strong> (<em>deklaratorisk rett</em>) — fill the gaps for free, and the parties may deviate: kjøpsloven, avhendingslova, husleieloven; standard breach remedies (price reduction, cancellation, damages)</li>
+        <li><strong>Disclosure &amp; loyalty duties</strong> (<em>opplysningsplikt</em>) — the informed party must share what matters → you can deal without investigating everything yourself</li>
+        <li><strong>Agency &amp; authority</strong> (<em>fullmakt</em>) — others can contract on your behalf, and the counterparty may rely on it → contracting at scale</li>
+        <li><strong>Binding &amp; cheap to enforce</strong> — conciliation board (forliksråd), enforcement officer (namsmann), arbitration</li>
+      </ul>
+      <p class="big" style="margin-top:.15em">→ The law lowers the <strong>transaction costs</strong> of making and enforcing private agreements.</p>
+      <div class="src"><a class="bookref" href="../book.html#facilitative-role">the facilitative role of contract law</a> (Ch. 14)</div></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+
+  Poll.deck(room);
+</script>
+</body>
+</html>

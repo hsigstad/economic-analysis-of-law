@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Set 2 — Solutions</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* Deck-local cover tuning (PS2): the hero has Ingrid seated centre-left, so
+     pin the title to the clean lower-left foreground (chair/floor) and add a
+     soft scrim for legibility — keeps it clear of her face. Mirrors ps2.html. */
+  .reveal .slides > section.cover{ height:100%; top:0; padding:0; }
+  .reveal .cover .titlecard{ left:4.5%; right:auto; bottom:7%; top:auto;
+    max-width:42%;
+    background:rgba(8,16,28,.46); padding:.55em .95em .72em; border-radius:12px;
+    backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px); }
+  .reveal .cover .titlecard h1{ font-size:1.55em; line-height:1.08; }
+  /* Benefits | Costs comparison table (the "Real costs & benefits" slides). */
+  .reveal table.cb{ width:90%; font-size:1em; }
+  .reveal table.cb th{ text-align:center; width:50%; }
+  .reveal table.cb td{ vertical-align:top; }
+  .reveal table.cb ul{ margin:0; padding-left:1.1em; }
+</style>
+</head>
+<body>
+<!-- ============================================================================
+     Problem Set 2 — SOLUTION walkthrough (ArcticAI / NordVentures, all three
+     questions).
+
+     RELEASED after the PS2 deadline (2026-10-21): lives in slides/reveal/ so the
+     site build publishes it; presented in session 10 (2026-10-22, "Why
+     Corporations (cont.) & PS2 Solutions"). Wired into docs/course.json:
+     session 10's PS2 slides_extra/deck_order point at decks/ps2_solution.html,
+     and session 9's `solution` field carries it.
+
+     Content tracks problem_sets/2contract_solution.org (the authoritative
+     solution). Framework language follows the Foundations Toolkit: Cost–Benefit
+     Analysis, Moral hazard, the Coasean benchmark. Dilution / valuation changes
+     are transfers, not real costs. English-term-first with the Norwegian legal
+     term in parentheses, matching ps2.html.
+
+     SLIDES ARE DELIBERATELY TERSE — cue-card bullets only; Henrik narrates.
+     The full argument lives in 2contract_solution.org. No NotebookLM demo
+     (a one-off PS1 appendix) and no "Common mistakes" slides yet (add after
+     grading, as on ps1_solution).
+     ============================================================================ -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/ps2-opener.png"
+             data-background-size="cover" data-background-position="center"
+             aria-label="Isometric scene of a Nordic AI startup: founder Ingrid presents a route-optimization map and AI dashboard on her laptop to two venture-capital investors, a term sheet on the table, a bright Scandinavian office with a fjord view beyond the windows.">
+      <div class="titlecard">
+        <div class="course">Problem Set 2 · Solutions</div>
+        <h1>Contracts — ArcticAI &amp; NordVentures</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>The setting — recap</h2>
+      <ul>
+        <li><strong>ArcticAI</strong> — AI-logistics startup; Ingrid stays as CEO, her effort is critical</li>
+        <li><strong>NordVentures</strong> (venturekapitalfond) is investing</li>
+        <li>More capital → higher chance of success, but lower valuation → more ownership per krone</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 1 — How much should the founder raise?
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 1: How Much to Raise</h1>
+      <p class="big">Ingrid must decide how much capital to raise in the first investment round. Which factors determine how much capital she should raise? Discuss using economic theory.</p>
+    </section>
+
+    <section>
+      <h2>Framework 1: Cost Benefit Analysis</h2>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Higher chance of success</li>
+            </ul></td>
+            <td><ul>
+              <li>Real resources deployed</li>
+              <li>Weaker incentives (moral hazard)</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Dilution + signaling excluded (not real resource effects).</p>
+    </section>
+
+    <section>
+      <h2>Numerical illustration</h2>
+      <p><strong>Assume:</strong> success → NOK 1,000m; P(success) = 10% at 20m, 20% at 60m — but dilution weakens Ingrid's effort, cutting it to 15%. Compare raising 60m vs 20m:</p>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul><li>Expected value ↑ (10% → 20%): <strong>+NOK 100m</strong></li></ul></td>
+            <td><ul>
+              <li>Extra capital: <strong>NOK 40m</strong></li>
+              <li>Weaker incentives (20% → 15%): <strong>NOK 50m</strong></li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Net <strong>+10m</strong> → still raise more, but the moral-hazard cost nearly cancels the gain.</p>
+    </section>
+
+    <section>
+      <h2>Framework 2: Asymmetric Information</h2>
+      <ul>
+        <li>Round size can signal quality — direction ambiguous</li>
+        <li>Small round = confidence; or large round = confidence (scalable venture)</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 2 — Board control
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 2: Board Control (styremajoritet)</h1>
+      <p class="big">NordVentures invests NOK 60m and, as part of the investment contract, demands majority control of ArcticAI's board — it can outvote Ingrid on major decisions (the annual budget, selling the company) and can replace her as CEO. Should Ingrid accept this clause? Discuss using economic theory.</p>
+    </section>
+
+    <section>
+      <h2>Framework 1: Cost Benefit Analysis</h2>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Less moral-hazard loss</li>
+              <li>More likely financing / better coordination</li>
+            </ul></td>
+            <td><ul>
+              <li>Monitoring, reporting, delay</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Numerical illustration</h2>
+      <p><strong>Assume:</strong> stronger governance lifts expected firm value by NOK 20m.</p>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul><li>Less moral-hazard loss: <strong>+NOK 20m</strong></li></ul></td>
+            <td><ul><li>Monitoring + delay: <strong>NOK 5m</strong></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Net <strong>+15m</strong> → accept. Reverse the magnitudes → reject.</p>
+    </section>
+
+    <section>
+      <h2>Framework 2: Asymmetric Information</h2>
+      <ul>
+        <li>Accepting oversight → signals confidence</li>
+        <li>Refusing → signals a wish to protect discretion</li>
+        <li>Direction definite (unlike Q1)</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 3 — Non-compete clauses
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 3: Non-Compete Clauses (konkurranseklausuler)</h1>
+      <p>ArcticAI requires its engineers to sign a two-year non-compete: after leaving, they may not work for a competing logistics-software firm. Ingrid argues it protects the training and proprietary knowledge (algorithms, customer insights, product plans) ArcticAI invests in them. Norway is debating whether to restrict or ban such clauses — critics say they trap labor and block new entrants, pointing to Silicon Valley, where they were largely unenforceable. Using economic theory, discuss whether the state should ban or restrict non-compete clauses.</p>
+    </section>
+
+    <section>
+      <h2>Framework</h2>
+      <ul>
+        <li><strong>Coasean benchmark</strong> + <strong>Cost–Benefit Analysis</strong></li>
+        <li><strong>Contracting frictions</strong> (high transaction costs, limited verifiability) → a <strong>facilitative</strong> response</li>
+        <li>A concluded agreement signals efficiency only with:
+          <ul>
+            <li><strong>sophistication</strong> — each side can assess what it agrees to</li>
+            <li><strong>no external harm</strong> — all materially affected parties are represented</li>
+            <li><strong>meaningful consent</strong> — real outside options, no coercion or lock-in</li>
+          </ul>
+        </li>
+        <li>When one fails → a case for <strong>corrective</strong> intervention</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Numerical illustration — will they sign?</h2>
+      <ul>
+        <li>Training makes the worker worth <strong>100</strong> at ArcticAI (only <strong>70</strong> untrained)</li>
+        <li><strong>No clause:</strong> a trained worker gets poached — an entrant offers <strong>110</strong> (&gt; 100) and the worker leaves → so ArcticAI won't train → worker stays worth <strong>70</strong></li>
+        <li><strong>Clause:</strong> the worker can't be poached → ArcticAI trains → worker worth <strong>100</strong></li>
+        <li>ArcticAI + worker: 100 &gt; 70 → <strong>they sign</strong> (the clause makes training worthwhile)</li>
+      </ul>
+      <p class="src">A voluntary deal is struck only when it raises the two parties' joint surplus — the Coasean "evidence of efficiency."</p>
+    </section>
+
+    <section>
+      <h2>A further harm — third parties not represented</h2>
+      <ul>
+        <li>Beyond this one match, non-competes suppress mobility, entry and innovation across the market</li>
+        <li>Those gains fall on parties not at the table:
+          <ul>
+            <li><strong>Other firms / entrants</strong> — blocked from hiring experienced workers</li>
+            <li><strong>Consumers</strong> — lose the entry, competition and innovation the clauses hold back</li>
+          </ul>
+        </li>
+        <li>Diffuse and unpriceable → can't be bargained away (cf. Silicon Valley)</li>
+        <li>This is the <strong>"no external harm"</strong> condition failing → a case for <strong>corrective</strong> intervention (narrow)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Real costs &amp; benefits</h2>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>More training / knowledge-transfer investment</li>
+            </ul></td>
+            <td><ul>
+              <li>Less mobility → blocked matches</li>
+              <li>Harder entry → less innovation</li>
+              <li>Compliance &amp; enforcement</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>What should the law do?</h2>
+      <ul>
+        <li>Ban non-competes and firms can still protect the training investment — <em>without</em> blocking mobility:</li>
+        <li><strong>Deferred pay / training-cost claw-backs</strong> — worker repays if they leave early</li>
+        <li><strong>Trade-secret / IP</strong> — worker can move, but can't misuse the secrets</li>
+        <li>(<strong>Garden leave</strong> — milder: paid and temporary)</li>
+        <li>→ Same problem solved with little mobility cost → a ban is <strong>low-cost, even beneficial</strong></li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+</script>
+</body>
+</html>

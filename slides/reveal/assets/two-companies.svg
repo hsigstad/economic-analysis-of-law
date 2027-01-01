@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="tc-title tc-desc">
+  <title id="tc-title">Two companies, one owner</title>
+  <desc id="tc-desc">John Fredriksen (through his private holdings Hemen/Geveran) is the controlling shareholder of two separately listed companies: Frontline, which operates the tankers, and SFL, which owns the tankers. SFL leases its tankers to Frontline; Frontline pays charter hire back to SFL.</desc>
+
+  <defs>
+    <marker id="ah-own" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#34506a"/>
+    </marker>
+    <marker id="ah-txn" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0e7490"/>
+    </marker>
+  </defs>
+
+  <!-- panel -->
+  <rect x="0" y="0" width="960" height="540" rx="14" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="959" height="539" rx="14" fill="none" stroke="#d8dde3"/>
+
+  <!-- Owner node -->
+  <rect x="350" y="38" width="260" height="74" rx="12" fill="#eaf1f7" stroke="#aebfce"/>
+  <text x="480" y="72" text-anchor="middle" font-size="22" font-weight="700" fill="#12263a">John Fredriksen</text>
+  <text x="480" y="95" text-anchor="middle" font-size="12.5" fill="#5a6b7b">private holding: Hemen / Geveran</text>
+
+  <!-- Ownership arrows -->
+  <line x1="445" y1="112" x2="232" y2="326" stroke="#34506a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-own)"/>
+  <line x1="515" y1="112" x2="728" y2="326" stroke="#34506a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-own)"/>
+
+  <!-- Ownership labels -->
+  <text x="262" y="214" text-anchor="middle" font-size="14.5" fill="#34506a">controlling shareholder</text>
+  <text x="698" y="214" text-anchor="middle" font-size="14.5" fill="#34506a">controlling shareholder</text>
+
+  <!-- Company boxes -->
+  <rect x="80" y="330" width="300" height="150" rx="12" fill="#f5f8fb" stroke="#cfd8e0"/>
+  <text x="230" y="381" text-anchor="middle" font-size="28" font-weight="700" fill="#12263a">Frontline</text>
+  <text x="230" y="414" text-anchor="middle" font-size="15" fill="#34506a">operates the tankers</text>
+  <text x="230" y="438" text-anchor="middle" font-size="12.5" font-style="italic" fill="#8a99a8">asset-light operator</text>
+
+  <rect x="580" y="330" width="300" height="150" rx="12" fill="#f5f8fb" stroke="#cfd8e0"/>
+  <text x="730" y="381" text-anchor="middle" font-size="28" font-weight="700" fill="#12263a">SFL</text>
+  <text x="730" y="414" text-anchor="middle" font-size="15" fill="#34506a">owns the tankers</text>
+  <text x="730" y="438" text-anchor="middle" font-size="12.5" font-style="italic" fill="#8a99a8">asset-heavy owner-lessor</text>
+
+  <!-- Transaction arrows (two-way) between the vehicles -->
+  <text x="480" y="382" text-anchor="middle" font-size="14.5" fill="#0e7490">leases tankers</text>
+  <line x1="575" y1="394" x2="385" y2="394" stroke="#0e7490" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-txn)"/>
+  <line x1="385" y1="428" x2="575" y2="428" stroke="#0e7490" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-txn)"/>
+  <text x="480" y="452" text-anchor="middle" font-size="14.5" fill="#0e7490">charter payments</text>
+</svg>

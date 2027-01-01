@@ -1,0 +1,50 @@
+#+ATTR_HTML: :data-question-id tort-law-eq4
+#+begin_examquestion
+#+EXAM_TITLE: McDonald's Coffee Negligence
+#+PROPERTY: chapter 12
+#+PROPERTY: source Problem Set 2, Question 3a
+#+PROPERTY: points 15
+
+Stella Liebeck, a 79-year-old US woman, suffered third-degree burns when she accidentally spilled coffee in her lap after purchasing it from a McDonald's restaurant in 1992. She was hospitalized for eight days followed by two years of medical treatment. Liebeck sought to settle with McDonald's for $20,000 to cover her medical expenses. When McDonald's refused, Liebeck's attorney filed suit accusing McDonald's of gross negligence.
+
+Liebeck's attorneys argued that, at 180-190 °F (82-88 °C), McDonald's coffee was defective, and more likely to cause serious injury than coffee served at any other establishment.
+
+Assume "negligent" means socially inefficient. Which factors then determine whether McDonald's should be considered negligent? Use economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Coasean benchmark. The core issue is whether McDonald’s choice of coffee temperature is socially optimal given a trade-off between higher consumer value from hotter coffee and a higher expected burn cost driven by the probability and severity of third-degree burns. The relevant determinants are the incremental taste/quality benefit from higher temperature, the change in accident probability when coffee is hotter, and the social value of harm avoided (including pain and medical costs). A strong answer also recognizes that if consumers are well informed and free to choose, voluntary purchase is evidence against inefficiency, so a finding of “negligence” becomes more plausible when customers underestimate the risk or the severity of harm.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and the Coasean benchmark.
+
+*Object and counterfactual*
+The object is McDonald’s choice of how hot to sell coffee. The counterfactual is selling the same coffee at a lower temperature. To keep the choice simple, assume McDonald’s can sell at either 65°C or 85°C, and production costs are the same at both temperatures.
+
+*Actors and decision margin*
+McDonald’s chooses the coffee temperature (65°C vs. 85°C). Customers choose whether to buy the coffee and how to handle it, but the question here asks whether the firm’s temperature choice is socially inefficient given the resulting risk.
+
+*Incentives and behavioral responses*
+Hotter coffee increases customers’ private benefit from consumption (taste/quality). But hotter coffee also increases the expected accident harm from spills. Under the “negligent = socially inefficient” assumption, the firm’s choice is negligent if the marginal social benefit of hotter coffee is smaller than the marginal expected social harm it creates.
+
+*Real costs and benefits*
+- *Consumption benefit (product quality):* Customers value 85°C coffee at \$3.10 and 65°C coffee at \$3.00 (abstracting from burn risk). So the incremental benefit of 85°C is \$0.10 per cup.
+- *Expected accident harm (third-degree burns):* At 65°C, the probability of a third-degree burn is 0. At 85°C, the probability is 0.005%. The social cost of a third-degree burn is \$1,000,000 (the amount that makes the victim indifferent, including medical costs and pain). The expected harm from choosing 85°C rather than 65°C is
+  \[
+  0.005\% \times 1{,}000{,}000 = 0.00005 \times 1{,}000{,}000 = 50.
+  \]
+  So the expected burn cost is \$50 per cup under these assumptions.
+
+Because \$50 is much larger than \$0.10, the cost–benefit comparison implies that selling at 85°C is socially inefficient relative to 65°C in this numerical example, and thus “negligent” by the problem’s definition. (Any damages paid in a lawsuit are transfers and do not themselves count as real social costs, though they can affect incentives.)
+
+This also shows the key determinants of “negligence” in this setting: it is more likely when (i) the harm from burns is very large, (ii) the probability of severe burns is much higher at the higher temperature, and (iii) consumers do not value the higher temperature much more than the lower temperature.
+
+*Transaction costs and private ordering*
+A complication is that customers are not forced to buy McDonald’s coffee. Under the Coasean benchmark, if purchases are voluntary and consumers are well informed about the relevant risks and harms, then selling 85°C coffee would tend to be evidence of efficiency: buyers would internalize the expected burn cost and would refuse to buy if the \$0.10 taste benefit were truly smaller than the added expected harm.
+
+Therefore, to maintain the conclusion that 85°C coffee is socially inefficient, one must argue that the benchmark conditions fail—most plausibly because of imperfect information (or distorted beliefs). For example, customers might not know that McDonald’s coffee can cause third-degree burns in less than three seconds, or might not understand how bad a third-degree burn is. This is more plausible if few other places sold coffee as hot as McDonald’s, so consumers infer a lower risk than is actually present. If customers underestimate the expected harm, they may buy 85°C coffee even when it is not welfare-improving, making the firm’s choice socially suboptimal.
+
+*Conditional conclusion*
+McDonald’s should be considered “negligent” (socially inefficient) if the incremental consumer benefit from hotter coffee is smaller than the incremental expected burn harm it generates. In the given numbers, \$0.10 is far below \$50, so 85°C is inefficient relative to 65°C. This conclusion depends importantly on (1) the true probability of severe burns at each temperature, (2) the true social cost of a third-degree burn, and (3) how much consumers actually value hotter coffee. In addition, if consumers are fully informed and can freely avoid the product, voluntary purchase weakens the case for inefficiency. The negligence conclusion becomes strongest when consumers systematically underestimate the risk or severity of harm from unusually hot coffee.
+#+end_examplesolution
+#+end_examquestion

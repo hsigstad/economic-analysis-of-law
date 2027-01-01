@@ -1,0 +1,59 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq4
+#+begin_examquestion
+#+EXAM_TITLE: Theft Detection Investment
+#+PROPERTY: chapter 11
+#+PROPERTY: source Question bank
+#+PROPERTY: points 20
+
+A grocery chain is considering introducing a system that automatically detects and halts suspicious behavior at its self-checkout tills in real time. Discuss, using economic theory, which factors will determine whether it is profitable for the chain to invest in such a system.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model. The core content is a comparison between the chain’s cost of building and operating real-time detection and the value to the chain of theft that is prevented, taking into account that the system changes behavior rather than only “catching” existing theft attempts. A complete discussion therefore identifies both a direct effect (stopping thefts that would otherwise be completed) and an indirect effect (deterrence because expected returns to theft fall when the gain from a successful attempt falls and/or the probability of sanction rises). The conclusion depends on key institutional facts such as who bears the losses (the chain itself vs. insurers or customers through prices), how effective detection can be made in practice, and how costly false positives and customer friction are.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the chain’s investment in a real-time system that detects and stops suspicious behavior at self-checkout tills. The counterfactual is the status quo where more theft attempts are completed (and where detection happens later, if at all).
+
+*Actors and decision margin*
+The key actors are the chain, honest customers, and shoplifters. The chain’s decision margin is whether (and how intensively) to invest in detection technology and related processes. Shoplifters’ decision margin is whether to attempt theft, given the expected payoff under the chain’s security level.
+
+*Incentives and behavioral responses*
+The chain bears the full cost of goods stolen, so the chain’s private benefit from the system is the value of theft it avoids. Then the investment is profitable if the system’s cost is lower than the value (in kroner) of theft it prevents.
+
+The system can reduce theft in two ways:
+1. *Direct effect:* It stops thefts in progress before goods leave the store, so completed theft falls mechanically.
+2. *Indirect effect (deterrence):* It makes theft less attractive, so fewer attempts are made.
+
+Using the Legal Incentives Model, a shoplifter attempts theft when the private benefit exceeds the expected sanction:
+\[
+B > pS,
+\]
+where \(B\) is the gain from a successful theft attempt, \(p\) is the probability the shoplifter is detected/held liable, and \(S\) is the sanction if caught. A real-time system can deter by:
+- *Reducing \(B\):* stopping thefts in progress reduces the expected gain from attempting theft.
+- *Increasing \(p\):* if the system generates evidence and alerts staff or police quickly, the probability of being caught and sanctioned can rise.
+
+*A simple numerical illustration*
+Suppose the system (i) stops 1,200 theft attempts worth 500 kroner each, and (ii) deters 1,800 similar attempts that would otherwise have been made. Then the gross avoided theft amount is:
+\[
+1{,}200 \times 500 + 1{,}800 \times 500 = 1{,}500{,}000 \text{ kroner}.
+\]
+The chain bears the full cost of stolen goods, so the investment is profitable if the system costs less than 1,500,000 kroner over the relevant period.
+
+*Real costs and benefits*
+- *System development and operation costs:* building, maintenance, data, staffing, and ongoing monitoring increase real resource use relative to the status quo.
+- *Customer friction and false positives:* legitimate purchases may be delayed or wrongly flagged, creating time costs and inefficient checkout disruptions. Handling complaints and manual review uses resources.
+- *Reduced resource waste from theft handling:* fewer completed thefts reduce investigation, security intervention, and remediation costs inside the chain.
+- *Reduced theft activity overall:* deterrence can reduce shoplifters’ attempts and the chain’s need to spend resources responding to incidents.
+
+The value of goods taken by shoplifters is largely a transfer (the goods move from the chain to the thief) rather than a real resource cost in a social accounting sense, but it is central to the chain’s private incentives: because the chain bears the full loss, avoided theft is a primary private benefit from investment.
+
+*Verifiability and enforcement*
+Real-time suspicion signals may be observable to the chain but not always verifiable to a court or usable for sanctioning shoplifters. The deterrence channel therefore depends on whether the system can (i) reliably identify suspicious behavior quickly enough to stop goods from leaving (raising the effective probability that theft fails), and/or (ii) produce usable evidence and reporting that increases \(p\). Increasing \(p\) can be costly because it may require better data retention, documentation, cooperation with the police, and human follow-up.
+
+*Conditional conclusion*
+The investment is profitable for the chain if the system’s total cost is lower than the chain’s expected avoided theft-related losses, including both the direct prevented thefts and the indirect deterrence effect from lowering \(B\) and/or raising \(p\). The main determinants are: (1) the cost of the system, (2) how much it increases the probability that theft is stopped in time, (3) how much it increases the probability shoplifters are detected and sanctioned, and (4) how many attempts are deterred because theft is no longer profitable. It is therefore incorrect to evaluate profitability only by comparing “theft caught in the act” to system cost: the system can be profitable even if it catches no completed theft, if deterrence is strong enough that shoplifters stop trying. If the chain can shift some losses onto others (e.g., insurers, or customers through higher prices), the chain’s own savings fall and its incentive to invest weakens—though it may still invest if weak security leads to higher resource costs from shrinkage and disruption.
+#+end_examplesolution
+#+end_examquestion

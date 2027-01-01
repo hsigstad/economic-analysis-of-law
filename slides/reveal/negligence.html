@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tort Law: Negligence</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Lecture 6</div>
+      <h1>Tort Law: Negligence</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#tort-law">Chapter 12: Tort Law</a></h2></section>
+
+    <!-- * Are Investors' Incentives Efficient? -->
+    <section><h2>From last time</h2><p>Strict liability gives the auditor optimal incentives for precaution</p></section>
+    <section class="center"><h2>Does strict liability give the <em>investor</em> the correct incentives for precaution?</h2></section>
+
+    <section>
+      <h2>Assumptions</h2>
+      <p>Assume the investor can also exert effort into detecting potential frauds. For instance, a Wirecard investor can read the Financial Times reports alleging fraud</p>
+      <ul>
+        <li>Let x<sub>v</sub> be the hours spent by the investor seeking to detect fraud at the firm at cost w<sub>v</sub> per hour</li>
+        <li>Let p(x<sub>v</sub>) be the probability of undetected fraud if the investor has spent x<sub>v</sub> hours researching without finding evidence of fraud</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Socially Optimal Investor Precaution</h2>
+      <p>The socially optimal number of hours researching the firm minimizes</p>
+      <p class="eq">w<sub>v</sub> x<sub>v</sub> + p(x<sub>v</sub>) A</p>
+      <p>Call this optimal level x*<sub>v</sub></p>
+    </section>
+
+    <section><div class="pollmount" data-poll="t7_investor_10m"></div></section>
+
+    <section><div class="pollmount" data-poll="t7_investor_strict"></div></section>
+
+    <section>
+      <h2>Answer</h2>
+      <p>The investor chooses x<sub>v</sub> to minimize her total cost:</p>
+      <p class="eq">w<sub>v</sub> x<sub>v</sub> + p(x<sub>v</sub>) (A − S)</p>
+      <p>Under perfect compensation D=A and the total cost is</p>
+      <p class="eq">w<sub>v</sub> x<sub>v</sub> + p(x<sub>v</sub>) · 0 = w<sub>v</sub> x<sub>v</sub></p>
+      <p>The investor's costs are thus minimized when x<sub>v</sub>=0.</p>
+      <p>The investor will not spend any hours researching the firm!</p>
+    </section>
+
+    <section class="center">
+      <img src="assets/wirecard_building.jpg" alt="Wirecard building" style="max-height:420px">
+      <p class="src">Photo: Kaethe17 / Wikimedia Commons (CC BY-SA 4.0)</p>
+      <p>"Should I invest in Wirecard? It might be a fraud, but then EY will just compensate me."</p>
+    </section>
+
+    <!-- * Negligence Rules -->
+    <section class="center"><h2>Negligence <span class="muted">(culpa, uaktsomhet)</span></h2><img src="assets/culpa.png" alt="Negligence"></section>
+    <section class="center">
+      <p class="big" style="max-width:24em;margin:0 auto">The early law asked simply, "Did the defendant do the physical act which damaged the plaintiff?" The law of today, except in certain cases based upon public policy, asks the further question, "Was the act blameworthy?" (Adams 1908)</p>
+    </section>
+    <section class="center">
+      <h2>Negligence</h2>
+      <p>The injurer only pays damages if precaution was below "due care"</p>
+    </section>
+    <section class="center"><h2>Auditors Are Only Liable If They Are Negligent</h2><img src="assets/negligent_auditor.png" alt="Negligent auditor"></section>
+
+    <!-- * What Does It Mean To Be "Negligent"? -->
+    <section class="center">
+      <h2>The Reasonable Person / Bonus Pater Familias</h2>
+      <img src="assets/reasonable_man.jpg" alt="Reasonable person" style="max-height:380px">
+      <p>A hypothetical individual who approaches any situation with the appropriate amount of caution and then sensibly takes action.</p>
+    </section>
+
+    <section>
+      <h2>Wirecard 2016 Audit Opinion</h2>
+      <p>We conducted our audit of the consolidated financial statements in accordance with Sec. 317 HGB and German generally accepted standards for the audit of financial statements ... Those standards require that we plan and perform the audit such that misstatements ... are detected with <strong>reasonable assurance</strong>.</p>
+      <p>What is "reasonable assurance?"</p>
+      <p>90% sure? 95% sure? 99% sure? 99.9% sure?</p>
+    </section>
+
+    <section class="center">
+      <h2>A Negligence Rule</h2>
+      <p>Assume an auditor is found <em>negligent</em> if she has verified less than x̃ accounts</p>
+    </section>
+
+    <section>
+      <h2>Assumption</h2>
+      <p>Assume x̃ = x* for now.</p>
+      <p>The legal standard of care equals the efficient level of care.</p>
+      <div class="src" style="text-align:right">(care = precaution)</div>
+    </section>
+
+    <section class="center"><h2>Injurer's Costs Under A Negligence Rule</h2><img src="assets/expected_cost_injurer.png" alt="Expected cost of injurer"></section>
+
+    <section>
+      <h2>Injurer's Costs Under A Negligence Rule</h2>
+      <div class="widgetmount" data-widget="care_curve" data-mode="negligence"></div>
+      <p class="src">Drag the legal standard x&#771;. The injurer's private cost drops the moment x reaches x&#771; — so she picks exactly x&#771;. Set x&#771; = x* and the rule delivers efficient care.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="t7_auditor_neg"></div></section>
+
+    <section><h2>Conclusion 1</h2><p>The auditor has efficient incentives under this negligence rule.</p><p>What about the investor?</p></section>
+
+    <section><div class="pollmount" data-poll="t7_investor_neg"></div></section>
+    <section>
+      <h2>Answer</h2>
+      <p>The investor will research x*<sub>v</sub> hours. Explanation:</p>
+      <ul>
+        <li>Since the auditor verifies x* accounts she not negligent and will not be liable for damages</li>
+        <li>The investor then bears all the costs from undetected fraud</li>
+        <li>The investor <em>internalizes</em> the "cost of accidents" A</li>
+        <li>Her total cost equals the social cost w<sub>v</sub> x<sub>v</sub> + p(x<sub>v</sub>) A</li>
+        <li>The investor thus chooses the socially optimal level of precaution x*<sub>v</sub></li>
+      </ul>
+    </section>
+
+    <section><h2>Conclusion 2</h2><p>The investor also has efficient incentives under this negligence rule.</p></section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <p>A negligence rule with perfect compensation and the legal standard equal the efficient level of care gives the injurer <strong>and the victim</strong> incentives for efficient precaution</p>
+    </section>
+
+    <section class="center">
+      <img src="assets/wirecard_building.jpg" alt="Wirecard building" style="max-height:400px">
+      <p class="src">Photo: Kaethe17 / Wikimedia Commons (CC BY-SA 4.0)</p>
+      <p>"Should I invest in Wirecard? I need to research the firm since EY will not compensate me for undetected fraud as long as they have followed auditing standards"</p>
+    </section>
+
+    <section>
+      <h2>The Economic Interpretation of Negligence Rules</h2>
+      <p>A negligence rule is optimal if the legal standard equal the efficient level of care. This suggests the following interpretations:</p>
+      <ul>
+        <li><strong>"Reasonable" =</strong> Socially efficient (maximizes total surplus)</li>
+        <li><strong>"Negligent" =</strong> Less precaution than socially optimal</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>United States v. Carroll Towing Co</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <ul>
+            <li>The barge "Anna C" broke loose, collided with another ship, and sank with its cargo.</li>
+            <li>This could have been prevented if there had been someone on the barge (there was none)</li>
+          </ul>
+          <p>Was the owner of Anna C negligent?</p>
+        </div>
+        <div class="col-narrow" style="text-align:center"><img src="assets/carroll.jpg" alt="Carroll Towing" style="max-height:360px"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>The Hand Formula</h2>
+      <div class="cols">
+        <div class="col-narrow" style="text-align:center"><img src="assets/hand.jpg" alt="Judge Learned Hand" style="max-height:300px"><div class="muted" style="font-size:.7em">Judge Learned Hand (1872–1961) · public domain</div></div>
+        <div class="col-wide">
+          <p>"the owner's duty ... to provide against resulting injuries is a function of three variables: (1) the probability that she will break away; (2) the gravity of the resulting injury, if she does; (3) the burden of adequate precautions."</p>
+          <p>An act is in breach of the duty of care if:</p>
+          <p class="eq">PL &gt; B</p>
+          <p><strong>B</strong> is the cost (burden) of taking precautions · <strong>P</strong> is the probability of loss · <strong>L</strong> is the gravity of loss</p>
+          <p class="muted" style="font-size:.8em">Note: Hand's <strong>B</strong> (burden) is our precaution cost <em>w</em> — <em>not</em> the Legal Incentives Model's <em>B</em> (private benefit). Hand's <strong>L</strong> is our harm <em>A</em>; Hand's <strong>P</strong> is our <em>p</em>. So "PL &gt; B" means "pA &gt; w".</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="center"><h2>BLP in Our Notation</h2>
+      <table>
+        <thead><tr><th>Hand's term</th><th>Hand</th><th>Our term</th><th>Ours</th></tr></thead>
+        <tbody>
+          <tr><td>Burden of precaution</td><td><em>B</em></td><td>Marginal cost of precaution</td><td><em>w</em></td></tr>
+          <tr><td>Probability</td><td><em>P</em></td><td>Probability of harm</td><td><em>p</em></td></tr>
+          <tr><td>Liability</td><td><em>L</em></td><td>Cost of the harm</td><td><em>A</em></td></tr>
+        </tbody>
+      </table>
+      <p>So Hand's “<em>B</em> &lt; <em>P·L</em>” (take care) is our “<em>w</em> &lt; <em>pA</em>”.</p>
+    </section>
+
+
+
+    <!-- * Strict Liability vs Negligence Rules -->
+    <section class="center"><h2>Strict Liability On Its Way Back</h2>
+      <p>Norway already applies strict liability (<em>objektivt ansvar</em>):</p>
+      <ul style="text-align:left;max-width:24em;margin:.3em auto;list-style:none;padding:0;line-height:1.7">
+        <li><strong>1961</strong> · motor vehicles <span class="muted">(bilansvarslova)</span></li>
+        <li><strong>1981</strong> · pollution <span class="muted">(forurensningslova)</span></li>
+        <li><strong>1988</strong> · products <span class="muted">(produktansvarslova)</span></li>
+      </ul>
+      <p>…and now <strong>expanding</strong>: the EU's 2024 Product Liability Directive pulls <strong>software and AI</strong> into no-fault producer liability — and Norway will follow.</p>
+      <p class="src">Directive (EU) 2024/2853 · in force 2024, national transposition by 2026</p>
+    </section>
+
+    <section class="center"><h2>Are there any reasons to prefer strict liability over a negligence rule?</h2></section>
+
+    <section>
+      <h2>Reason To Prefer Strict Liability Over Negligence</h2>
+      <p>Negligence standards are "vague"</p>
+      <ol>
+        <li>Judges might disagree about what is negligent</li>
+        <li>Actors don't know what a judge will consider negligent</li>
+        <li>This could cause "excessive precaution" by injurers</li>
+        <li>Vague rules might create more litigation</li>
+      </ol>
+      <p>Negligence rules are costlier to enforce.</p>
+      <ol><li>Deciding a case with strict liability requires much less evidence in court</li></ol>
+    </section>
+
+    <!-- INSTRUCTOR NOTE: proof that an UNBIASED but uncertain standard still over-deters
+         (step-function liability → margin of safety) in docs/negligence_uncertainty_overdeterrence.md -->
+    <section class="center">
+      <h2>Excessive Precaution</h2>
+      <img src="assets/auditor_precaution.jpg" alt="Auditor precaution" style="max-height:360px">
+      <p>"I have no idea what a judge will consider as "negligent" so I verify all the 1,000 accounts"</p>
+    </section>
+
+    <!-- * Rules versus Standards -->
+    <section class="center"><h2>A Possible Rule</h2><p class="big">"All bank accounts should be externally verified"</p></section>
+    <section class="center"><h2>International Standards of Auditing</h2><figure class="img-omitted" data-file="iaasb_handbook.png" aria-label="IAASB handbook"><figcaption>Image omitted in the open version · <a href="https://www.iaasb.org/">Source: IAASB Handbook (IFAC)</a></figcaption><!--teach:img <img src="assets/iaasb_handbook.png" alt="IAASB handbook" style="max-height:400px"> --></figure></section>
+    <section class="center"><h2>International Standards of Auditing</h2><figure class="img-omitted" data-file="isa.png" aria-label="ISA"><figcaption>Image omitted in the open version · <a href="https://www.iaasb.org/">Source: IAASB / IFAC (International Standards on Auditing)</a></figcaption><!--teach:img <img src="assets/isa.png" alt="ISA"> --></figure></section>
+
+    <section>
+      <h2>ISA 330 — The Auditor's Responses to Assessed Risk</h2>
+      <p>If the auditor has determined that an assessed risk of material misstatement at the assertion level is a <strong>significant risk</strong>, the auditor shall perform substantive procedures that are specifically responsive to that risk.</p>
+      <p>...</p>
+      <p>Audit evidence in the form of external confirmations ... may assist the auditor in obtaining audit evidence with the high level of reliability that the auditor requires to respond to significant risks</p>
+    </section>
+
+    <section class="center"><h2>Why is there no rule requiring all bank accounts to be externally verified?</h2></section>
+    <section>
+      <h2>Answer</h2>
+      <ul>
+        <li>Likely because this is way too much auditing compared to what is socially optimal</li>
+        <li>The benefit of such a rule, however, is that it would be much easier to follow than a vague "standard"</li>
+      </ul>
+    </section>
+
+    <!-- * Fictive Arguments Between EY and Investors -->
+    <section class="center">
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <figure class="img-omitted" data-file="ey_class_action.png" aria-label="EY class action"><figcaption>Image omitted in the open version · <a href="https://www.bloomberg.com/news/articles/2022-03-15/ernst-young-faces-german-civil-mass-trial-over-wirecard">Headline: Bloomberg</a></figcaption><!--teach:img <img src="assets/ey_class_action.png" alt="EY class action" style="max-height:200px"> --></figure>
+        <img src="assets/ey_logo.svg" alt="EY logo" style="max-height:170px">
+      </div>
+      <p style="font-size:.8em">A Munich court opened a class-action style procedure against Ernst &amp; Young LLP to jointly hear cases brought by Wirecard AG investors who claim the firm violated its duties when auditing the now bankrupt payment company.</p>
+      <div class="src" style="text-align:right">Bloomberg</div>
+    </section>
+
+    <section>
+      <h2>Argument</h2>
+      <p>The lawyer of an angry investor makes the following claim in court</p>
+      <ul>
+        <li>EY is obviously liable for negligence</li>
+        <li>Sending an external confirmation letter would have costed only €500</li>
+        <li>The failure of sending the letter costed investors €1.5 billion</li>
+      </ul>
+    </section>
+
+    <section class="center"><h2>You are a lawyer for EY. How would you respond?</h2></section>
+    <section>
+      <h2>One Possible Response</h2>
+      <ul>
+        <li>It is easy to say after-the-fact that we should have obtained confirmation</li>
+        <li>When we did the audit there was no reason to suspect the account to be fake</li>
+        <li>Also, it was very expensive to audit the account. The bank also did not want to confirm the account due to confidentiality rules.</li>
+      </ul>
+      <p><em>Relation to the theory:</em> What matters for social optimal auditing is the <em>probability</em> that an account is fake <em>given the information available at the time of the audit</em>. Also, the optimal level of auditing is decreasing in the cost of auditing w.</p>
+    </section>
+
+    <section class="center"><h2>The EY lawyer argues that the bank did not want to confirm due to confidentiality. You are now the lawyer of the angry investor. How do you respond?</h2></section>
+    <section>
+      <h2>One Possible Response</h2>
+      <ul>
+        <li>This fact should have raised suspicion!</li>
+        <li>That the bank did not want to confirm the account increases the likelihood that it was fake and thus you should have investigated it more</li>
+      </ul>
+      <p><em>Relation to the theory:</em> If the probability of fraud increases the socially optimal audit quality increases</p>
+    </section>
+
+    <section class="center"><h2>A journalist claims that the Wirecard scandal proves that auditors are not doing their job. You represent EY. How would you respond?</h2></section>
+    <section>
+      <h2>One Possible Response</h2>
+      <ul>
+        <li>Fraud is extremely rare</li>
+        <li>It would be very costly to increase audit quality across all firms</li>
+      </ul>
+      <p>Example:</p>
+      <ul>
+        <li>Would have costed €200,000 to increase audit quality to make sure that future Wirecards are caught</li>
+        <li>Wirecard is one out of 13,000 publicly listed companies in Germany</li>
+        <li>Paying €200,000 x 13,000 = €2.6 billion to prevent a future fraud of €1.4 billion is not worth it</li>
+      </ul>
+    </section>
+
+    <section class="center"><h2>You are now the journalist. How would you respond to this argument?</h2></section>
+    <section>
+      <h2>One Possible Response</h2>
+      <ul>
+        <li>There were clear suspicions about Wirecard from reporting by the Financial Times.</li>
+        <li>Catching future Wirecards would not require increasing the auditing quality for all of Germany's 13,000 companies.</li>
+        <li>It would be sufficient to raise auditing quality of firms suspected of fraud</li>
+      </ul>
+    </section>
+
+    <section class="dense">
+      <h2>What Does "Reasonably Sure" Mean in This Example?</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Cost of verifying one more account</th><th>Benefit of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€1,000</td><td>€10 million</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€1,000</td><td>€8 million</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€1,000</td><td>€6 million</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€1,000</td><td>€5 million</td></tr>
+          <tr><td>10</td><td>0.6%</td><td>0.12 pp</td><td>€1,000</td><td>€1.2 million</td></tr>
+          <tr><td>20</td><td>0.06%</td><td>0.012 pp</td><td>€1,000</td><td>€120,000</td></tr>
+          <tr><td>30</td><td>0.007%</td><td>0.0013 pp</td><td>€1,000</td><td>€12,000</td></tr>
+          <tr><td>40</td><td>0.0007%</td><td>0.00014 pp</td><td>€1,000</td><td>€1,400</td></tr>
+          <tr><td>41</td><td>0.0005%</td><td>0.00011 pp</td><td>€1,000</td><td>€1,100</td></tr>
+          <tr><td>42</td><td>0.0004%</td><td>0.00009 pp</td><td>€1,000</td><td>€900</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:left">The benefit of verifying one more account = reduction in the expected harm from undetected fraud = €1 billion × decrease in fraud probability. &nbsp; pp = percentage points (3.2% − 2.6% = 0.6 pp, etc)</p>
+    </section>
+
+    <section class="center"><h2>What Does "Reasonably Sure" Mean in This Example?</h2><p class="big">That you are 99.9996% sure the firm is not a €1 billion fraud.</p></section>
+
+    <section class="dense">
+      <h2>What About A €1 Million Fraud?</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Cost of verifying one more account</th><th>Benefit of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€1,000</td><td>€10,000</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€1,000</td><td>€8,000</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€1,000</td><td>€6,000</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€1,000</td><td>€5,000</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€1,000</td><td>€4,000</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>0.3 pp</td><td>€1,000</td><td>€3,000</td></tr>
+          <tr><td>10</td><td>0.6%</td><td>0.12 pp</td><td>€1,000</td><td>€1,200</td></tr>
+          <tr><td>11</td><td>0.5%</td><td>0.09 pp</td><td>€1,000</td><td>€900</td></tr>
+        </tbody>
+      </table>
+      <p>You only need to be 99.5% sure the firm is not a €1 million fraud.</p>
+    </section>
+
+    <section>
+      <h2>What About A €100,000 Fraud?</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Cost of verifying one more account</th><th>Benefit of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€1,000</td><td>€1,000</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€1,000</td><td>€800</td></tr>
+        </tbody>
+      </table>
+      <p>You only need to be 96% sure the firm is not a €100,000 fraud.</p>
+    </section>
+
+    <!-- * Should there be strict liability of auditors? -->
+    <section>
+      <h2>Strict liability vs negligence</h2>
+      <ul>
+        <li><strong>Problem with strict liability:</strong> Does not give investor correct incentives</li>
+        <li><strong>Problem with negligence:</strong> "Vague" criterion. More litigation costs?</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="t7_strict_liability"></div></section>
+
+    <section>
+      <h2>One Thought</h2>
+      <p>Maybe it is not a big problem that the investor does not have correct incentives to uncover fraud</p>
+      <ul>
+        <li>It is very hard for an investor to uncover fraud</li>
+        <li>Better that the auditor bears the responsibility?</li>
+      </ul>
+      <p>Thus strict liability might be a good idea.</p>
+      <p>But there might be a good reason that we currently have a negligence rule</p>
+    </section>
+
+    <!-- * Criminal Liability of Auditors -->
+    <section class="center"><h2>Auditors also face criminal liability. Why?</h2></section>
+    <section>
+      <h2>Potential Answer</h2>
+      <p>Not all frauds are detected!</p>
+      <p>Thus having to compensate the investor <em>if the fraud is detected</em> does not give the auditor sufficient incentives</p>
+    </section>
+    <section class="center">
+      <p class="big" style="max-width:24em;margin:0 auto">If wrongdoers only have to return what they stole whenever they happen to be caught, the expected sanction falls short of the gain — so the behaviour is not deterred.</p>
+    </section>
+
+    <!-- * Review of Tort Law -->
+    <section>
+      <h2>An Economic Theory of Tort Liability</h2>
+      <ul>
+        <li><em>x</em> — precaution</li><li><em>w</em> — the cost per unit of precaution</li>
+        <li><em>A</em> — the harm from an accident</li><li><em>p(x)</em> — the probability of an accident</li>
+      </ul>
+      <p>Optimal precaution minimizes the <em>expected social cost</em></p>
+      <p class="eq">E(SC) = wx + p(x)A</p>
+    </section>
+
+    <section>
+      <h2>The Auditing Case</h2>
+      <ul>
+        <li><em>x</em> — auditor precaution</li><li><em>w</em> — the cost per unit of precaution</li>
+        <li><em>A</em> — the harm from undetected fraud</li><li><em>p(x)</em> — the probability of undetected fraud</li>
+      </ul>
+      <p>The optimal audit minimizes the <em>expected social cost</em></p>
+      <p class="eq">E(SC) = wx + p(x)A</p>
+    </section>
+
+
+    <section class="center"><h2>The Optimal Number of Accounts To Verify</h2><img src="assets/optimal_auditing.png" alt="Optimal number of accounts"></section>
+
+    <section>
+      <h2>Strict Liability vs Negligence</h2>
+      <table>
+        <thead><tr><th>Strict liability</th><th>Negligence</th></tr></thead>
+        <tbody>
+          <tr><td>Gives injurer optimal incentives</td><td>Gives injurer optimal incentives</td></tr>
+          <tr><td>Gives injured no incentives</td><td>Gives injured optimal incentives</td></tr>
+          <tr><td>Clear rule</td><td>Vague rule</td></tr>
+        </tbody>
+      </table>
+      <p>Negligence works if the legal standard of care equals the efficient standard of care</p>
+    </section>
+
+    <section>
+      <h2>Strict Liability vs Negligence</h2>
+      <table>
+        <thead><tr><th>Strict liability</th><th>Negligence</th></tr></thead>
+        <tbody>
+          <tr><td>Gives auditor optimal incentives</td><td>Gives auditor optimal incentives</td></tr>
+          <tr><td>Gives investor no incentives</td><td>Gives investor optimal incentives</td></tr>
+          <tr><td>Clear rule</td><td>Vague rule</td></tr>
+        </tbody>
+      </table>
+      <p>Negligence works if the legal standard of care equals the efficient standard of care</p>
+    </section>
+
+    <section class="center"><h2>Next Topic</h2><p class="big">Contracts</p></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // scan-once follow QR + phones sync to the live slide
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

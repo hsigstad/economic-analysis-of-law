@@ -1,0 +1,89 @@
+** Self-Enforcement
+:PROPERTIES:
+:CUSTOM_ID: self-enforcement
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- Reputation
+- Repeated interaction
+
+*Used in:*
+- [[#why-contracts][Why Contracts Exist]]
+- [[#limits-private-order][Limits of Private Ordering]]
+- [[#designing-contracts][Designing Good Contracts]]
+- [[#corporate-governance][The Controlling Owner]]
+
+#+end_foundationorientationbox
+
+Legal sanctions are not the only forces that shape compliance and lawful behavior. In many settings, behavior is disciplined through *self-enforcement* (/selvhåndhevelse/) mechanisms such as reputation, repeated interaction, and social sanctions. This chapter explains when such mechanisms can sustain cooperation or compliance, and when they are likely to fail.
+
+*** The Logic of Self-Enforcement
+:PROPERTIES:
+:CUSTOM_ID: self-enforcement-logic
+:END:
+
+Self-enforcement can be understood as an extension of the Legal Incentives Model in which incentives arise from future interaction rather than from formal legal sanctions. In both cases, behavior is shaped by comparing the short-term private benefit of opportunistic behavior to an expected future cost. What differs is the source of that cost.
+
+In the Legal Incentives Model, the expected cost comes from the legal system and takes the form of a sanction that is imposed with some probability. In self-enforcement, the expected cost comes from the loss of future opportunities: damaged reputation, termination of relationships, exclusion from networks, or worse terms in future transactions.
+
+The analytical logic is therefore the same. Opportunistic behavior is deterred when its immediate private benefit is outweighed by the expected future loss it triggers. Self-enforcement replaces formal legal sanctions with privately generated incentives that depend on information and repeated interaction.
+
+Self-enforcement operates across many legal domains. A supplier may deliver on time to preserve a long-term relationship, even when short-term breach would be profitable. A CEO may abstain from embezzling funds not only because of legal sanctions, but because reputational damage would reduce future job prospects. Similarly, professionals may comply with tort or regulatory standards to avoid exclusion from future business. In each case, behavior is disciplined by the value of future interaction rather than by immediate legal punishment.
+
+
+Self-enforcement should therefore not be seen as an alternative to incentive-based reasoning, but as a different enforcement mechanism operating through the same economic logic. Later chapters examine how legal enforcement and self-enforcement interact, and when one can substitute for or complement the other.
+
+Self-enforcement relies on incentives rather than external enforcement. An agent behaves cooperatively today in order to preserve valuable future opportunities. When self-enforcement works, formal legal enforcement may be unnecessary or play only a supporting role.
+
+Two conditions are necessary for self-enforcement to be effective.
+
+*** Condition 1: Information About Past Behavior
+
+Future counterparties must be able to observe, or credibly infer, how an agent behaved in the past. If opportunistic behavior cannot be detected or communicated, future interactions cannot be conditioned on past actions.
+
+Information about past behavior may come from direct experience, public records, reputational intermediaries, or informal networks. When information is noisy, delayed, or manipulable, reputational enforcement becomes weaker.
+
+*** Condition 2: Value of Future Interaction
+
+An agent must care sufficiently about future opportunities that depend on current behavior. If future gains are small relative to the short-term benefit of cheating, self-enforcement will fail.
+
+This condition highlights the importance of repeat business, long-term relationships, and switching costs. One-shot transactions and end-game situations are especially prone to opportunistic behavior.
+
+*** Reputations and Relationships
+
+Reputations (/omdømme/) summarize past behavior and affect access to future transactions. They are particularly important in markets where formal enforcement is costly, slow, or incomplete.
+
+Long-term relationships strengthen self-enforcement by increasing the value of future interaction and allowing for flexible responses to unforeseen contingencies. In such settings, informal agreements may outperform rigid formal contracts.
+
+*** Limits of Self-Enforcement
+
+Self-enforcement breaks down when either of the two conditions fails. This commonly occurs when:
+- transactions are infrequent or one-shot,
+- information about behavior is difficult to verify,
+- parties can exit markets easily after cheating, or
+- the gains from opportunism are large.
+
+In these situations, reliance on private ordering alone may lead to inefficient outcomes.
+
+*** The Role of Law
+
+Formal legal institutions can support private ordering by improving information, increasing the cost of opportunism, and stabilizing expectations. Contract law, disclosure rules, and enforcement mechanisms often complement reputational incentives rather than replace them.
+
+Throughout the book, self-enforcement is treated as an alternative or complement to legal enforcement. In later chapters, we return to these mechanisms when discussing contract design, corporate governance, and compliance.
+
+#+ATTR_HTML: :data-title Norms and Social Motivations
+#+begin_assumptionbox
+
+Behavior may also be influenced by social norms, moral commitments, and internalized values that operate independently of reputation or future interaction. Such motivations can lead individuals to comply with rules or obligations even when deviation would not be detected and would not affect future opportunities.
+
+This book does not model these forces explicitly. When relevant, intrinsic motivations can be treated as part of the private benefit \(B\). Norms are discussed in this chapter only insofar as they shape reputational and relational enforcement. The formation and internalization of social norms lie outside the scope of the analytical toolkit developed here.
+#+end_assumptionbox
+
+*** Sources
+
+- The theory of self-enforcing agreements, sustained by the value of future dealings, is due to Telser (1980), and the study of how business relationships rely on reputation rather than formal enforcement to Macaulay (1963).
+- Klein and Leffler (1981) show how a firm's reputation, sustained by a price premium, can make performance self-enforcing.
+
+Full citations are in the [[#references][References]].

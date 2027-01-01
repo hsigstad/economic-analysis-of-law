@@ -1,0 +1,68 @@
+#+TITLE: Core Assumptions
+#+DATE: [Academic Year]
+
+This file documents the fundamental assumptions underlying the economic analysis of law.
+
+** Behavioral Assumptions
+
+*** Individuals and Organizations Respond to Incentives
+The most basic assumption is that behavior changes in systematic ways when costs, benefits, risks, and constraints change. This does not require perfect rationality or complete information—only that actors respond predictably to changes in their environment.
+
+*** Forward-Looking Behavior
+Legal sanctions often apply after harm has occurred, but their main purpose is to influence behavior beforehand. The analysis assumes that actors consider expected future consequences when making decisions.
+
+*** Rational Decision-Making as a Benchmark
+Actors are assumed to weigh expected costs against expected benefits. This is a simplification designed to clarify mechanisms, not to describe every detail of real-world behavior. The model serves as a benchmark for understanding how incentives operate.
+
+** Informational Assumptions
+
+*** Imperfect Information
+The analysis does not assume perfect information. Actors may lack complete knowledge about legal rules, enforcement probabilities, or sanction magnitudes. Information asymmetries are central to many legal problems.
+
+*** Enforcement Is Imperfect
+Legal sanctions are not imposed with certainty. Detection may fail, litigation may not occur, and courts may make errors. The probability of sanctions is typically less than one, and this probability shapes behavior.
+
+*** Verifiability Constraints
+Courts can only base decisions on verifiable evidence, not on all observable facts. Many actions, outcomes, or states of the world cannot be proven to a court even when parties can observe them. This constraint shapes contract design and legal doctrine.
+
+** Institutional Assumptions
+
+*** Law Operates Through Incentives
+Legal rules do not directly command specific actions. Instead, they reshape incentives by altering expected costs and benefits. Behavior changes indirectly through these incentive effects.
+
+*** Enforcement Is Costly
+Monitoring, detection, litigation, and adjudication all require resources. Optimal legal design balances the marginal benefits of deterrence against marginal enforcement costs.
+
+*** Legal Rules Are Evaluated Based on Consequences
+The analysis focuses on how legal rules affect behavior and outcomes, not on their doctrinal form or moral foundations. This is a methodological choice, not a claim that only consequences matter.
+
+** Simplifying Assumptions
+
+*** Risk Neutrality as Baseline
+The baseline Legal Incentives Model assumes risk neutrality: actors value risky prospects by their expected value and are indifferent between certain payoffs and actuarially fair risks. In practice, many actors are risk-averse and prefer certainty over expected-value-equivalent uncertainty. When risk aversion is significant, it can amplify deterrence, create demand for insurance, and affect the efficient allocation of contractual risks and liabilities. Application chapters may discuss risk aversion informally when relevant to contract design, litigation, or corporate governance, but analytical calculations throughout the book use expected-value reasoning under risk neutrality.
+
+*** Models Abstract from Institutional Detail
+The Legal Incentives Model and other frameworks intentionally simplify reality to isolate core mechanisms. Doctrinal complexity and institutional variation are acknowledged but often set aside to clarify economic logic.
+
+*** Strategic Sophistication Varies by Context
+Some analyses assume strategic reasoning (as in bargaining and repeated games), while others assume simpler decision rules. The level of sophistication depends on what is needed to explain the phenomenon of interest.
+
+*** Both Efficiency and Distribution Matter
+Legal rules should be evaluated for both efficiency and equity. But acknowledging that distribution matters does not mean every legal rule should pursue redistribution at the cost of efficiency. When redistribution can be achieved more efficiently through other instruments—such as taxation and transfers—efficiency should guide legal design. In contract design, there is typically no trade-off: redistribution can happen through price adjustments within the contract. In many other private law areas, using legal rules for redistribution is typically costly. In areas like health care and education, distributional concerns are central and efficiency-based reasoning must be applied with particular care.
+
+** Limitations and Scope
+
+*** Behavioral Deviations
+Real actors may exhibit cognitive limitations, present bias, overconfidence, or other behavioral biases. The models provide benchmarks against which actual behavior can be compared.
+
+*** Judgment-Proof Actors
+The analysis assumes sanctions can affect behavior. This may fail when actors are insolvent or unable to pay damages or fines. Non-monetary sanctions (imprisonment, reputation) may also have limitations.
+
+*** Secondary Avoidance Behavior
+Actors may take actions to reduce the probability of sanctions, such as concealing wrongdoing or exploiting procedural complexity. The models often focus on primary actions but acknowledge that enforcement affects secondary behavior as well.
+
+** Methodological Note
+
+These assumptions are not empirical claims about how all people behave in all contexts. They are analytical tools designed to clarify how legal rules affect incentives and behavior. Their value lies in helping us understand mechanisms, identify trade-offs, and evaluate institutional designs—not in perfectly describing reality.
+
+The assumptions are deliberately simple and reusable across legal contexts. What changes from one area of law to another is not the basic logic, but how actions, payoffs, and sanctions are instantiated in different institutional settings.

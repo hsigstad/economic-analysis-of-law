@@ -1,0 +1,54 @@
+#+ATTR_HTML: :data-question-id competition-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Price-Parity Clauses on a Booking Platform
+#+PROPERTY: chapters Competition (primary)
+#+PROPERTY: source Problem Set 4 (Competition) — graded assignment, Q1; based on Booking.com (C-264/23)
+#+PROPERTY: topics Vertical restraints, Price parity / MFN, Market Power, Efficiency defence
+#+PROPERTY: type Type 1
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-19
+
+**Question:**
+
+A large online platform matches travellers with hotels. Travellers use the platform for free. Each hotel pays the platform a commission on every room booked through it. Hotels usually list on several competing platforms at once, and also take bookings directly through their own websites.
+
+The platform's standard contract with hotels contains a price clause, and it is considering two versions:
+
+(A) A hotel may not offer a lower room price on its own website than the price it offers on the platform.
+
+(B) A hotel may not offer a lower room price on any other channel — its own website or a competing platform — than the price it offers on the platform.
+
+Which clause, if either, restricts competition unlawfully under Article 101 (/konkurranseloven/ § 10), and which factors determine your answer? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Market Power and the Article 101(3) efficiency defence (a cost–benefit analysis). It should treat both clauses as the same bargain between the platform and a hotel, serving the same purpose — stopping a hotel from using the platform to attract a traveller and then taking the booking more cheaply elsewhere — but see that they differ sharply in effect: the narrow clause only stops the hotel undercutting on its own website and leaves the platforms competing, while the wide clause also stops it pricing lower on a rival platform and so weakens competition between platforms. The central trade-off is that one real benefit against the harm to those not party to the agreement — travellers and rival platforms — and the conclusion is conditional on how much market power the platform has, how freely hotels and travellers use several platforms, and whether the narrow clause would already be enough.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Market Power and the Article 101(3) efficiency exemption (/konkurranseloven/ § 10 tredje ledd), which operates as a cost–benefit analysis.
+
+*Object and counterfactual*
+
+The platform and each hotel are the parties to the agreement. The question is whether the price clause in it restricts competition unlawfully, against the baseline of the same contract without the clause. Two versions are compared: (A) the narrow clause, barring the hotel from undercutting the platform on its own website, and (B) the wide clause, barring it from undercutting on any channel, including rival platforms. Both are private bargains between platform and hotel. The analysis turns on harm to third parties not at the table — travellers and rival platforms.
+
+*Incentives and behavioral responses*
+
+Without any clause two behaviours operate. First, a traveller can search and compare on the platform — which the platform pays to build — and then book directly on the hotel's own website at a lower price, so the hotel takes the booking without paying the commission: it has used the platform's matchmaking without paying for it. Second, a rival platform can win business by charging the hotel a lower commission. The hotel, keeping more per booking, can post a lower room price on that rival, which draws travellers to it, so competition in commissions passes through into competition in room prices. Clause A removes only the first: the hotel can no longer be cheaper on its own site, so it can no longer divert the booking it found through the platform, but it may still price lower on a rival platform, leaving the second mechanism intact. Clause B removes both: because the hotel may not be cheaper anywhere, a rival's lower commission can no longer become a lower room price, so cutting commission wins the rival nothing and no platform has reason to compete its commission down.
+
+*Market power and competitive constraints*
+
+The competitive benchmark is active competition between platforms, which disciplines commissions and hence the prices travellers ultimately pay. Clause B softens that competition: with the undercutting mechanism disabled, commissions stay high across the sector, and a new platform offering a lower commission cannot turn it into a visible price advantage, so it is harder for it to break in. The size of this harm depends on rough market power, not on any finding of dominance — it is significant when the platform is large and hotels and travellers are concentrated on it, and small when they use many platforms freely so a rival can still reach the market another way. Clause A does not produce this harm: rival platforms can still be undercut, so competition between them survives.
+
+*Real costs and benefits*
+
+- Platform investment in matchmaking (benefit): the diversion is a real problem — if hotels take the booking elsewhere after the platform has done the matching, the platform earns too little on what it built and invests too little in the marketplace travellers value. Curbing it preserves that investment. Both clauses secure this benefit, and clause A secures essentially all of it, because it is aimed at exactly the diversion (the hotel's own-site undercut) that causes the problem.
+- Lost price competition (cost, clause B): commissions sustained by the wide clause feed into higher room prices, and the lost competition means transactions that would occur at competitive prices do not — an efficiency loss borne by travellers.
+- A cheaper rival shut out (cost, clause B): a lower-cost new platform cannot win business through price, so the less efficient existing platform keeps it — a real waste of resources.
+
+The commissions and room-price levels are transfers (hotel–platform, traveller–hotel) and are not counted as real resource costs, though they drive the incentives above. The benefit is common to both clauses while the costs are specific to the wide one, so clause B adds real harm with little added efficiency over clause A. Clause B also reaches beyond the problem the narrow clause already solves, so under Article 101(3) the efficiency justifies the restriction only if it is indispensable and a fair share of the gain reaches consumers: clause A's modest, targeted restriction plausibly passes, while clause B must show both that the narrow clause would not have sufficed and that travellers, not only the platform, share the benefit.
+
+*Conditional conclusion*
+
+Clause A (the narrow clause) is likely lawful: it cures a genuine problem — hotels taking the booking elsewhere after using the platform to find the traveller — leaves competition between platforms intact, and is the least restrictive way to do so. Clause B (the wide clause) is likely to restrict competition unlawfully, because it softens competition between platforms and shuts out cheaper rivals while adding little the narrow clause did not already deliver, so it is hard to show that it is indispensable. The conclusion is conditional on three factors: how much market power the platform has and how freely hotels and travellers use several platforms (which set the size of the softening and shut-out effects), whether the narrow clause would already solve the problem (so the wide clause is not indispensable), and whether the saving passes through to travellers rather than staying with the platform. If the platform is small and hotels and travellers use many platforms, even the wide clause may have no significant effect. If the platform is large and hotels effectively use only one platform, even the narrow clause deserves closer scrutiny.
+#+end_examplesolution
+#+end_examquestion

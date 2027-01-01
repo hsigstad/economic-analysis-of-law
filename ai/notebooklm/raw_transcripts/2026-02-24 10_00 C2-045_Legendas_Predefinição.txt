@@ -1,0 +1,2106 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:25,014 --> 00:01:34,606
+So today we're going to go over the second assignment. I'm going to talk 
+mostly. And then we're going to start on the new topic, which is
+
+3
+00:01:34,707 --> 00:01:50,035
+contracts. So on your second assignment, I generated the HTML feedback 
+for you. I mean, you can also do that in the notebook yourself, but the
+
+4
+00:01:50,195 --> 00:02:01,079
+HTML is maybe a bit easier to read, and you can interact and, like, see the 
+examples in a bit better way. But it should give you more or less the same
+
+5
+00:02:01,260 --> 00:02:03,160
+kind of feedback that you will get in a notebook.
+
+6
+00:02:06,622 --> 00:02:18,143
+Overall, I thought most of you did a very, very good job. which could mean 
+that you're really understanding the material or that you're maybe
+
+7
+00:02:18,203 --> 00:02:32,449
+reaching out to get some help, which is fine. But make sure that you 
+actually train yourself to be able to answer this on the exam and you are
+
+8
+00:02:32,489 --> 00:02:42,856
+not going to get any AI help. So in general, if you look at your scores, 
+you're going to see many of you are scoring strong on most criteria,
+
+9
+00:02:43,416 --> 00:02:44,758
+which is very impressive.
+
+10
+00:02:48,061 --> 00:02:49,723
+So this is great.
+
+11
+00:02:57,369 --> 00:03:08,196
+Let me briefly go over what I think is a good answer. I'm going to... I have 
+already posted the example solution that you can read on its learning.
+
+12
+00:03:09,537 --> 00:03:21,124
+And then you also have your individualized feedback, so I'm going to be a 
+bit quick and talk more broadly, big picture, about the questions. So
+
+13
+00:03:21,144 --> 00:03:23,245
+the first question was about the investment advisor.
+
+14
+00:03:25,823 --> 00:03:27,564
+Should you trust this guy or not?
+
+15
+00:03:34,046 --> 00:03:42,088
+A good answer should think about the incentives of this investment 
+advisor. One part of that is reputational incentives, so we have talked
+
+16
+00:03:42,128 --> 00:03:42,988
+about reputations
+
+17
+00:03:45,449 --> 00:03:46,810
+when we discussed...
+
+18
+00:04:08,335 --> 00:04:13,725
+We talked about reputations when we talked about non-legal 
+incentives, non-legal punishments.
+
+19
+00:04:19,300 --> 00:04:29,682
+So the non-legal punishment will be that this advisor might lose his 
+reputation and lose customers in the future. So think about when those
+
+20
+00:04:29,782 --> 00:04:38,864
+reputational incentives will be strong, when you can make this 
+information public so everyone knows what happens, for instance.
+
+21
+00:04:43,584 --> 00:04:51,406
+This, of course, requires that you're able to discover the fraud and 
+show it to others in a credible way,
+
+22
+00:04:55,229 --> 00:05:00,773
+which is not clear because these kinds of frauds can go on without being 
+detected for a long time.
+
+23
+00:05:04,678 --> 00:05:13,621
+The second incentive that I wanted you to discuss about is the legal 
+incentives. So this was what was hinted most about to think about the
+
+24
+00:05:13,661 --> 00:05:22,964
+threat of a lawsuit if that could provide incentives for the investment 
+advisor not to steal your money.
+
+25
+00:05:26,965 --> 00:05:33,474
+Many of you were drawing game trees. You don't have to do it. but it could 
+be useful.
+
+26
+00:05:39,495 --> 00:05:50,279
+Here is my example game tree. If the advisor seals, it could either be 
+detected and you can sue and you can win. If it's undetected, you can try
+
+27
+00:05:50,299 --> 00:05:58,001
+to sue, but then you will lose. You're not going to be able to sue in that 
+case. Then the investment advisor is going to steal or not steal
+
+28
+00:05:58,041 --> 00:06:10,389
+depending on the probability of detection and the cost of this lawsuit 
+in the case that it is detected. And we're in the U.S. here, so we have to
+
+29
+00:06:10,489 --> 00:06:17,694
+think about that the advisor is only going to pay his own legal costs.
+
+30
+00:06:22,198 --> 00:06:31,224
+And then you have to think about actually your own incentives to sue in 
+this case. Are you going to be willing to sue? Is the threat of a lawsuit
+
+31
+00:06:31,405 --> 00:06:41,632
+credible? If it's very costly to hire a lawyer to sue and you're not going 
+to win much, maybe you're not going to do it. So you have to think about is
+
+32
+00:06:42,312 --> 00:06:51,376
+this threat of a lawsuit credible? And then if this... threat of a 
+lawsuit actually provides enough incentives to the investment
+
+33
+00:06:51,396 --> 00:06:55,357
+advisor to not steal. And
+
+34
+00:06:58,878 --> 00:06:59,358
+then, well,
+
+35
+00:07:03,039 --> 00:07:13,903
+the probability of detection is very important. If it's 90% with the 
+numbers I invented, the advisor has incentives to be honest.
+
+36
+00:07:18,082 --> 00:07:30,891
+But if it's 50% with the numbers I came up with, it's going to be worth it to 
+steal if we don't take into account reputational incentives, of
+
+37
+00:07:30,951 --> 00:07:31,132
+course.
+
+38
+00:07:35,635 --> 00:07:44,802
+If we take into account reputational incentives, maybe there is a 
+reputational hit here for the advisor. Yeah.
+
+39
+00:07:47,208 --> 00:07:59,232
+this could be no matter whether you sue or not, then you can still provide 
+incentives even if the probability of detection is low. So these are the
+
+40
+00:07:59,272 --> 00:08:01,673
+factors that I have in my solution.
+
+41
+00:08:05,434 --> 00:08:14,016
+The advisor is more likely to be trusted if the amount you invest with him 
+is low because the temptation to steal that amount is going to be less.
+
+42
+00:08:14,797 --> 00:08:27,099
+But... There's a but here. I'm going to get there. If it's too low, maybe 
+you don't have incentives to sue. Second factor is the cost of the
+
+43
+00:08:27,139 --> 00:08:36,625
+lawsuit. If the cost of the lawsuit is high, then the threat of a lawsuit 
+is going to be more scary for the advisor. But there's also a but here
+
+44
+00:08:36,905 --> 00:08:40,987
+because if the cost of a lawsuit is very high, you might not have 
+incentives to
+
+45
+00:08:43,789 --> 00:08:45,570
+actually carry out the threat of suing.
+
+46
+00:08:48,603 --> 00:08:52,047
+Probability of detection, of course, is very important, and the 
+reputational incentives.
+
+47
+00:08:58,316 --> 00:08:59,778
+So here's the stuff about...
+
+48
+00:09:03,340 --> 00:09:11,726
+the credibility constraint that the lawsuit has to be credible. So if 
+the amount you invest is very low, then actually you're not going to be
+
+49
+00:09:12,166 --> 00:09:24,015
+willing to sue. Or if the cost of the lawsuit is very high, you might also 
+not be willing to sue. So these two factors, they might go in either way.
+
+50
+00:09:25,836 --> 00:09:26,576
+And it's kind of a...
+
+51
+00:09:32,092 --> 00:09:42,879
+It's kind of like a hub-shaped relationship. If the amount is very low, 
+you cannot trust him. If the amount is immediate, you can trust. If it's
+
+52
+00:09:42,919 --> 00:09:48,043
+very high, you cannot trust. And the same for the cost of the lawsuit.
+
+53
+00:09:54,687 --> 00:10:10,678
+Okay. So here are some good examples that the AI identified in your... 
+answers just to show you this and I'm going to these are things that the AI
+
+54
+00:10:11,699 --> 00:10:24,162
+found and I agree with them and I mostly agree with all the comments of the 
+AI here's an example where You're using actual numbers and you're
+
+55
+00:10:24,182 --> 00:10:27,644
+showing... You're
+
+56
+00:10:27,704 --> 00:10:31,965
+walking through the logic using those numbers. It's great. And
+
+57
+00:10:39,929 --> 00:10:53,370
+this is also showing an example with numbers when the threat of a lawsuit 
+is not credible. And... this answer is seeing this point about the
+
+58
+00:10:53,410 --> 00:10:55,591
+credibility constraint.
+
+59
+00:11:01,672 --> 00:11:11,134
+Here's an example of a simplifying assumption. This is very fine to do. 
+You have to impose some assumptions. Assume a perfect legal system with
+
+60
+00:11:11,194 --> 00:11:21,762
+a 0% chance of losing the case if the money is actually stolen. That's a 
+very nice assumption to put. If you're answer depends a lot on this
+
+61
+00:11:21,802 --> 00:11:32,005
+assumption. It's also nice if you say, well, if actually this 
+assumption changes, how is your conclusion going to change? But it's
+
+62
+00:11:32,085 --> 00:11:39,468
+perfectly fine to introduce some simplifying assumptions to make it 
+easier for you to get to a conclusion.
+
+63
+00:11:45,149 --> 00:11:54,845
+Here are some mistakes that I was asking the AI to identify some common 
+mistakes. Apparently, these are common.
+
+64
+00:11:58,189 --> 00:12:08,446
+One mistake is to say that you are applying cost-benefit analysis. to 
+determine whether you should sue or not, which is kind of fine. But I
+
+65
+00:12:10,707 --> 00:12:18,849
+mean, you are weighing the cost and the benefits of suing. So in a sense, 
+you are doing a kind of a cost-benefit analysis. But in this course, we
+
+66
+00:12:18,949 --> 00:12:30,078
+use cost-benefit analysis as a method to compute the entire cost and 
+benefits in society, not only your personal cost and benefits, so you
+
+67
+00:12:30,098 --> 00:12:31,840
+shouldn't call that cost-benefit analysis.
+
+68
+00:12:38,108 --> 00:12:39,230
+Here's an example where
+
+69
+00:12:42,121 --> 00:12:49,326
+You have the right intuition. If the chance of getting caught is only 
+20%, this creates little incentives for the advisor, to be honest, but
+
+70
+00:12:50,086 --> 00:13:02,175
+it's sort of not fully developed. So you should check if this is 
+actually, with these numbers that you maybe have, that actually the
+
+71
+00:13:02,215 --> 00:13:10,441
+advisor has incentives or not. So, I mean, is it too little incentive or 
+not? Um...
+
+72
+00:13:14,323 --> 00:13:26,809
+So another, apparently, a mistake is to list some factors but not 
+explaining how this connects to the theories that you're using. All
+
+73
+00:13:29,830 --> 00:13:30,571
+right, any questions?
+
+74
+00:13:37,054 --> 00:13:42,277
+Okay, so let's do question two. This was with two parts.
+
+75
+00:13:45,969 --> 00:13:56,973
+The two firms are equal, except that firm A is wealthier. And why should 
+you select firm A as the audit, to audit your account?
+
+76
+00:14:02,074 --> 00:14:09,877
+This is perhaps a little bit too tricky for an exam question in the sense 
+that if you don't see it, you don't know what to write. You wouldn't be
+
+77
+00:14:09,917 --> 00:14:20,317
+able to write anything. So if this was an exam question, I would have 
+given you a bit more hints, maybe. or structured it in a way that it's not
+
+78
+00:14:20,397 --> 00:14:28,500
+only the best students who can answer it, but that everyone can answer 
+something, even if you don't see this point.
+
+79
+00:14:33,761 --> 00:14:38,502
+So you should use the economic theory of thought law in this.
+
+80
+00:14:43,965 --> 00:14:45,565
+And you should think about the
+
+81
+00:14:49,427 --> 00:14:53,689
+possibility of investors to sue the audit firm if there is an undetected 
+fraud.
+
+82
+00:15:05,374 --> 00:15:07,695
+So the first point that many of you saw is that
+
+83
+00:15:12,335 --> 00:15:21,437
+If the audit firm doesn't have a lot in assets, then the investors, they 
+might not be able to be compensated for their losses because the audit
+
+84
+00:15:21,477 --> 00:15:31,440
+firm will go bankrupt if there's a big fraud. And that will make 
+investors reluctant to invest, and so you should make sure that the
+
+85
+00:15:31,540 --> 00:15:43,842
+audit firm that you hire actually has enough assets to cover these 
+damages. This is the first point that many, I think most of you saw. But
+
+86
+00:15:43,922 --> 00:15:45,723
+there is one complication.
+
+87
+00:15:50,167 --> 00:16:00,696
+Auditors are only liable if they are negligent. So a lot of you talked 
+about this setting where auditors have strict liability, but they
+
+88
+00:16:01,877 --> 00:16:05,680
+don't have strict liability. So they're only liable if they are 
+negligent.
+
+89
+00:16:09,262 --> 00:16:19,329
+It could be that both auditor A and auditor B are following the auditing 
+standards, so investors are not going to get compensated for the
+
+90
+00:16:19,369 --> 00:16:30,957
+losses. So investors don't necessarily have to care about that 
+scenario that they're going to get compensations and that they're not
+
+91
+00:16:30,977 --> 00:16:40,005
+going to be compensated by suing firm B because they might both be 
+following the audit standards. So in order to make this argument
+
+92
+00:16:40,065 --> 00:16:51,211
+complete, you have to argue that audit firm B is less likely to follow the 
+audit standards. So you would have to think about the incentives of the
+
+93
+00:16:51,732 --> 00:17:02,718
+auditing firms to comply with auditing standards. So you must somehow 
+argue that even though they are equally capable of doing a good audit,
+
+94
+00:17:03,078 --> 00:17:13,363
+firm A has more incentives to actually do so, to actually be careful.
+
+95
+00:17:13,703 --> 00:17:24,827
+And that's relatively easy when you think about, well, what is the 
+consequence if they don't do a good enough audit and they have to pay
+
+96
+00:17:24,867 --> 00:17:37,356
+damages, well, that consequence for Firm B is that they go bankrupt, 
+which is bad, but they don't have to pay the full damages. But Firm A will
+
+97
+00:17:38,076 --> 00:17:47,062
+have the money to pay the full damages, so they will have to pay up 
+everything. So in a sense, Auditor A has stronger incentives to
+
+98
+00:17:47,142 --> 00:17:48,263
+actually do a careful audit.
+
+99
+00:17:51,262 --> 00:18:01,230
+Of course, if going bankrupt is really, really bad for auditor B for some 
+reason, there might be some additional cost of actually going
+
+100
+00:18:01,290 --> 00:18:17,802
+bankrupt. So it's not always clear, but at least that's what I wanted to 
+discuss. So you can look at this argument on your own.
+
+101
+00:18:24,673 --> 00:18:35,696
+The second question is using your answer to question one to argue why the 
+auditing industry is dominated by large firms. And that's a very simple
+
+102
+00:18:36,676 --> 00:18:49,459
+exercise once we have argued that firms would want to have big firms with 
+a lot of assets to audit them so it makes sense to select one of the big
+
+103
+00:18:49,519 --> 00:18:49,779
+firms.
+
+104
+00:18:53,737 --> 00:19:05,163
+So you see here an example of the large sums that auditing firms might 
+have to pay in damages, 650 million. Not many firms can actually pay
+
+105
+00:19:05,203 --> 00:19:06,183
+those kinds of damages.
+
+106
+00:19:16,528 --> 00:19:21,158
+Okay, so some good examples. on your answers to question two.
+
+107
+00:19:24,939 --> 00:19:27,999
+I'm not going to go over these, but these are
+
+108
+00:19:31,320 --> 00:19:36,101
+good examples of using concrete numbers, connecting it to theory,
+
+109
+00:19:39,482 --> 00:19:41,863
+and seeing the things that I wanted you to see.
+
+110
+00:19:51,236 --> 00:20:03,122
+Okay, so some mistakes. I mean, this first one is correct, but it's not 
+connected enough to the theory. So a firm with good liquidity will be
+
+111
+00:20:03,182 --> 00:20:10,765
+more inclined to not cut corners on its auditing duties, which is 
+correct, and you can use the theory to argue that. But in this case, it
+
+112
+00:20:13,607 --> 00:20:18,109
+was not shown how this is a conclusion derived from the theory.
+
+113
+00:20:21,995 --> 00:20:28,757
+To show that you understand this, it's probably a good idea to show some 
+numbers or some calculations to show that how this is actually going to
+
+114
+00:20:28,777 --> 00:20:47,720
+play out and why a firm with less liquidity have more incentives to cut 
+corners.
+
+115
+00:20:47,800 --> 00:20:48,880
+Here's another example where
+
+116
+00:20:52,655 --> 00:21:03,707
+In this case, many of you saw that bigger firms can actually pay the 
+damages, but didn't comment on the incentives to do an audit. That was
+
+117
+00:21:03,727 --> 00:21:05,209
+the sort of more complicated step.
+
+118
+00:21:08,308 --> 00:21:18,751
+Well, on the second question, there are, of course, many other reasons 
+why this auditing industry is dominated by these firms, such as their
+
+119
+00:21:18,871 --> 00:21:33,876
+expertise, economies of scale, reputation, and so on. But this is not 
+related to what you did in question 2A. So it was supposed to be linked to
+
+120
+00:21:33,916 --> 00:21:40,138
+what you answered in question 2A. Any questions on question two?
+
+121
+00:21:49,500 --> 00:21:55,241
+Okay, so last, the McDonald's coffee cup case. Let me remember this one.
+
+122
+00:22:02,522 --> 00:22:13,547
+Here is sort of a very simple cost-benefit analysis that you can do. 
+Let's assume the probability of a coffee spill is 0.05%. It's very low,
+
+123
+00:22:13,587 --> 00:22:27,452
+but not zero. But it's very costly, one million. But consumers, they 
+like hotter coffee by they're willing to pay 10 cents more for hotter
+
+124
+00:22:27,472 --> 00:22:36,655
+coffee, which indicate that they actually appreciate this warmer 
+coffee and it's tasting better. And then the question is really whether
+
+125
+00:22:36,695 --> 00:22:38,316
+this benefit is higher than the cost.
+
+126
+00:22:42,691 --> 00:22:50,976
+And the factors are, well, McDonald's is going to be more likely to be 
+considered negligent if the cost of a third-degree burn is very high,
+
+127
+00:22:51,316 --> 00:22:59,822
+the probability of this happening is very high, and the customer's 
+valuation of this hot dog coffee is low. So those are the three factors.
+
+128
+00:23:01,903 --> 00:23:07,467
+But then there's one complication or something that I wanted you to 
+discuss, but, I mean...
+
+129
+00:23:10,709 --> 00:23:19,334
+I think I gave you a hint that I want you to discuss this. You have to think 
+about, well, why do customers buy McDonald's coffee? So if really the
+
+130
+00:23:20,455 --> 00:23:28,619
+probability of these coffee spills are very high and it's very costly 
+and consumers don't like hot coffee, then why do they buy McDonald's
+
+131
+00:23:28,639 --> 00:23:40,596
+coffee? So in order to really argue that McDonald's is negligent, you 
+need to argue that Customers, they don't really understand this
+
+132
+00:23:41,276 --> 00:23:54,539
+somehow. They don't know how bad it is to spill coffee. Maybe it's so rare 
+event that you don't really know how damaged you can be by spilling this
+
+133
+00:23:54,579 --> 00:24:05,322
+coffee. So maybe you sort of have to argue that customers don't have 
+perfect information and they're still buying this coffee even though
+
+134
+00:24:05,342 --> 00:24:11,981
+they shouldn't be doing it. because the cost of consuming it is actually 
+higher in expectations.
+
+135
+00:24:16,422 --> 00:24:25,065
+And I think in the court case, that was probably a big part of the 
+discussion. Does consumers actually understand this, and should we
+
+136
+00:24:25,105 --> 00:24:35,528
+trust the market, or should we hold McDonald's negligent in this case 
+because customers don't know what's in their best interest?
+
+137
+00:24:41,365 --> 00:24:58,053
+Okay. So here's some good examples. I mean, one example using the hand 
+rule. That's great. This is from the slides. You can, of course, use the
+
+138
+00:24:58,093 --> 00:25:06,157
+notation from the book as well. This is just something that I introduced 
+in one slide, but this is very good to connect
+
+139
+00:25:09,759 --> 00:25:12,242
+to the theory. And
+
+140
+00:25:17,235 --> 00:25:19,903
+these are some other good examples.
+
+141
+00:25:30,417 --> 00:25:38,506
+Okay, here is some possible mistakes. So McDonald's was negligent 
+because the level of care was below X star. Well, you have to explain what
+
+142
+00:25:38,626 --> 00:25:46,975
+X star is and what determines X star in this case, and which factors 
+determine what X star is. Okay.
+
+143
+00:25:58,105 --> 00:26:10,671
+So here is an example of not connecting to theory, not explaining why is 
+this relevant number of cups of coffee sold compared to the number of
+
+144
+00:26:10,731 --> 00:26:13,352
+accidents and how that relates to the theory.
+
+145
+00:26:17,534 --> 00:26:31,037
+And then not all of you saw this issue that will actually if the coffee is, 
+the costs are higher than benefits, why do consumers still buy the
+
+146
+00:26:31,057 --> 00:26:31,357
+coffee?
+
+147
+00:26:35,019 --> 00:26:47,223
+But even without seeing this, you could get a good grade, but probably to 
+get an A, you would have to see this. All
+
+148
+00:26:47,243 --> 00:26:48,944
+right, any questions?
+
+149
+00:26:51,765 --> 00:26:56,832
+Let me take the second part. about strict liability.
+
+150
+00:26:59,615 --> 00:27:07,662
+Would it be a good rule to give McDonald's strict liability instead of 
+just being liable if they are negligent?
+
+151
+00:27:11,205 --> 00:27:23,072
+The key... The key thing to see here is that this is not good because in 
+that case, customers, they don't have any incentives to be careful. So
+
+152
+00:27:23,092 --> 00:27:33,507
+they know if they spill coffee, well, it's very bad for them, but they get 
+a very big compensation of $1 million from McDonald's. So... In the end,
+
+153
+00:27:33,627 --> 00:27:44,674
+customers don't care if they spill coffee or not because they will get 
+compensated. We will probably see a lot more coffee spills if this was
+
+154
+00:27:44,714 --> 00:27:45,074
+the case.
+
+155
+00:27:54,779 --> 00:27:57,881
+Just some good examples. Mistakes.
+
+156
+00:28:11,547 --> 00:28:22,794
+I think very many of you saw that we have to think about the customer's 
+incentives, but if you don't see that, then that's a problem.
+
+157
+00:28:32,880 --> 00:28:41,204
+This is an example of a right statement. but it's not concrete enough and 
+it's not tied enough to the theory.
+
+158
+00:28:43,966 --> 00:28:54,775
+So I encourage you to read carefully the feedback that the AI generated. 
+It is very good feedback, and it seems like you're taking this into
+
+159
+00:28:54,795 --> 00:28:57,637
+account because your answers are generally very, very good.
+
+160
+00:29:02,461 --> 00:29:13,145
+A quick note on the assumptions. According to the AI-generated 
+feedback, this is your worst category, but I think it's too aggressive.
+
+161
+00:29:14,906 --> 00:29:28,814
+So just some example of feedback it gave that I think is, I mean, it's not 
+really an error by you. So here it's just like, assume the probability of
+
+162
+00:29:28,854 --> 00:29:37,715
+a severe burn is 0.005%. This is an assumption. You're stating clearly 
+an assumption, but somehow it was flagged. for not discussing the
+
+163
+00:29:37,756 --> 00:29:43,357
+robustness of this. I don't think you'll have to do that.
+
+164
+00:29:47,718 --> 00:29:54,179
+Here it says that the advisory is rational, but it's not saying, let's 
+assume the advisory is rational.
+
+165
+00:29:59,475 --> 00:30:12,221
+That's fair, but I don't think you will lose any points on the exam for not 
+stating that explicitly. Just like lacking the word, let's assume the
+
+166
+00:30:12,241 --> 00:30:13,441
+advisor is rational.
+
+167
+00:30:18,003 --> 00:30:26,427
+Third example, assume that damages equals the cost of accident, and 
+then you're penalized for not exploring what happens if damages are
+
+168
+00:30:26,487 --> 00:30:26,967
+imperfect.
+
+169
+00:30:29,605 --> 00:30:38,807
+I don't think that's a very key assumption that you have to explore. So 
+I'm trying to fine-tune the prompt a bit and make it a little bit more
+
+170
+00:30:38,867 --> 00:30:50,310
+lenient on this category. So if you want to, in your notebook, you can 
+download the updated feedback guide.md and upload to your notebook.
+
+171
+00:30:50,410 --> 00:31:02,211
+It's supposed to be a little bit more lenient on this. And also... In the 
+future, if I decide to generate HTML feedback to you, I'm going to use a
+
+172
+00:31:02,251 --> 00:31:06,793
+bit more lenient prompt on this category.
+
+173
+00:31:10,255 --> 00:31:20,159
+So when should you discuss an assumption? Two criteria. If it's 
+contestable, so it's something that is, well, it's an assumption that
+
+174
+00:31:20,399 --> 00:31:37,278
+people might not agree on, so maybe maybe assuming that people are 
+rational is a contestable assumption. But we are not going to think of
+
+175
+00:31:37,338 --> 00:31:43,962
+that as a contestable assumption, mostly. I mean, we're going to think 
+about imperfect information that consumers don't know
+
+176
+00:31:46,703 --> 00:31:50,826
+things, but that's still rational. But an example of...
+
+177
+00:31:56,617 --> 00:32:06,185
+what an assumption that you should maybe discuss just if you just assume 
+that customer know that the coffee is that is very dangerous then you get
+
+178
+00:32:06,585 --> 00:32:15,172
+one conclusion that mcdonald's is not negligent but that could be a 
+contestable assumption that they actually know how bad this is and it
+
+179
+00:32:15,272 --> 00:32:28,588
+also is material it's important for the conclusion So if you have an 
+assumption that is both not very clear that everyone will agree on it,
+
+180
+00:32:28,968 --> 00:32:34,934
+and you realize that it influences your conclusion, then you should 
+discuss that assumption.
+
+181
+00:32:41,320 --> 00:32:44,423
+All right, that's it for assignment two. Any questions?
+
+182
+00:33:03,747 --> 00:33:16,358
+All right. So now we're going to start the part on contracts. So we're 
+going to start with maybe a silly question. Why do we need contracts?
+
+183
+00:33:18,900 --> 00:33:29,920
+This maybe it feels kind of obvious that we need contracts to you, but 
+it's useful to think through this question because then we realize when
+
+184
+00:33:29,940 --> 00:33:36,905
+do we need contracts and what are the economic circumstances under 
+which you would need a contract.
+
+185
+00:33:41,868 --> 00:33:51,234
+And then maybe later today if we finish this slide deck or next week, 
+we're going to talk about how to design good contracts, which I think is
+
+186
+00:33:51,354 --> 00:33:53,276
+maybe the most useful part of this course.
+
+187
+00:33:58,284 --> 00:34:15,402
+So this is chapter 8 in the book. But as I said, you can also read the book 
+that I'm writing and I posted online instead of reading the book on this.
+
+188
+00:34:16,998 --> 00:34:25,763
+For this part, the book is going to more or less follow the lecture. For 
+the part on efficient contracts, there's going to be a bigger gap
+
+189
+00:34:25,783 --> 00:34:34,447
+between the slides and the book, in which case it's much more use. That's 
+where it's especially useful to read the book that I'm writing instead
+
+190
+00:34:34,467 --> 00:34:35,608
+of Kuter and Uhl.
+
+191
+00:34:40,802 --> 00:34:53,088
+Okay, so we're going to use this case for the contract part. So we're not 
+going to use the Wirecard case anymore. Now we're going to use a
+
+192
+00:34:53,108 --> 00:35:08,114
+different case, which is this construction case. This is the 
+construction of, it was a highway and also a railroad, double track
+
+193
+00:35:08,174 --> 00:35:21,719
+railway. This was constructed during 2012 to 2016. In this... In this 
+part,
+
+194
+00:35:21,919 --> 00:35:35,804
+this is... Many of you know this, this is Mindestund. You know where this 
+is. The construction company that won the contract was Herde. It was a
+
+195
+00:35:36,485 --> 00:35:40,728
+1.8 billion contract with basically the government.
+
+196
+00:35:46,932 --> 00:35:58,500
+If you click on the sources, you can read more on this because this led to a 
+dispute that made its way to the courts. That's why we know about this
+
+197
+00:35:58,541 --> 00:35:58,721
+case.
+
+198
+00:36:04,130 --> 00:36:06,796
+Yeah, let me see how I show that.
+
+199
+00:36:31,327 --> 00:36:38,692
+Okay. So first, the kind of obvious question, why did I need a contract to 
+do this?
+
+200
+00:36:42,434 --> 00:36:54,762
+So let me walk this through. So I'm going to show you the economic reason 
+for having contracts. Yep. Oh, it's...
+
+201
+00:37:00,587 --> 00:37:12,335
+So assume that the construction will cost Haare, the construction 
+company, 1.5 billion, and they agree to do it for 1.8 billion.
+
+202
+00:37:14,897 --> 00:37:26,926
+Assume the state pays this up front for some reason. The new highway and 
+the railroad is worth 2 billion for the state. So you see, this is
+
+203
+00:37:27,026 --> 00:37:38,707
+clearly... a good project, the benefit of doing it, two billion, is 
+higher than the cost of doing it, so we should, we would want, society
+
+204
+00:37:38,747 --> 00:37:40,548
+would want this project to happen.
+
+205
+00:37:45,090 --> 00:37:45,370
+So,
+
+206
+00:37:48,912 --> 00:37:56,886
+in this very simple example, let's assume that the state will pay this 
+upfront, and then HUD is going to construct but it can also choose to not
+
+207
+00:37:56,966 --> 00:37:59,307
+construct it and just run away with that money,
+
+208
+00:38:02,928 --> 00:38:09,531
+in which case the state loses 1.8 billion and HADA gains 1.8 billion.
+
+209
+00:38:14,854 --> 00:38:30,617
+Or it can choose to construct and get the profits of 300 million, which is 
+still very good, and the state gets 200 million because the value of this
+
+210
+00:38:32,218 --> 00:38:37,400
+railroad and the highway is 2 billion for the state.
+
+211
+00:38:40,682 --> 00:38:48,245
+Of course, the state can also choose to not pay, in which case probably 
+HAD is not going to do anything, but it could choose to construct the
+
+212
+00:38:48,285 --> 00:38:58,659
+railroad, even not getting paid, but then they'll have to pay it 
+themselves, so they're not going to do that. So you kind of see where this
+
+213
+00:38:58,739 --> 00:39:12,447
+is going, but let me just quickly test your understanding, which, and to 
+remind you about Pareto efficiency, so which of these outcomes in this
+
+214
+00:39:12,467 --> 00:39:14,208
+game tree are Pareto efficient?
+
+215
+00:39:45,638 --> 00:39:47,199
+OK, I'm going to show the responses.
+
+216
+00:39:51,661 --> 00:40:00,985
+So very, very good. This one is certainly Pareto efficient. There's no 
+way of making one of them better off without making any one of them worse
+
+217
+00:40:01,045 --> 00:40:03,166
+off. 0, 0
+
+218
+00:40:04,987 --> 00:40:18,771
+is not Pareto efficient because this outcome is better for both sides. 
+So you can make both parties better off. But actually both this outcome
+
+219
+00:40:18,991 --> 00:40:27,278
+and that outcome are also parameter efficient because there's no way of 
+making Had
+
+220
+00:40:27,399 --> 00:40:35,986
+better off than this. This is the outcome where Had is just running away 
+with the money. That's the best outcome for them. So there's no way of
+
+221
+00:40:36,326 --> 00:40:44,570
+making the state better off without making Had worse off than this. And 
+same here, this is the best outcome for the state, that they will
+
+222
+00:40:44,650 --> 00:40:53,737
+construct the highway without being paid, and there's no way of making 
+had a better of without making the state worse off.
+
+223
+00:40:57,420 --> 00:41:01,343
+So remind yourself about the definition of parity efficiency.
+
+224
+00:41:06,521 --> 00:41:23,558
+But what about Calder-Hicks efficiency? So which of these outcomes are 
+Calder-Hicks efficient? Okay.
+
+225
+00:41:45,485 --> 00:41:52,309
+Very good. So this is correct, actually.
+
+226
+00:41:55,451 --> 00:42:08,279
+Both this one and this one are Calder-Hicks efficient because they 
+maximize the sum. If you take the sum here of both the benefit of the state
+
+227
+00:42:08,339 --> 00:42:21,644
+and the benefit of Hadet, this is 0.5 here. zero here, so this is not 
+Calderwick's efficient, and it's also 0.5 here and zero here. So, well,
+
+228
+00:42:21,704 --> 00:42:31,349
+what we see here is that, well, it's beneficial for society that the 
+highway is constructed, and whether they get paid or not is not really,
+
+229
+00:42:32,630 --> 00:42:40,495
+doesn't really matter for Calderwick's efficiency. But, of course, if 
+they're not going to get paid, they're not going to do it. So getting paid
+
+230
+00:42:40,575 --> 00:42:45,692
+is important. but for incentive reasons, but not for efficiency 
+reasons.
+
+231
+00:42:52,035 --> 00:42:52,295
+Okay.
+
+232
+00:42:55,256 --> 00:43:03,959
+So one more chance to check if you now understood Pareto. This is not 
+Pareto efficiency, but Pareto improvement. So remember what Pareto
+
+233
+00:43:03,999 --> 00:43:14,432
+improvement is, and tell me which one are... Which one of these are 
+Pareto improvement over 0, 0? All right.
+
+234
+00:43:34,767 --> 00:43:46,890
+Excellent. So this is the only one that is a Pareto improvement because a 
+Pareto improvement over this is some other situation where you can make
+
+235
+00:43:47,330 --> 00:43:58,613
+one of them better off without making another worse off. In both of these 
+scenarios, either HADA or the state is worse off than not doing the
+
+236
+00:43:58,653 --> 00:44:12,817
+project. So the only situation where both are made better off is this 
+scenario where had is constructing the highway and is getting paid
+
+237
+00:44:19,841 --> 00:44:33,347
+so the point is that well this is if we want this won't have the state to 
+collaborate, we probably would have to make them both better off, so
+
+238
+00:44:33,387 --> 00:44:40,109
+this is sort of the relevant scenario where both of them would agree to do 
+this,
+
+239
+00:44:42,969 --> 00:44:53,972
+and they can both be made better off. And we see that in this case, an 
+agreement is an improvement for everyone in society, so it's a good
+
+240
+00:44:53,992 --> 00:45:07,243
+thing. All right, so let's discuss after the break whether we can, when 
+and under what conditions we can actually get this very good outcome.
+
+241
+00:45:07,924 --> 00:45:08,164
+All right.
+
+242
+01:01:05,844 --> 01:01:20,287
+All right. So we have argued that how to constructing this highway and 
+getting paid is a very good outcome. It makes both sides better off. It's
+
+243
+01:01:20,347 --> 01:01:23,768
+a Pareto improvement. And the question is, can we make it happen?
+
+244
+01:01:29,290 --> 01:01:44,576
+And here is the game tree. So assume that the state first pays Ada. And the 
+question to you then, what do you think Ada is going to do? Construct the
+
+245
+01:01:44,616 --> 01:01:51,038
+highway or not do it? This should be a quick question to answer.
+
+246
+01:02:10,153 --> 01:02:15,415
+Everyone thinks HAD is going to construct. That's interesting because 
+that's wrong.
+
+247
+01:02:19,676 --> 01:02:35,001
+Let's go back to the game tree. Or here. So note here that the state has 
+already paid HAD for the job. And now HAD is going to do the construction,
+
+248
+01:02:35,741 --> 01:02:37,181
+which will cost HAD 1.5 billion to do.
+
+249
+01:02:41,768 --> 01:02:53,233
+If it does nothing, they could just run away with those 1.8 billion that 
+they got paid, and that's much better than actually doing it.
+
+250
+01:02:57,075 --> 01:03:10,855
+So you see the potential problem here. I mean, in reality, it might not be 
+as bad. because running away with the money is very stark. But maybe do a
+
+251
+01:03:11,115 --> 01:03:25,442
+bad job, not completing on time. Many things that Hattie can do, like if 
+they already got paid, they might have incentives to not do a proper job
+
+252
+01:03:25,942 --> 01:03:31,065
+and not actually do the construction that they promised to do. All 
+right.
+
+253
+01:03:39,733 --> 01:03:45,515
+Okay. Second question. What if the state does not pay? What do you think 
+HADA will do in that case?
+
+254
+01:03:48,416 --> 01:03:50,296
+Are you able to answer here? Yeah.
+
+255
+01:03:54,478 --> 01:03:55,558
+For some reason, I cannot show.
+
+256
+01:04:04,982 --> 01:04:12,768
+Okay, I cannot show, but I assume that you will answer not construct 
+because, I mean, if they're not getting paid, there's no reason to
+
+257
+01:04:13,128 --> 01:04:13,548
+construct.
+
+258
+01:04:18,732 --> 01:04:29,280
+Now, what will the state do in this case? Knowing what HAD is going to do 
+down the line, are they going to pay this 1.8 billion or not?
+
+259
+01:04:37,730 --> 01:04:44,594
+Correct answer, they're not going to be willing to pay because they are 
+afraid that HAD is not going to do what they promised.
+
+260
+01:04:49,077 --> 01:04:58,202
+Because they know they would understand that HAD has incentives to do a 
+bad job or to not do the construction. They're not going to be willing to
+
+261
+01:04:58,262 --> 01:04:59,063
+pay this upfront.
+
+262
+01:05:10,437 --> 01:05:19,823
+So the solution of this game and the way you solve this game trees in 
+general is that you first start with the end here and think what are the
+
+263
+01:05:19,863 --> 01:05:31,229
+incentives here towards the end. What will HAD do in this case and in that 
+case. And given what HAD is going to do, then you can think about what the
+
+264
+01:05:31,249 --> 01:05:41,350
+state will want to do. In this case, the state will not want to pay. HAD is 
+not going to construct. And we're ending up in this bad scenario where
+
+265
+01:05:41,390 --> 01:05:52,373
+the highway is not constructed, even though it would have been 
+beneficial for both the state and for the construction company if we
+
+266
+01:05:52,433 --> 01:06:03,737
+ended up here. So we're ending up in a scenario that is not prior to 
+optimal because the parties can't trust each other.
+
+267
+01:06:08,551 --> 01:06:17,636
+Okay, so you might think, well, there's an easy solution to this. The 
+state can just wait with the payment until after the construction is
+
+268
+01:06:17,676 --> 01:06:30,824
+done, and you can solve this issue. So assume, let's analyze that case. 
+Assume that construction will cost higher than 1.5 billion. The state
+
+269
+01:06:30,964 --> 01:06:43,990
+promises to pay higher than 1.8 if they finish the work. with their 
+quality that they promised, the new highway is again worth $2 billion
+
+270
+01:06:44,030 --> 01:06:44,491
+for the state.
+
+271
+01:06:47,313 --> 01:06:56,039
+Now that is a different game tree, because here HUD is going to choose 
+whether to construct or not in the beginning, and then the state is going
+
+272
+01:06:56,079 --> 01:07:03,285
+to choose whether to pay or not after. But the payoffs are similar.
+
+273
+01:07:06,857 --> 01:07:18,343
+Okay, so with these games, do you think the road is going to be 
+constructed, yes or no? You can discuss with your neighbor if you're not
+
+274
+01:07:18,363 --> 01:07:18,543
+sure.
+
+275
+01:08:17,042 --> 01:08:32,111
+Okay, it's a tie here. Oh, there's a majority for yes, but the answer is 
+no. Why is the road not going to be constructed in this case? To see that,
+
+276
+01:08:32,151 --> 01:08:42,956
+we need to again solve the game backwards. In this case, we need to start 
+thinking about the incentives
+
+277
+01:08:44,236 --> 01:08:54,161
+of the state to actually pay. So here, assume that HAD is doing the 
+construction and the state is going to decide, are we going to pay or not?
+
+278
+01:08:55,560 --> 01:09:06,537
+Well, if they pay, I mean, it's good. They gain $200 million. But if they 
+don't pay, they gain much more. They just get this highway for free. So
+
+279
+01:09:06,557 --> 01:09:15,941
+they get $2 billion instead of $2 million. So the state, in this case, has 
+strong incentives to not pay. Of course, in reality, maybe they're not
+
+280
+01:09:16,001 --> 01:09:24,825
+going to decide to not pay at all, but maybe they will say, well, the 
+quality was not as good as you promised. They can try to sort of like argue
+
+281
+01:09:24,865 --> 01:09:35,965
+that this was not really what we wanted, so we're going to pay less or 
+something like that. But still, there's a trust issue here. Haida is not
+
+282
+01:09:36,005 --> 01:09:46,012
+going to necessarily trust that the state is going to pay the full 
+amount, and the state has incentives to not do that, in which case Haida
+
+283
+01:09:46,072 --> 01:09:56,442
+is going to choose optimally to not construct because they don't trust 
+the promise of the state to actually pay. So it's the same kind of problem
+
+284
+01:09:57,463 --> 01:10:06,690
+if the state pays in the end, except now the problem is that HAD is not 
+going to trust the state. In the first example, the problem was that the
+
+285
+01:10:06,730 --> 01:10:18,935
+state did not trust HAD to actually do the construction. So you see these 
+kind of issues with trust seem to be persistent. There's not... There's
+
+286
+01:10:18,995 --> 01:10:28,722
+no easy solution to this problem, and we might end up in a bad scenario, 
+even in settings where some kind of collaboration between the two
+
+287
+01:10:28,762 --> 01:10:33,024
+parties would have led to an outcome that was better to both.
+
+288
+01:10:41,270 --> 01:10:53,232
+Okay, so how can we solve this problem? I want you to raise your hand with 
+some suggestions on how we can solve this problem. Paying in the end
+
+289
+01:10:53,412 --> 01:10:55,053
+didn't solve it.
+
+290
+01:11:06,779 --> 01:11:06,979
+Yes. Yes.
+
+291
+01:11:28,823 --> 01:11:39,466
+Excellent. So the very simple solution to this is that they should write 
+a contract that is enforceable in court. So if...
+
+292
+01:11:43,164 --> 01:11:53,988
+If the state does not pay, then HADEC can sue the state and say, this is the 
+contract that the state agreed to. Here is what we produced. This is
+
+293
+01:11:54,828 --> 01:12:05,972
+within what the contract stipulated. And we didn't get paid or we didn't 
+get sufficiently paid. And the judge will say, will order the state to
+
+294
+01:12:06,032 --> 01:12:21,793
+pay. So the contract is a way to solve this problem of trust because the 
+parties are going to sign this contract in advance and they have the
+
+295
+01:12:21,853 --> 01:12:29,335
+ability to go in front of a judge to actually get the promise 
+accomplished.
+
+296
+01:12:33,336 --> 01:12:35,197
+And in that way, they can trust each other.
+
+297
+01:12:40,872 --> 01:12:53,576
+So assume that Hattie signs a contract promising to do the work for 1.8. 
+The state still pays this upfront, but if Hattie is not doing the
+
+298
+01:12:53,636 --> 01:12:54,956
+construction, they can sue
+
+299
+01:12:58,277 --> 01:13:09,210
+in front of a judge, and the judge will order Hattie to pay the state 
+what's called compensatory damages of $2 billion. So typically in
+
+300
+01:13:09,230 --> 01:13:21,137
+these contract cases, what you are supposed to pay is the expected value 
+for the other side, which is $2 billion in this case.
+
+301
+01:13:33,765 --> 01:13:46,159
+This is what the state expected to get out of this. And so that's 
+typically what the judge will say that HADF is going to pay. We can make
+
+302
+01:13:46,199 --> 01:13:49,340
+some assumption about legal fees as usual.
+
+303
+01:13:55,801 --> 01:14:04,123
+So this was the game tree without the contract. We saw that the state is 
+not going to trust HADF to do the construction, so they will not pay and
+
+304
+01:14:04,163 --> 01:14:18,640
+HADF will do nothing. If we have the contract, then if the state pays and 
+HADA does not do anything, then the state is going to sue. HADA is going to
+
+305
+01:14:19,061 --> 01:14:33,824
+have to pay $2 billion in compensatory damages for not having done what 
+was in the contract. They will have to pay the the 100 million in court
+
+306
+01:14:33,844 --> 01:14:45,113
+fees so assume this is a very costly lawsuit um so they have all the 
+incentives to actually do the construction because if they don't do
+
+307
+01:14:45,133 --> 01:14:50,877
+that they have to pay a very large amount in damages and they have to pay 
+the court fees
+
+308
+01:14:54,437 --> 01:15:04,967
+So you see, the payoff for Hadet of not doing anything is minus 300 
+million. They're going to lose a lot by not doing it. So they had the
+
+309
+01:15:05,007 --> 01:15:14,115
+incentives to actually do the construction. And since the state can now 
+trust Hadet to actually do the construction, they would want to pay as
+
+310
+01:15:14,155 --> 01:15:25,430
+well. So the contract is a way of solving this problem of trust. And that 
+is the economic explanation for why we have contracts.
+
+311
+01:15:32,135 --> 01:15:39,941
+Okay, so I already answered this. No need to answer. We will get the road 
+constructed.
+
+312
+01:15:51,906 --> 01:15:57,568
+Okay, so what if the state pays in the end? We can have the same solution.
+
+313
+01:16:01,209 --> 01:16:11,813
+The parties will sign a contract. The state will agree to pay if the 
+quality of the road is as stipulated in the contract. If the state does
+
+314
+01:16:11,893 --> 01:16:23,412
+not pay, then how they can sue the state and the judge will order the state 
+to compensate and actually pay what they owe.
+
+315
+01:16:33,979 --> 01:16:43,665
+And then the state, when thinking about whether to pay or not, will have 
+to take into account that if they don't pay, they will have to pay 1.8
+
+316
+01:16:43,705 --> 01:16:44,526
+billion
+
+317
+01:16:48,431 --> 01:17:01,321
+in the end to Haare, which is what they owed, and they have to pay the legal 
+fees, so the cost of this, so they will get less than 200 million, they
+
+318
+01:17:01,341 --> 01:17:10,849
+will get 100 million only, in this case, so they have the incentive to 
+actually pay. And since they have the incentives to pay, then Haare is
+
+319
+01:17:10,869 --> 01:17:20,030
+going to trust the state and actually do the construction, and they will 
+get the road constructed. So the contract can be used to solve any kind of
+
+320
+01:17:20,650 --> 01:17:29,653
+problem of trust like this, where one party is doing an action first and 
+then the other party is going to make an action later.
+
+321
+01:17:32,774 --> 01:17:44,354
+So that is the settings where you would need a contract, where a contract 
+is going to be very important. There are other settings as well, but This
+
+322
+01:17:44,414 --> 01:17:53,498
+is a setting that's very hard to solve without the contract where some 
+party is doing the construction first and then get paid afterwards. And
+
+323
+01:17:53,578 --> 01:18:03,842
+many other economic relationships have these characteristics where 
+one party is doing something first and get something back later.
+
+324
+01:18:09,465 --> 01:18:10,045
+Let me skip this.
+
+325
+01:18:15,863 --> 01:18:29,394
+Okay, so this is the picture from Kuter. You don't have to read this, as I 
+said, because you can read my book instead. But if you want to, if you're
+
+326
+01:18:29,414 --> 01:18:43,247
+reading it, this is sort of the similar game tree in that book, where 
+Here, the difference is that here the agent is not going to have the
+
+327
+01:18:43,287 --> 01:18:55,216
+choice of either cooperate or appropriate if the principal does not 
+invest, but otherwise it's similar. So in the case where the state pays
+
+328
+01:18:55,276 --> 01:19:01,681
+first, the state is the principal and the agent is the construction 
+company, and the construction company can choose to cooperate, which
+
+329
+01:19:01,761 --> 01:19:07,686
+is to actually construct the road, or appropriate, which is basically 
+running away with the money.
+
+330
+01:19:11,051 --> 01:19:12,952
+So this is the same picture.
+
+331
+01:19:18,213 --> 01:19:26,795
+And they also have a picture with what happens if there is a contract and 
+you have to pay damages if you don't cooperate.
+
+332
+01:19:32,276 --> 01:19:41,295
+Okay, so this is from Kutter and Uhlen. The first purpose of contract law 
+is to enable people to cooperate by converting games with
+
+333
+01:19:41,355 --> 01:19:50,320
+non-cooperative solutions into games with cooperative solutions. So 
+facilitating corporations. So there are lots of gains from
+
+334
+01:19:50,760 --> 01:20:02,226
+corporations, but there might be issues of trust. People who could 
+generate economic surplus by collaborating might not trust each
+
+335
+01:20:02,286 --> 01:20:04,387
+other. And contracts...
+
+336
+01:20:07,354 --> 01:20:19,422
+is one way of solving this problem of trust and actually get cooperation 
+that can create value in society. So this is the economic rationale
+
+337
+01:20:19,482 --> 01:20:20,523
+behind contracts.
+
+338
+01:20:28,705 --> 01:20:39,175
+Let me connect this to what's called the Coase theorem.
+
+339
+01:20:42,218 --> 01:20:55,476
+Ronald Coase was one very famous economist who is one of the pioneers of 
+law and economics. And he had this statement, well, if transaction
+
+340
+01:20:55,516 --> 01:21:04,278
+costs are low and property rights are clearly defined, then private 
+bargains will ensure that the market equilibrium is efficient. In
+
+341
+01:21:04,338 --> 01:21:09,880
+other words, if contracts are cheap to negotiate and enforce, we will 
+get good outcomes. Because
+
+342
+01:21:14,501 --> 01:21:19,322
+if people can engage in contracts, they can find ways of collaborating.
+
+343
+01:21:21,900 --> 01:21:32,443
+that can increase economic surplus in society. The reason is that 
+everyone who signs a contract must gain from it. So if you sign a
+
+344
+01:21:32,483 --> 01:21:42,247
+contract, that must mean if you're rational and well-informed that you 
+actually gain from it. So if both sides sign a contract, that's a sign
+
+345
+01:21:42,667 --> 01:21:42,947
+that
+
+346
+01:21:47,288 --> 01:21:49,589
+net benefits are created in society.
+
+347
+01:21:55,107 --> 01:22:06,371
+But this might not always be the case, so you could argue that some 
+contracts are not Pareto improvements. For instance, you can have
+
+348
+01:22:06,411 --> 01:22:15,695
+contracts where it's beneficial for those who sign the contract, but 
+there are some third parties who suffer. So think about a cartel between
+
+349
+01:22:16,175 --> 01:22:19,816
+grocery stores. It's good for them, but bad for consumers.
+
+350
+01:22:25,543 --> 01:22:33,734
+Another example of contracts that might not be good is some kind of 
+contract fraud. You fool someone into signing a contract that they
+
+351
+01:22:33,774 --> 01:22:46,672
+don't understand. So there are some exceptions to this general thesis 
+that contracts are good, always good. The first one is that some third
+
+352
+01:22:46,712 --> 01:22:54,418
+parties suffer. The other is if someone are either deceived or forced 
+into signing a contract.
+
+353
+01:22:59,001 --> 01:23:06,602
+So this cost theorem assumes that there is perfect information and that 
+everyone can bargain with everyone costlessly. In reality, there
+
+354
+01:23:06,622 --> 01:23:22,547
+might be transaction costs, so not all possible contracts are made 
+possible because it's costly to bargain and figure out what is a good
+
+355
+01:23:22,587 --> 01:23:22,948
+contract.
+
+356
+01:23:25,648 --> 01:23:30,310
+And people might not be fully informed, and they might sign contracts 
+that they don't understand.
+
+357
+01:23:40,153 --> 01:23:50,518
+So the key problem here really with the cartels is that for economic 
+efficiency, you don't have to really deeply understand this, but the
+
+358
+01:23:50,758 --> 01:23:58,502
+key problem here is that individual consumers cannot bargain with the 
+grocery stores. So if individual consumers could bargain with the
+
+359
+01:23:58,542 --> 01:24:07,806
+grocery stores, then cartels wouldn't be a problem for economic 
+efficiency. It wouldn't matter for redistribution. It will take...
+
+360
+01:24:09,370 --> 01:24:17,841
+surplus from consumers and transfer it to the cartel. But it wouldn't be 
+a problem in terms of a cost-benefit analysis, but of course this is a
+
+361
+01:24:17,881 --> 01:24:21,385
+setting where you have to care about inequality as well. Question?
+
+362
+01:24:40,468 --> 01:24:53,180
+Okay, so how to think about contract disputes. So it could be that that 
+after entering into a contract, there might be some kind of disputes
+
+363
+01:24:54,100 --> 01:25:02,862
+that could be very costly, for instance, which would be an argument 
+against the cost theorem that maybe some contracts aren't that good
+
+364
+01:25:02,882 --> 01:25:16,125
+because they lead to very costly disputes. This is your argument. So the 
+cost theorem also assumes that, I mean, it's a bit more than just being
+
+365
+01:25:16,165 --> 01:25:16,826
+able to bargain.
+
+366
+01:25:20,945 --> 01:25:29,351
+It's also that contracts are cheap to negotiate and enforce. So also, 
+enforcement of this contract is costless. You don't have these costly
+
+367
+01:25:29,391 --> 01:25:36,656
+lawsuits to enforce the contracts, and everyone understands what the 
+contract is saying, so you don't have these disputes. But if you do have
+
+368
+01:25:38,098 --> 01:25:45,163
+these kinds of disputes, then the Coles theorem could fail. So very 
+good, very good point.
+
+369
+01:25:49,747 --> 01:25:56,019
+But of course, if people are signing the contract, they would 
+understand there is a chance that there is going to be a costly dispute.
+
+370
+01:25:56,559 --> 01:26:06,931
+So the fact that people are signing the contract, if they are perfectly 
+rational, would indicate that this is good for them still, if they
+
+371
+01:26:06,951 --> 01:26:23,584
+understand that risk of a dispute. But compared to a world where 
+enforcing a contract has zero cost, then we will get probably fewer
+
+372
+01:26:23,644 --> 01:26:30,350
+contracts because people are not going to be willing to enter into that 
+many contracts, even if it would be beneficial because they see this
+
+373
+01:26:30,430 --> 01:26:31,951
+cost of the lawsuit.
+
+374
+01:26:44,162 --> 01:26:55,726
+So the other reason why contracts could be bad is about inequality. So 
+they could sometimes lead to an equal outcome if one side has very high
+
+375
+01:26:55,766 --> 01:27:06,310
+bargaining power. So, for instance, the cartels, in the cartel case, 
+consumers will suffer. If you do a simple cost-benefit analysis, that
+
+376
+01:27:06,330 --> 01:27:16,077
+won't show up because... Everything that is taken from consumer is 
+ending up in the cartel, so they benefit. But, of course, it's
+
+377
+01:27:16,257 --> 01:27:26,119
+increasing inequality in society, and as I said when we started to talk 
+about cost-benefit analysis, we also care about inequality. Another
+
+378
+01:27:26,179 --> 01:27:38,962
+example is abusive labor contracts. Maybe it doesn't create, it 
+doesn't necessarily reduce the total pie in society, but it could lead
+
+379
+01:27:39,002 --> 01:27:51,315
+to higher inequality. So a lot of labor law we could think of as trying to 
+transfer resources from the firm owners to the workers to reduce
+
+380
+01:27:51,355 --> 01:27:51,916
+inequality.
+
+381
+01:28:00,283 --> 01:28:02,564
+Okay, so this is the cost theorem again.
+
+382
+01:28:07,521 --> 01:28:18,370
+There's also what's called the normative cost theorem, which says that 
+since we know that, well, under these conditions that people are
+
+383
+01:28:18,410 --> 01:28:30,220
+perfectly informed and so on, contracts are good, so the law should try 
+to remove as many as possible impediments to private agreements. So...
+
+384
+01:28:31,378 --> 01:28:39,621
+The contract law should aim to make it cheap to negotiate and enforce 
+contracts, because that will be good for society.
+
+385
+01:28:42,262 --> 01:28:49,825
+And we should make sure that you can actually enter into this contract, 
+so property rights are clearly defined and tradable. You can actually
+
+386
+01:28:50,585 --> 01:28:55,307
+enter into agreements with each other, trading whatever property 
+rights you have.
+
+387
+01:29:00,955 --> 01:29:13,038
+All right, so this is what I had to say about why contracts exist and why 
+they are good and when they might not be good.
+
+388
+01:29:17,920 --> 01:29:18,860
+Any questions on this part?
+
+389
+01:29:48,401 --> 01:29:59,602
+OK, so we have some time to start this second part on contracts, which is 
+about efficient contracts. As I said, I think this is a very useful
+
+390
+01:29:59,662 --> 01:30:07,305
+perspective. It's not very well covered in the book by Kutter and Uhlen, 
+but it's very well covered in the book that I'm writing, so you should
+
+391
+01:30:08,245 --> 01:30:15,748
+read that chapter in my book.
+
+392
+01:30:15,788 --> 01:30:27,907
+This question is really about how to design good contracts. It's not a 
+typical law and economic analysis of law topic because Traditionally,
+
+393
+01:30:29,768 --> 01:30:39,512
+law and economics is about analyzing the law, public rules, but you can 
+also use the same toolbox to analyze
+
+394
+01:30:41,993 --> 01:30:50,437
+private rules that are written into contracts. So think about 
+individuals who are designing contracts in a way as individuals
+
+395
+01:30:51,494 --> 01:31:03,997
+drafting laws that apply to this relationship or like drafting clauses 
+in that contract is has many similarities to drafting laws in the sense
+
+396
+01:31:04,477 --> 01:31:06,918
+question yep
+
+397
+01:31:20,770 --> 01:31:24,272
+Okay, so we're going to continue with this example.
+
+398
+01:31:33,236 --> 01:31:43,388
+So in the slides that follow, I'm going to assume that Hara and the state 
+negotiate the contract between them. In reality, there is a
+
+399
+01:31:43,428 --> 01:31:57,212
+competitive bidding process where the state is sort of like supposed to 
+select the best bidder, so it's not really a negotiation. But I'm not
+
+400
+01:31:57,652 --> 01:32:05,874
+willing to discuss the complexities that arise from such bidding 
+processes in this course, so let's just assume for simplification that
+
+401
+01:32:06,194 --> 01:32:17,678
+the two parties negotiate. So there are no other bidders or anything. 
+There's a pure negotiation between this one construction company and
+
+402
+01:32:17,838 --> 01:32:26,103
+the state. Of course, we can think of the state as having other 
+alternatives, other construction companies to negotiate with. So
+
+403
+01:32:26,123 --> 01:32:37,983
+they have some outside options. That's fine, but we're not going to 
+think about this as sort of a bidding process. There's a big literature
+
+404
+01:32:38,163 --> 01:32:44,326
+on the economics of auctions and bidding processes that we are not going 
+to talk about.
+
+405
+01:32:48,788 --> 01:33:05,506
+Okay, so let's think about how the state and how it is going to design this 
+contract. And let's start with a very simple clause. that they decide
+
+406
+01:33:05,526 --> 01:33:16,436
+whether to include or not in the contract, which is defect liability. So 
+this clause would make Haare responsible for repairing construction
+
+407
+01:33:16,496 --> 01:33:20,780
+defects at no cost for up to five years post-completion.
+
+408
+01:33:23,702 --> 01:33:36,230
+Let's think of you as advising Haare on this. Hades fearing the 
+financial burden of these very long-term repair obligations, they're
+
+409
+01:33:36,270 --> 01:33:46,676
+afraid of including this clause. And the question to you as their 
+advisor is whether they should accept or not including this clause in
+
+410
+01:33:46,716 --> 01:33:47,236
+the contract.
+
+411
+01:33:51,939 --> 01:33:57,343
+So to keep it very concrete, let's start with this simple model.
+
+412
+01:34:03,108 --> 01:34:14,439
+Let me just check if I have... No, I want you to discuss this. Before I show 
+you my solution, I want you to discuss with your neighbor whether you
+
+413
+01:34:14,479 --> 01:34:24,068
+think you should accept this or not, and if yes, why, if no, why. And I want 
+to hear your thoughts before I move on.
+
+414
+01:35:44,634 --> 01:35:52,866
+So feel free to discuss with your neighbors. We're going to take some 
+time to think about this because I want you to actively engage with this.
+
+415
+01:35:53,027 --> 01:35:58,495
+And I think you'll learn much more if you try to solve this before you see 
+the answer.
+
+416
+01:37:02,006 --> 01:37:03,767
+Thank you.
+
+417
+01:37:50,561 --> 01:37:53,242
+Thank you.
+
+418
+01:38:17,807 --> 01:38:18,647
+Thank you.
+
+419
+01:38:51,672 --> 01:38:58,678
+OK, should we try to get a discussion together? So anyone who wants to 
+volunteer to share their thoughts?
+
+420
+01:39:04,302 --> 01:39:05,283
+Yes? the risk of
+
+421
+01:39:09,827 --> 01:39:10,527
+having to be
+
+422
+01:39:18,046 --> 01:39:28,609
+Yeah, excellent. So, of course, they should not accept this clause 
+without being compensated by being paid a higher amount. So this is at no
+
+423
+01:39:28,689 --> 01:39:38,091
+cost. So if they're going to accept that clause, the price of this 
+project is going to be more than $1.8 billion. They have to sort of
+
+424
+01:39:38,111 --> 01:39:46,593
+increase that price to be willing to accept that. And the key question is 
+if...
+
+425
+01:39:49,867 --> 01:40:03,091
+the state is going to be willing to raise that, to actually raise that 
+price sufficiently high for Haare to be willing to actually accept
+
+426
+01:40:03,131 --> 01:40:05,511
+that. More thoughts?
+
+427
+01:40:22,183 --> 01:40:34,193
+So let me state this a bit differently. So how are you going to think? So 
+it's kind of obvious that you're not going to be able to accept this
+
+428
+01:40:34,253 --> 01:40:47,123
+clause if you're not going to be compensated for it. And the key question 
+when HAD is deciding whether they want to include this clause or not is,
+
+429
+01:40:49,997 --> 01:41:01,181
+Of course, whether the state is going to be willing to pay for it, and they 
+have to think about is the state actually going to be able to or willing
+
+430
+01:41:04,021 --> 01:41:19,323
+to actually pay up for this. There's one key argument for why the state is 
+actually going to be willing to pay. quite a bit for this and actually
+
+431
+01:41:19,523 --> 01:41:23,946
+they're going to be willing to pay more than the cost for Hara.
+
+432
+01:41:30,629 --> 01:41:45,879
+So there's an economic argument here hidden that will tell us that Hara 
+is going to say yes to this clause and because they're going to be able to
+
+433
+01:41:46,199 --> 01:41:55,362
+negotiate the price so that they net benefit. So they're going to be able 
+to negotiate the price with the state so that they are more than
+
+434
+01:41:55,422 --> 01:41:57,862
+compensated for taking on this responsibility.
+
+435
+01:42:01,303 --> 01:42:05,024
+Maybe you don't see this, but maybe you saw something else or some other 
+thoughts that you have.
+
+436
+01:42:24,745 --> 01:42:24,945
+Yes?
+
+437
+01:42:33,208 --> 01:42:46,552
+Excellent. Excellent. Very, very good. So the benefit of having this 
+clause is that Hara is going to have different incentives when they're
+
+438
+01:42:46,592 --> 01:42:56,706
+constructing. So you said internalize the cost, which is the correct 
+term. They're going to...
+
+439
+01:43:00,712 --> 01:43:11,706
+take into account the cost of repair when they are constructing. So 
+they're not going to construct a very bad quality railroad that will
+
+440
+01:43:11,746 --> 01:43:23,289
+lead to a lot of repair costs when they themselves are going to be the one 
+who are incurring those costs. If the state is responsible for repairs,
+
+441
+01:43:23,729 --> 01:43:33,596
+then HUD is going to have incentives to build a railroad that maybe looks 
+good, but doesn't have a long last, is not lasting long, and maybe
+
+442
+01:43:33,616 --> 01:43:34,516
+there's going to be a lot
+
+443
+01:43:38,279 --> 01:43:48,874
+of costs of repair for the state. But if HAD is having this 
+responsibility of repairing construction defects, they have better
+
+444
+01:43:49,334 --> 01:44:00,644
+incentives to actually avoid those effects. And next week, I'm going to 
+show you that with numbers so we sort of completely understand why this
+
+445
+01:44:00,705 --> 01:44:13,422
+is a good idea and that the state is going to be willing to pay more than... 
+the cost for HADA to take on this responsibility, so it's a good idea for
+
+446
+01:44:13,883 --> 01:44:23,354
+HADA to actually accept this clause. So I think we're going to stop 
+there, and I'm going to do that with the numbers next week.
+

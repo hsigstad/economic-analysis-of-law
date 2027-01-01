@@ -1,0 +1,338 @@
+{
+  "_about": "Images listed here are AI-generated — produced by prompting an image generator — used in place of third-party stock photos so the slide decks carry no third-party image rights. (Prompt-generated images are generally not themselves copyrightable; they are included as rights-free replacements, not claimed as authored originals.) To regenerate when generators improve: feed an image's `prompt` to a generator, then overwrite the file (and its `reused_as` copies). Keep an entry's `prompt` in sync if you re-make the image. This file also records that these assets are AI-generated.",
+  "generator": "ChatGPT (OpenAI) — default image generation on a Plus account, December 2026",
+  "generated": "2026-12-31",
+  "style_note": "Generated from each image's `prompt` directly (no shared style preamble). `aspect` describes the output, not necessarily an input constraint.",
+  "images": {
+    "grinding.jpg": {
+      "prompt": "Railway-track maintenance: a rail-grinding/cutting machine throwing sparks, hi-vis workers, Norwegian fjord-and-mountain backdrop. Role: routine preventive maintenance (the state as least-cost avoider).",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Hæhre construction-contract example (clauses deck)."
+    },
+    "espa.jpg": {
+      "prompt": "Inside a rock road-tunnel under construction — a drilling jumbo rig and a worker for scale, wet rock. Role: tunnel construction with inherent ground-condition uncertainty (Espa).",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Hæhre construction-contract example (clauses deck)."
+    },
+    "tunnel.jpg": {
+      "prompt": "Two hi-vis engineers reviewing drawings at an E6 tunnel portal under construction, snowy. Role: discussing geological-survey risk / who bears differing-ground-condition costs.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Hæhre construction-contract example (clauses deck)."
+    },
+    "cars.jpg": {
+      "prompt": "A photo of a busy four-lane Norwegian motorway (like the E6 near Oslo) with heavy traffic in both directions, to convey dense road use.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Busy four-lane E6 near Oslo (overhead E6 Trondheim/Gardermoen sign). v2 regenerated to drop a yellow exit sign (Sjølyst/Vækerø/Skøyen) that was geographically inconsistent with an E6-north gantry."
+    },
+    "seize_car.jpg": {
+      "prompt": "An image conveying creditors seizing a defaulting debtor's assets — a car being repossessed and towed away as its owner looks on — illustrating enforcement of a debt.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Nordic winter repossession scene."
+    },
+    "carroll.jpg": {
+      "prompt": "Create a colored ink/comic-style illustration of the accident in *United States v. Carroll Towing Co.* (1947) for a university law and economics course teaching negligence and the Hand formula. Ensure historical and factual accuracy. Show the unattended barge Anna C sinking in New York Harbor, the vessels involved, and the substantial damage to the barge and its cargo of flour. Make the economic losses visually apparent. Landscape format, 16:9, suitable for a lecture slide.",
+      "aspect": "16:9",
+      "note": "Prompt exactly as used by Henrik (ChatGPT, Dec 2026). Role: the US v. Carroll Towing (1947) case."
+    },
+    "reasonable_man.jpg": {
+      "prompt": "A sepia-toned vintage studio portrait embodying 'the reasonable man' of tort law — a poised Edwardian gentleman in a top hat and cravat.",
+      "aspect": "4:3",
+      "note": "Generated Dec 2026 (ChatGPT)."
+    },
+    "accident_car.jpg": {
+      "prompt": "A photo of a minor car accident causing property damage — a rear-end collision between two cars on a street — to illustrate accidental harm in negligence.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT)."
+    },
+    "hot_content.jpg": {
+      "prompt": "A close-up of a takeaway coffee-cup lid embossed 'CAUTION CONTENTS HOT', evoking the hot-coffee product-liability trope.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT)."
+    },
+    "iwillsueyou.jpg": {
+      "prompt": "A cartoon of two people rushing to threaten litigation after a trivial fender-bender, one shouting 'I will sue you' — illustrating excessive/strategic litigation.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). One of two variants generated."
+    },
+    "asphalt_paving.png": {
+      "prompt": "A Norwegian highway resurfacing scene: an asphalt paver laying fresh black asphalt with a yellow road roller behind and hi-vis workers raking, forest and hills in the background, overcast light.",
+      "aspect": "1:1",
+      "note": "Fall-2026 generation (added 2026-11-08); prompt reconstructed by Claude, not the original. Clear AI artifacts in the machinery."
+    },
+    "potholes.png": {
+      "prompt": "A neglected two-lane Norwegian road with cracked asphalt and water-filled potholes winding past a lake and forested hills under an overcast sky.",
+      "aspect": "1:1",
+      "note": "Fall-2026 generation (added 2026-11-08); prompt reconstructed by Claude. Photorealistic; classified AI from square format + uncredited while sibling stock images in the deck are credited."
+    },
+    "gravel_pit.png": {
+      "prompt": "A gravel quarry: large stockpiles of crushed stone, a conveyor, and a wheel loader filling a dump truck, rock face and pines behind, overcast.",
+      "aspect": "1:1",
+      "note": "Fall-2026 generation (added 2026-11-08); prompt reconstructed by Claude. Classified AI from square format + uncredited."
+    },
+    "ch14/cartoon_tracks_signing.png": {
+      "prompt": "A vintage-style cartoon: a grinning mustachioed villain in a pinstripe suit holds out a contract, pen and inkwell to a man tied to railroad tracks as a steam train approaches — a contract signed under duress.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude. AI cartoon (not in private git history); illustrates duress/unconscionability in the limits-of-private-ordering deck."
+    },
+    "holmes.jpg": {
+      "prompt": "A composed female corporate executive in a dark turtleneck standing in a glass-walled office, confident, generic (not any specific real person).",
+      "aspect": "16:9",
+      "note": "Used generically as 'a business executive'; replaced a press photo of a real person."
+    },
+    "used_car_dealer.jpg": {
+      "prompt": "A smiling middle-aged male used-car salesman in a slightly loud blazer gesturing toward a row of used cars on a lot, faintly untrustworthy charm. One of the cars should display a sign reading \"as good as new\".",
+      "aspect": "16:9",
+      "reused_as": [
+        "usedcardealer.jpg"
+      ]
+    },
+    "haehre2.jpg": {
+      "prompt": "A large yellow tracked excavator working at a Norwegian road-construction site, no company branding on the machine.",
+      "aspect": "16:9"
+    },
+    "knuseverk.jpeg": {
+      "prompt": "An industrial rock-crushing and gravel-screening plant with conveyor belts and aggregate piles, overcast Norwegian landscape.",
+      "aspect": "16:9"
+    },
+    "vikings.jpg": {
+      "prompt": "A historically informed, painterly reconstruction of a Norse thing (þing) assembly in Viking Age Norway, circa 1000 AD. Ordinary farmers, landowners and local elders gathered outdoors on a grassy field beside a fjord. Two men presenting a legal dispute before the assembly, while a respected lawspeaker addresses the gathering from a low earthen mound. Participants sitting on simple wooden benches or standing, with wooden posts and ropes marking the assembly area. Modest temporary shelters and wooden Norse boats moored along the shore in the background. Historically plausible clothing made of wool and linen in muted earth tones, simple cloaks, leather shoes and belts. Natural, varied facial expressions conveying attention, disagreement and deliberation. Windswept Norwegian landscape, distant mountains, overcast sky, soft natural daylight. Emphasize the assembly as a functioning legal and political institution rather than a religious ceremony or military gathering. No monumental stone circles, horned helmets, excessive fur, fantasy elements or prominent weapons. Realistic historical oil-painting style, subtle brushwork, natural proportions, restrained colors, detailed environment, wide composition. No text.",
+      "aspect": "16:9"
+    },
+    "taxi_joint_bid.jpg": {
+      "prompt": "Two Norwegian taxis from two different operators (different liveries/roof signs) parked side by side outside a hospital's main entrance, one a wheelchair-accessible minibus — two firms jointly bidding for a public patient-transport contract. Overcast Nordic daylight, no readable company names.",
+      "aspect": "16:9"
+    },
+    "delay.jpg": {
+      "prompt": "A Norwegian motorway under construction and clearly behind schedule: a half-finished stretch with a part-built bridge, coned-off lanes, idle excavators and barriers, and a long queue of cars crawling past the roadworks (traffic congestion). Overcast, forested landscape. A variable message sign indicates the road project is delayed.",
+      "aspect": "16:9",
+      "note": "Variable-message sign edited in pixels: 'Ny åpning: 2027' -> '2017' to match the slide's 2016 deadline example."
+    },
+    "kraft.jpeg": {
+      "prompt": "High-voltage transmission pylons and power lines standing directly in the path of a new highway under construction — a freshly graded roadbed running up to the power-line corridor, excavator and wheel loader halted, as if the grid must be moved before the road can continue. Overcast Norwegian landscape.",
+      "aspect": "16:9"
+    },
+    "rig-drillship.jpg": {
+      "prompt": "A drillship — a ship-shaped offshore drilling vessel with a tall central drilling derrick amidships over a moonpool — stationed on open sea, overcast.",
+      "aspect": "varies",
+      "note": "Prompt reconstructed from the image; replace with the actual generation prompt if available."
+    },
+    "rig-semisub.jpg": {
+      "prompt": "A semi-submersible offshore drilling rig — a platform deck raised on thick vertical columns resting on submerged pontoons, drilling derrick on deck — floating on open sea.",
+      "aspect": "varies",
+      "note": "Prompt reconstructed from the image; replace with the actual generation prompt if available."
+    },
+    "rig-jackup.jpg": {
+      "prompt": "A jack-up drilling rig — a boxy hull raised above the waves on three tall lattice legs jacked down onto the seabed, with drilling derricks and a cantilever on deck — shallow water.",
+      "aspect": "varies",
+      "note": "Prompt reconstructed from the image; replace with the actual generation prompt if available."
+    },
+    "rig-choice-diptych-labeled.jpg": {
+      "prompt": "A two-panel image of the same semi-submersible rig. Left, labelled COLD-STACK: the rig laid up and unlit in a calm fjord, crew stood down. Right, labelled WARM-STACK: the same rig lit and crewed, operating with a supply vessel alongside.",
+      "aspect": "varies",
+      "note": "Prompt reconstructed from the image; replace with the actual generation prompt if available. rig-choice-diptych.jpg is the same image without the COLD-STACK/WARM-STACK labels."
+    },
+    "hot_coffee.jpg": {
+      "prompt": "Semi-realistic editorial illustration of the Liebeck v. McDonald's hot-coffee case for a law and economics lecture. Depict the elderly woman in the passenger seat of a parked car, holding a cup of steaming coffee between her knees as she removes the lid and the coffee begins to spill. Muted colors, restrained comic-book style, historically accurate circumstances. No visible face, branding or text.",
+      "aspect": "3:2",
+      "note": "Generated Dec 2026. Neutral editorial illustration replacing mcdonalds.png (AP/Getty courtroom photo + McDonald's product composite, no free licence). No identifiable face, branding or text."
+    },
+    "repair.jpg": {
+      "prompt": "A realistic photo of railway REPAIR — a crew fixing a visibly damaged/broken rail (thermite welding or replacing a rail section), hi-vis gear, Nordic setting. A clearly different activity from the preventive grinding/maintenance image so the two don't look alike.",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026. Corrective railway repair (thermite rail welding); pairs with but is visually distinct from grinding.jpg (preventive maintenance). Replaces the old un-licensed repair.png."
+    },
+    "auditing.jpg": {
+      "prompt": "A realistic close-up photo of an auditor's desk: open financial ledgers and printed statements with columns of figures, a hand using a magnifying glass over one row, a pen resting mid-page, a calculator and a lever-arch binder to the side. Warm office light, shallow depth of field. No identifiable face, no logos, no branding, no readable text — figures are generic and illegible.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT). Auditing deck title image (\"Auditing (revisjon)\"). Replaced a leaked third-party stock photo (auditing.png)."
+    },
+    "kari-trawler.png": {
+      "prompt": "A large modern Norwegian factory stern-trawler under way in calm coastal water, snow-dusted fjord mountains behind, no readable vessel name or branding. Role: the company's main fishing vessel in a fictional corporate-governance example (\"Kari's trawler\").",
+      "aspect": "16:9",
+      "note": "AI original (confirmed by review; cinematic scenario set). corp-gov deck, fictional Kari/Daniel fishing-company example."
+    },
+    "kari-boat.png": {
+      "prompt": "A small weathered blue-and-white coastal fishing boat moored at a wooden quay in a Norwegian island harbour, crab pots and buoys on deck, red boathouses behind, overcast. Role: a modest fishing vessel in a fictional corporate-governance example. No identifiable people, no readable branding.",
+      "aspect": "16:9",
+      "note": "AI original (confirmed by review; cinematic scenario set). corp-gov deck, fictional Kari/Daniel fishing-company example."
+    },
+    "kari-collision.png": {
+      "prompt": "A small blue-and-white coastal fishing boat that has collided with a white pleasure cruiser on grey open water, crumpled hull and floating debris, Norwegian coastline behind. Role: a maritime-accident scene in a fictional corporate-governance / liability example. No identifiable people, no readable branding.",
+      "aspect": "16:9",
+      "note": "AI original (confirmed by review; cinematic scenario set). corp-gov deck, fictional Kari/Daniel fishing-company example."
+    },
+    "kari-daniel.png": {
+      "prompt": "A woman in orange fishing overalls standing by a large moored trawler greets a man in a dark overcoat carrying a bag walking along a wet quay, snowy fjord backdrop, overcast. Role: two recurring fictional characters (a fisher and a financier) in a corporate-governance example. Generic faces, not real people, no readable branding.",
+      "aspect": "16:9",
+      "note": "AI original (confirmed by review; cinematic scenario set). corp-gov deck, fictional Kari/Daniel fishing-company example."
+    },
+    "daniel-dump.png": {
+      "prompt": "A man in a dark overcoat hands cash to a younger man signing a document on a wet quay while a large trawler capsizes in the water behind them, stormy light, snowy fjord backdrop. Role: a staged bribe / asset-stripping scene for a fictional corporate-governance example. Generic faces, not real people, illegible banknotes and papers, no readable branding.",
+      "aspect": "16:9",
+      "note": "AI original (confirmed by review; cinematic scenario set). corp-gov deck, fictional Kari/Daniel fishing-company example."
+    },
+    "lawandecon.jpg": {
+      "prompt": "A judge's wooden gavel resting beside stacks of coins and a set of scales on a desk, warm light (law + economics).",
+      "aspect": "16:9",
+      "note": "AI original (shared with rettsokonomi). Replaced an un-free stock image (lawandecon.png)."
+    },
+    "prison.jpg": {
+      "prompt": "A dim prison corridor seen through steel bars, cold light.",
+      "aspect": "16:9",
+      "note": "AI original (shared with rettsokonomi). Replaced an un-free stock image (prison.png)."
+    },
+    "MandA.jpg": {
+      "prompt": "Two businessmen in suits shaking hands over a conference table, interlocking-gears motif subtly in the background (merger concept). Generic faces, not real people.",
+      "aspect": "16:9",
+      "note": "AI original (shared with rettsokonomi as MnA.jpg). Replaced an un-free stock image (MandA.png)."
+    },
+    "contract.jpg": {
+      "prompt": "A realistic close-up photo of two people at a desk signing a printed multi-page contract: one hand pointing at a clause, the other holding a pen over the signature line. Warm office light, shallow depth of field. No identifiable faces, no logos, no branding; contract text generic and illegible.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT). intro deck (\"How To Design A Contract?\"). Replaced an un-free stock image (contract.png)."
+    },
+    "police_body_cameras.jpg": {
+      "prompt": "A realistic close-up photo of a body-worn camera clipped to a police officer's tactical vest, chest-level, a city street softly blurred behind. No insignia or agency markings, no identifiable face, no logos or brand names, no readable text.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT). wirecard deck (\"Example: Police Body Cameras\"). Replaced an un-free stock photo (police_body_cameras.png, formerly credited Axon)."
+    },
+    "ps4-tine.png": {
+      "prompt": "A supermarket refrigerated chiller: every brightly lit prime eye-level shelf filled with one producer's cheese, while a rival producer's two packs sit in the dim bottom corner. Generic packaging, no real brand names or logos, no readable text, no people.",
+      "aspect": "3:4",
+      "note": "AI original (confirmed by author). ps4_solution deck, shelf-space question (generic stand-in for Tine/Rema)."
+    },
+    "negligent_auditor.png": {
+      "prompt": "A flat-style editorial cartoon of a careless auditor: a bored accountant leaning back with feet up on the desk, mindlessly rubber-stamping a tall stack of financial reports without looking, distracted by a phone, coffee mug and an unused magnifying glass on the desk, loose papers sliding off. Clean vector look, simple muted office background. No readable text, no real logos or brand names, not a real person.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT), cartoon style. negligence + review decks (\"Auditors Are Only Liable If They Are Negligent\"). Replaced an un-free stock photo (same filename)."
+    },
+    "ch14/ai_airbnb_neighbours.png": {
+      "prompt": "Photo-real night view of an apartment building from outside: a lively party with string lights and guests with suitcases in one lit unit, while next door a couple sit up in bed unable to sleep, hands to their heads. A short-let noise-nuisance externality between neighbours.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "ch14/ai_commercial_lease_negotiation.png": {
+      "prompt": "Photo-real scene of two businesspeople at a table reviewing and signing paperwork with a laptop between them, a city street through the window at dusk. Negotiating a commercial lease.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "ch14/ai_cover_oslo.png": {
+      "prompt": "Stylised illustration of the Oslo waterfront skyline with modern apartment blocks and the Opera House, a red arrow rising across the sky. Cover image for rising housing costs.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "ch14/ai_equal_firms_deal.png": {
+      "prompt": "Photo-real scene of two executives, a woman and a man, shaking hands across a boardroom table with the Oslo harbour skyline behind. A deal between two equally-matched parties. Generic faces, not real people.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "ch14/ai_locked_in_family.png": {
+      "prompt": "Flat-style illustration of a family in a living room full of moving boxes: young children playing on the floor while a worried parent sits reading a letter. A financially locked-in household.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "ch14/ai_roeggen_pensioner_bank.png": {
+      "prompt": "Flat-style illustration of an elderly man seated across a desk from a bank adviser showing him a glossy brochure in a modern office. A pensioner sold a complex financial product (Roeggen).",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; limits_private_ordering deck."
+    },
+    "factory-coowned.png": {
+      "prompt": "Toy-like 3D render of a single factory production line (press, mill and packer on one conveyor) with three workers standing together in the middle and a single shared key/ownership marker above. Co-owned production stages.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; corp-gov deck."
+    },
+    "factory-three-owners.png": {
+      "prompt": "Toy-like 3D render of a factory production line split into three stages (press, mill, packer), each with its own worker and its own key/ownership marker. Separately-owned production stages.",
+      "aspect": "16:9",
+      "note": "Prompt reconstructed by Claude (generated externally; verbatim prompt not recorded). AI original; corp-gov deck."
+    },
+    "ai_exam_prep-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the ai_exam_prep deck."
+    },
+    "competition-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the competition deck."
+    },
+    "contracts-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the clauses deck."
+    },
+    "corp-gov-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the corp-gov deck."
+    },
+    "distress-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the debt-and-distress deck."
+    },
+    "empire-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the controlling-owner deck."
+    },
+    "ps2-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the ps2 deck."
+    },
+    "ps4-solution-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the ps4 deck."
+    },
+    "review-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generated full-bleed cover image for the review deck."
+    },
+    "culpa.png": {
+      "prompt": "A flat-style cartoon of a careless driver reading a newspaper spread open over the steering wheel while driving a small car down a road, oblivious to what's ahead. Side view, driver visible through the side window, horizontal speed lines, spinning wheels and a blurred background to show speed. Clean vector look, bold outlines, simple background, light humorous tone. Conveys fault/negligence. No readable text, no real logos or brand names, not a real person.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT), cartoon. negligence + review decks. Replaced a third-party stock clip-art image (same filename)."
+    },
+    "fine.png": {
+      "prompt": "A flat-style cartoon of a police officer in a hi-vis vest writing a ticket beside a blue car stopped at the roadside, the glum driver waiting at the wheel. Clean vector look, bold outlines, simple street background, light humorous tone. Conveys a fine / monetary penalty. No readable text, no real insignia or logos, not a real person.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT), cartoon. wirecard deck. Replaced a third-party stock clip-art image (same filename)."
+    },
+    "police_thief.png": {
+      "prompt": "A flat-style cartoon of a fleeing masked bank robber mid-run, clutching a bulging money bag in one hand and a handgun held down at his side in the other, glancing back at a pursuing police officer; both running with speed lines, a bank building behind. The gun signals he is armed but is not pointed at anyone and not being fired. Clean vector look, bold outlines, simple background, light humorous tone. No readable text, no real insignia or logos, not a real person.",
+      "aspect": "16:9",
+      "note": "Generated Jan 2027 (ChatGPT), cartoon. wirecard deck (marginal-deterrence slide: armed robber willing to escalate). Replaced a third-party stock clip-art image (same filename)."
+    },
+    "lyspaere.png": {
+      "prompt": "A glowing yellow light bulb with a bold dark outline, visible filament and radiating rays, on a transparent background (idea / a new way of thinking).",
+      "aspect": "transparent",
+      "note": "AI original (shared with rettsokonomi). intro + review decks. Replaced a third-party stock bulb icon (lyspære.png)."
+    },
+    "build/pwa/book-cover.jpg": {
+      "aspect": "3:4",
+      "note": "AI-generated course book/app cover (ChatGPT). Scales of justice over a glass-tower financial skyline, with a magnifying glass and coin stacks. Not a slide-deck image and not a third-party book cover — the course's own AI cover art. Verbatim generation prompt not recorded. Master image: build/pwa/book-cover-wide.jpg, build/pwa/book-cover-phone.jpg, and the generated build/pwa/ icons + splash screens are crops/downscales of it."
+    },
+    "build/pwa/book-cover-wide.jpg": {
+      "aspect": "3:2",
+      "note": "AI-generated course cover (ChatGPT) — landscape/wide crop of build/pwa/book-cover.jpg (same art)."
+    },
+    "build/pwa/book-cover-phone.jpg": {
+      "aspect": "3:4",
+      "note": "AI-generated course cover (ChatGPT) — portrait/phone crop of build/pwa/book-cover.jpg (same art)."
+    },
+    "coasean-economy.png": {
+      "prompt": "An isometric panorama of a complex modern economy: a car-assembly factory, a logistics warehouse, a container port, a high-rise construction site, office towers, a research lab, a fishing harbour, a quarry, a lumber yard, a power plant, wind turbines, farms, rail, highways and an airport — joint operations and solo producers alike. (Prompt reconstructed by Claude from the slide's aria-label.)",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Coasean-benchmark economy panorama — corp-gov deck cover background."
+    },
+    "usedcardealer.jpg": {
+      "prompt": "A confident used-car salesman standing in a used-car dealership, rows of second-hand cars behind him — illustrating the market for lemons / adverse selection. (Prompt reconstructed by Claude; dHash-confirmed identical to the ChatGPT original.)",
+      "aspect": "16:9",
+      "note": "Generated Dec 2026 (ChatGPT). Used-car / lemons-market example (review deck)."
+    },
+    "auditor_precaution.jpg": {
+      "prompt": "A Black woman auditor working carefully and attentively at a desk in a bright, modern office, reviewing a printed financial statement with a pen in hand while cross-checking figures on a laptop; a calculator and neatly stacked papers beside her. Calm, diligent, meticulous — conveying care and precaution. Professional attire, soft daylight, shallow depth of field, realistic photographic style. No readable text, no real company names/logos, not a recognizable person.",
+      "aspect": "2:1",
+      "note": "Generated Jan 2027 (ChatGPT). Careful/diligent auditor (precaution-taking least-cost avoider) — negligence + tort decks. Replaced a third-party stock photo (auditor_precaution.png -> .jpg)."
+    },
+    "rig-choice-diptych.jpg": {
+      "prompt": "A two-panel image of the same semi-submersible rig, left laid up and unlit in a calm fjord (cold-stack), right lit and crewed with a supply vessel alongside (warm-stack).",
+      "aspect": "varies",
+      "note": "AI-generated (Henrik, Oct rig-* batch; confirmed 2027-01-01). Unlabeled twin of rig-choice-diptych-labeled.jpg; not displayed on any slide. Was mis-filed as a third-party press-photo diptych and wrongly archived to the private repo."
+    }
+  }
+}

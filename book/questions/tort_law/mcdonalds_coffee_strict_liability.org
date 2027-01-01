@@ -1,0 +1,40 @@
+#+ATTR_HTML: :data-question-id tort-law-eq5
+#+begin_examquestion
+#+EXAM_TITLE: McDonald's Coffee Strict Liability
+#+PROPERTY: chapter 12
+#+PROPERTY: source Problem Set 2, Question 3b
+#+PROPERTY: points 10
+
+Stella Liebeck, a 79-year-old US woman, suffered third-degree burns when she accidentally spilled coffee in her lap after purchasing it from a McDonald's restaurant in 1992. She was hospitalized for eight days followed by two years of medical treatment. Liebeck sought to settle with McDonald's for $20,000 to cover her medical expenses. When McDonald's refused, Liebeck's attorney filed suit accusing McDonald's of gross negligence.
+
+Liebeck's attorneys argued that, at 180-190 °F (82-88 °C), McDonald's coffee was defective, and more likely to cause serious injury than coffee served at any other establishment.
+
+Assume McDonald's had strict liability for any harm caused by their coffee. Would that be a good rule? Why/why not? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use both the Legal Incentives Model and Cost–Benefit Analysis. The core of the analysis is to identify how strict liability shifts expected costs of spills and burns between McDonald’s and customers, and therefore which party has incentives to take precaution. Good answers make clear that “perfect compensation” can weaken the victim’s incentive to avoid the accident (because the victim is made whole ex post), which can increase the number of spill incidents relative to the socially optimal level when victims can reduce risk at low cost. The best answers connect this incentive effect to the facts (hot coffee carried in cars, cups in laps) and then evaluate the rule by weighing changes in real accident costs against changes in precaution behavior.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is a strict liability rule under which McDonald’s must pay for any harm caused by its coffee. The relevant counterfactual is a rule without strict liability (e.g., a fault-based regime) where customers bear more of the accident loss unless McDonald’s is negligent.
+
+*Incentives and behavioral responses*
+Under strict liability, the victim’s monetary loss from an accident is shifted to McDonald’s through damages. Use the Legal Incentives Model logic: the customer’s expected “sanction” from being careless is reduced because the damages payment offsets the harm.
+
+Using the numbers in the prompt: suppose McDonald’s must pay \(S=\$1{,}000{,}000\) whenever a customer suffers a third-degree burn, and this amount perfectly compensates the customer. Then the customer is (by assumption) indifferent between (i) getting a third-degree burn and receiving \(\$1{,}000{,}000\), and (ii) not getting burned. If the customer is indifferent, the customer has little or no incentive to take precautions to avoid spilling hot coffee (e.g., not driving with the cup in their lap, using cup holders, waiting to open the lid, driving more carefully). In other words, strict liability creates “victim moral hazard”: customers may act more recklessly because they expect to be made whole if the bad outcome occurs. That increases the probability of spills and burns and therefore produces too many accidents relative to the socially optimal level.
+
+*Real costs and benefits*
+- *Precaution costs by McDonald’s (temperature, cup design, warnings):* strict liability increases McDonald’s incentive to reduce accident risk by changing coffee temperature or packaging, which can reduce expected harm.
+- *Precaution costs by customers (handling and driving behavior):* strict liability weakens customers’ incentives to take care, which reduces customer precaution and raises accident risk.
+- *Expected accident harm (medical treatment, pain, time lost, long-term injury):* if customer precaution falls enough, the expected number of severe burns rises, increasing real harm even if McDonald’s pays money afterward.
+- *Administrative and dispute-resolution costs (claims, litigation, settlement effort):* strict liability can increase the volume of claims and disputes because payment does not hinge on proving fault, which can raise real legal-system costs.
+
+The \(\$1{,}000{,}000\) damages payment is a transfer (from McDonald’s to the customer), not a real resource cost. But it matters for behavior: if it “perfectly compensates,” it can eliminate the customer’s private downside from accidents and thereby increase risky handling.
+
+*Conditional conclusion*
+A strict liability rule for coffee-spill burns is not a good rule if (as in the sketch) damages effectively make victims whole and customers can cheaply reduce the probability of spills. In that case, strict liability undermines victims’ incentives to avoid accidents and leads to too many spill incidents compared to the socially optimal level. The conclusion could change if customer precaution is largely ineffective (so victim moral hazard is small) and McDonald’s is the low-cost avoider (e.g., it can greatly reduce burn severity through temperature or packaging at low cost). Then strict liability may better internalize expected harm and improve safety.
+#+end_examplesolution
+#+end_examquestion

@@ -1,0 +1,249 @@
+#+TITLE: Example Solution Structure Template
+#+LANGUAGE: en
+#+OPTIONS: toc:nil num:nil
+
+* Purpose
+
+This file defines *guiding structures* for *example solutions* used in:
+- Standalone question bank files (=book/questions/=)
+- End-of-chapter exam questions in application chapters
+
+The goal is to make the underlying *economic reasoning patterns* explicit and reusable,
+while avoiding rigid or mechanical answer formats.
+
+The structures defined here are *pedagogical scaffolding*:
+- They make economic logic visible for students
+- They help authors (and AI assistants) maintain consistency across solutions
+- They are *not* mandatory formatting for student exam answers
+
+Example solutions may be more structured than student answers. Students are evaluated
+on reasoning, not on whether they reproduce headings.
+
+---
+
+* Core reasoning grammar
+
+Across the book, strong answers typically involve the following logical moves:
+
+1. *Identify the relevant situation or decision problem*
+2. *Identify the relevant actors and decision margin*
+3. *Explain the economic mechanism linking rules or actions to behavior and outcomes*
+4. *Identify the main real costs and benefits (and what determines their magnitude)*
+5. *State the assumptions or constraints that matter for the conclusion*
+6. *Draw a conditional conclusion*
+
+This grammar describes *how to think*, not a required heading structure.
+Different questions activate different subsets of these moves.
+
+---
+
+* Question types and when structure helps
+
+Exam and problem-set questions in this course fall into three broad types:
+
+1. *Legal rules, institutions, and interpretation*
+2. *Ex ante incentive design (contracts and governance)*
+3. *Private behavior under legal incentives*
+
+Templates are most useful for *Type 1* and *Type 2* questions, where evaluation
+or design is the central task.
+
+*Type 3 questions* (strategic behavior under given legal rules) generally do *not*
+lend themselves to fixed heading structures. For such questions, example solutions
+should follow the logic of the decision problem rather than a predefined template.
+
+---
+
+* Canonical section library (single source of truth)
+
+This section defines the complete list of allowable section headings and their
+default ordering.
+
+If an example solution uses headings, they must be chosen from the list below
+and used *verbatim*. Do not invent new heading names.
+
+Not all sections need to be used. Most example solutions should use only a
+subsequence of this list (often 2–5 sections), preserving the order shown (with one
+documented exception for intervention-in-contract questions — see Assembly rules).
+
+*Object and counterfactual*
+[State what is being evaluated or decided (a rule, clause, policy, action, strategy),
+and the relevant baseline/counterfactual it is compared to.]
+
+*Actors and decision margin*
+[Identify the key actors and which margin(s) change (care, effort, compliance, entry,
+investment, delay, settlement choice, etc.).]
+
+*Incentives and behavioral responses*
+[Explain how the object (rule/clause/action) changes incentives and therefore behavior.
+Use course logic (including expected-value reasoning) and tie the mechanism to the facts.]
+
+*Real costs and benefits*
+[List the relevant *real resource* costs and benefits as a bullet list of distinct
+categories. Each bullet should name one category (e.g., public monitoring costs,
+private compliance/precaution costs, expected harm, misallocation of resources).
+Do *not* list transfers (e.g., fines, damages, taxes, or price changes — a price
+is a transfer between buyer and seller, not a real resource cost)
+or abstract terms (e.g., “trust”) as costs or benefits.
+
+If abstract concepts matter (e.g., trust, reputation, integrity), translate them
+into the underlying real effects they generate (such as worse allocation of capital,
+higher financing costs, delayed transactions, or wasted resources).
+
+For each category, briefly state how the object under analysis changes it relative
+to the baseline (increase/decrease; why).
+
+After the bullet list, add a short paragraph discussing—where
+relevant—whether the induced changes in costs are likely to be larger
+or smaller than the induced changes in benefits, and why (e.g.,
+because one party can reduce the cost more cheaply than another)
+
+If transfers are relevant for incentives, mention them *after* the list and note
+explicitly that they are not counted as real resource costs or benefits.
+
+For Type 1 and Type 2 questions, this section is mandatory.]
+
+*Verifiability and enforcement*
+[Assess whether the behavior that matters is observable/verifiable and enforceable.
+If the reasoning relies on detection probability \(p\), state why changing \(p\) is costly
+or limited in this setting.]
+
+*Asymmetric information and signaling*
+[Use only when hidden *type* (not merely hidden action) is central and the point is
+substantial — otherwise keep a one-line mention in *Incentives and behavioral
+responses*. When a party's quality or intentions are unobservable, explain how the
+choice at issue screens or signals the type, and classify the effect: a *real*
+surplus effect if it changes whether an efficient deal/structure happens or forces
+costly signaling, versus a *merely distributional* one (better terms for the same
+outcome). Most natural in contract-clause and corporate-governance questions.]
+
+*Bargaining and settlement*
+[If bargaining is central, state outside options, key frictions, and how procedure or
+credible threats shift bargaining power and the likely outcome.]
+
+*Transaction costs and private ordering*
+[If private ordering is feasible, state which transaction costs matter (information, bargaining,
+enforcement) and how they affect the Coasean benchmark.]
+
+*Market power and competitive constraints*
+[If market structure matters, state the competitive benchmark, relevant constraints, and how
+market power changes incentives and outcomes.]
+
+*Conditional conclusion*
+[State what the analysis implies (as conditions or a decision rule), not a categorical verdict.
+Name 1–3 key assumptions/constraints, and briefly explain how changing one of them would
+change the implication.]
+
+---
+
+* Assembly rules
+
+This section defines the rules for which sections to use, when to use them,
+and in which order. The goal is to discipline reasoning without forcing a rigid format.
+
+** Default assemblies (by question type)
+
+- /Type 1 and Type 2 (evaluation/design questions):/ Example solutions MUST use Cost–Benefit Analysis. For Type 1 questions involving
+intervention in freedom of contract, this analysis should be structured around the
+*Coasean benchmark*, treating consent as evidence of efficiency unless
+transaction costs, information problems, missing affected parties, or distorted choice
+undermine its informational value. Such solutions MUST include the following sections:
+  - *Object and counterfactual*
+  - *Incentives and behavioral responses*
+  - *Real costs and benefits*
+  - *Conditional conclusion*
+
+  Add other canonical sections only when triggered by the question or by the reasoning.
+
+  For Type 1 questions that evaluate /intervention in freedom of contract/, the
+  private-ordering justification naturally precedes the cost accounting: in such
+  solutions *Transaction costs and private ordering* MAY appear before *Real costs and
+  benefits*, departing from the default order, so the reason for overriding the contract
+  is established before its costs are weighed. This is a permitted option, not a
+  requirement — order each solution by what its reasoning makes natural, and existing
+  solutions that follow the default order need not change.
+
+- /Type 3 (private behavior under legal incentives):/
+  Do not impose a fixed structure. By default:
+  - make the decision problem and baseline clear early (with or without headings), and
+  - end with *Conditional conclusion*.
+
+  Use canonical headings only when they add value or when a trigger makes them necessary.
+
+** Trigger rules (mandatory if triggered)
+
+If any trigger applies, the corresponding section must appear (using the exact heading).
+
+- /Enforcement / detection trigger → Verifiability and enforcement/:
+  If the reasoning relies on monitoring, audits, inspections, proof, standards, enforcement,
+  or detection probability \(p\), include *Verifiability and enforcement*.
+
+- /Bargaining / litigation trigger → Bargaining and settlement/:
+  If the question concerns suing, settling, bargaining power, delay, procedural rules,
+  or credible threats, include *Bargaining and settlement*.
+
+- /Coase / private ordering trigger → Transaction costs and private ordering/:
+  If the reasoning invokes Coasean logic, renegotiation, contracting around a rule, or
+  private ordering feasibility, include *Transaction costs and private ordering*.
+
+- /Market structure trigger → Market power and competitive constraints/:
+  If the reasoning invokes dominance, entry, substitution, competitive pressure, market
+  definition, or unilateral effects, include *Market power and competitive constraints*.
+
+- /Hidden-type / signaling trigger → Asymmetric information and signaling/:
+  If a party's quality or intentions are unobservable and the choice at issue screens
+  or signals that type in a substantial way (most often in contract-clause and
+  corporate-governance questions), include *Asymmetric information and signaling*. A
+  one-line mention stays in *Incentives and behavioral responses*.
+
+** When to use minimal structure
+
+Some questions—especially /Type 3 questions/ involving private strategic behavior
+(e.g. whether to sue, settle, comply, renegotiate, delay, or invest)—could work best
+with minimal structure.
+
+For such questions:
+- Do not mechanically apply the Type 1/2 default assembly.
+- Let structure follow the logic of the decision or interaction.
+- Use canonical headings only when they add value or when a trigger makes them necessary.
+
+* Usage rules for authors and AI assistants
+
+- Use the section library as the /only/ source of allowable section headings.
+- For Type 1 and Type 2 questions, use the minimal core by default and add triggered sections.
+- For Type 3 questions, keep structure minimal and add only triggered sections.
+- If a framework is named in the opening sentence of an example solution, the solution must
+  include at least one explicit mechanism sentence that applies that framework to the prompt.
+- Prioritize /mechanism, incentives, and trade-offs/ over completeness or form.
+
+The purpose of structure is to /discipline reasoning/, not to standardize prose.
+
+---
+
+* Block usage and formatting in Org files
+
+Use the following block for example solutions:
+
+=#+begin_examplesolution=
+=#+end_examplesolution=
+
+Section headings *within* an example solution must use org-mode bold text:
+
+=*Heading*=
+
+⚠️ *Do NOT use Org headings (=****=) inside an =examquestion= block.*
+Org headings break special block processing and may cause literal syntax to appear
+in the exported output.
+
+---
+
+* Compatibility with the Foundations Toolkit
+
+This template defines *structure only*.
+It introduces no new theory or notation.
+
+All substantive analysis must remain consistent with:
+- the Foundations Toolkit,
+- the repository’s consistency-first philosophy,
+- and the pedagogical principles in =workflow/interaction_principles.org=.
+

@@ -1,0 +1,67 @@
+#+TITLE: AI Usage Guide
+#+DATE: [Academic Year]
+
+This guide documents how AI tools are used in course development and delivery.
+
+* Directory structure
+
+| Directory              | Purpose                                                    |
+|------------------------+------------------------------------------------------------|
+| =ai/qc/=               | Quality control pipeline (THE way to check chapters)       |
+| =ai/prompts/=          | Source prompts: solution generator, feedback               |
+| =ai/dist/=             | Generated prompts (output of =build_prompts.py=)           |
+| =ai/scripts/=          | Python scripts for feedback and QC pipelines               |
+| =ai/schema/=           | JSON schemas for structured output                         |
+| =ai/retrieval_summaries/= | Book summary for AI context (used by QC redundancy)     |
+| =ai/notebooklm/=       | Context documents for NotebookLM workspace                 |
+
+* Prompt architecture
+
+** Solution generator
+
+=ai/prompts/solution_generator.md= — System prompt for generating example solutions
+and "What a Good Answer Includes" boxes. Used with Custom GPT or API.
+
+** Feedback system
+
+Feedback prompts are modular:
+
+- =ai/prompts/feedback_core.md= — Shared content (role, rubric, CBA checklist)
+- =ai/prompts/feedback_output_json.md= — JSON output format (for API pipeline)
+- =ai/prompts/feedback_output_text.md= — Text output format (for Custom GPT UI)
+
+Run =python ai/scripts/build_prompts.py= to assemble into:
+
+- =ai/dist/feedback_api_prompt.md= — core + JSON prompt (legacy; the live path is the =/feedback= skill)
+- =ai/dist/feedback_ui_prompt.md= — core + text prompt (legacy)
+
+** Quality Control Pipeline
+
+*All chapter quality checks are Claude-native — run the =/qc= skill*. It runs =build/lint_book.py= then checks the chapter against the rubrics in
+=ai/qc/rubrics/= (one Claude agent per rubric), reporting findings by severity.
+
+* NotebookLM workspace
+
+A NotebookLM workspace is used with course materials to provide an AI-assisted
+study environment. The following documents are uploaded alongside course content
+to guide NotebookLM's behavior:
+
+- =ai/notebooklm/how_to_use_notebooklm.md= — Context about course purpose, exam
+  expectations, and appropriate notebook usage
+- =ai/notebooklm/notes_on_past_exams.md= — Guidance on how past exams and
+  solutions should be interpreted
+
+* Feedback pipeline
+
+Per-student feedback is Claude-native — run the =/feedback= skill. Claude
+writes the feedback in-context; deterministic scripts do only extraction + HTML + slides:
+
+#+begin_src bash
+# Extract submissions to CSV (then the /feedback skill writes the feedback)
+python ai/scripts/prepare_feedback_csv.py \
+    --submissions-dir path/to/submissions/ \
+    --config config.json \
+    --output feedback_input.csv
+#+end_src
+
+=render_feedback_html.py= builds the feedback HTML.

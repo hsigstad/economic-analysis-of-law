@@ -1,0 +1,535 @@
+Economic activity often involves situations where firms or individuals can obtain
+private gains by taking actions that expose others to risk or impose costs on
+them. These actions range from underinvestment in safety and compliance to
+strategic misconduct such as fraud, insider trading, corruption, and money
+laundering. In many cases, the private benefits of such behavior are immediate,
+while the costs are diffuse, delayed, or borne by others.
+
+From a business perspective, decisions about precaution, disclosure, compliance,
+and monitoring involve weighing costs against expected legal and reputational
+risks. Left unchecked, it may be privately rational to take excessive risks or to
+engage in misconduct even when this leads to socially inefficient outcomes.
+
+Legal and non-legal institutions respond to these problems by altering incentives
+through sanctions that increase the expected cost of harmful behavior. For firms,
+these sanctions are an integral part of risk management and strategic
+decision-making. They include formal legal sanctions, such as civil liability and
+criminal punishment, as well as informal mechanisms like reputational damage,
+loss of business relationships, and exclusion from markets.
+
+#+begin_quote
+As discussed in the Foundations chapter on self-enforcement,
+non-legal sanctions can be powerful when information about past behavior is
+available and future interaction is valuable. When these conditions fail, legal
+sanctions play a central role in deterring harmful behavior and supporting
+cooperation.
+#+end_quote
+
+Understanding how sanctions affect behavior is therefore essential for deciding
+how much to invest in compliance, safety, and monitoring, and for predicting how
+others are likely to behave.
+
+The chapters in this part study how civil and criminal sanctions affect behavior,
+precaution, and deterrence when private ordering and social enforcement are
+insufficient. Throughout, students should keep in mind that legal sanctions often
+operate on top of reputational and relational mechanisms discussed in the
+Foundations chapter, and that the effectiveness of law depends in part on how
+these mechanisms interact in practice.
+
+** Criminal Law
+:PROPERTIES:
+:CUSTOM_ID: criminal-law
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#legal-incentives-model][Legal Incentives Model]]
+- [[#self-enforcement][Self-Enforcement]]
+
+*Learning goal:*
+apply the Legal Incentives Model to analyze how criminal sanctions affect behavior and how enforcement strategies should be designed to deter harmful conduct.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+
+- Why is conduct X a crime?
+- How can harmful conduct X most effectively be addressed?
+- How can firms through compliance avoid engaging in crime X?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id lim-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: According to the Legal Incentives Model, an actor will take an action when:
+
+#+OPTION: a
+The private benefit (B) exceeds the sanction (S)
+
+#+OPTION: b
+The probability of sanction (p) is low enough
+
+#+OPTION: c :correct t
+The private benefit (B) exceeds the expected sanction (pS)
+
+#+OPTION: d
+The sanction (S) is less than the benefit (B)
+
+#+CORRECT_EXPLANATION:
+Correct! The decision rule is B > pS. An actor compares the private benefit to the expected sanction (probability × sanction), not just the sanction itself. This is why both the size of sanctions and the probability of detection matter.
+
+#+INCORRECT_EXPLANATION:
+Not quite. Remember, the actor compares private benefit (B) to the expected sanction, which is the probability of being caught (p) multiplied by the sanction if caught (S). Review the decision rule: an action is taken when B > pS.
+#+end_activationquestion
+
+Well-functioning markets depend on trust, transparency, and fair competition.
+Practices such as fraud, insider trading, corruption, and money laundering distort
+market outcomes, undermine confidence, and allocate resources inefficiently.
+Criminal law plays a central role in preventing such conduct.
+
+From a business perspective, criminal law shapes the environment in which firms
+operate. It affects how markets are regulated, how compliance systems are
+designed, and how firms organize monitoring, reporting, and internal controls.
+Effective criminal enforcement makes honest behavior sustainable by ensuring
+that misconduct does not pay, while poorly designed enforcement can create
+distortions, uncertainty, and excessive compliance costs.
+
+From a public perspective, criminal law raises fundamental questions about how
+to deter intentional misconduct, how to allocate enforcement resources, and how
+to design sanctions that discourage harmful behavior without imposing unnecessary
+costs.
+
+This chapter uses economic reasoning to study criminal law as a tool for market
+governance. The focus is on how enforcement strategies, sanctions, and compliance
+incentives can be designed to reduce harmful conduct, support well-functioning
+markets, and align private incentives with social objectives.
+
+*** Criminal Law as an Application of the Legal Incentives Model
+
+Criminal law is a direct application of the Legal Incentives Model introduced in
+the Foundations Toolkit. The same core logic applies: individuals choose behavior
+by comparing private benefits against expected legal consequences.
+
+In the criminal law context:
+- Private benefit \(B\) = gain from the criminal act (money, advantage, avoided costs)
+- Probability \(p\) = likelihood of detection, prosecution, and conviction
+- Sanction \(S\) = *punishment* (/straff/) if convicted (*fine* (/bot/), *imprisonment* (/fengselsstraff/), other penalties)
+
+An individual commits a crime if and only if the private benefit exceeds the
+expected sanction:
+
+\[ B > pS \]
+
+This is exactly the baseline Legal Incentives Model. The institutional context
+differs—criminal law uses public enforcement and can impose imprisonment—but the
+incentive logic is identical to other applications.
+
+*** Criminal Law as a System of Sanctions
+
+Criminal law is one way in which the legal system seeks to deter harmful
+behavior. Like other areas of law, it works by changing incentives: individuals
+who consider engaging in harmful acts must take into account the expected legal
+consequences of their actions.
+
+From an economic perspective, criminal law can be understood as a system of
+sanctions backed by public enforcement. The defining features of criminal law are
+not the moral language it employs, but its institutional design. Sanctions are
+imposed by the state rather than by private parties, enforcement is carried out
+by public authorities, and punishment may include non-monetary penalties such as
+imprisonment.
+
+This chapter analyzes criminal law using the baseline Legal Incentives Model.
+The focus is not on doctrine, but on how criminal sanctions affect behavior.
+
+While criminal law enforcement typically emphasizes detection probability (p) and punishment severity (S), the law also operates by reducing private benefits from crime (B). Anti-money laundering (AML) regulation illustrates this logic. Criminals with illegal proceeds must pay money launderers to convert those funds into usable form. AML laws—by criminalizing laundering and imposing sanctions on launderers—increase the fees launderers charge to compensate for their legal risk. A criminal who steals one million kroner may retain only a fraction after paying launderers' fees. By making it costly to use criminal proceeds, AML laws reduce the net benefit from the underlying crime, complementing traditional enforcement through detection and punishment.
+
+*** The Economic Model of Crime and Deterrence
+
+Consider an individual who must decide whether to engage in a criminal act.
+
+The criminal act generates a private benefit \(B\), which may include:
+- Monetary gain (theft, fraud, embezzlement)
+- Avoided costs (tax evasion, regulatory non-compliance)
+
+If the act is detected and prosecuted, the individual faces a sanction \(S\),
+which may include:
+- Monetary fines
+- Imprisonment
+- Loss of professional licenses or future opportunities
+- Reputational harm
+
+The probability that the sanction is imposed is \(p\), which reflects:
+- Detection (monitoring, auditing, investigation)
+- Prosecution decisions
+- Conviction (evidence, proof standards, court outcomes)
+
+**** The decision to commit a crime
+
+The individual chooses whether to commit the crime by comparing the private
+benefit against the expected sanction.
+
+Expected payoff from crime: \(B - pS\)
+
+Expected payoff from not committing crime: 0 (normalized)
+
+The individual commits the crime if and only if:
+
+\[ B > pS \]
+
+That is, when the private benefit exceeds the expected sanction.
+
+**** Connection to the baseline Legal Incentives Model
+
+This is precisely the baseline model from Chapter 6:
+- Private benefit from harmful action = \(B\)
+- Probability of sanction = \(p\)
+- Magnitude of sanction = \(S\)
+- Decision rule: engage if \(B > pS\)
+
+The only difference is institutional: criminal law uses public enforcement and
+can impose imprisonment, whereas tort law uses private enforcement and
+compensatory damages. The incentive logic is identical.
+
+**** Example: The Wirecard fraud
+
+Take the Wirecard case used in the lectures. A senior executive can embezzle
+\(B = 1{,}000{,}000\) (one million euros) through accounting fraud.
+
+The probability that the fraud is detected and sanctioned is \(p = 0.05\):
+accounting fraud is hard to uncover and prosecution requires strong evidence.
+
+If caught, the sanction is a fine of \(S = 10{,}000{,}000\)—ten times the amount
+embezzled, standing in for fines, imprisonment, and reputational loss.
+
+Expected sanction: \(pS = 0.05 \times 10{,}000{,}000 = 500{,}000\).
+
+The executive embezzles if \(B > pS\), that is, if \(1{,}000{,}000 > 500{,}000\).
+Fraud is privately rational despite the large nominal sanction, because the
+probability of being caught is low.
+
+This calculation treats the executive as risk-neutral. The risk of a large
+loss—the €10 million fine—can deter a sufficiently risk-averse executive even
+when the expected payoff is positive (see [[#risk-aversion][Risk aversion]]).
+
+*** The Deterrence Tradeoff: Detection versus Punishment
+
+Criminal behavior becomes less attractive when either the probability of
+detection \(p\) or the severity of punishment \(S\) rises, because both increase
+the expected sanction \(pS\). This raises a design question: to reach a given
+level of deterrence, should society rely on detection or on punishment?
+
+The two are substitutes. To achieve a given expected sanction \(pS\):
+- A higher probability \(p\) allows for lower sanctions \(S\)
+- A lower probability \(p\) requires harsher sanctions \(S\)
+
+For example, to achieve \(pS = 100{,}000\):
+- High detection: \(p = 0.50\), \(S = 200{,}000\)
+- Low detection: \(p = 0.10\), \(S = 1{,}000{,}000\)
+
+Both combinations yield the same expected sanction and therefore the same
+deterrent effect.
+
+But the two levers differ sharply in cost. Raising \(p\) is expensive: it
+requires resources for policing, monitoring, investigation, and prosecution.
+Raising the nominal fine \(S\) costs almost nothing—the state simply writes a
+larger number into the statute. This asymmetry leads to a famous conclusion.
+
+**** Becker's argument
+
+Gary Becker (1968) observed that, if sanctions can be raised for free, the
+cheapest way to deter crime is to combine a very high sanction \(S\) with a very
+low probability of detection \(p\). Since deterrence depends only on the product
+\(pS\), society can hold deterrence fixed while shrinking the expensive lever
+(\(p\)) and expanding the cheap one (\(S\)):
+
+#+begin_quote
+It is optimal to impose a very high fine at a very low probability of detection.
+#+end_quote
+
+Taken at face value, Becker's logic suggests society should spend almost nothing
+on detection and rely on enormous fines. The remainder of this section asks why
+real legal systems do not do this. Two limits stand in the way: fines cannot be
+made arbitrarily large, and neither can punishment.
+
+*** Why Fines Cannot Be Made Arbitrarily Large
+
+Fines are, in principle, an attractive sanction. They are easy to administer, can
+be scaled to the offense, and—crucially—impose essentially no social cost. A fine
+is a *transfer*: the offender loses the money, the state gains it, and nothing
+real is destroyed.
+
+#+begin_quote
+| Cost                | Benefit               |
+|---------------------+-----------------------|
+| Offender loses €100 | The state gains €100  |
+
+Net social cost: €0.
+#+end_quote
+
+This is what makes Becker's argument tempting: raising a fine is close to
+costless, so why not raise it without limit?
+
+**** Judgment-proof offenders
+
+The problem is that most offenders cannot pay very large fines. If an offender's
+wealth is \(W\), the maximum fine that can actually be collected is \(S_{max} =
+W\), no matter how high the nominal fine is set.
+
+Once the nominal fine exceeds \(W\), raising it further adds nothing to
+deterrence. An offender with \(W = 50{,}000\) cannot pay a fine of \(500{,}000\).
+Setting the fine at \(500{,}000\) deters exactly as much as setting it at
+\(50{,}000\), because in both cases the most that can be taken is \(50{,}000\).
+
+Becker's "huge fine, tiny probability" therefore collapses for the crimes that
+matter most: serious offenses whose efficient sanction far exceeds any offender's
+wealth. When fines run out, deterrence requires a sanction that does not depend
+on the offender's ability to pay.
+
+*** Imprisonment
+
+Imprisonment is the sanction society turns to when fines are insufficient. Its
+economic role is precisely to impose costs that can exceed an offender's wealth,
+making deterrence possible where monetary sanctions fail. It does so through loss
+of liberty, foregone earnings during incarceration, reduced future earnings, and
+personal suffering—burdens that do not depend on the offender having assets to
+seize.
+
+**** Imprisonment has real social costs
+
+Unlike a fine, imprisonment is not a transfer. The offender suffers, but no one
+gains a corresponding amount. The resources spent on prisons and the output lost
+while the offender is incarcerated are simply destroyed.
+
+#+begin_quote
+| Cost                 | Benefit |
+|----------------------+---------|
+| Prison operation     | —       |
+| Incapacitation costs | —       |
+#+end_quote
+
+Because punishment now carries a genuine social cost, the choice of \(p\) and
+\(S\) is no longer a free lunch. Yet Becker's logic still pushes in the same
+direction: if all that matters is the total quantity of punishment, long
+sentences at low detection probabilities look cheapest. Ten years at a 10%
+detection probability delivers the same expected sentence as one year at 100%,
+but requires far less spending on policing—so, restated for prison, Becker's rule
+becomes "impose long sentences and spend less on detection."
+
+**** Other non-monetary sanctions
+
+Between fines and imprisonment lie sanctions that raise the cost of wrongdoing by
+reducing an offender's future opportunities:
+- Loss of professional licenses (lawyers, doctors, accountants)
+- Exclusion from certain industries (finance, securities trading)
+- Restrictions on future activity (supervised release, probation conditions)
+- Reputational harm (criminal record, public disclosure)
+
+These impose costs without the social expense of incarceration, and are often
+central to deterring white-collar offenders.
+
+*** The Limits of Severe Punishment: Marginal Deterrence
+
+If imprisonment lets society impose almost any level of punishment, why not
+follow Becker all the way and threaten enormous sentences at very low detection
+probabilities? A second limit blocks this: punishment cannot rise without regard
+to the severity of the crime.
+
+Suppose bank robbery carried life imprisonment. A robber who is discovered mid-crime
+faces the maximum sanction already—and now has every reason to shoot the pursuing
+police officer to escape, because murder cannot make the punishment any worse. When
+a minor offense already carries the harshest available sanction, the offender faces
+no *additional* deterrent against escalating to a far graver one.
+
+This is the principle of *marginal deterrence*: for the law to discourage more
+serious crimes, punishment must rise with the seriousness of the offense. Sanctions
+that are excessive for minor crimes flatten this gradient and can perversely
+encourage worse conduct. Two further considerations point the same way—concern for
+proportionality between crime and punishment, and the cost of wrongful conviction,
+which grows with the severity of the sanction imposed on the innocent.
+
+The upshot is that \(S\) cannot be pushed arbitrarily high either. Fines are capped
+by wealth. Imprisonment is capped by marginal deterrence (and by its own social
+cost).
+
+*** Fighting Crime Requires Detection
+
+The two limits combine into the central lesson of the economic analysis of
+enforcement. Becker's argument—deter cheaply by pairing an enormous sanction with
+a tiny probability of detection—fails on both levers:
+- Fines cannot be made arbitrarily large, because offenders are judgment-proof.
+- Prison sentences cannot be made arbitrarily long, because doing so destroys
+  marginal deterrence (and imposes real social costs).
+
+Since the sanction \(S\) cannot be raised without limit, there is no way to hold
+deterrence fixed while letting detection \(p\) fall toward zero. To deter serious,
+hard-to-detect crime, society must ultimately invest in *raising the probability
+of detection*.
+
+This reframes the Wirecard question. If deterring the fraud would require fines
+the executive could never pay, or prison sentences so long they violate marginal
+deterrence, that is precisely the signal that prosecutors and regulators should
+devote more resources to detection—better auditing, monitoring, and investigation—
+rather than reaching for ever-harsher paper sanctions.
+
+*** How Much Crime Should We Deter?
+
+The previous sections asked *how* to deter crime—whether to lean on detection
+\(p\) or on punishment \(S\). This section asks a different question: *how much*
+deterrence is worth paying for. The two are separate. Even once we know that
+serious crime must be fought through detection, we still have to decide how much
+to spend, because detection is itself costly.
+
+From a cost–benefit perspective, the aim of criminal law is not to eliminate
+crime but to minimize the *total social cost of crime*: the harm crime causes plus
+the cost of preventing it. A rule or enforcement measure should be adopted when its
+benefit—the harm it prevents—outweighs its cost.
+
+Consider requiring police to wear body cameras. Suppose this would reduce the harm
+from crime by €5 but raise the cost of policing by €7. Cost–benefit analysis says
+*no*: the €5 benefit does not cover the €7 cost, even though the measure does
+reduce crime. Preventing crime is worthwhile only up to the point where a further
+euro of enforcement prevents at least a euro of harm.
+
+The figure below shows this balance. As enforcement effort rises, the expected
+harm from crime falls but the cost of enforcement climbs. Total social cost—the
+sum of the two—is smallest at an interior level of effort \(x^{*}\). Below
+\(x^{*}\), more enforcement pays for itself. Above it, the added enforcement costs
+more than the harm it prevents.
+
+#+INCLUDE: "../figures/fig_optimal_enforcement.html" export html
+
+#+begin_export latex
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/fig_optimal_enforcement.pdf}
+\end{center}
+#+end_export
+
+**** Some crime is optimal
+
+A direct implication is that eliminating all crime is generally not optimal. Full
+deterrence would require enforcement spending that, for the last few offenses,
+costs far more than the harm those offenses cause. Society rationally tolerates a
+positive amount of crime because driving it to zero is too expensive.
+
+This also explains which crimes are worth deterring less:
+- *Crimes that are hard to prove* raise the cost of punishment, so a given
+  reduction in crime is more expensive to achieve.
+- *Crimes with little social harm* (including largely victimless conduct) yield
+  little benefit from deterrence, so less enforcement is justified.
+
+By contrast, a crime is *not* a weaker candidate for deterrence merely because the
+offender gains little from it. If even the offender barely benefits, the social
+loss is large, and—because little punishment is needed to tip the decision—it is
+also cheap to deter.
+
+*** Why Not Rely on Private Lawsuits?
+:PROPERTIES:
+:CUSTOM_ID: why-not-private-lawsuits
+:END:
+
+Given that criminal law and tort law both aim to deter harmful behavior, a
+natural question is why society relies on criminal law at all. Why not leave
+enforcement entirely to private lawsuits?
+
+One response is to make private lawsuits bite harder by awarding /punitive
+damages/ — damages above the victim's actual loss — so that the expected
+sanction \(pS\) deters even when the harmful act is rarely detected. But raising
+damages this way runs into the same two limits that motivate public enforcement:
+the punitive multiplier needed to offset a low detection probability can exceed
+what a judgment-proof offender is able to pay, and victims may still decline to
+sue.
+
+There are several reasons why private enforcement may be insufficient:
+
+**** Detection and information problems
+
+- Harmful acts may go undetected without public monitoring
+- Victims may not know they have been harmed (fraud, pollution)
+- Evidence may be difficult for private parties to gather
+
+Criminal law addresses these problems through:
+- Public investigators with legal powers (subpoenas, search warrants)
+- Dedicated enforcement agencies (police, prosecutors, regulators)
+
+**** Insufficient private incentives
+
+- Individual harms may be small relative to litigation costs
+- Victims may lack resources to sue
+- Benefits of deterrence are public goods (benefit everyone, not just the victim)
+
+Criminal law addresses these problems through:
+- Public enforcement funded by tax revenue
+- Prosecutors who represent society's interest in deterrence
+
+**** Judgment-proof offenders
+
+- Offenders may be unable to pay compensatory damages
+- Civil liability provides no deterrence when defendants lack assets
+
+Criminal law addresses this through:
+- Non-monetary sanctions (imprisonment) that do not depend on offender wealth
+
+**** Complementarity of criminal and tort law
+
+Criminal law is best understood as a complement to tort law rather than a
+substitute:
+- Tort law: private enforcement, compensatory damages, feasible when victims can sue
+- Criminal law: public enforcement, non-monetary sanctions, used when private enforcement fails
+
+Together, they provide deterrence across a wider range of settings than either
+could achieve alone.
+
+*** Criminal Law in Perspective
+
+Criminal law uses public enforcement and potentially severe sanctions to deter
+harmful behavior that private enforcement cannot adequately address.
+
+The economic analysis shows that:
+- Deterrence depends on expected sanctions (\(pS\)), not formal rules alone
+- Detection and punishment can substitute for each other in deterrence, so Becker's
+  logic suggests deterring cheaply with a large sanction and a low probability
+- But sanctions cannot be raised without limit: fines are capped by offenders'
+  wealth, and prison sentences by marginal deterrence and their own social cost
+- Because \(S\) is bounded, deterring serious, hard-to-detect crime ultimately
+  requires investing in the probability of detection \(p\)
+- Separately, how much to enforce is a cost–benefit question: enforcement should
+  minimize the total social cost of crime, so some crime is optimal
+
+The analysis in this chapter demonstrates how the baseline Legal Incentives
+Model applies to criminal law: individuals choose whether to commit crimes by
+comparing private benefits (\(B\)) against expected sanctions (\(pS\)).
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-criminal-law
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/criminal_law/why_is_theft_criminal.org"
+
+#+INCLUDE: "../questions/criminal_law/tax_evasion_penalty_factors.org"
+
+#+INCLUDE: "../questions/criminal_law/aml_cost_benefit_analysis.org"
+
+#+INCLUDE: "../questions/criminal_law/beyond_reasonable_doubt_discontinuity.org"
+
+#+INCLUDE: "../questions/criminal_law/theft_detection_investment.org"
+
+#+INCLUDE: "../questions/criminal_law/aml_enforcement_compliance_firm_liability.org"
+
+#+INCLUDE: "../questions/criminal_law/aml_firm_liability.org"
+
+#+INCLUDE: "../questions/cross_cutting/breach_contract_not_crime.org"
+
+*** Draft Exam Questions :noexport:
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: draft-exam-questions-criminal-law
+:END:
+
+#+INCLUDE: "../questions/cross_cutting/burden_of_proof_criminal_vs_civil.org"
+

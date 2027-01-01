@@ -1,0 +1,50 @@
+{
+  "questions": [
+    {
+      "label": "q1",
+      "title": "Question 1: Tax Auditing",
+      "text": "To verify that firms and individuals pay their taxes, the tax authority conducts tax audits. Assume you are in charge of designing a tax audit program where you randomly select firms and individuals to be audited. You also determine the level of punishment if tax evasion is detected. How would you design an optimal tax audit program? Which factors would affect the design of the system? Use economic theory and give concrete examples.",
+      "goodanswer": "A good answer should use the economic theory of crime and cost-benefit analysis. The core of the analysis is how audit probability p and the sanction f jointly shape a taxpayer's choice to evade when the private benefit y (tax saved) is compared to the expected sanction pf, and how the authority can vary p and f across observable groups to get deterrence at lowest real resource cost. A key constraint to be discussed is that not all taxpayers can pay large fines, so detection probability must be sufficiently high, for such groups."
+    },
+    {
+      "label": "q2a",
+      "title": "Question 2a: Ensuring Employee Compliance",
+      "text": "Suppose a bank faces a large monetary sanction if employees fail to comply with required anti-money laundering procedures, such as customer due diligence and reporting obligations, even in the absence of direct involvement by senior management.\n\nAnalyze how the bank should ensure that its employees comply with required anti-money laundering procedures under this liability regime. In your answer, discuss which factors determine how the firm should design its compliance arrangements. Use economic theory.",
+      "goodanswer": "A good answer should use the economic theory of crime and cost-benefit analysis. The analysis should center on the employee's incentive to comply, comparing the private gain from cutting corners y to the expected internal downside pf. A strong answer highlights that the bank can act on all three terms: raise p through monitoring and verifiable documentation, raise f through credible internal discipline, and also reduce y by changing compensation, sales targets, and promotion criteria so that compliance is rewarded and noncompliance is not implicitly subsidized. The key determinants include the magnitude and likelihood of the external penalty, the observability/verifiability of AML steps, monitoring and enforcement costs at scale, and the extent to which the bank's own high-powered sales incentives inflate y and thereby force costly increases in p and f.",
+      "start_patterns": [
+        "(?mi)^\\s*(?:question|task)\\s*2\\b",
+        "(?mi)^\\s*(?:question|task)\\s*(?:two)\\b",
+        "(?mi)^\\s*2\\s*[.):\\-]\\s",
+        "(?mi)^\\s*2\\s+[–\\-]\\s",
+        "(?mi)^\\s*(?:question|task)\\s*2\\s*[aA(]",
+        "(?mi)^\\s*(?:question|task)\\s*(?:two)\\s*[aA]",
+        "(?mi)^\\s*2\\s*[aA]\\s*\\)",
+        "(?mi)^\\s*Enforcement,?\\s+Compliance"
+      ]
+    },
+    {
+      "label": "q2b",
+      "title": "Question 2b: Firm Liability",
+      "text": "Why might policymakers impose large fines on the firm for failures to comply with AML obligations by individual employees or subsidiaries, even when neither firm owners nor top management were directly involved? Why not rely solely on sanctions against the individual employees who engaged in the misconduct? Discuss using economic theory.",
+      "goodanswer": "A good answer should apply cost-benefit analysis and the economic theory of crime (deterrence). It should explain how firm-level liability changes the firm's incentives to invest in AML controls by making the firm internalize the expected cost of employee misconduct.\n\nThe analysis should discuss why it may be cheaper for the state to rely on firm liability rather than directly monitoring individual employees. A strong answer explains this both in terms of information advantages (the bank observes employee behavior and internal processes more cheaply than the state) and instrument choice (the bank has more enforcement levers). In particular, the bank can not only increase detection p and internal sanctions f, but also reduce employees' private gain from noncompliance y through the design of compensation, targets, and promotion criteria.\n\nGood answers should recognize the judgment-proof constraint on individual employees: if feasible individual sanctions are limited, achieving deterrence through individual liability alone would require a high—and costly—probability of detection. Because firms can pay large fines, holding the firm liable allows deterrence to be achieved with a lower public detection probability, reducing enforcement costs for the state.\n\nFinally, a complete answer should make clear that both public monitoring costs and the firm's internal compliance costs must be included in the cost-benefit analysis, and that the optimal liability rule balances these costs against the reduction in expected harm from AML violations.",
+      "start_patterns": [
+        "(?mi)^\\s*\\(?[bB]\\)\\s",
+        "(?mi)^\\s*2\\s*\\([bB]\\)",
+        "(?mi)^\\s*(?:question|task)\\s*2\\s*[bB]\\b",
+        "(?mi)^\\s*(?:question|task)\\s*(?:two)\\s*[bB]",
+        "(?mi)^\\s*[bB]\\)\\s*[–\\-]\\s",
+        "(?m)^\\s*B\\s*$",
+        "(?mi)^\\s*2\\s*\\.?\\s*b\\s*\\)",
+        "(?mi)^\\s*Firm\\s+Liability\\s*$"
+      ]
+    }
+  ],
+  "end_patterns": [
+    "(?mi)^\\s*(?:question|task)\\s*3\\b",
+    "(?mi)^\\s*(?:question|task)\\s*(?:three)\\b",
+    "(?mi)^\\s*3\\s*[.):\\-]\\s",
+    "(?mi)^\\s*3\\s+[–\\-]\\s",
+    "(?mi)^\\s*3\\.?\\s*[Bb]eyond",
+    "(?mi)^\\s*[Bb]eyond\\s+[Rr]easonable"
+  ]
+}

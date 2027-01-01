@@ -1,0 +1,1898 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:52,107 --> 00:01:56,789
+Okay, so sorry for the long break. I hope you haven't forgotten 
+everything.
+
+3
+00:02:00,070 --> 00:02:11,915
+I'm going to refresh a little bit about what we talked about two weeks 
+ago. Or three weeks ago, because it's been some time. We're going to
+
+4
+00:02:12,015 --> 00:02:21,816
+finish the contracts part today. We're going to talk a little bit about 
+the third assignment. And then we're going to start on the legal
+
+5
+00:02:21,896 --> 00:02:31,200
+process, which is the last topic. So that's going to be a shorter topic, 
+obviously, because we only have this lecture and two more lectures
+
+6
+00:02:31,760 --> 00:02:31,961
+left.
+
+7
+00:02:34,862 --> 00:02:45,046
+So just to remind you, we were talking about this construction 
+contract. We were talking about defect liability, who should be liable
+
+8
+00:02:45,106 --> 00:02:57,535
+for defects. We argued that it is optimal for the construction company 
+to be liable for the defects because then they take into account the cost
+
+9
+00:02:57,595 --> 00:03:07,967
+of repairs and they will minimize the total cost of repairs and the 
+construction costs. If they don't have... liability, if they don't
+
+10
+00:03:08,107 --> 00:03:17,320
+have to pay for these repairs, then we might get a too costly project once 
+we take into account the repairs because they don't have incentives to
+
+11
+00:03:17,360 --> 00:03:19,543
+produce a good quality railroad.
+
+12
+00:03:28,211 --> 00:03:38,555
+And we sort of derived this principle that whoever can bear a cost at the 
+lowest, bear a risk at the lowest cost should bear that risk.
+
+13
+00:03:41,496 --> 00:03:52,798
+And we also discussed an example where it might be a good idea that the 
+state pays the cost for repairs if these repairs are due to things that
+
+14
+00:03:52,818 --> 00:04:04,285
+the state can control, such as via maintenance. So if there is a repair 
+cost because the state hasn't done enough maintenance, it makes sense
+
+15
+00:04:04,325 --> 00:04:11,390
+that the state bears those costs because they can avoid those costs at 
+the lowest cost.
+
+16
+00:04:17,863 --> 00:04:27,929
+And finally, we talked about delays. We argued that it was optimal that 
+the construction company is penalized for delays, and we sort of
+
+17
+00:04:28,009 --> 00:04:33,832
+derived the optimal penalty, which is that
+
+18
+00:04:33,872 --> 00:04:45,587
+the daily penalty for delay should equal the cost of this delay for the 
+state, so the cost in terms of congestion costs. If that's the case, then
+
+19
+00:04:45,687 --> 00:04:54,854
+the construction company has incentives to minimize the total cost of 
+construction plus the congestion cost because they take into account
+
+20
+00:04:54,894 --> 00:04:57,075
+the exact cost of delay.
+
+21
+00:05:05,502 --> 00:05:05,642
+Okay.
+
+22
+00:05:16,109 --> 00:05:18,690
+All right, and then we had this example with asymmetric information.
+
+23
+00:05:21,231 --> 00:05:31,033
+We also have to think about information as a separate aspect when 
+thinking about contracts. In this case, the information that maybe the
+
+24
+00:05:31,073 --> 00:05:40,376
+state knows but the contractor doesn't know is what the conditions are 
+underground. Maybe no one knows, but the state knows better because
+
+25
+00:05:40,416 --> 00:05:55,012
+they have done a survey So we need to think about this issue of trust to 
+make the parties trust each other. Then it makes sense that the state is
+
+26
+00:05:55,072 --> 00:06:01,182
+liable for any cost that is due to conditions being different from what 
+they stated.
+
+27
+00:06:09,701 --> 00:06:19,932
+All right, so now we're going to talk about this new topic, which is how to 
+interpret contracts. How would we like judges to interpret contracts
+
+28
+00:06:20,612 --> 00:06:22,654
+if we care about economic efficiency?
+
+29
+00:06:25,257 --> 00:06:34,578
+This is not necessarily how judges are. interpreting contracts? 
+That's a different question that you maybe learned about in your law
+
+30
+00:06:34,618 --> 00:06:44,421
+courses in contract law. This is about how ideally, from an economist 
+point of view, how judges should interpret contracts.
+
+31
+00:06:47,221 --> 00:06:56,724
+And there is some alignment, at least, between what economists think 
+that judges should do and actually what judges are doing. So this is not a
+
+32
+00:06:56,784 --> 00:06:57,984
+meaningless exercise.
+
+33
+00:07:01,263 --> 00:07:12,252
+So why do contracts need to be interpreted? Because they might have 
+contradictions, ambiguities, gaps, so on. So here's an example of a
+
+34
+00:07:12,312 --> 00:07:29,902
+contract gap that we started to talk about last lecture. So the 
+construction company was paid to transport excavated stones to a
+
+35
+00:07:29,942 --> 00:07:38,288
+crushing site. So you see here is the crushing site. So they sort of 
+transported it here.
+
+36
+00:07:42,431 --> 00:07:58,477
+But they also used this crushing site to produce... crushed stones that 
+they sort of transported back into the project. The contract didn't say
+
+37
+00:07:58,577 --> 00:08:08,420
+explicitly whether they would, should, or should not be compensated, 
+be paid for the transportation of the stones that they took out and
+
+38
+00:08:08,460 --> 00:08:19,322
+crushed it and then transported it back to the project. and used it in the 
+project. So this is part of the project in a sense. So the state argued
+
+39
+00:08:19,362 --> 00:08:33,311
+that they should not be paid for this because this is part of the 
+construction of the road to actually use these crushed stones. And
+
+40
+00:08:34,592 --> 00:08:36,753
+it was up to the construction company how they did that.
+
+41
+00:08:40,516 --> 00:08:48,918
+The construction company argued that in the contract it said that they 
+were going to be paid for stones that they excavated and transported to
+
+42
+00:08:48,938 --> 00:09:00,461
+the crushing site, and they argued that this should include also those 
+stones that they later used in the construction. So the contract, just
+
+43
+00:09:00,541 --> 00:09:10,078
+reading the contract, you can read it over and over again, it doesn't 
+say, it doesn't discuss this scenario. So you have to interpret it some
+
+44
+00:09:10,118 --> 00:09:14,802
+way or another. And this was part of the dispute.
+
+45
+00:09:18,605 --> 00:09:27,831
+So you are now the judge. You're going to determine who are going to be 
+paid, who are going to pay for this transportation. Should the state pay
+
+46
+00:09:28,332 --> 00:09:37,585
+harder for this transportation of these stones that they later used in 
+the project, or should harder pay for it themselves? So talk to your
+
+47
+00:09:37,625 --> 00:09:49,254
+neighbor, and ideally, if you can see the economic reason for one way or 
+another, that's perfect. You can also just think about what you think
+
+48
+00:09:49,294 --> 00:09:54,919
+makes sense or what you think the law would dictate or whatever.
+
+49
+00:10:54,658 --> 00:10:55,080
+Thank you.
+
+50
+00:12:07,752 --> 00:12:22,194
+Okay, it's a tight race. Does anyone want to defend any position here? 
+There's a slight majority for Haida being the one to pay for this
+
+51
+00:12:22,214 --> 00:12:25,718
+transportation. Does anyone want to argue for that position?
+
+52
+00:12:55,780 --> 00:13:01,208
+Or if you have argument for the state being the one who should pay, you can 
+also say that.
+
+53
+00:13:41,279 --> 00:13:49,207
+There's no correct answer here, by the way, because the judge is the 
+judge and whatever the judge says is right. But yes.
+
+54
+00:14:15,988 --> 00:14:30,236
+Okay, excellent. So just let me repeat this. So the idea is that it's more 
+efficient for HADA to take on this cost because they already have the
+
+55
+00:14:30,256 --> 00:14:45,237
+trucks to do the transportation and the state would have to hire someone 
+to do it. So that's a very valid point. though the state already has
+
+56
+00:14:45,277 --> 00:14:59,782
+someone they can hire to do it, namely Haare. The question here, in a 
+sense, is not who is going to do it, but who is going to pay for it. It
+
+57
+00:14:59,842 --> 00:15:06,565
+is a very good point that it's cheapest for Haare to actually do the 
+transportation.
+
+58
+00:15:09,363 --> 00:15:13,286
+But the question is whether they should be compensated for this or not by 
+the state.
+
+59
+00:15:17,229 --> 00:15:28,978
+So should they be paid per stone that they transport to this crushing 
+site, even though they use those stones later in their project?
+
+60
+00:15:32,800 --> 00:15:39,732
+So these are not stones that are just... I mean, some of these stones, 
+they... They are not going to use it in the project again. They're just
+
+61
+00:15:39,752 --> 00:15:49,496
+going to find a way to... They have to discard it and the state decided 
+that they want to crush it and it was in the contract that they should
+
+62
+00:15:50,776 --> 00:15:51,977
+transport them there.
+
+63
+00:15:55,098 --> 00:15:58,799
+But they were also allowed to use the stones that they excavated here
+
+64
+00:16:03,627 --> 00:16:12,910
+as an input to create crushed stones that they used to build the road. 
+That's a different category of stones. But Haida argued that the
+
+65
+00:16:12,950 --> 00:16:20,713
+contract said that they were going to be paid for the transportation of 
+these excavated stones, and these are excavated stones, so they argued
+
+66
+00:16:20,753 --> 00:16:29,096
+that they should be paid for it. But the contract didn't say explicitly 
+anything about that scenario.
+
+67
+00:16:32,924 --> 00:16:34,465
+Any more thoughts?
+
+68
+00:16:49,254 --> 00:17:01,539
+It's not an easy question, but once you see the answer, it's going to be 
+kind of obvious. But it's not easy. It's not that easy to see the economic
+
+69
+00:17:01,599 --> 00:17:10,665
+argument here. But there is an economic argument in favor of Haare
+
+70
+00:17:10,705 --> 00:17:13,908
+being the one to pay for this.
+
+71
+00:17:20,472 --> 00:17:26,816
+And it's an argument about economic efficiency, incentives, and so on.
+
+72
+00:17:31,635 --> 00:17:33,717
+So anyone, last chance.
+
+73
+00:17:38,360 --> 00:17:47,006
+So it is more efficient that Hada is the one paying for this 
+transportation of the stones that they later use in their project.
+
+74
+00:17:48,127 --> 00:17:55,372
+That's my claim. I'm going to show it later, but if anyone wants to try, 
+there's a last chance now.
+
+75
+00:18:00,941 --> 00:18:12,672
+Okay, let me show you. Okay, so this is my preferred answer. Okay,
+
+76
+00:18:12,712 --> 00:18:19,719
+so this is taken from the book, but you don't need to read the book. As I 
+said on this, you can read the chapter in my book.
+
+77
+00:18:24,219 --> 00:18:32,905
+This is sort of the general principle that if you want to increase 
+economic efficiency, the judge should decide these cases in a way that
+
+78
+00:18:33,246 --> 00:18:34,907
+increases efficiency.
+
+79
+00:18:39,831 --> 00:18:51,230
+And basically, that's the same question, same thing as, well, if the 
+parties had been able to bargain over this particular clause... what is
+
+80
+00:18:51,270 --> 00:18:58,692
+the clause that they would have settled on? Because we know that if they 
+bargain with each other, they're going to settle on an efficient
+
+81
+00:18:58,732 --> 00:19:09,934
+contract. They want to maximize the pie. So the question is really, what 
+is the clause that would maximize the pie of this contract?
+
+82
+00:19:14,074 --> 00:19:17,075
+Okay, so here is sort of,
+
+83
+00:19:20,321 --> 00:19:30,929
+My assumption, I'm not sure if this, I don't remember if this was true in 
+the case or not, but assume, so the stones that they excavate and then
+
+84
+00:19:31,249 --> 00:19:41,977
+later use in their project after being crushed, they don't have to 
+transport it all the way up here. They could have maybe used a crushing
+
+85
+00:19:42,057 --> 00:19:49,102
+site that was closer to the construction project. They could have 
+created their own crushing site.
+
+86
+00:19:52,085 --> 00:20:01,870
+And maybe that would have been much cheaper than to transport the stones 
+all the way up here and then all the way down here again. But of course, if
+
+87
+00:20:01,910 --> 00:20:10,915
+they know that they are getting paid by the state for all the stones they 
+transport here, they might choose crushing site A, even though that's
+
+88
+00:20:11,015 --> 00:20:21,185
+not the cheapest way of doing things because they are not paying the cost 
+of transporting it all the way up here. So if they are getting paid for
+
+89
+00:20:22,005 --> 00:20:32,351
+transporting excavated stones all the way up here in the contract, even 
+if they use it later in the construction, they might end up working
+
+90
+00:20:32,451 --> 00:20:42,557
+inefficiently, and this is going to be too costly once you take into 
+account the total cost. Of course, since the state is the one paying half
+
+91
+00:20:42,597 --> 00:20:52,681
+of this cost, they don't take into account the total cost once they 
+decide whether to use this crushing site far away or to make their own
+
+92
+00:20:52,741 --> 00:21:06,969
+crushing site. So the ideal contract would have had at being liable for 
+whatever transportation of the cost of the stones that they used in the
+
+93
+00:21:06,989 --> 00:21:16,812
+project because that's part of the construction and they would be in 
+charge of minimizing those costs. It's better that they are, I mean,
+
+94
+00:21:17,272 --> 00:21:22,374
+they are fully in control of how they build this road
+
+95
+00:21:25,212 --> 00:21:36,280
+So they should pay all the costs for this. That's the mean least cost 
+avoider principle again. All
+
+96
+00:21:39,962 --> 00:21:42,564
+right. So did this make sense?
+
+97
+00:21:46,641 --> 00:21:55,403
+So this is the economic argument for why this contract should be 
+interpreted in the way that had it should not be paid by the state for
+
+98
+00:21:56,264 --> 00:22:05,726
+excavating the stones, transporting the excavated stones to this 
+crushing site if they later used it in the project, because that's part
+
+99
+00:22:05,746 --> 00:22:14,609
+of the project and we want Hadda to have incentives to minimize the cost 
+of this project and potentially use a different crushing site for those
+
+100
+00:22:14,649 --> 00:22:14,869
+stones.
+
+101
+00:22:18,703 --> 00:22:25,044
+For the stones that are not going to be used later in the crushing site, 
+then, well...
+
+102
+00:22:29,076 --> 00:22:38,102
+um one could argue that maybe the construction company should pay for 
+those that as well it should be part of the contract to get just get rid of
+
+103
+00:22:38,142 --> 00:22:48,108
+these stones uh in the most efficient way and they can choose which kind 
+of crushing site to use and so on so maybe that would be an even more
+
+104
+00:22:48,348 --> 00:22:58,829
+efficient contract but maybe the But maybe the state already had 
+figured out that this is the most efficient place to transport the
+
+105
+00:22:58,849 --> 00:22:59,269
+stones to.
+
+106
+00:23:06,771 --> 00:23:07,592
+All right, any questions?
+
+107
+00:23:14,774 --> 00:23:15,794
+So here are the numbers.
+
+108
+00:23:22,681 --> 00:23:35,068
+So maybe crushing is a bit cheaper up here, but transportation is 
+higher. But if the state pays for the transportation, then A is going to
+
+109
+00:23:35,148 --> 00:23:46,055
+look like the preferred option for HADA, even though it is the most 
+expensive one in total. So choosing crushing site B is the one that is
+
+110
+00:23:46,115 --> 00:23:46,996
+maximizing the pie.
+
+111
+00:23:56,217 --> 00:24:07,428
+Okay, so let me explain to you the rationale for why judges should 
+consider efficiency in contract interpretation. Because if people
+
+112
+00:24:07,468 --> 00:24:18,031
+know that judges are going to interpret the contract in a way that is 
+efficient, then the parties will have efficient incentives ex ante. So
+
+113
+00:24:18,391 --> 00:24:26,953
+how they will know that even though the contract doesn't say whether 
+they would be compensated or not for this kind of transportation, they
+
+114
+00:24:26,993 --> 00:24:37,337
+would understand that the judge is going to rule that way and they will 
+not choose crushing site A. they will choose crushing site B. So the fact
+
+115
+00:24:37,377 --> 00:24:47,121
+that judges interpret contracts in an efficient way will lead to better 
+incentives for people working under potentially incomplete
+
+116
+00:24:47,162 --> 00:24:57,867
+contracts because they will understand that the judge will be 
+reasonable and rule in a way that is sensible in terms of economic
+
+117
+00:24:57,907 --> 00:24:58,347
+efficiency.
+
+118
+00:25:01,139 --> 00:25:10,145
+So this is sort of the economic argument for why judges should think 
+about the economics of the situation when interpreting contracts.
+
+119
+00:25:14,808 --> 00:25:31,977
+Or alternatively, judges should impute gaps in contracts in a way that 
+aligns with what the parties would have bargained for would have agreed
+
+120
+00:25:32,057 --> 00:25:43,428
+upon if they had bargained together on this thing that wasn't part of the 
+contract. If we believe that they bargained in an efficient way, that is
+
+121
+00:25:43,448 --> 00:25:46,150
+sort of a similar position.
+
+122
+00:25:51,595 --> 00:26:00,291
+All right, questions on this? So on the exam, you could get the question 
+like, here's the contract, here's the dispute.
+
+123
+00:26:02,913 --> 00:26:11,737
+There is some gap or some contradiction in the contract. What would be 
+sort of the way to interpret this contract according to economic
+
+124
+00:26:11,797 --> 00:26:19,181
+theory? How should we interpret this contract if the aim is economic 
+efficiency?
+
+125
+00:26:29,446 --> 00:26:36,548
+And really those kinds of questions would be very similar to just like 
+what should be the clause to include in the contract. So we could have
+
+126
+00:26:36,608 --> 00:26:45,670
+something about liability for repairs. Maybe the contract was vague 
+about who was liable for repairs. And then we already know that it makes
+
+127
+00:26:45,710 --> 00:26:54,332
+sense that the construction company is liable for repairs for things 
+that they cause, and the state should be liable for repairs due to things
+
+128
+00:26:54,372 --> 00:27:04,215
+like bad maintenance. So if the contract didn't say much about repairs, 
+the judge, if the judge cares about economic efficiency, should
+
+129
+00:27:04,315 --> 00:27:15,439
+interpret it in that way. So really, this kind of exam question about 
+interpreting a contract or deciding what kind of clause to include in
+
+130
+00:27:15,479 --> 00:27:21,642
+the contract are really very similar questions and should be answered 
+in a very similar way.
+
+131
+00:27:28,255 --> 00:27:38,700
+Okay, so quick test of your understanding. So which of the following 
+risks should HADA be liable for in the contract? So you can select more
+
+132
+00:27:38,720 --> 00:27:44,383
+than one here. Increased traffic. So if there is more traffic than 
+expected,
+
+133
+00:27:48,746 --> 00:27:49,046
+should
+
+134
+00:27:52,488 --> 00:28:02,250
+HADA be liable for any cost of, like, rerouting traffic? because of this 
+increased traffic. If there are some environmental fines due to the
+
+135
+00:28:02,290 --> 00:28:14,475
+construction, should that be had as liability or should the state cover 
+those fines? If there's bad weather, who is going to be liable? And
+
+136
+00:28:14,995 --> 00:28:17,596
+finally, if there are regulatory changes,
+
+137
+00:28:20,597 --> 00:28:31,420
+so changes in the laws and regulations, who should pay for the costs due 
+to those changes? So talk to your neighbors before you answer, and
+
+138
+00:28:31,460 --> 00:28:32,940
+remember you can answer more than one here.
+
+139
+00:29:14,175 --> 00:29:14,495
+Thank you.
+
+140
+00:29:49,260 --> 00:29:50,567
+Thank you.
+
+141
+00:30:25,490 --> 00:30:25,991
+Thank you.
+
+142
+00:31:05,228 --> 00:31:05,788
+Thank you.
+
+143
+00:31:38,856 --> 00:31:47,285
+All right, so you have some seconds to answer, and then I'm going to show 
+you what you have answered. Thank you.
+
+144
+00:32:10,385 --> 00:32:13,146
+All right, so
+
+145
+00:32:18,469 --> 00:32:32,355
+all of you agree on environmental fines, and that one is very natural. If 
+the construction company dumps a lot of like dangerous things into the
+
+146
+00:32:32,395 --> 00:32:42,627
+lake nearby, killing fish or things like that, it seems very obvious 
+that they should be liable for that. And the economic reason is that
+
+147
+00:32:42,687 --> 00:32:56,170
+because they have control of that, they are the ones who are able to 
+minimize these costs in the cheapest way because they can try to avoid
+
+148
+00:32:56,591 --> 00:33:08,551
+dumping things that are dangerous into the lake and things like that. 
+Increased traffic, it's interesting that most of you think that HADR
+
+149
+00:33:08,571 --> 00:33:19,116
+should be liable for that one. I agree, but this one is more subtle, so can 
+anyone try to explain why they think increased traffic should be
+
+150
+00:33:19,156 --> 00:33:21,658
+something that HADR should be liable for?
+
+151
+00:33:25,840 --> 00:33:25,960
+Yes.
+
+152
+00:33:41,610 --> 00:33:51,898
+Excellent. So they are not in control of the traffic, but neither is the 
+state, so no one can really control how many people are trying to drive
+
+153
+00:33:51,958 --> 00:34:02,687
+through this road. But HAD is the one who's actually going to be able to 
+manage this traffic somehow. So they are the one setting up this
+
+154
+00:34:02,727 --> 00:34:14,472
+construction and sort of maybe guiding the traffic around, making sure 
+that... making sure that if there's more traffic, they can maybe open
+
+155
+00:34:14,492 --> 00:34:23,836
+more lanes. I'm not sure exactly how they do it, but sort of like how 
+they're working can interfere with the amount of traffic that they can
+
+156
+00:34:23,916 --> 00:34:38,702
+let pass. So it makes sense that they are liable for this, for cost due to 
+increased traffic, because then they get incentives to reduce the cost
+
+157
+00:34:38,882 --> 00:34:39,963
+of congestion, in a sense.
+
+158
+00:34:50,806 --> 00:35:03,475
+Okay, what about bad weather? Anyone wants to? So you seem to think that 
+Hatter should not be liable for bad weather. But someone thinks they
+
+159
+00:35:03,495 --> 00:35:06,617
+should. So anyone who wants to share their position?
+
+160
+00:35:21,369 --> 00:35:21,489
+Yes.
+
+161
+00:35:42,736 --> 00:35:55,381
+Excellent. So same thing as traffic. None of the parties can control the 
+traffic, but Harry can control the cost of bad weather. So none of the
+
+162
+00:35:55,401 --> 00:36:02,604
+parties can control the weather, but Harry can control the cost of bad 
+weather. So if there's a lot of rain, they can build, like, drainage
+
+163
+00:36:02,724 --> 00:36:04,745
+systems so water is not, like...
+
+164
+00:36:09,624 --> 00:36:19,772
+water is not obstructing their work, for instance. So if the state is 
+liable for bad weather, they won't have incentive to try to sort of get
+
+165
+00:36:20,312 --> 00:36:32,121
+the water to go away. They can just say, oh, well, there's so much water, 
+we cannot work. This is the state who's going to be liable for, maybe just
+
+166
+00:36:32,142 --> 00:36:43,408
+delay the project until the water is away. So... If the state is liable 
+for bad weather, HAD can do things like that that might not be efficient.
+
+167
+00:36:44,008 --> 00:36:53,757
+But if HAD is responsible for whatever weather there is, they have 
+incentives to adapt their work to sort of minimize the cost of the bad
+
+168
+00:36:53,797 --> 00:36:54,017
+weather.
+
+169
+00:36:56,840 --> 00:36:59,222
+Anyone wants to say something about regulatory changes?
+
+170
+00:37:21,099 --> 00:37:32,885
+These would be things like the laws on what is considered a good road, or 
+how roads should be constructed is changing, or maybe labor
+
+171
+00:37:32,925 --> 00:37:36,086
+regulations are changing, and so on.
+
+172
+00:37:40,548 --> 00:37:57,553
+I'm not sure how this is in practice, but I feel like a lot of these changes 
+would indeed fall on the construction company in practice, but maybe
+
+173
+00:37:57,753 --> 00:38:02,835
+that's not a good idea. And
+
+174
+00:38:02,915 --> 00:38:07,196
+so anyone who wants to argue either for or against.
+
+175
+00:38:19,320 --> 00:38:29,184
+So I would argue that HADER should not be liable for regulatory changes 
+because this is something that, in a way, the state is controlling. So it
+
+176
+00:38:29,204 --> 00:38:38,062
+would be very unfair by the state to just change what they consider to be a 
+good road after giving the contract and it's just much more expensive
+
+177
+00:38:38,082 --> 00:38:47,085
+for them because now they have to comply with these new regulations that 
+they didn't know about when they signed the contract. So it could create
+
+178
+00:38:47,145 --> 00:39:03,258
+some bad incentives for the state if HADA is liable for this cost. They 
+can just change regulations after the contract and because um the
+
+179
+00:39:03,298 --> 00:39:09,804
+construction company fears that this might happen they might not want 
+to sign a contract and so on um
+
+180
+00:39:19,251 --> 00:39:25,956
+so this is my oh i i said no for increased traffic i'm not sure why i said no 
+let me see
+
+181
+00:39:28,979 --> 00:39:36,762
+okay so well My argument for traffic was actually maybe the state can
+
+182
+00:39:40,523 --> 00:39:50,147
+control this better than the construction company. This depends. For 
+instance, if the state can
+
+183
+00:39:51,107 --> 00:40:00,856
+manage these detours or something like that, if you can make detours 
+that go outside of the construction site, So maybe this depends a little
+
+184
+00:40:00,897 --> 00:40:08,525
+bit about whether these detours are inside the construction site or 
+just outside it, depending on your assumptions.
+
+185
+00:40:15,813 --> 00:40:19,698
+So these are my answers. Any comments?
+
+186
+00:40:26,820 --> 00:40:31,788
+Alright, so let's sum up what we have said about contracts.
+
+187
+00:40:34,505 --> 00:40:46,252
+We have argued that contracts and private agreements are good for 
+economic efficiency, mostly except when they harm third parties or
+
+188
+00:40:46,312 --> 00:40:55,338
+when people are signing contracts that they don't understand. But 
+usually private agreements are good, and we should think about the
+
+189
+00:40:55,398 --> 00:41:08,403
+signing contract law to ensure that it's as easy as possible to sign and 
+enforce contracts. Thank you. We've also discussed the powerful
+
+190
+00:41:08,503 --> 00:41:19,335
+principle, which is that if both sides are informed and rational, they 
+would want to agree on clauses that increase the total pie of the
+
+191
+00:41:19,375 --> 00:41:29,542
+contract, and then they sort of split this pie by adjusting the price. So 
+we can separate... the discussion of all other contract clauses except
+
+192
+00:41:29,602 --> 00:41:40,051
+price, and think of them as a collaborative effort, trying to figure out 
+what is the most efficient contract, and then they can bargain over the
+
+193
+00:41:40,071 --> 00:41:42,432
+price separately, ideally.
+
+194
+00:41:45,832 --> 00:41:55,174
+We also discussed asymmetric information and that some contract 
+clauses should be interpreted not only as increasing efficiency, but
+
+195
+00:41:55,254 --> 00:41:59,395
+also reducing this asymmetric information and making parties trust 
+each other.
+
+196
+00:42:02,656 --> 00:42:11,178
+And then finally, we talked about interpretation of contracts. So any 
+questions on the contracts part?
+
+197
+00:42:16,383 --> 00:42:25,077
+So after the break, we're going to briefly talk about the assignment, 
+and then we're going to start with the legal process.
+
+198
+00:59:51,691 --> 01:00:06,464
+All right. We're going to briefly talk about assignment three. Not as 
+much as we usually do because we need to start on the last topic. So this
+
+199
+01:00:06,524 --> 01:00:15,192
+assignment is about venture capital. It's a really interesting 
+setting to think about contracts. So essentially this is about having
+
+200
+01:00:15,952 --> 01:00:27,016
+some person with an idea In this case, Ingrid and people with money. And 
+how are you going to... These two people could potentially collaborate
+
+201
+01:00:28,877 --> 01:00:38,264
+because Ingrid doesn't have the money and the capitalist investor 
+doesn't have the idea. So there's fruits for collaboration here. But
+
+202
+01:00:38,444 --> 01:00:41,226
+signing the optimal contract is not that easy. So...
+
+203
+01:00:49,387 --> 01:00:56,694
+The first question is essentially about how much should Ingrid raise in 
+capital?
+
+204
+01:00:59,436 --> 01:01:10,223
+Because raising more essentially means that she will give up more of her 
+ownership of the company. So that's how you typically these contracts
+
+205
+01:01:10,283 --> 01:01:22,855
+are structured, these are not loans, but the investor gets shares in the 
+company depending on how much they invest. If they invest more, then
+
+206
+01:01:22,955 --> 01:01:28,140
+Ingrid will have a smaller share in the company herself, even though she 
+has the idea.
+
+207
+01:01:31,543 --> 01:01:41,827
+And a key issue here is that Ingrid is going to be the CEO after the 
+investment, and her effort and focus on this company is sort of very key
+
+208
+01:01:41,888 --> 01:01:54,255
+for the success of the company, so that she is actually engaging and 
+being very much part of the company is very important for the success.
+
+209
+01:01:58,363 --> 01:02:07,565
+So maybe you can discuss, hopefully you have already tried this. I saw 
+that some of you have already added in, but hopefully it's useful to
+
+210
+01:02:07,605 --> 01:02:19,108
+discuss this still. Discuss this a little bit, which factors should 
+determine how much she should raise and connect this to economic
+
+211
+01:02:19,168 --> 01:02:19,428
+theory.
+
+212
+01:02:43,187 --> 01:02:43,447
+Thank you.
+
+213
+01:03:17,593 --> 01:03:17,973
+Thank you.
+
+214
+01:03:48,117 --> 01:03:59,560
+So you're thinking that having the power is like a value in itself? Yeah, 
+so maybe it makes sense. So it's not like being myself is part of having
+
+215
+01:03:59,580 --> 01:04:01,821
+the power is a value in itself.
+
+216
+01:04:23,432 --> 01:04:24,452
+Thank you.
+
+217
+01:04:53,451 --> 01:04:54,071
+Thank you.
+
+218
+01:05:15,757 --> 01:05:16,197
+Thank you.
+
+219
+01:05:43,737 --> 01:05:45,138
+Thank you.
+
+220
+01:06:29,597 --> 01:06:39,905
+All right. So I didn't get the chance to talk to all of you. Good ideas from 
+those I talked to. So...
+
+221
+01:06:45,682 --> 01:06:52,768
+I'm going to sort of give you some hints, and if you have questions or 
+comments or any
+
+222
+01:06:53,549 --> 01:07:04,217
+additional idea that you're thinking of but you're not sure, then we can 
+discuss that. So my thinking here is to think of this as... I mean, it's
+
+223
+01:07:04,397 --> 01:07:14,806
+part of the contract's assignment, so you should think of this as a 
+clause in a contract, in a way. So... how much to raise in capital is sort
+
+224
+01:07:14,826 --> 01:07:32,319
+of one clause in that contract um if you want and we should i want you to 
+think about how when are we maximizing the total pie between ingrid and
+
+225
+01:07:32,359 --> 01:07:49,722
+the investor um and To do that, you should think about what are the real 
+costs and benefits for the project as a total, including both Ingrid and
+
+226
+01:07:49,763 --> 01:07:50,283
+the investor.
+
+227
+01:07:53,425 --> 01:08:03,432
+And, well, as usual, when we do this, we ignore the transfers. We just 
+count the pure raw costs and benefits, the real costs and benefits for
+
+228
+01:08:03,472 --> 01:08:15,614
+the project. And there is one obvious... benefit of raising more is 
+going to increase the chance of success. But there's a downside of
+
+229
+01:08:15,694 --> 01:08:20,796
+raising more as well. At least one downside.
+
+230
+01:08:23,637 --> 01:08:30,939
+And well, the hint is to think about Ingrid's incentives. What are her 
+incentives for actually
+
+231
+01:08:34,017 --> 01:08:44,203
+contributing so it's important that she is sort of like invested in this 
+company and wants this company to succeed and sort of focuses her energy
+
+232
+01:08:44,243 --> 01:08:55,790
+on this company and not maybe just start up a new company or something or 
+if she leaves the company that is not a good thing for the company or if she
+
+233
+01:08:56,210 --> 01:09:09,909
+sort of exerts less effort in the company So that's my hint. There could 
+be more costs and benefits, of course.
+
+234
+01:09:13,330 --> 01:09:26,374
+Finally, we want to think about the asymmetric information story. Does 
+the amount that she wants to raise convey any kind of information? So
+
+235
+01:09:28,075 --> 01:09:30,556
+when we talked about the used car dealer,
+
+236
+01:09:33,579 --> 01:09:45,621
+talked about issues of you not knowing whether the motor of the car is 
+good or not. Same issue could be here. The investor might not know if the
+
+237
+01:09:45,701 --> 01:09:47,062
+idea is really that good or not.
+
+238
+01:09:52,023 --> 01:10:02,105
+To what extent does the amount that she wants to raise in capital signal 
+something about how good the idea is? So those are the things that I want
+
+239
+01:10:02,125 --> 01:10:12,912
+you to think about. Any comments or questions or other things that you 
+were thinking of and you're not sure if it's
+
+240
+01:10:16,455 --> 01:10:16,835
+relevant?
+
+241
+01:10:25,421 --> 01:10:39,374
+All right. So I think I'm going to skip question two and three 
+discussions. I'm just going to give you briefly the hints, and then
+
+242
+01:10:39,394 --> 01:10:55,398
+we're going to move on to the legal process. So the second question is 
+also about a contract clause, whether she wants to give board control to
+
+243
+01:10:55,718 --> 01:10:56,359
+the investors.
+
+244
+01:11:00,877 --> 01:11:16,522
+you should tackle this question in a similar way, thinking about what is 
+it that increases the total pie of this contract. And also, if she
+
+245
+01:11:16,922 --> 01:11:21,183
+doesn't want this clause, what does that signal about the quality of her 
+idea?
+
+246
+01:11:23,944 --> 01:11:25,705
+So could there be some information here
+
+247
+01:11:28,803 --> 01:11:35,468
+in whether she wants or not this clause that she will have to think about. 
+So
+
+248
+01:11:40,212 --> 01:11:43,034
+basically, those are my hints.
+
+249
+01:11:48,658 --> 01:11:54,862
+So it's a similar kind of question, but a different clause. The third 
+question is different.
+
+250
+01:11:57,920 --> 01:12:10,892
+This is about whether the state should intervene in certain contract 
+clauses. Should the state ban these non-compete clauses? So if some
+
+251
+01:12:10,972 --> 01:12:23,633
+employee in this startup is leaving the company, they are not allowed to 
+start in a competing business as an employee for some time. And
+
+252
+01:12:23,713 --> 01:12:29,035
+actually, there are discussions in many places about banning these 
+kinds of contracts.
+
+253
+01:12:32,456 --> 01:12:44,219
+So it's an intervention of the state in private contracting. And we have 
+argued that contracts are good. We shouldn't try to avoid contracting
+
+254
+01:12:44,259 --> 01:12:51,801
+between parties unless certain circumstances are present. And in this 
+question, I want you to think about that.
+
+255
+01:12:55,050 --> 01:13:10,038
+is there any argument for private contracting in this case to not be 
+efficient and that we want to ban these kind of clauses? And I think it's a
+
+256
+01:13:10,078 --> 01:13:22,163
+quite interesting question, and it forces you to think about what we 
+talked about in the beginning when we talked about contracts, about the
+
+257
+01:13:22,203 --> 01:13:23,344
+Coles theorem and so on.
+
+258
+01:13:30,547 --> 01:13:41,011
+Okay. So basically my hint is to use the theory from the slides about when 
+contracts can fail to create efficient outcomes.
+
+259
+01:13:45,433 --> 01:13:49,335
+Any questions on the assignment?
+
+260
+01:14:06,029 --> 01:14:22,812
+Okay, so good luck. You're going to hand this in in a week from now, or six 
+days from now. So I look forward to see what you can produce. All right, so
+
+261
+01:14:22,852 --> 01:14:26,713
+let's start on the last topic, which is about the legal process.
+
+262
+01:14:32,094 --> 01:14:35,595
+This is the chapter in the book, chapter 10.
+
+263
+01:14:39,377 --> 01:14:50,540
+Okay, so as usual, we're going to start with a case. We're not going to go 
+very deep into this case, but it's nice to have sort of a case in mind. And
+
+264
+01:14:50,840 --> 01:15:06,502
+this is sort of a dispute between truckers in this trucking company. 
+It's a labor dispute. So Vlantana was a trucking company that... was
+
+265
+01:15:06,622 --> 01:15:16,312
+quite big in Norway. It's a Lithuanian company. It's an Norwegian 
+subsidiary of a Lithuanian company. They had big contracts with
+
+266
+01:15:17,193 --> 01:15:20,696
+companies like Bama and things like that to transport
+
+267
+01:15:23,178 --> 01:15:23,438
+things.
+
+268
+01:15:31,503 --> 01:15:44,674
+And basically the issue here was that the workers, they weren't 
+properly paid, and there was a big lawsuit eventually. So there was
+
+269
+01:15:44,814 --> 01:15:55,783
+falsification of working time records. They were working more hours 
+than was officially stated. Often didn't get their wages paid. Illegal
+
+270
+01:15:55,823 --> 01:15:56,523
+dismissals.
+
+271
+01:15:59,524 --> 01:16:05,330
+Before they were hired, they had to sign an undated resignation letter, 
+so really it was a regime based on fear.
+
+272
+01:16:09,217 --> 01:16:20,040
+They didn't sort of, this company didn't comply with the labor 
+regulations, and the workers had the possibility to sue, of course, and
+
+273
+01:16:22,161 --> 01:16:23,281
+eventually they did that.
+
+274
+01:16:26,322 --> 01:16:36,425
+And that's sort of like the background case that we're going to think 
+about. Okay,
+
+275
+01:16:36,926 --> 01:16:41,824
+so... It's kind of complicated to think about the legal process as a 
+whole.
+
+276
+01:16:44,866 --> 01:16:53,409
+There are many steps there. First, we have to think about, eventually 
+we're going to think about whether Vlantana, this trucking company,
+
+277
+01:16:53,469 --> 01:17:03,053
+have incentives or not to pay their drivers. If they don't pay, we have to 
+think about whether the drivers have incentives to sue or not. If they
+
+278
+01:17:03,113 --> 01:17:13,817
+sue, we'll have to think about settlements. not all disputes go all the 
+way to court. But if they don't settle, then the judge will decide
+
+279
+01:17:14,718 --> 01:17:27,682
+whether the drivers win or lose. But even after that, there are 
+possibilities to appeal. So it's really a complicated game that we had
+
+280
+01:17:27,702 --> 01:17:37,241
+to think about. We're not going to solve this game in all its complexity. 
+We're going to mostly ignore the appeal.
+
+281
+01:17:41,266 --> 01:17:52,018
+But we're going to think about the rest. But now we're going to start 
+thinking just about the settlement part.
+
+282
+01:17:54,972 --> 01:18:04,600
+We're going to think about when parties have incentive to settle, what 
+would be some likely settlement terms, given that you have a dispute
+
+283
+01:18:05,020 --> 01:18:11,205
+that you can take to a court and have a judge decide.
+
+284
+01:18:14,948 --> 01:18:23,745
+So really, settlements are really important to think about because 
+even though there are many lawsuits, the majority of disputes, they
+
+285
+01:18:24,326 --> 01:18:30,588
+reach a settlement before going to the judge. So it's a really important 
+part of the chain.
+
+286
+01:18:33,869 --> 01:18:44,993
+Okay, so assume that the driver claims Volantana owes him 100 in wages. 
+Both understand that the driver will win in court with a probability
+
+287
+01:18:46,633 --> 01:18:49,054
+90%, and the loser will pay 20 in legal fees.
+
+288
+01:18:57,028 --> 01:19:08,870
+So assume that the driver offers to settle for 90. So even though 
+Vlantana owes 100, the driver offers to settle for 90. I'm not going to
+
+289
+01:19:08,910 --> 01:19:18,832
+take it to the judge if you give me 90. The question is, would Vlantana 
+agree on this offer or would they reject?
+
+290
+01:19:25,864 --> 01:19:27,406
+Okay, so any thoughts?
+
+291
+01:19:43,942 --> 01:19:56,327
+Once you understand this game, this is really a math question, a very 
+simple math question. You might need a calculator to see if Lantana
+
+292
+01:19:56,367 --> 01:19:59,028
+wants to accept or reject that offer.
+
+293
+01:20:03,610 --> 01:20:07,912
+Assume that if Lantana rejects the offer, then the judge is going to 
+decide it.
+
+294
+01:20:31,537 --> 01:20:44,029
+So who thinks that Vlantana is going to accept the offer? One. Who thinks 
+Vlantana is going to reject the offer?
+
+295
+01:20:47,712 --> 01:20:51,696
+None. Okay. So I'll give you a bit more time to think.
+
+296
+01:21:29,325 --> 01:21:35,027
+Okay, so anyone who wants to argue for a position?
+
+297
+01:21:50,272 --> 01:21:50,412
+Yes?
+
+298
+01:22:08,258 --> 01:22:21,244
+Excellent. So if Vlantana decides to not settle, with 90% they're going 
+to lose in court and they have to pay 120. Why? Because 100 is what they owe
+
+299
+01:22:21,304 --> 01:22:25,045
+and they have to pay the legal fees as well. So 90% times 120 is 98.
+
+300
+01:22:30,865 --> 01:22:44,150
+or something, at least it's higher than 90. So it's more costly for 
+Vlantana to let the judge decide than to actually settle. And the reason
+
+301
+01:22:44,891 --> 01:22:53,434
+is that the lawyer costs are quite high, right? And they have a high 
+likelihood of losing.
+
+302
+01:23:01,439 --> 01:23:03,120
+Okay, I did have a question on this.
+
+303
+01:23:06,162 --> 01:23:08,223
+So the answer here is yes,
+
+304
+01:23:11,305 --> 01:23:12,046
+Lantana would
+
+305
+01:23:15,628 --> 01:23:29,417
+settle because, okay, so it's 108. That's the payoff from not settling. 
+So it's much better to just pay the 90 and get rid of the Ks.
+
+306
+01:23:34,095 --> 01:23:36,897
+Okay, so what do you think that the driver prefers?
+
+307
+01:23:40,060 --> 01:23:42,982
+Does the driver prefer to settle at 90 or
+
+308
+01:23:46,084 --> 01:23:49,107
+would really the driver want to have the lawsuit instead?
+
+309
+01:23:59,735 --> 01:24:03,758
+So you can discuss with your neighbor and then ask her once you're 
+confident
+
+310
+01:24:17,458 --> 01:24:17,618
+thank
+
+311
+01:24:23,041 --> 01:24:23,381
+you
+
+312
+01:24:54,330 --> 01:24:54,491
+Amen.
+
+313
+01:25:32,085 --> 01:25:48,077
+All right, so the correct answer is that the driver prefers to settle at 
+90. Why? Because if they go forward with the lawsuit, there's only a 90%
+
+314
+01:25:48,517 --> 01:26:01,449
+chance of winning. and 90% times 100 is 90, and there's a 10% chance of 
+losing, in which case they don't get paid, and also they have to pay the
+
+315
+01:26:01,710 --> 01:26:16,396
+legal fees of 20. So once you subtract that, they expect to get 88 from the 
+lawsuit, which is lower than the settlement at 90. So actually, the...
+
+316
+01:26:17,533 --> 01:26:27,440
+driver would prefer to just get 90 instead of really 100, which is what 
+they are owed, and they get rid of the case and they don't have to go to
+
+317
+01:26:27,481 --> 01:26:34,346
+court, they don't have to pay for the lawyers, and so on. So they want to 
+settle at this amount
+
+318
+01:26:35,987 --> 01:26:44,109
+if the option is to do a lawsuit instead. Of course... a higher 
+settlement would be even better for them. But if those two are the
+
+319
+01:26:44,169 --> 01:26:47,471
+options, then settlement is what they would like to do.
+
+320
+01:26:51,393 --> 01:26:52,514
+Okay. So
+
+321
+01:26:55,736 --> 01:27:06,722
+here is a more tricky question. So what is the highest X, where X is the 
+level of settlement that Vlantana would accept? So how high can we...
+
+322
+01:27:08,165 --> 01:27:09,625
+Can we sort of push Plantana
+
+323
+01:27:13,427 --> 01:27:18,668
+to pay in settlement so that they still prefer to settle as opposed to 
+going to court?
+
+324
+01:27:25,850 --> 01:27:27,591
+So you can answer here
+
+325
+01:27:30,752 --> 01:27:32,012
+as a number, if you like.
+
+326
+01:27:43,592 --> 01:27:44,374
+Okay, excellent. So 107.
+
+327
+01:27:49,391 --> 01:28:00,314
+this is correct or like whatever, arbitrarily close to 108. So we know 
+that the cost of the lawsuit is 108. So if you propose something that is
+
+328
+01:28:00,394 --> 01:28:07,337
+lower than 108, you know that Lantana would want to accept because they 
+wouldn't want the lawsuit.
+
+329
+01:28:11,098 --> 01:28:11,418
+Very good.
+
+330
+01:28:16,560 --> 01:28:27,044
+So, well... My answer is 108, because that makes them indifferent, so 
+they might as well just accept the settlement. But of course, if it's
+
+331
+01:28:27,225 --> 01:28:29,887
+108, you're not sure what they're going to choose.
+
+332
+01:28:34,451 --> 01:28:43,737
+And the reason is that... The payoff from not settling is 10% times zero 
+plus 90% times 120, which is 108. So the expected cost of the lawsuit is
+
+333
+01:28:43,777 --> 01:28:48,322
+108. So as long as the driver proposes something that is lower than that, 
+Lantana would like to accept.
+
+334
+01:29:03,752 --> 01:29:13,835
+We can also ask the opposite question, what is the lowest possible 
+settlement that the driver would want to accept? We know that the driver
+
+335
+01:29:14,075 --> 01:29:21,157
+would accept a settlement of 90, but maybe they could accept something 
+that is even lower than that.
+
+336
+01:29:39,523 --> 01:29:56,398
+Okay, so 87.9 is wrong because the lawsuit, so this is the correct 
+answer, something that is marginally above 88, they want to accept for
+
+337
+01:29:56,438 --> 01:30:10,066
+sure because the lawsuit gives them 88 in expectation of So if they're 
+offered something that is higher than 88, they would want to accept that
+
+338
+01:30:10,106 --> 01:30:10,546
+settlement.
+
+339
+01:30:13,708 --> 01:30:14,408
+So, excellent.
+
+340
+01:30:20,972 --> 01:30:32,114
+Okay, so we have now proven that both sides are willing to settle for any 
+amount that is between 88 and 108. So 88 is the lowest possible
+
+341
+01:30:32,834 --> 01:30:42,837
+settlement that the driver is willing to accept, and 108 is the highest 
+possible settlement value that Vlantana is willing to accept. Now, the
+
+342
+01:30:42,897 --> 01:30:48,999
+big question is, what are they going to settle for? That's an empirical 
+question.
+
+343
+01:30:51,620 --> 01:30:56,442
+But what do you think? Do you think they're going to settle at 88 or 108 or 
+something in between?
+
+344
+01:31:01,121 --> 01:31:11,666
+what do you think? What do you think is reasonable to assume in this 
+situation? Is Vlantana going to be able to push the worker to sort of
+
+345
+01:31:12,066 --> 01:31:24,953
+accept just 88, or maybe the driver is going to be able to push Vlantana to 
+accept something closer to 108? What do you think is going to happen?
+
+346
+01:31:27,098 --> 01:31:30,402
+There's no correct answer here, but
+
+347
+01:31:34,166 --> 01:31:41,175
+you could either answer at Mentimeter or raise your hand if you want, or 
+you can discuss a little bit first.
+
+348
+01:32:03,463 --> 01:32:03,684
+Amen.
+
+349
+01:32:16,080 --> 01:32:29,625
+All right, so very good. And the suggestion here is 98, which is exactly 
+in between 88 and 108. And this seems like a natural solution. There's no
+
+350
+01:32:29,665 --> 01:32:37,308
+reason to think that the driver is going to be able to push Vlantana to the 
+highest possible settlement value. There's also no reason to think
+
+351
+01:32:37,348 --> 01:32:47,252
+that Vlantana is going to be able to push the worker to accept just 88, it 
+seems reasonable that they will land somewhere in the middle, and 98 is
+
+352
+01:32:47,312 --> 01:32:48,373
+exactly in the middle.
+
+353
+01:32:51,235 --> 01:33:06,748
+And this solution is called the Nash bargaining solution. So John Nash 
+won the Nobel Prize in economics. He is known for Nash bargaining, but
+
+354
+01:33:06,788 --> 01:33:16,809
+that's a very simple thing. He also developed game theory. So he got the 
+Nobel Prize in Economics for his contribution. He's a mathematician.
+
+355
+01:33:19,650 --> 01:33:30,412
+So basically, Nash bargaining is essentially just assuming that you 
+land in the middle. So we're going to stick with this assumption in the
+
+356
+01:33:30,452 --> 01:33:39,254
+course. We're just going to assume that in bargaining situations, 
+people will land in the middle. And in the middle of what? In the middle
+
+357
+01:33:39,434 --> 01:33:53,394
+of... the lowest settlement value that the driver is willing to accept 
+and the highest settlement value that the company is willing to accept.
+
+358
+01:33:54,875 --> 01:34:04,577
+Or whoever is the party, we're going to assume that they land in the 
+middle between the extreme of what they would be willing to accept.
+
+359
+01:34:08,698 --> 01:34:19,073
+Okay. But this doesn't mean that there are no factors that influence the 
+bargaining outcome. There could be many factors that influences this
+
+360
+01:34:19,273 --> 01:34:29,938
+outcome, even though it's just like we land in the middle, because you 
+can influence these numbers, 88 and 108.
+
+361
+01:34:34,961 --> 01:34:48,093
+So assume that there's an 80% probability of winning instead. that is 
+going to change the bargaining outcome under this theory. So what is the
+
+362
+01:34:48,153 --> 01:34:49,654
+likely settlement in this case?
+
+363
+01:34:53,275 --> 01:35:02,957
+So do you think that when the probability of winning in court is 80%, do 
+you think they're going to settle at a higher value than 98 or a lower
+
+364
+01:35:02,997 --> 01:35:06,098
+value than 98 if they bargain in this way?
+
+365
+01:35:13,365 --> 01:35:15,153
+Feel free to talk to your neighbors before you answer.
+
+366
+01:36:07,427 --> 01:36:07,748
+Thank you.
+
+367
+01:36:53,620 --> 01:36:57,304
+I'm waiting for a bit more responses before we continue.
+
+368
+01:37:12,878 --> 01:37:26,105
+Great. So the correct answer is lower settlement value. Why? Why? 
+because the probability of winning is lower. So I'm going to show you
+
+369
+01:37:26,145 --> 01:37:26,985
+this in the next slide.
+
+370
+01:37:30,668 --> 01:37:34,291
+So the lawsuit now gives the driver 74
+
+371
+01:37:36,890 --> 01:37:44,412
+in expectation because now it's 80% times 100 minus 20% times 20,
+
+372
+01:37:46,053 --> 01:37:56,637
+which is 74 before this number was 88. So the value of the lawsuit is lower 
+for the driver. That's natural because the probability of winning is
+
+373
+01:37:56,697 --> 01:38:10,956
+lower. So the driver would be less interested in the lawsuit because the 
+likelihood of winning is low. For Vlantana, the lawsuit now looks less
+
+374
+01:38:10,996 --> 01:38:12,897
+scary because they have a 20% chance of winning.
+
+375
+01:38:18,657 --> 01:38:31,941
+So with a 20% chance they pay nothing, with an 80% chance they pay 120. So 
+the cost of the lawsuit is 96 instead of 108 for Lantana. So the threat of
+
+376
+01:38:31,981 --> 01:38:42,860
+the lawsuit is now less scary for Lantana. So both of these factors mean 
+that the bargaining shifts in favor of Lantana. Lantana is going to push
+
+377
+01:38:42,880 --> 01:38:51,862
+more for a lower settlement because they know that actually this 
+lawsuit is not so scary. The worker is going to be willing to accept a
+
+378
+01:38:51,902 --> 01:39:04,924
+lower settlement because they don't want to pay this cost of the lawyers 
+and they know that the chances of winning in court is low. So the Nash
+
+379
+01:39:04,944 --> 01:39:07,165
+bargaining settlement is now going to be 85 instead of 98.
+
+380
+01:39:12,317 --> 01:39:15,099
+So we see that
+
+381
+01:39:15,959 --> 01:39:28,986
+this bargaining theory captures the idea that the threat point, 
+whatever happens if bargaining breaks down, influences what is the
+
+382
+01:39:29,026 --> 01:39:38,949
+bargaining outcome. Because both sides know that if they don't reach an 
+agreement, this is what is going to happen. And how costly this is for
+
+383
+01:39:38,989 --> 01:39:43,494
+both parties influences what they reach in terms of an agreement.
+
+384
+01:39:50,441 --> 01:39:56,967
+Okay, so in the bargaining theory of Nash, we call that the outside 
+option, which is the lawsuit. Okay.
+
+385
+01:40:02,667 --> 01:40:15,878
+Okay, so now a more interesting question. What happens if the legal fees 
+are 30 instead of 20? So lawsuits are more expensive. How is that going to
+
+386
+01:40:16,238 --> 01:40:18,280
+influence the bargaining outcome?
+
+387
+01:40:25,185 --> 01:40:35,669
+So talk to your neighbor again. do you think they're going to reach a 
+higher settlement value or a lower settlement value in this case? This
+
+388
+01:40:35,749 --> 01:40:36,610
+one is a bit more tricky.
+
+389
+01:41:19,361 --> 01:41:20,862
+Thank you.
+
+390
+01:41:49,519 --> 01:41:55,546
+Okay, so you have half a minute to respond, and then I'm going to talk 
+about it.
+
+391
+01:42:06,928 --> 01:42:18,554
+Okay, that's impressive that you all got this one right. This one is more 
+subtle. The correct answer, under the assumption that we maintain, is a
+
+392
+01:42:18,614 --> 01:42:19,774
+higher settlement value.
+
+393
+01:42:22,535 --> 01:42:31,500
+So it's easy to see in the math. The lawsuit is... Wait...
+
+394
+01:42:35,618 --> 01:42:45,141
+It's now 87 to the driver. I mean, the lawsuit is worse for the driver 
+because the
+
+395
+01:42:45,181 --> 01:42:58,124
+cost, if they lose, is higher. So this in itself tends to favor a lower 
+bargaining solution. But also the cost of the lawsuit for Vlantana goes
+
+396
+01:42:58,304 --> 01:43:06,463
+up from 108 to 117. And this increase here is higher than
+
+397
+01:43:09,284 --> 01:43:25,790
+the decrease here. So overall, the middle point between these two 
+outside options is shifting towards the worker. And the reason is that
+
+398
+01:43:26,791 --> 01:43:39,487
+since it's Vlantana who is more likely to pay this cost. They are 
+affected most by this. So the cost of the lawsuit increases much more for
+
+399
+01:43:39,547 --> 01:43:52,031
+Vlantana than the value of the lawsuit decreases for the worker because 
+the one who's paying this cost is more likely to be Vlantana because the
+
+400
+01:43:52,051 --> 01:43:56,192
+probability that they will lose is higher than 50%.
+
+401
+01:43:59,858 --> 01:44:01,318
+So this one is a bit more tricky.
+
+402
+01:44:04,780 --> 01:44:18,913
+And one could argue that, well, if workers are risk averse or something, 
+this conclusion could flip because Typically, in this situation, the
+
+403
+01:44:19,193 --> 01:44:29,196
+company would be more risk neutral. The worker will be more risk averse. 
+So the risk now is higher of the lawsuit because there's a chance that you
+
+404
+01:44:29,216 --> 01:44:39,319
+have to pay a lot. So the worker might be more reluctant to push forward 
+with the lawsuit. So if you take into account risk aversion, this
+
+405
+01:44:39,359 --> 01:44:54,232
+conclusion could flip. So it's a bit complicated. All right, so we're 
+running out of time. We're going to continue this next, no, next week is
+
+406
+01:44:54,313 --> 01:44:54,513
+Easter.
+

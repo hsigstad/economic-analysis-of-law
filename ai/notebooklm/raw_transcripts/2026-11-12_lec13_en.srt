@@ -1,0 +1,1344 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:57,945 --> 00:01:07,792
+Right. So welcome to the last topic in this course, which is 
+competition. So this is going to be a topic that we covered just today.
+
+3
+00:01:09,693 --> 00:01:20,499
+We're going to cover the basics and also discuss the. assignment which 
+is due next week so it's going to be just touching this topic we're not
+
+4
+00:01:20,519 --> 00:01:37,426
+going to be able to go deep into this topic um so i'm going to cover just um 
+what i think is is both the most useful part and the part where we can use
+
+5
+00:01:37,466 --> 00:01:47,339
+the tools that we already have We're going to have to introduce a little 
+bit more economics, which is the economics of competition, but we're
+
+6
+00:01:47,359 --> 00:01:50,000
+going to keep that at the minimum.
+
+7
+00:01:52,901 --> 00:01:59,944
+I just updated the book with chapter 20 and chapter 8. These are very 
+short chapters.
+
+8
+00:02:07,197 --> 00:02:19,604
+So as you see, chapter eight is about market power. It's just a couple of 
+paragraphs. This is what we sort of need to know. This is sort of the new
+
+9
+00:02:19,684 --> 00:02:21,865
+economic tool that we need to know.
+
+10
+00:02:24,866 --> 00:02:26,287
+And it's sort of connected to
+
+11
+00:02:29,249 --> 00:02:30,930
+things about transaction costs and...
+
+12
+00:02:36,167 --> 00:02:47,589
+efficiency and the other topics, but we actually need one more term, 
+theoretical term, in the course, which is market power. And then there
+
+13
+00:02:47,649 --> 00:02:55,470
+is chapter 20, which I'm going to talk about now, and I'm also going to 
+mention stuff from chapter 8 that we need.
+
+14
+00:02:59,291 --> 00:03:02,331
+So let's start with a very simple case.
+
+15
+00:03:08,202 --> 00:03:10,623
+of sort of anti-competitive behavior.
+
+16
+00:03:14,104 --> 00:03:31,391
+This was an agreement between two contractors in road construction, 
+NCC and Veidekke, who were doing the asphalting of the roads, and they
+
+17
+00:03:31,431 --> 00:03:46,254
+sort of decided to split the market and coordinate their bids in this 
+market in mid-Norway, so Trøndelag region. So they sort of had an
+
+18
+00:03:46,314 --> 00:03:52,417
+implicit agreement or explicit agreement about one of the firms were 
+going to do the
+
+19
+00:03:56,449 --> 00:04:07,278
+they're going to submit bids to one part, say, the other one is going to do 
+or something like that. So they were sort of having an agreement to not
+
+20
+00:04:07,338 --> 00:04:17,184
+compete against each other in these bids, and they sort of coordinated 
+which roads one of them was going to bid on and which the other one was
+
+21
+00:04:17,224 --> 00:04:31,319
+going to bid on. So these are public construction. The state or the 
+municipalities are going to have this public procurement where they
+
+22
+00:04:31,339 --> 00:04:33,742
+can bid to get the contracts.
+
+23
+00:04:37,522 --> 00:04:49,525
+So this behavior turned out was illegal, and as usual, we should have an 
+economic explanation for why this is illegal. So that's the first
+
+24
+00:04:49,565 --> 00:05:02,648
+question. Why is this kind of behavior illegal by law, and specifically 
+by the competition regulations? So let's discuss this together.
+
+25
+00:12:52,730 --> 00:12:53,891
+All right, so
+
+26
+00:12:58,634 --> 00:13:13,746
+let me start my solution with referring to what we have seen so far in the 
+course. So we have discussed under which conditions should the state or
+
+27
+00:13:13,766 --> 00:13:22,169
+the law intervene in private contracting. So this is sort of a private 
+agreement, an agreement between these two competitors to not compete
+
+28
+00:13:22,369 --> 00:13:32,958
+against each other. So it's sort of, and this is deemed illegal. And 
+since it's illegal, it must be that one of these conditions are failing.
+
+29
+00:13:35,400 --> 00:13:43,746
+Here, the parties are sophisticated. They understand what they do. 
+They consent to it. And so the issue here is harms to third parties.
+
+30
+00:13:51,628 --> 00:14:01,982
+So the third party here is obviously the taxpayer that is bearing the 
+harm of having to pay more for the roads.
+
+31
+00:14:03,604 --> 00:14:13,691
+But in order to justify... sort of restricting this agreement, it must 
+be that the harm caused on the taxpayer is higher than the benefit for the
+
+32
+00:14:13,731 --> 00:14:23,580
+two firms. So it's an inefficient agreement socially. So it might be for 
+the two parties involved in the agreement, it might look good, but when
+
+33
+00:14:23,620 --> 00:14:26,803
+you take into account the whole of society, it might be bad.
+
+34
+00:14:29,845 --> 00:14:38,228
+So why might that be the case? the simplest way of seeing this is to think 
+about
+
+35
+00:14:42,530 --> 00:14:52,917
+potential roads that would not get the asphalt, even though it would 
+have been efficient for society to have the asphalt. So assume that the
+
+36
+00:14:52,937 --> 00:15:07,076
+cost of paving a road is 50, the municipality is willing to pay 60 for it, 
+so it's In terms of society, it's a good idea because the cost of doing it
+
+37
+00:15:07,376 --> 00:15:19,741
+is lower than the benefit. A lot of people use this road. The benefit of 
+paving would be high. The cost is lower. We should do it. But because of
+
+38
+00:15:20,142 --> 00:15:26,885
+this cartel agreement, they charge something that is higher than the 
+cost, say $70,000.
+
+39
+00:15:29,979 --> 00:15:40,023
+And with this price, the municipality or the state decides we're not 
+going to do it. It's not going to be worth it. So this road is going to
+
+40
+00:15:40,243 --> 00:15:44,645
+remain unpaved, even though it would have been efficient for society to 
+pave it.
+
+41
+00:15:48,407 --> 00:16:01,656
+So this is sort of the classical example. efficiency cost of monopolies 
+or anti-competitive behavior that some kinds of trades that should
+
+42
+00:16:01,676 --> 00:16:05,200
+have happened do not happen because the price is going to be too high.
+
+43
+00:16:09,024 --> 00:16:19,361
+So you could argue that here the cartel should realize this and in this 
+case they should give a discount and say for this particular road we are
+
+44
+00:16:19,381 --> 00:16:20,661
+willing to do it for 59
+
+45
+00:16:23,822 --> 00:16:35,666
+so they can actually get this job and they can gain 9 instead of 20 so since 
+the municipality they are not willing to pay 70 they won't get any
+
+46
+00:16:35,706 --> 00:16:48,706
+profits from this so they should give a discount to the municipality in 
+this case so we avoid this efficiency cost. So in order to argue that this
+
+47
+00:16:48,786 --> 00:16:57,848
+is still a problem, we must also argue that due to transaction costs, 
+it's going to be very hard for the cartel to make these discounts and
+
+48
+00:16:58,308 --> 00:17:05,769
+price discriminate in a way that makes sure that they can extract 
+profits.
+
+49
+00:17:09,354 --> 00:17:20,301
+without leaving some road unpaved where the municipality would have 
+been willing to pay for it. Because it's very hard for the cartel to know
+
+50
+00:17:20,821 --> 00:17:28,186
+what is the exact value for the municipality of paving this road. They 
+would set sort of one price, like 70.
+
+51
+00:17:31,705 --> 00:17:41,352
+they're probably not willing to do it for 59 because then maybe next time 
+the municipality will say we're not going to be willing to pay 70 for this
+
+52
+00:17:41,412 --> 00:17:45,235
+either. So due to asymmetric information,
+
+53
+00:17:48,678 --> 00:17:57,941
+transactions cost due to asymmetric information, this kind of problem 
+might be hard to solve, even though it seems like the cartel would
+
+54
+00:17:57,981 --> 00:18:00,623
+benefit from lowering the price in this case.
+
+55
+00:18:11,510 --> 00:18:17,875
+Okay, so in this case, the gain for the cartel is...
+
+56
+00:18:25,227 --> 00:18:39,290
+is going to be less than what the buyers lose, so this is net inefficient. 
+So say there are 100 roads. The costs are 50 for each of them. 90 of them are
+
+57
+00:18:39,330 --> 00:18:43,611
+worth 70 for the municipality, but 10 are worth 60.
+
+58
+00:18:45,431 --> 00:18:50,692
+If the cartel price is at 70, they sort of...
+
+59
+00:18:54,243 --> 00:19:05,030
+the municipality won't pay those 10 roads, but the cartel is still going 
+to gain a lot from charging this high price, even if they lose some
+
+60
+00:19:05,070 --> 00:19:05,510
+contracts.
+
+61
+00:19:08,112 --> 00:19:08,332
+But
+
+62
+00:19:12,334 --> 00:19:24,018
+the municipality is basically going to lose a lot because, first, they 
+pay a higher price, for those 90
+
+63
+00:19:27,461 --> 00:19:41,771
+roads here, and they won't get these roads done. And you can do the math, 
+and you can show that in this case, what the municipality lose is more
+
+64
+00:19:41,791 --> 00:19:52,478
+than what the cartel gains. So even though this is a good strategy for the 
+cartel, the harm on the third party is higher than what they gain, so it's
+
+65
+00:19:52,558 --> 00:20:05,944
+a bad idea. And basically the reason why the harm must be higher than the 
+gain is because of these roads that are not paved. Yes.
+
+66
+00:20:21,523 --> 00:20:33,612
+Yeah, so here we have assumed that there are no other potential 
+contractors. In reality, the ability of the cartel to actually charge
+
+67
+00:20:33,632 --> 00:20:43,499
+the higher price depends on whether there are other competitors as 
+well. So if there are other serious actors in this market that can...
+
+68
+00:20:45,137 --> 00:20:54,861
+compete against them, then they won't be able to charge a higher price. 
+So this means that to be able to succeed as a cartel like this, you need to
+
+69
+00:20:55,261 --> 00:21:03,224
+make sure that all the relevant players who can bid on these contracts 
+are part of the cartel, in a sense.
+
+70
+00:21:10,441 --> 00:21:21,609
+All right, so this is sort of the efficiency rationale for why this kind 
+of collusion and anti-competitive behavior is bad. It sort of destroys
+
+71
+00:21:21,669 --> 00:21:35,219
+value in society, roads that could have been paved that are not paved. So 
+it's a real cost to society, and the gain of the cartel is lower than the
+
+72
+00:21:35,259 --> 00:21:43,443
+cost to the buyer. But there's also another rationale for
+
+73
+00:21:46,146 --> 00:21:51,813
+competition law, which is the inequality argument. So basically, this 
+cartel...
+
+74
+00:21:56,442 --> 00:22:07,328
+takes money from taxpayers and puts them in the pockets of the owners of 
+these firms. And typically, the owners of the firms are much richer than
+
+75
+00:22:07,468 --> 00:22:19,874
+the typical taxpayer. So this takes money from the poor and gives to the 
+rich. So there is an inequality argument in favor of competition law.
+
+76
+00:22:21,235 --> 00:22:32,575
+And if we go back to the origin of competition law, This was a period in the 
+United States dominated by monopolies like John D. Rockefeller's
+
+77
+00:22:32,595 --> 00:22:47,001
+Standard Oil, who became extremely rich and also extremely 
+politically influential in the United States. And sort of arguably one
+
+78
+00:22:47,081 --> 00:23:00,979
+reason of these anti-monopoly laws was to sort of break that power and 
+sort of avoid the enormous wealth concentrated in the hands of few.
+
+79
+00:23:08,722 --> 00:23:18,907
+Yes. So inequality is something that the cost-benefit analysis does 
+not consider. So it should be considered as something separate. Which
+
+80
+00:23:19,047 --> 00:23:32,097
+is, and very often in this course, inequality is not that important. Say 
+a contract between two firms or many times you can argue that well
+
+81
+00:23:32,137 --> 00:23:44,827
+inequality is maybe an aspect here but sort of changing this contract in 
+order to redistribute from one to another is not a very efficient way of
+
+82
+00:23:44,907 --> 00:23:53,925
+reducing inequality in society. In this case, one can argue that 
+perhaps competition law is one of the more efficient ways of actually
+
+83
+00:23:53,985 --> 00:23:58,030
+redistributing in society. So when you think about competition law,
+
+84
+00:24:01,314 --> 00:24:10,731
+one should take the inequality aspect seriously. Different people 
+might argue differently about whether it's a good idea or not a good idea
+
+85
+00:24:10,771 --> 00:24:19,177
+to pursue redistribution through competition policy, but I tend to 
+think it might be a good idea.
+
+86
+00:24:29,113 --> 00:24:40,340
+Why do I think it's a good idea? In a way, it's a way to pursue 
+redistribution that also increases efficiency. So it's a place where
+
+87
+00:24:40,360 --> 00:24:43,582
+you can get both efficiency increases and...
+
+88
+00:24:47,559 --> 00:24:56,284
+typically when you do taxation or something, you introduce 
+inefficiencies in order to redistribute. Here, it seems like you can
+
+89
+00:24:56,304 --> 00:25:02,326
+get both reduction in inequality and improved efficiency.
+
+90
+00:25:07,149 --> 00:25:24,968
+Okay. So in Norway, you might know, more about the legal situation than 
+me, but basically competition law in Norway is regulated by the EU laws.
+
+91
+00:25:26,029 --> 00:25:29,492
+We're going to talk about Article 101 in
+
+92
+00:25:33,002 --> 00:25:46,788
+T-F-E-U. I forget the abbreviation, but you might know this. So let me 
+read this out for you. So the following shall be prohibited as
+
+93
+00:25:46,928 --> 00:25:54,513
+incompatible with internal market. All agreements between 
+undertakings, decisions by associations, and blah, blah, which may
+
+94
+00:25:54,953 --> 00:26:05,179
+affect the trade between member states and which have as their object or 
+effect the prevention, restriction, or distortion of competition. So
+
+95
+00:26:05,219 --> 00:26:19,512
+basically, any agreement between firms that either is basically 
+incompatible trying to limit competition explicitly or by its effect
+
+96
+00:26:20,794 --> 00:26:23,416
+are
+
+97
+00:26:24,357 --> 00:26:24,837
+basically
+
+98
+00:26:28,680 --> 00:26:33,764
+illegal. It doesn't say here. Yeah, the following should be 
+prohibited.
+
+99
+00:26:36,287 --> 00:26:52,710
+So here are some examples of agreements But this is just a list of some 
+examples. Any kind of agreement between firms that has as its effect
+
+100
+00:26:54,891 --> 00:26:57,093
+limiting competition is illegal.
+
+101
+00:27:00,574 --> 00:27:09,779
+So what we're going to do here today and you can get this kind of question 
+on the exam is to assess whether a particular agreement between two
+
+102
+00:27:09,819 --> 00:27:24,027
+firms is harming competition or not. So I'm going to start training you 
+in this kind of thinking. So first, let's consider this very simple case
+
+103
+00:27:24,087 --> 00:27:40,213
+based on an actual Norwegian case. There were two taxi firms, and there 
+was... a contract for the transportation of patients in the hospital.
+
+104
+00:27:40,913 --> 00:27:52,605
+And they were bidding. There was a bid for this contract. And these two 
+taxi firms, they decided to join forces and submit a bid together.
+
+105
+00:27:55,247 --> 00:28:03,596
+The question is, under which condition does this reduce competition? 
+So it's a very simple question. It's not whether it's good or bad, just
+
+106
+00:28:04,518 --> 00:28:10,267
+when does this reduce competition? Let's discuss this together.
+
+107
+00:31:44,525 --> 00:31:44,825
+All right.
+
+108
+00:31:49,926 --> 00:32:00,028
+So my answer, in order to think about questions like this, we have to 
+think about what would have happened if they had not entered into this
+
+109
+00:32:00,088 --> 00:32:10,456
+agreement. And we have to think about is competition higher or lower 
+compared to that counterfactual. So in order to think about whether a
+
+110
+00:32:10,797 --> 00:32:17,802
+particular agreement is reducing or increasing competition, we have 
+to think about what would have happened in the absence of this
+
+111
+00:32:19,103 --> 00:32:21,285
+agreement. And
+
+112
+00:32:24,208 --> 00:32:32,774
+one key question is, if they hadn't entered into this agreement, could 
+they have participated in the bid or not?
+
+113
+00:32:36,463 --> 00:32:48,766
+So basically, if they could not have bid alone on this tender, then the 
+agreement is actually pro-competitive. It's increasing the
+
+114
+00:32:48,806 --> 00:32:59,648
+competition because it's adding one bidder to the competition. But if 
+they could have bid alone, then the agreement is anti-competitive.
+
+115
+00:33:02,729 --> 00:33:05,210
+So the whole point here is to...
+
+116
+00:33:08,209 --> 00:33:15,837
+just to say that in order to think about whether a particular agreement 
+between two firms are anti-competitive or not, you have to think about
+
+117
+00:33:15,937 --> 00:33:24,607
+what is the counterfactual, what is it sort of increasing competition 
+compared to the situation where they have not had this agreement.
+
+118
+00:33:28,115 --> 00:33:37,482
+And of course, the other point that was also raised is that it also 
+matters. So even if we're in the second situation where both could have
+
+119
+00:33:37,502 --> 00:33:48,646
+bid, The effect of this on competition depends on how many other 
+competitors there are. If there are 20 other competitors as well, two of
+
+120
+00:33:48,686 --> 00:34:00,893
+them joining forces is not going to reduce competition by basically 
+anything. So that's another factor that would also matter here. So in
+
+121
+00:34:00,933 --> 00:34:15,685
+order to assess if this kind of agreement is bad for competition or not, 
+typically one looks at the joint market power or the joint market share
+
+122
+00:34:15,745 --> 00:34:22,353
+of these two companies and see if they sort of represent a big share of the 
+entire market.
+
+123
+00:34:30,442 --> 00:34:39,287
+Yeah, so this is a direct citation from the Supreme Court decision, and 
+one of you already knew this case.
+
+124
+00:34:50,352 --> 00:34:55,274
+Okay. Second question. So...
+
+125
+00:34:59,591 --> 00:35:12,115
+This one might be easier, given that we already discussed one. Think 
+about two gravel pits. Think that they are separate companies. So in
+
+126
+00:35:12,135 --> 00:35:18,617
+Norwegian, they sell the same kind of gravel, and they see sort of
+
+127
+00:35:21,716 --> 00:35:32,083
+that they can sort of improve efficiency by selling together through a 
+joint sales venture. So they sort of set up this joint sales desk. They
+
+128
+00:35:32,123 --> 00:35:35,266
+sell everything through that sales desk at the same price.
+
+129
+00:35:38,908 --> 00:35:51,000
+So this is sort of a corporation that has some sort of efficiency 
+rationale. but it can also potentially affect competition. And the
+
+130
+00:35:51,040 --> 00:35:51,980
+question to you is,
+
+131
+00:35:55,682 --> 00:35:56,222
+basically,
+
+132
+00:36:02,584 --> 00:36:13,588
+does this kind of agreement lower competition or not? And what I'm 
+really after is which factors determine whether this lowers
+
+133
+00:36:13,608 --> 00:36:14,308
+competition or not.
+
+134
+00:36:48,655 --> 00:36:48,995
+Yeah.
+
+135
+00:37:20,642 --> 00:37:20,902
+Thank
+
+136
+00:37:25,486 --> 00:37:26,226
+you.
+
+137
+00:37:52,687 --> 00:38:06,278
+Okay, so the very simple answer to this question is basically it depends 
+on how many other competitors there are. So if these are the only two
+
+138
+00:38:06,338 --> 00:38:19,408
+gravel pits in the area, basically if they set the price together, they 
+eliminate all competition and they can set a monopoly price and they can
+
+139
+00:38:19,448 --> 00:38:33,838
+increase the price. a lot, but if there are, say, 13 other gravel pits in 
+the same area, they're not going to be able to do that. So basically what
+
+140
+00:38:33,978 --> 00:38:45,063
+this tells us is that the potential adverse effect on competition by 
+agreements between firms depend on their joint market power. Here,
+
+141
+00:38:45,684 --> 00:38:56,069
+these two have total market power. They represent the entire market. 
+Here, together, they are not representing more than
+
+142
+00:38:59,751 --> 00:39:10,395
+something like 15% of the market. So here, they're probably not going to 
+be able to increase the price of the gravel without losing their
+
+143
+00:39:10,435 --> 00:39:21,704
+customers to the other gravel pits. But here, they can sort of increase 
+the price way beyond the cost of producing it, and they get the
+
+144
+00:39:21,764 --> 00:39:26,548
+efficiency costs of this monopoly pricing.
+
+145
+00:39:29,903 --> 00:39:38,387
+Basically, this tells us that the rough rule of thumb in order to think 
+about whether an agreement is anti-competitive or not depends on the
+
+146
+00:39:40,207 --> 00:39:43,829
+joint market share of the players who are entering into this agreement.
+
+147
+00:39:47,566 --> 00:39:59,751
+There is sort of a rule of thumb that if it's below 15% in the EU, then it's 
+OK. And you typically don't think it's adversely affecting
+
+148
+00:39:59,791 --> 00:40:10,792
+competition that much. And of course, the big question then becomes, 
+what is the market? Who are your competitors? Do we count the gravel pits
+
+149
+00:40:10,992 --> 00:40:23,655
+only in this area or also in the different city? And do we count other 
+types of products who can substitute for gravels? So there's all kinds
+
+150
+00:40:23,695 --> 00:40:36,098
+of complicated discussions of what is the actual market and what are the 
+products that the consumers can go to if they decide to raise the price.
+
+151
+00:40:37,840 --> 00:40:41,323
+So it's a big discussion in this case of what is the market
+
+152
+00:40:44,685 --> 00:40:54,652
+in order to determine if the players constitute a big or a small share of 
+the market. We are not going to go into the details of those kinds of
+
+153
+00:40:54,692 --> 00:40:55,172
+discussions.
+
+154
+00:41:00,213 --> 00:41:11,936
+But on the exam, you should be able to say, well, it's a problem if these 
+firms, they constitute a big share of the market or not, but not
+
+155
+00:41:11,976 --> 00:41:13,596
+necessarily what is the market.
+
+156
+00:41:17,717 --> 00:41:21,798
+Question, yeah.
+
+157
+00:41:23,499 --> 00:41:23,639
+So,
+
+158
+00:41:29,696 --> 00:41:35,337
+Let me go to the book. So basically in the book,
+
+159
+00:41:38,138 --> 00:41:45,280
+the theory, we just call it market power. So whatever theory you need is 
+here.
+
+160
+00:41:48,901 --> 00:42:03,207
+The key term you can use on the exam is market power. And basically market 
+power is... basically the ability of the firm to raise the price above
+
+161
+00:42:03,827 --> 00:42:17,441
+the cost of producing it. And one can think of the market share, like 15%, 
+as a proxy for that market power. So the real theoretical term that you
+
+162
+00:42:17,461 --> 00:42:27,019
+can use is market power. Are you able to raise the price much above the 
+marginal cost or not? If you're not, then you're constrained by
+
+163
+00:42:27,059 --> 00:42:34,261
+competition. If you are able to raise the price way above the cost of 
+producing, then you have market power.
+
+164
+00:42:43,024 --> 00:42:43,544
+Can you repeat it?
+
+165
+00:42:49,710 --> 00:42:56,594
+of market power.
+
+166
+00:42:57,734 --> 00:42:58,154
+You
+
+167
+00:43:00,956 --> 00:43:14,954
+could use a numerical example here, but it's not going to be that useful. 
+So it's not going to be a formal theory in the same way as the theory of
+
+168
+00:43:15,014 --> 00:43:15,834
+incentives.
+
+169
+00:43:18,216 --> 00:43:31,307
+It's going... Yeah, you can just discuss which... You can say, well, 
+whether this agreement is bad or not depends on the joint market power of
+
+170
+00:43:31,347 --> 00:43:31,447
+the...
+
+171
+00:43:34,481 --> 00:43:51,191
+two players, and then you can discuss sort of that, well, this is likely 
+to be higher if their market share is higher. So nothing more than that,
+
+172
+00:43:51,251 --> 00:44:02,297
+and it doesn't require a numerical example to discuss, I think. There's 
+not going to be much math that you need to show in this case.
+
+173
+00:44:12,233 --> 00:44:23,101
+Okay, yeah, so here is the definition of market power that I just 
+mentioned. So market power is the ability of a firm, or it could be the
+
+174
+00:44:23,121 --> 00:44:33,028
+market power of a group of firms, if you're thinking about an agreement 
+between these firms. It's the ability to sustain terms that are worse
+
+175
+00:44:33,068 --> 00:44:41,236
+than what competition would produce. And basically what competition 
+would produce is... price that is equal to the marginal cost of
+
+176
+00:44:41,496 --> 00:44:54,045
+producing. So if you can increase the price way above the marginal cost, 
+or you can lower the quality, or in some other way provide a worse product
+
+177
+00:44:54,065 --> 00:44:58,168
+than what competition would have forced you to produce, then you have 
+market power.
+
+178
+00:45:03,029 --> 00:45:16,454
+And in practice, you can sort of just think of market shares as a proxy for 
+this market power. But the theoretical idea is basically your ability
+
+179
+00:45:16,694 --> 00:45:28,679
+to charge a higher price than the cost. But it depends on your 
+competitors. So if you dominate the market, your ability to do that is
+
+180
+00:45:28,739 --> 00:45:30,640
+much higher than if you're a small player.
+
+181
+00:45:34,860 --> 00:45:46,488
+Okay, so after the break, we're going to discuss when an agreement that 
+reduces competition might nevertheless be allowed because it
+
+182
+00:45:46,948 --> 00:45:56,115
+increases efficiencies. So this is the second part of, or the third part 
+of Article 101 that we're going to discuss.
+
+183
+01:01:17,224 --> 01:01:28,148
+Okay, so we have so far discussed what kind of agreements should be 
+considered anti-competitive and how to think about that. It turns out
+
+184
+01:01:28,208 --> 01:01:37,231
+that even anti-competitive agreements could be allowed as long as they 
+produce enough efficiency gains. And this is the third part of Article
+
+185
+01:01:37,231 --> 01:01:45,493
+101,
+
+186
+01:01:45,493 --> 01:01:55,161
+which says that The provisions of paragraph 1 may be declared 
+inapplicable in the case of an agreement which contributes to
+
+187
+01:01:55,562 --> 01:02:03,912
+improving the production or distribution of goods or promoting 
+technical or economic progress while allowing consumers a fair share
+
+188
+01:02:03,992 --> 01:02:15,676
+of the resulting benefits. and does not impose restrictions which are 
+not indispensable to the attainment of these objectives and afford the
+
+189
+01:02:15,696 --> 01:02:26,664
+possibility of eliminating competition in respect of a substantial 
+part of the products in question. Basically, this B, I think it's just
+
+190
+01:02:26,684 --> 01:02:32,448
+that the negative effects on competition is not too big.
+
+191
+01:02:36,587 --> 01:02:49,159
+So basically, this article already, it sort of calls for an economic 
+analysis. It really calls for a cost-benefit analysis and see if these
+
+192
+01:02:49,820 --> 01:03:03,770
+benefits here in terms of better production and so on are outweighing 
+the cost of reduced competition. So this is how we're going to read this
+
+193
+01:03:03,850 --> 01:03:14,764
+article, that this is basically calling for a cost-benefit type of 
+analysis. So when you get questions on the exam about whether a
+
+194
+01:03:14,784 --> 01:03:23,508
+particular kind of agreement should be allowed, the first part is going 
+to be to discuss if it's good or bad for competition, and the second part
+
+195
+01:03:23,548 --> 01:03:36,353
+is going to be to use cost-benefit analysis to see if the efficiencies 
+are higher than, or that there could be potentially efficiency gains
+
+196
+01:03:36,393 --> 01:03:48,769
+here. And also note that this isn't there's also the condition that the 
+consumer should get a fair share of the resulting benefit. So it's not
+
+197
+01:03:48,850 --> 01:04:02,144
+really a standard cost-benefit analysis because it also counts how the 
+benefit of this agreement is distributed. So it also has sort of an
+
+198
+01:04:02,945 --> 01:04:13,453
+inequality aspect to it, which is sort of reinforcing the idea that 
+competition policy is partly also about redistribution. Yes. So...
+
+199
+01:04:28,320 --> 01:04:42,483
+you could, if it, I mean, ideally, you should, if there is sort of a clear, 
+if it seems clear that in this case there is some efficiency benefit, but
+
+200
+01:04:42,823 --> 01:04:52,085
+that this benefit won't reach the consumers, then you should discuss 
+that. I think that would be great.
+
+201
+01:04:55,886 --> 01:04:57,546
+It might be hard to think about
+
+202
+01:05:01,994 --> 01:05:06,017
+Well, I'm not going to say that it won't happen, but...
+
+203
+01:05:11,400 --> 01:05:19,445
+Yeah, so if the parties who enter into this agreement, they have a lot of 
+market power, then
+
+204
+01:05:20,726 --> 01:05:29,655
+it could be that... They increase efficiency, but they hurt. But that is 
+not passed through to consumers. So this could be the case.
+
+205
+01:05:32,856 --> 01:05:33,076
+But
+
+206
+01:05:46,901 --> 01:05:50,062
+that can also be part of the competition question, in a sense.
+
+207
+01:05:53,374 --> 01:06:06,105
+So if there is sufficient competition, if the parties who are entering 
+into this agreement are just a small share of that market, then
+
+208
+01:06:06,165 --> 01:06:14,492
+typically those kinds of efficiency gains will have to go to consumers. 
+But if they represent a very large share of the market, then that might
+
+209
+01:06:14,512 --> 01:06:15,033
+not be the case.
+
+210
+01:06:19,472 --> 01:06:30,959
+Okay, so let's look at this case. This is a real case where Ford and 
+Volkswagen, they entered into an agreement to produce this car
+
+211
+01:06:30,999 --> 01:06:43,186
+together and they sold it through their respective brand and did their 
+specific styling on it, but they had one factory producing this and they
+
+212
+01:06:43,206 --> 01:06:57,990
+sort of I think they own this factory together, producing this car. And 
+the question is, is this first, of course, is this agreement
+
+213
+01:06:58,450 --> 01:07:03,372
+anti-competitive? And if it is, could the efficiency
+
+214
+01:07:05,572 --> 01:07:08,053
+justification sort of mean that it should be allowed?
+
+215
+01:07:11,334 --> 01:07:13,475
+So let's discuss this together.
+
+216
+01:14:35,574 --> 01:14:45,278
+All right, so we had lots of interesting discussions and many points 
+that is not going to be part of my solution but are still valid points.
+
+217
+01:14:50,639 --> 01:15:04,822
+So here is sort of the case for why this could be problematic and why it 
+could reduce competition. So here... I'm not sure if I stated this in the
+
+218
+01:15:04,862 --> 01:15:12,706
+assumption, but the way it works is that they own this factory together, 
+which is sort of tying them together.
+
+219
+01:15:19,149 --> 01:15:20,149
+It means that if
+
+220
+01:15:24,552 --> 01:15:36,633
+Ford is lowering their price on their car, that could lead to people 
+buying less of Volkswagen Charon. which could affect Ford directly
+
+221
+01:15:36,833 --> 01:15:48,157
+because, I mean, so it's sort of good for Ford, but it means also that for 
+this company that they own together, that's sort of partly offset
+
+222
+01:15:48,417 --> 01:16:00,179
+because this factory, this company they own together is going to be 
+worse off by selling less of this car. So they sort of, even though a lot of
+
+223
+01:16:00,219 --> 01:16:09,522
+the car is not produced together, they sort of have muted incentives to 
+lower the cars on their own version because it affects the competitor,
+
+224
+01:16:10,102 --> 01:16:22,347
+which again affects the company they own together. So this is one reason 
+why it could lower competition between them. And then, of course, the
+
+225
+01:16:22,387 --> 01:16:38,225
+bigger question is, then becomes, our day joint having a lot of market 
+power, or not. So are there many other similar cars in the market? Maybe
+
+226
+01:16:38,265 --> 01:16:48,054
+the competition between Ford and Volkswagen against the other 
+companies is sufficiently high, so they are not able to increase the
+
+227
+01:16:48,074 --> 01:16:49,375
+price above the cost.
+
+228
+01:16:52,518 --> 01:17:04,187
+So that's the first question of whether this is anti-competitive or 
+not. The second question is, are there efficiency gains here that would
+
+229
+01:17:04,247 --> 01:17:10,952
+nevertheless make it such that this agreement should be allowed? And 
+here,
+
+230
+01:17:13,834 --> 01:17:23,481
+there is obvious efficiency argument. They're doing this together, 
+economies of scale. They would maybe never not have been able to do this
+
+231
+01:17:24,022 --> 01:17:34,123
+on their own. And for competition, you can even argue that maybe this car 
+would have not been on the market at all had I not had this agreement. So
+
+232
+01:17:35,003 --> 01:17:43,226
+this agreement sort of adds one product to the market, you could argue. 
+But of course, you can also argue that, well, adding that product to the
+
+233
+01:17:43,266 --> 01:17:52,344
+market maybe means that some other would not enter into the market. But 
+you could argue... potentially make the case that this is increasing
+
+234
+01:17:52,384 --> 01:17:55,826
+competition in the same way as the taxi case.
+
+235
+01:17:59,588 --> 01:18:10,414
+And then, if you want this to be allowed, you also need to discuss if the 
+consumers will gain from it, which again also depends on competition.
+
+236
+01:18:12,975 --> 01:18:22,971
+There could be lots of efficiency gains, But if there's weak 
+competition between these cars and other cars in the market, maybe they
+
+237
+01:18:23,011 --> 01:18:33,693
+will not lower the price so the consumers don't benefit. But if there is a 
+lot of competition left, then probably most likely the consumers are
+
+238
+01:18:33,713 --> 01:18:42,795
+going to benefit from the lower production costs. Okay.
+
+239
+01:18:45,554 --> 01:19:00,186
+So these are the main points that I bring up in my solution, and I'm still 
+finishing my own solution. So give me a couple of days until tomorrow,
+
+240
+01:19:00,466 --> 01:19:03,089
+and my clean solution to this is going to be in the book.
+
+241
+01:19:08,353 --> 01:19:23,166
+Okay. Okay. So let me not talk too much about these quotes from the case, 
+but they sort of show economic reasoning by the European Commission in
+
+242
+01:19:23,226 --> 01:19:28,272
+practice, and they have some similar points.
+
+243
+01:19:36,900 --> 01:19:46,506
+Here is sort of the, they're trying to discuss whether competitive 
+pressure is going to mean that they are forced to pass on the benefits of
+
+244
+01:19:46,546 --> 01:19:51,210
+this operation to the consumer, and they argue yes.
+
+245
+01:19:57,093 --> 01:20:07,277
+And here they sort of argue that it actually stimulates competition by 
+adding this new car. which, I mean, it's not obvious to me, but it's a
+
+246
+01:20:07,297 --> 01:20:11,720
+potential argument at least, and in this case it was made by the European 
+Commission.
+
+247
+01:20:14,902 --> 01:20:24,830
+And they also sort of argue that they can sort of maintain being rivals 
+with the different cars, the other cars they have, and by
+
+248
+01:20:29,113 --> 01:20:31,535
+being in charge of the other aspects of those cars.
+
+249
+01:20:35,377 --> 01:20:47,269
+Okay, so this is everything that I've that we're covering about 
+competition in this year's course. There are lots of interesting
+
+250
+01:20:48,150 --> 01:20:58,754
+aspects about competition that we're not able to cover. So one 
+important topic is natural monopolies. When there are large fixed
+
+251
+01:20:58,814 --> 01:21:13,565
+costs of entering into a market, it will tend to to be sort of few players 
+or one player in the market. And so there's a lot of discussion of how to
+
+252
+01:21:13,665 --> 01:21:23,274
+regulate these natural monopolies. There's also the question of 
+competition versus innovation. So if you have price equal marginal
+
+253
+01:21:23,314 --> 01:21:34,458
+cost, then there's no profits left and probably also less incentives 
+for innovation if everything is competed away, which is also why we have
+
+254
+01:21:35,699 --> 01:21:46,166
+patents and actually create monopolies for people who innovate in 
+order for them to get incentives to actually innovate. And there are
+
+255
+01:21:46,266 --> 01:21:49,188
+other topics as well that we're not covering.
+
+256
+01:21:52,687 --> 01:21:55,668
+But let me now move to problem set four.
+
+257
+01:21:58,509 --> 01:22:06,931
+So let's use the remaining time to discuss problem set four. It's a 
+smaller problem set than usual because it's only one week and also
+
+258
+01:22:06,971 --> 01:22:17,334
+because there's less material. But let's discuss this together. So the 
+first question, based on the real case,
+
+259
+01:22:20,480 --> 01:22:32,351
+There's an online platform. This is bookings.com, which is sort of used 
+to match travelers with hotels. So you can sort of search for hotels on
+
+260
+01:22:32,391 --> 01:22:41,279
+this site, and you can sort of find all the hotels in your area, in the area 
+you're going to go to. So it's a very useful platform in order to find
+
+261
+01:22:41,319 --> 01:22:43,020
+hotels. And...
+
+262
+01:22:47,807 --> 01:23:02,395
+The question is basically a clause where the platform is entering into 
+an agreement with the hotel saying that they cannot. So there are two
+
+263
+01:23:03,156 --> 01:23:13,422
+different clauses. The first one is that the hotel cannot offer a lower 
+price on their own website compared to the platform. The other clause is
+
+264
+01:23:13,482 --> 01:23:25,247
+also saying that the hotel can also not... have a lower price on other 
+platforms than bookings.com. The question is, is any of these
+
+265
+01:23:27,228 --> 01:23:37,155
+restricting competition in an illegal way? And if yes, why? And what 
+determines the answer?
+
+266
+01:36:02,910 --> 01:36:10,452
+Right, so this is the assignments. I'm not going to give you the 
+solution, but I'm going to give you
+
+267
+01:36:13,712 --> 01:36:23,794
+my usual hints, which is basically just the frameworks. So first think 
+about, of course, how this clause affects the competition between
+
+268
+01:36:23,934 --> 01:36:31,136
+platforms, and this is my hint. This is about the competition between 
+different platforms like bookings.com and not competition between
+
+269
+01:36:31,156 --> 01:36:43,881
+platforms. hotels but you can also of course think about how the 
+competition between hotels are potentially affected but my hint is to
+
+270
+01:36:43,921 --> 01:36:49,264
+think about the market for between the competition between different 
+platforms
+
+271
+01:36:52,666 --> 01:37:06,736
+and then think about could there be any kind of efficiency 
+justification for any of the two clauses Is there any reason why these
+
+272
+01:37:07,097 --> 01:37:13,119
+clauses are sort of increasing efficiency in this market?
+
+273
+01:37:17,821 --> 01:37:31,680
+Okay, so let's spend the last... Eight minutes on this second case that 
+you might have heard of. This is a case between Tine and Synøve Finden,
+
+274
+01:37:32,661 --> 01:37:51,198
+where Tine had paid Rema 1000 to get the best shelf space in the store of 
+this supermarket chain. And this was sort of forcing out the
+
+275
+01:37:51,238 --> 01:37:59,281
+competitors in Everfinden out of the shelves or with little space or 
+with less prominent space. And the question is, is this kind of
+
+276
+01:37:59,501 --> 01:38:05,403
+agreement between Tine and Rema Thyssen illegal or not?
+
+277
+01:43:13,446 --> 01:43:17,808
+All right, so let me use the last one minute to give you my hints.
+
+278
+01:43:21,349 --> 01:43:21,829
+Same hints.
+
+279
+01:43:25,271 --> 01:43:35,712
+Think about which factors determine whether this agreement reduces 
+competition in the market for cheese. And here, key hint. hurting the
+
+280
+01:43:36,293 --> 01:43:48,400
+competitor is not the same as hurting competition. So it's not enough to 
+say that, well, this is bad for Sinewe Finden, but you have to argue that
+
+281
+01:43:48,420 --> 01:44:00,088
+this is bad for competition between the two companies. That's what 
+society cares about. Overall, in society, we just don't care if Sinewe
+
+282
+01:44:00,128 --> 01:44:14,295
+Finden or Kine is having more profits or... whatever we care more about 
+the overall value of this cheese market and if the competition actually
+
+283
+01:44:14,355 --> 01:44:14,775
+is working
+
+284
+01:44:19,098 --> 01:44:29,386
+and then if you find that actually it reduces competition then you 
+should discuss if there could be some efficiency reasons to justify it
+
+285
+01:44:29,866 --> 01:44:35,561
+nevertheless So good luck and see you next week.
+

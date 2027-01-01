@@ -1,0 +1,618 @@
+#+TITLE: Discussion of Assignment 2
+#+AUTHOR: Henrik Sigstad
+#+DATE: Spring 2025
+#+startup: beamer
+#+LaTeX_CLASS: beamer
+#+OPTIONS: H:2 toc:nil
+#+LATEX_header: \input{../preamble.tex}
+# +LATEX_header: \usetheme{default}
+# +LATEX_header: \setbeameroption{show notes}
+# +LATEX_header: \setbeameroption{show only notes}
+#+LATEX_header: \usepackage{pgfpages}
+# +LATEX_header: \setbeameroption{show notes on second screen}
+#  +BEAMER_HEADER: \AtBeginSection[]{\begin{frame}<beamer>\frametitle{} \LARGE \centering  \secname \end{frame}}
+
+* Guidelines for answering the exam and assignments
+** Guidelines for answering the exam and assignments
+   
+  It is your task to demonstrate that you have understood the course
+  material. Answer the questions in a way that demonstrates your
+  understanding:
+
+  1. Use concrete examples related to the question. (If your examples
+     are connected to the specific case discussed in the question you
+     show that you have not just memorized the course material, but
+     that you have /understood/ it)
+  2. It is a good idea to use concrete numerical examples to make your
+     points
+  3. Explicitly use the theory discussed in the course in your
+     answers. Example, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+  4. Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+
+* Question 1: The Investment Advisor
+** 
+
+An investment adviser in the United States offers to help investing
+your money. But you are worried that the investment adviser might
+steal your money instead of investing it. Assume the burden of proof
+is so high in criminal cases that it is very unlikely that the
+investor will suffer any criminal punishment for stealing the
+money. You can, however, sue the adviser in a US court for damages to
+get back your funds. Should you trust the investment adviser with your
+money? *Which factors* matter for your answer? Use *economic theory*
+and give *concrete examples*.
+
+** COMMENT Hints
+
+- Think of *which factors* determine whether \medskip
+  - The threat of a tort lawsuit is sufficient to deter the advisor
+    from stealing your money \medskip
+  - Your threat of a lawsuit is /credible/? \medskip
+- A good idea to use a game tree \medskip
+- Also think about "non-legal punishment" \medskip
+- Remember: in the US you pay for your own lawyer costs even if you
+  win the case
+
+* Incentive 1: Reputational incentive
+** COMMENT Non-Legal Punishments for Financial Fraud
+
+  
+   - An investor lends 100 to Wirecard \medskip
+   - The Wirecard CEO steals the money and Wirecard files for
+     bankruptcy
+
+   \bigskip
+   
+   Non-legal punishment: Nobody will want to hire (or lend to) the CEO
+   in the future.
+
+   \bigskip
+
+   The CEO loses his good reputation.
+
+** Non-Legal Punishments for Financial Fraud
+
+  
+   - You give 100 to the investment adviser \medskip
+   - The adviser steals the money
+
+   \bigskip
+   
+   Non-legal punishment: Nobody will trust the adviser in the future.
+
+   \bigskip
+
+   The adviser loses his good reputation.
+
+** Non-Legal Punishment Requires Information
+
+   #+BEGIN_center
+   #+ATTR_LATEX: :width 0.8\textwidth
+   [[file:../1tort/fico.png]]   
+   #+END_center
+
+   New lenders can access your credit score and "punish" you for past
+   defaults
+
+** Reputational incentives
+
+1. The adviser will have reputational incentives if there is a way for
+   you to credibly report the incident to the wider public (so nobody
+   will trust the adviser in the future)
+2. This also requires that you are able to discover the fraud
+
+** Fraud can go undiscovered for 17 years
+
+#+ATTR_LATEX: :width \textwidth
+file:fig/madoff.png
+
+* Incentive 2: Wanting to avoid lawsuits
+** COMMENT Game Tree
+
+#+ATTR_LATEX: :width 0.75\textwidth
+file:fig/lawsuit.pdf
+
+** Example Game Tree
+
+#+ATTR_LATEX: :width 0.8\textwidth
+file:fig/lawsuit2.pdf
+
+** Do You Want To File A Suit?
+
+- Adviser need to pay you 100 in damages if the theft is detected and
+  there is a lawsuit.
+- In this case you will want to sue if you detect the theft: You will
+  get -20 instead of -100.
+- If the investment adviser does not steal or the theft is not
+  detected you will not sue.
+
+** High probability of detection  
+
+Assume probability of detection is 90%. \bigskip
+
+
+Then adviser will get $0.9 \times (-20) + 0.1 \times 100 = -8$ by stealing. \bigskip
+
+The adviser has incentives to be honest!
+
+** Low probability of detection  
+
+Assume probability of detection is 50%. \bigskip
+
+
+Then adviser will get $0.5 \times (-20) + 0.5 \times 100 = 40$ by stealing. \bigskip
+
+The adviser has incentives to steal!
+
+** With reputational costs of 50
+
+#+ATTR_LATEX: :width 0.8\textwidth
+file:fig/lawsuit3.pdf
+
+
+** Summary
+
+The adviser is more likely to be trusted if
+
+1. The amount you invest with him is low.
+2. The cost of a lawsuit is high.
+3. The probability of detection is high.
+4. The adviser also faces reputational costs from stealing. \pause
+
+*NB: 1. and 2. does not always hold! (see next slide)*
+
+** If you invest 30 and a lawsuit costs 50
+
+#+ATTR_LATEX: :width 0.8\textwidth
+file:fig/lawsuit4.pdf
+
+** If you invest 30 and a lawsuit costs 50
+
+- If you sue you will lose 20
+- Better to accept the theft and move on
+- You threat of suing is not *credible*
+- The adviser has incentives to steal
+- You should not trust him!
+
+** Conclusion
+
+The adviser is more likely to be trusted if
+
+1. The amount you invest with him is low *and you still have incentives to sue*.
+2. The cost of a lawsuit is high *and you still have incentives to sue*.
+3. The probability of detection is high.
+4. The adviser also faces reputational costs from stealing. \pause
+
+
+
+
+
+** Good Examples from Your Answers
+
+- "Assume litigation costs are €20,000 for each side and the adviser
+  stole €100,000. The investor will want to sue: he gets $-20$ instead
+  of $-100$."
+  - Good: walks through the game tree step by step with numbers!
+- "If €20,000 is stolen and litigation costs €40,000, the expected
+  value of a lawsuit is negative. The threat is not credible."
+  - Good: checks credibility of the lawsuit threat!
+- "With a 20% probability of being caught, punitive damages must be at
+  least €3.5 million to make stealing unprofitable."
+  - Good: works out exactly how high damages must be when detection
+    is imperfect!
+- Drawing a game tree!
+- Simplifying assumptions:
+  - "Assume a perfect legal system with a 0% chance of losing the case
+    if the money is stolen"
+
+** Common Mistakes from Your Answers
+
+- "We apply a cost-benefit analysis to determine whether you should sue"
+  - CBA is a /social/ welfare concept. Here you only care about your
+    /own/ costs and benefits. This is a private expected-value
+    calculation, not a CBA.
+- "If the chance of getting caught is only 20%, this creates little
+  incentive for the adviser to be honest."
+  - Right intuition! But never completes the calculation or checks
+    whether the investor would actually file a lawsuit.
+- Listing factors (detection probability, legal costs, reputation)
+  without naming the underlying framework (economic theory of crime /
+  deterrence theory / game theory).
+
+
+* Question 2: Large Audit Firms
+** Assignment 2 Question 2
+
+1. Your firm consider hiring audit firm A or audit firm B to audit the
+   firm's accounts. The two audit firms are equally competent and
+   charge the same price. The only difference is that audit firm A is
+   wealthier. Firm A has more assets and less debt than firm
+   B. Should this fact matter for which auditor you choose? Why?
+   Explain using economic theory. \bigskip
+
+2. Use you answer to Question 1 to provide an economic argument for
+   why auditing is dominated by four large firms (the "big four").
+
+** Example Solution
+
+*Note:*
+
+- Perhaps too "tricky" for an exam question
+- In an exam I would have provided you with more hints
+  
+** Example Solution
+
+A good solution likely relies on the economic theory of tort law
+
+** Example Solution
+
+*You will want to hire auditor A!*
+
+- Firm B only has 100 in assets
+- Investors can only be compensated for 100 in losses if firm B is the
+  auditor
+- Investors will then be reluctant to invest
+- To attract investors your firm should hire auditor A
+
+** One Complication
+
+- Auditors are only liable if they are negligent
+- If both auditor A and B follows auditing standards then investors are
+  not compensated for losses
+- Then it does not matter which firm audits the accounts!
+
+** One Complication
+
+*But:* Auditor B has less incentives to follow audit standards!
+
+\pause
+
+- Assume investors invest 1000
+- Firm B will only pay 100 in damages (and go bankrupt)
+- Firm B's "punishment" for doing a suboptimal audit is not big enough
+- Firm B might decide to save on audit costs
+- Thus investors will trust an audit by B less
+- You should hire audit auditor A!
+
+** 
+
+Use you answer to Question 1 to provide an economic argument for why
+   auditing is dominated by four large firms (the "big four").
+
+\bigskip
+
+- Big four audit firms are large and thus able to pay large sums in compensation
+
+** Large Sums In Compensation
+
+   #+BEGIN_center
+   #+ATTR_LATEX: :width \textwidth
+   [[file:../1tort/kpmg_finance_credit.png]]
+   #+END_center
+
+   (KPMG to pay NOK 656 millions in damages to Finance Credit's
+   creditors for failed audit)
+
+*** COMMENT    
+   https://no.wikipedia.org/wiki/Finance_Credit
+
+Selskapets forretningsidé var å kjøpe fordringer og drive inkasso. Ved hjelp av regnskaper som ga et feilaktig inntrykk av selskapets inntjening og balanse, skal Finance Credit ha lånt 1,4 milliarder kroner av norske banker, mesteparten fra Sparebank 1 Gruppen og Nordlandsbanken. En uoversiktlig selskapsstruktur skal ha gjort det vanskelig for banker og revisorer å kontrollere regnskapstallene. Mesteparten av pengene gikk tapt da selskapet gikk konkurs.
+
+ Bjørn Olav Jahr, journalist i Kapital, avdekket de faktiske forholdene i Finance Credit etter tips fra tidligere ledere i selskapet. Opprullingen begynte med at han gikk etter kontantstrømmene i selskapet, og så at disse over tid ikke var i nærheten av å stemme med regnskapstallene, altså at det var langt større offisiell inntjening enn innbetalinger
+
+ Økokrims påstand om å pålegge KPMG foretaksstraff for sterkt mangelfull revisjon, ble ikke tatt til følge i Oslo tingrett eller Borgarting lagmannsrett. Høyesterett kom imidlertid til at KPMG kunne straffes og ila selskapet en bot på 5 millioner kroner.[2] Den ansvarlige revisor ble dømt til 30 dager ubetinget fengsel i tingretten og anket ikke.
+
+Bok om Finance Credit ble gitt ut av Jahr i 2005.
+
+https://bokelskere.no/bok/smarte-skurker-graadige-gubber-historien-om-finance-credit/29018/
+
+https://lovdata.no/artikkel/dom_i_hoyesterett_-_foretaksstraff___revisorloven_og_regnskapsloven_/467
+
+https://lovdata.no/dokument/HRSTR/avgjorelse/hr-2008-1150-a
+
+
+
+
+
+** 
+
+Use you answer to Question 1 to provide an economic argument for
+   why auditing is dominated by four large firms (the "big four").
+
+\bigskip
+
+- Big four audit firms are large and thus able to pay large sums in compensation
+- They have thus stronger incentives to conduct a high quality audit
+- Investors rightly trust a big four audit more
+- Firms want to get a big four audit
+- Auditing thus becomes dominated by large firms
+
+** Good Examples from Your Answers
+
+- "Suppose investors risk losing €100 million due to fraud. Firm A has
+  assets worth €200 million --- it will pay the full amount. Firm B
+  has assets worth €5 million --- even if sued for €100 million, it
+  can lose at most €5 million."
+  - Excellent: makes the judgment-proof problem immediately concrete
+    with numbers
+- "The judgment-proof problem creates a natural barrier for smaller
+  firms. They simply lack the wealth to make their auditing credible
+  enough to compete."
+  - Correctly links Q2a logic to Q2b market concentration
+- "KPMG was ordered to pay NOK 656 million in the Finance Credit
+  case. A smaller firm would instantly go bankrupt and leave investors
+  uncompensated."
+  - Grounding the theory in a real example
+
+** Common Mistakes from Your Answers
+
+- "Under strict liability, the auditor is liable for all harm even if
+  they exercised proper care."
+  - Assumes strict liability without questioning it. Auditors are
+    typically liable under a /negligence/ standard --- the question is
+    about incentives from /wealth/ differences.
+- "A firm with good liquidity will be more inclined to not cut corners
+  on its auditing duties."
+  - Correct intuition, but never names the judgment-proof problem or
+    explains /why/ wealth affects incentives through the liability
+    mechanism.
+- "The wealthier firm can better absorb potential fines."
+  - States the conclusion but misses the key step: the ability to pay
+    changes the auditor's own /incentive to exercise care/.
+- Big four achieve economies of scale, have strong reputation, expertise, etc
+  - Probably true! But this is not related to Question 2a ("Use your
+    answer to Question 2a"). There we assumed firms were equal in all
+    aspects except wealth.
+
+* Question 3: The McDonald's Coffee Cup Case
+** 
+
+#+ATTR_LATEX: :width 0.7\textwidth
+file:fig/mcdonalds.png
+
+Stella Liebeck suffered third-degree burns when she accidentally
+spilled McDonald's coffee in her lap. It lead to eight days in
+hospital and two years of medical treatment. Liebeck's attorney filed
+suit accusing McDonald's of gross negligence.
+
+** 
+
+Liebeck's attorneys argued that, at 180–190 °F (82–88 °C), McDonald's
+coffee was defective, and more likely to cause serious injury than
+coffee served at any other establishment. \medskip
+
+1. Assume "negligent" means socially inefficient. Which factors then
+   determine whether McDonald's should be considered negligent? Use
+   economic theory. \medskip
+
+2. Assume McDonalds had strict liability for any harm caused by their
+   coffee. Would that be a good rule? Why/why not? Explain using
+   economic theory.
+
+** Example Solution Question 1
+
+
+| *Cost of 85°C coffee*     | *Benefit of 85°C coffee* |
+|---------------------------+--------------------------|
+| $1 million $\times$ 0.05% | $0.10                    |
+|---------------------------+--------------------------|
+
+** Factors
+
+McDonald's is more likely to be considered negligent if \bigskip
+
+- The cost of a third degree burn is very high \medskip
+- The probability of a third degree burn is much higher at 85°C than at 65°C \medskip
+- Customers do not value 85°C coffee much more than 65°C coffee
+
+** Complication
+
+- Why do customers buy McDonald's coffee? \bigskip
+- If the expected cost of third degree burns is $50 and the taste is
+  only $0.10 better, they should not buy it! \bigskip
+- The fact that customers buy the coffee is an argument in favor of
+  McDonald's not being negligent
+
+** COMMENT The First Welfare Theorem of Economics
+
+   Economic markets lead to an /efficient/ outcome when there is
+   - Complete information
+   - No externalities
+   - No market power
+
+   \bigskip
+
+   /efficient/ = impossible to make anyone better off without
+   making someone else worse off.
+     
+
+** COMMENT Complication
+
+- Why do customers buy McDonald's coffee? \bigskip
+- If the expected cost of third degree burns is $50 and the taste is
+  only $0.10 better, they should not buy it! \bigskip
+
+To argue that McDonald's is negligent one must explain why the
+first welfare theorem might not hold!
+
+** COMMENT The First Welfare Theorem of Economics
+
+   Economic markets lead to an /efficient/ outcome when there is
+   - *Complete information*
+   - No externalities
+   - No market power
+
+   \bigskip
+
+   /efficient/ = impossible to make anyone better off without
+   making someone else worse off.
+       
+
+** Incomplete Information   
+
+- Customers might not be aware that McDonald's coffee can cause third
+  degree burns \bigskip
+- If customers underestimate the cost of buying 85°C coffee, they
+  might buy it even though it is not optimal for them \bigskip
+- Thus, selling 85°C coffee might be socially suboptimal and thus
+  negligent.
+
+** COMMENT The First Welfare Theorem of Economics
+
+   Economic markets lead to an /efficient/ outcome when there is
+   - Complete information
+   - No externalities
+   - *No market power*
+
+   \bigskip
+
+   /efficient/ = impossible to make anyone better off without
+   making someone else worse off.
+       
+** Good Examples From Your Answers
+
+- "Under the Hand Rule, McDonald’s is negligent if the burden of
+  precaution (B) is less than the probability of harm (P) times the
+  loss (L)."
+  - Explicitly names the framework and defines all terms!
+- "Suppose they sell 100 million cups annually. Lowering the
+  temperature costs $0.02 per cup ($2 million total). Expected harm:
+  100 severe burns $\times$ $50,000 = $5 million. Since B < PL,
+  McDonald’s is negligent."
+  - Excellent: plugs in concrete numbers and reaches a clear conclusion
+- "Consumers rarely understand the difference between 170°F and 190°F
+  coffee. Because they underestimate the risk, their willingness to
+  buy does not prove that hot coffee is efficient."
+  - Exactly the right move: identifies information asymmetry as the
+    reason consumer choice does not settle the question
+
+** Common Mistakes from Your Answers
+
+- "McDonald’s was negligent because their level of care was below $x^\ast$"
+  - You must explain what $x^\ast$ should be according to economic
+    theory (cost-benefit analysis / Hand Rule)
+- "Because McDonald’s sells far more cups than accidents occur, it is
+  not negligent to serve coffee at that temperature."
+  - Reaches a conclusion without applying any framework. You need to
+    compare the /cost/ of reducing temperature against the /expected
+    harm/ --- not just note that accidents are rare.
+- Many answers listed the right factors (cost of burns, probability,
+  consumer preferences) but never asked: "If this coffee is so
+  dangerous, why do customers keep buying it?" This is a key puzzle
+  that a strong answer must address.
+
+** 
+
+Assume McDonalds had strict liability for any harm caused by their
+coffee. Would that be a good rule? Why/why not? Explain using economic
+theory.
+
+** Question 2
+
+*Assume* \medskip
+
+- McDonald's must pay $1 million in damages to any customer who got
+  third degree burns from their coffee \medskip
+- This perfectly compensates the victim \bigskip \pause
+
+*This rule is not good:* \medskip
+- Customers will not have any incentives to prevent coffee spills \medskip
+- We will get too many coffee spills
+
+\bigskip
+
+Strict liability does not give victims efficient incentives to avoid
+accidents.
+
+** Question 2
+
+*Assume* \medskip
+
+- McDonald's must pay $1 million in damages to any customer who got
+  third degree burns from their coffee \medskip
+- This perfectly compensates the victim \bigskip
+
+*This rule is not good:* \medskip
+- Customers will not have any incentives to prevent coffee spills
+  - *Give examples here!*
+- We will get too many coffee spills
+  - *Set up a numerical example showing this*
+
+
+Strict liability does not give victims efficient incentives to avoid
+accidents.
+
+** Good Examples from Your Answers
+
+- "If Liebeck knows she will be fully compensated for all costs
+  (D = A), her private expected cost of a spill is zero. She has
+  no incentive to be careful with the cup."
+  - Exactly right: full compensation removes victim incentives.
+- "Both McDonald's and the customer can reduce the risk of a spill.
+  Under strict liability only McDonald's has incentives to take
+  care. A negligence rule gives /both/ parties incentives for
+  efficient precaution."
+  - Correctly identifies the bilateral care structure and draws the
+    right conclusion
+
+** Common Mistakes from Your Answers
+
+- "Under strict liability, McDonald's internalizes the expected
+  accident cost. This gives McDonald's incentives to choose the
+  socially optimal temperature. Therefore strict liability is
+  efficient."
+  - Only considers the /injurer's/ incentives! The key problem is
+    that strict liability /removes victim incentives/ in a bilateral
+    care setting.
+- "If customers are less careful, strict liability might lose some of
+  its societal benefits."
+  - Mentions the victim-incentive point in one sentence but does not
+    develop it. Why does reduced care lead to too many accidents?
+    What makes this a bilateral care problem?
+- Very few answers explicitly stated the assumption that damages
+  perfectly compensate the victim (D = A). What if damages are
+  imperfect? That changes the analysis!
+
+* A Note on Assumptions
+** A Note on Assumptions
+
+The AI-generated feedback flagged "assumptions" as the weakest
+dimension across all questions. \medskip
+
+I think this is *too aggressive*. Some examples of what it flagged:
+
+\medskip
+
+- "Assume the probability of a severe burn is 0.005%."
+  - Flagged for not discussing robustness. But plugging in a number
+    for a numerical example is /using/ an assumption, not hiding one!
+- "The adviser is rational and compares expected costs and benefits."
+  - Flagged for not stating the assumption. But this is the baseline
+    assumption of the course --- you do not need to defend it every time.
+- "Assume D = A."
+  - Flagged for not exploring what happens if damages are imperfect.
+    But stating the assumption briefly is enough.
+
+\small
+
+\emph{Note:} I have updated the prompt to be more lenient on assumptions in the future. If you want you can update your Gemini Notebooks with the new version of the prompt (guide_feedback_guide.md in the "Gemini Notebook source files" it's learning folder).
+
+** When Should You Discuss Assumptions?
+
+State and discuss an assumption when: \medskip
+
+1. It is *contestable* --- reasonable people could disagree \medskip
+2. It is *material* --- relaxing it would change your conclusion
+   \bigskip
+
+Example: "I assume customers know how dangerous 190°F coffee is. If
+they don't, then their choice to buy the coffee does not prove it is
+efficient." \medskip
+
+This matters because it flips the negligence conclusion!
+
+

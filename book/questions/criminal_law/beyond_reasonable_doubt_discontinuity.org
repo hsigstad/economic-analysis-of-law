@@ -1,0 +1,50 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq6
+#+begin_examquestion
+#+EXAM_TITLE: Beyond Reasonable Doubt Discontinuity
+#+PROPERTY: chapter 11
+#+PROPERTY: source Problem Set 1, Question 3 (Optional)
+#+PROPERTY: points 15
+
+In criminal cases, defendants should not be convicted unless their guilt is established "beyond reasonable doubt" (utover enhver rimelig tvil). This could lead to situations that seem unjust. For example, assume "beyond reasonable doubt" means 99% sure. Then we can have the following cases:
+
+- Due to strong DNA evidence (e.g., from bodily fluids), the judge is 99% sure that defendant A committed homicide and sentences him/her to 21 years of prison
+
+- Due to weaker DNA evidence (e.g., "touch DNA"), the judge is only 98% sure that defendant B committed homicide and acquits him/her
+
+A small change in the probability of guilt generates a very large difference in punishment. Why do we treat A and B so differently? Why should we punish B with zero years of prison? Why not just punish B a bit less than A due to the lower likelihood of guilt? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model. The central move is to treat “beyond reasonable doubt” as an institutional design choice that trades off false convictions (punishing innocents) against false acquittals (failing to punish the guilty), and to explain why a bright-line threshold can be efficient even when it creates apparent discontinuities. A strong answer links the standard to behavioral responses by police/prosecutors and potential offenders—especially how the required proof level changes the probability of conviction \(p\) and thus the expected sanction \(pS\). It also highlights administrability and verifiability: courts may be unable to implement “probability-weighted sentencing” because the relevant probability is not itself verifiable in a way that can be consistently enforced.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the criminal proof requirement “beyond reasonable doubt,” modeled as a bright-line conviction threshold (here, 99%). The counterfactual is a more continuous rule that would impose some positive prison term even when the decision-maker believes guilt is high but below the threshold (e.g., 98%), so that punishment varies smoothly with assessed guilt.
+
+*Incentives and behavioral responses*
+A discontinuity is not automatically a mistake. It can be an efficient way to limit the expected cost of wrongful convictions when the sanction is very costly (21 years in prison) and when mistakes are unavoidable.
+
+Using the Legal Incentives Model, the deterrence of homicide depends on the expected sanction \(pS\), where \(S\) is the prison term and \(p\) is the probability the offender is convicted (which is affected by the proof standard). A higher proof threshold lowers \(p\) for the guilty, weakening deterrence unless \(S\) rises, but raising \(S\) is costly and may be constrained. The system therefore chooses a proof standard by balancing (i) deterrence benefits from a higher \(p\) against (ii) the expected costs of convicting innocents when evidence is imperfect.
+
+A key economic reason to set the standard very high is that “partial punishment for likely guilt” also partially punishes innocents. If B were punished “a bit” despite not meeting the threshold, then some fraction of innocent defendants—those who happen to look similar in the evidence—would also receive “a bit” of prison. With severe sanctions, even small increases in the chance of punishing an innocent generate large real costs. A numerical illustration makes the point: if the court’s posterior is 99% for A, then there is a 1% chance A is innocent. Convicting implies an “innocent-prison” expectation of \(0.01 \times 21 = 0.21\) years. For B at 98%, convicting implies \(0.02 \times 21 = 0.42\) years—double the expected imprisonment imposed on innocents. The bright-line rule is a way of refusing to impose prison once the expected innocent-imprisonment component is judged too high relative to the gains from convicting more guilty defendants.
+
+The threshold also affects upstream behavior. If courts awarded “probability-weighted” prison terms, prosecutors and police could obtain some punishment with weaker evidence. That reduces incentives to invest in costly evidence gathering and careful case screening, which can increase both (a) wrongful punishment (because weaker cases are still brought) and (b) overall enforcement spending on marginal cases that generate little additional deterrence. A high threshold forces the state to concentrate resources on cases where proof is strong, which can reduce error and can save resources relative to chasing many weak cases for small expected sentences.
+
+*Verifiability and enforcement*
+“98% sure” and “99% sure” are not directly verifiable objects that a reviewing court can reliably audit. What is verifiable are pieces of evidence and whether the legal standard was met. A continuous punishment scheme would require the system to (i) elicit a precise probability assessment from fact-finders, (ii) prevent strategic manipulation of reported probabilities, and (iii) review these probability claims—each of which is administratively costly and error-prone. A bright-line proof standard is a coarse but enforceable rule: it channels decision-making into a binary, reviewable outcome and limits the scope for discretionary “split-the-difference” sentencing that would systematically impose prison on some innocents.
+
+*Real costs and benefits*
+- *Expected harm from crime (deterrence):* A lower threshold increases convictions and raises \(p\), increasing deterrence and reducing expected victimization. A higher threshold reduces \(p\), weakening deterrence.
+- *Imprisonment resource costs:* Convicting more defendants increases real incarceration costs (public spending, lost lawful production, and other real burdens of confinement).
+- *Wrongful conviction costs (innocents imprisoned):* A lower threshold increases the expected number of innocents convicted and thus increases real imprisonment costs imposed on people who did not commit the act.
+- *Wrongful acquittal costs (guilty released):* A higher threshold increases acquittals of guilty defendants, which can increase expected future harms if released offenders reoffend and can reduce deterrence.
+- *Enforcement and adjudication costs:* A high threshold can increase spending per prosecuted case (more investigation, better evidence), but it can also reduce the number of weak cases pursued. A probability-weighted scheme can add costly disputes over “how sure” the fact-finder was.
+
+Prison itself is not a transfer. It is a real resource cost. (If fines were used, they would affect incentives but would largely be transfers aside from collection and distortion costs.)
+
+*Conditional conclusion*
+Treating A and B very differently can be economically justified if (i) the real cost of wrongful imprisonment is large relative to the marginal deterrence benefit of convicting additional borderline cases, (ii) fact-finders’ precise probability assessments are not verifiable or cheaply reviewable, and (iii) allowing “partial punishment under uncertainty” would reduce incentives to generate strong evidence and would expand punishment of innocents. Under those conditions, a bright-line “beyond reasonable doubt” rule rationally produces discontinuities: it sacrifices some deterrence (more guilty acquittals) to sharply reduce expected wrongful punishment and to keep enforcement administrable. If, instead, probabilities could be credibly verified and reviewed at low cost, and wrongful imprisonment costs were relatively lower, a more continuous sanction scheme could become more attractive on cost–benefit grounds.
+#+end_examplesolution
+#+end_examquestion

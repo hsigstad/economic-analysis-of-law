@@ -1,0 +1,2213 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:44,678 --> 00:00:47,659
+Okay, so welcome to the very last lecture.
+
+3
+00:00:50,700 --> 00:01:02,344
+Today we're going to finish the stuff about the legal process, and then 
+I'm going to do a quick review of what we have covered in the course. And
+
+4
+00:01:02,384 --> 00:01:11,107
+then if we have time left, which I think we will have, we will discuss the 
+fourth assignment. So to remind you, this is where we are. We're
+
+5
+00:01:11,587 --> 00:01:22,750
+thinking about this quite complex game where, in this case, this 
+trucking company is deciding whether to comply or not with labor laws.
+
+6
+00:01:23,791 --> 00:01:31,816
+Then the workers decide whether to sue or not. Then there might be some 
+settlement bargaining. If this bargaining fails, there's the
+
+7
+00:01:31,836 --> 00:01:34,638
+lawsuit. And
+
+8
+00:01:38,661 --> 00:01:48,886
+you should be able to think about how this bargaining... is influenced 
+by the threat of the lawsuit, depending on the cost and the value of the
+
+9
+00:01:48,906 --> 00:01:57,649
+lawsuit for both sides, and that they meet in the middle, which is a Nash 
+bargaining solution. And in this case, this is 98, that we assume that
+
+10
+00:01:57,669 --> 00:02:06,012
+they settle in the middle, which is, in this case, 98. This is not 
+thinking about things like reputation and things. This is just like
+
+11
+00:02:06,052 --> 00:02:14,074
+thinking about the expected cost and value of the lawsuit. If you take 
+into account preferences like patience, reputation, things like
+
+12
+00:02:14,114 --> 00:02:16,015
+that, then the settlement could change.
+
+13
+00:02:19,294 --> 00:02:33,223
+And here we see that the driver has incentives to sue, but when you're 
+thinking about the incentives of the company of actually paying the
+
+14
+00:02:33,283 --> 00:02:40,788
+workers, they don't have incentives because if we just look at these 
+legal incentives, because if they don't pay, then there's the threat of
+
+15
+00:02:40,809 --> 00:02:47,389
+the lawsuit, but then they can settle at something lower. So this could 
+be a potential problem with settlement. So we have argued that
+
+16
+00:02:47,429 --> 00:02:54,373
+settlements are good because we avoid the costs of the lawsuit. But 
+settlements can be bad in the sense that it lowers incentives to
+
+17
+00:02:54,413 --> 00:03:01,977
+actually comply with the law. And that's the intuition that we're going 
+to think about. And we're going to think about when that is a more serious
+
+18
+00:03:02,457 --> 00:03:02,998
+threat or not.
+
+19
+00:03:08,381 --> 00:03:19,924
+I think I already gave you the answer to this. Lantana does not have 
+incentives to pay the driver. If you're just thinking about the legal
+
+20
+00:03:19,984 --> 00:03:27,226
+incentives, of course, they also have reputational incentives. If 
+they don't pay workers, then maybe they would have a hard time
+
+21
+00:03:27,426 --> 00:03:36,789
+recruiting new workers in the future. That's a different incentive. 
+And probably the reason why most companies actually pay their workers,
+
+22
+00:03:37,069 --> 00:03:41,090
+because otherwise the workers will just quit. They will have a hard time 
+recruiting workers.
+
+23
+00:03:44,131 --> 00:03:53,611
+But there's also... It's also ideal if the threat of a lawsuit could 
+actually also give sufficient incentives because sometimes
+
+24
+00:03:53,751 --> 00:04:03,093
+companies might not care about their reputation. So we would want 
+companies to pay their workers and abide with labor laws even when they
+
+25
+00:04:03,133 --> 00:04:04,454
+don't care about their reputation.
+
+26
+00:04:12,436 --> 00:04:15,097
+So here is what happened in this particular case.
+
+27
+00:04:19,194 --> 00:04:28,217
+The drivers hadn't got paid for many months, and then the company 
+offered that, okay, we're going to pay you for October if you agree to not
+
+28
+00:04:28,297 --> 00:04:38,901
+sue us. But you're not going to get paid for your other months or over 
+time. So you see the workers in this case, they were kind of in a desperate
+
+29
+00:04:39,021 --> 00:04:47,523
+position. They hadn't gotten paid for a long time. They really wanted 
+money. they probably felt pressured to sign this settlement, even
+
+30
+00:04:47,563 --> 00:04:59,193
+though that means that the company gets away without actually paying 
+fully their workers. So it's like settling at 98, but probably
+
+31
+00:04:59,233 --> 00:05:09,622
+something much lower than 98. And possibly because of the bargaining 
+situation here forces the driver, they don't really think that they
+
+32
+00:05:09,642 --> 00:05:14,863
+have Maybe they can't afford lawyers or they don't want to wait.
+
+33
+00:05:18,128 --> 00:05:25,080
+So their bargaining position is quite weak. So they settle at this very 
+low value.
+
+34
+00:05:28,012 --> 00:05:35,578
+And the trucking company, knowing that they have this superior 
+bargaining position, they would realize that they actually don't have
+
+35
+00:05:35,618 --> 00:05:43,904
+to pay the wages. They can just not pay wages for some months, and then 
+they can get struck a deal with the workers to not sue them in exchange for
+
+36
+00:05:43,944 --> 00:05:44,645
+paying something less.
+
+37
+00:05:50,209 --> 00:06:02,931
+Okay, so here is the big question. So there could be many factors that 
+influences how bad this problem is. And the question to you guys now is to
+
+38
+00:06:02,971 --> 00:06:13,175
+think about which of these factors makes it more likely that Vlantana 
+will choose not to pay the workers. So is this more likely to happen when
+
+39
+00:06:13,195 --> 00:06:24,601
+the driver is impatient? Is it more likely to happen when Vlantana 
+prefers to delay payment? Is it more likely to happen if the cost of the
+
+40
+00:06:24,641 --> 00:06:33,893
+lawsuit is very high? And so on. So take some time, talk to your neighbor, 
+and there's more than one answer that is correct here. So you have to tick
+
+41
+00:06:33,973 --> 00:06:37,638
+off all the factors that makes it more likely to happen.
+
+42
+00:07:18,452 --> 00:07:18,772
+Thank you.
+
+43
+00:08:47,759 --> 00:08:49,039
+Thank you.
+
+44
+00:09:24,134 --> 00:09:29,899
+Okay, so you have 30 seconds to submit your answers if you want to submit 
+it before you see the other answers.
+
+45
+00:09:56,015 --> 00:09:56,395
+All right.
+
+46
+00:10:00,317 --> 00:10:13,122
+So basically almost everyone thinks that if the driver is impatient, is 
+desperate for getting money now, basically, then it's more likely that
+
+47
+00:10:13,343 --> 00:10:24,711
+Plantana will realize that they can just not comply with the labor laws. 
+I'm going to explain the intuition because probably you all realize
+
+48
+00:10:24,751 --> 00:10:32,878
+this intuition. So the reason is that if the driver is very impatient, 
+then they have a weak bargaining position in the settlement
+
+49
+00:10:32,898 --> 00:10:42,428
+bargaining. They are willing to settle for something low because they 
+want the money now. And the company realizes that they are desperate for
+
+50
+00:10:42,468 --> 00:10:50,646
+money so they can propose a low settlement and they will accept. And 
+because they are going to accept a low settlement, then Lantana
+
+51
+00:10:50,686 --> 00:10:58,132
+realizes that, well, it's not so costly to not comply with the labor 
+laws. If people threaten to sue, we can just settle at some low amount.
+
+52
+00:11:01,150 --> 00:11:11,394
+And same here, if not all drivers sue, well, that's another reason to not 
+comply with the labor laws. If maybe some drivers, they cannot afford a
+
+53
+00:11:11,434 --> 00:11:18,477
+lawyer or they don't know that they can sue or something like that, or 
+they think it's too risky to sue or for some reason they are not going to
+
+54
+00:11:18,497 --> 00:11:25,399
+sue, then it's more tempting to not comply with the labor laws. Okay.
+
+55
+00:11:29,768 --> 00:11:30,028
+the
+
+56
+00:11:36,950 --> 00:11:45,212
+quite strong agreement that this is not increasing the likelihood of 
+this happening. This is going in the opposite direction. If it's a high
+
+57
+00:11:45,252 --> 00:11:54,875
+probability of the driver winning in court, then it means that the 
+driver has a strong bargaining position. They're not willing to settle
+
+58
+00:11:54,895 --> 00:12:03,955
+at a low amount because they know if they sue, they're going to win. most 
+likely, so they're not going to be willing to accept a law settlement. So
+
+59
+00:12:04,115 --> 00:12:13,018
+if the probability of driver winning in court is high, then it's less 
+tempting to not comply with the laws.
+
+60
+00:12:21,361 --> 00:12:35,550
+Okay, let's talk about this one later. So we have three left that are not 
+so clear. I think this one is wrong. This one is increasing the
+
+61
+00:12:35,610 --> 00:12:37,691
+likelihood of this happening.
+
+62
+00:12:46,896 --> 00:12:48,457
+Let me see which one is this now.
+
+63
+00:12:53,380 --> 00:13:00,661
+So high legal fees, can anyone... try to explain why you think that is 
+going to increase the likelihood of this happening.
+
+64
+00:13:04,124 --> 00:13:07,847
+Or if you have the opposite argument, if you think it's going to decrease 
+the likelihood.
+
+65
+00:13:11,310 --> 00:13:11,790
+Yes, Andre.
+
+66
+00:13:20,677 --> 00:13:23,619
+So the driver have less resources. Yeah.
+
+67
+00:13:28,042 --> 00:13:39,151
+Excellent. So it might be that the driver, they don't have that much 
+money to pay for a lawyer, so they realize that maybe they
+
+68
+00:13:39,171 --> 00:13:54,464
+can't afford a lawyer or they can't pay for that much of lawyer time, so 
+their likelihood of winning is low. That is... Here. That makes it...
+
+69
+00:13:55,402 --> 00:14:01,345
+more likely that the driver is going to just settle at the low amount 
+because the threat of suing is not really that credible.
+
+70
+00:14:04,227 --> 00:14:15,592
+It could be even the case that if the fees are high enough to get a decent 
+lawyer, then it could be even that the threat of a lawsuit is not credible
+
+71
+00:14:15,652 --> 00:14:18,954
+at all, so the company can just ignore the threat.
+
+72
+00:14:22,676 --> 00:14:25,815
+Any other thoughts on... There
+
+73
+00:14:28,837 --> 00:14:31,860
+are other arguments you can make for this.
+
+74
+00:14:40,648 --> 00:14:44,572
+You can actually make the argument that it goes in the opposite 
+direction as well sometimes.
+
+75
+00:14:57,889 --> 00:15:07,555
+So if you think back to what we said about the bargaining, how the legal 
+fees are affecting the bargaining, it actually goes in the opposite
+
+76
+00:15:07,595 --> 00:15:19,962
+direction if we assume that the driver has more than 50% chance of 
+winning. Because in that case, the company is the one more likely to pay
+
+77
+00:15:20,002 --> 00:15:29,324
+these high legal fees because we have the rule that the loser of the 
+lawsuit pays in the end. So If the driver can actually afford to pay the
+
+78
+00:15:29,344 --> 00:15:31,665
+lawyers and they're not so risk-averse,
+
+79
+00:15:34,406 --> 00:15:38,428
+then, well, the lawsuit is less interesting for the
+
+80
+00:15:41,450 --> 00:15:48,654
+driver because of these high legal fees. There's some chance that 
+they're going to lose and they have to pay it. But it's even worse for the
+
+81
+00:15:48,714 --> 00:16:00,426
+company that will have to pay these legal fees with 90% certainty. So in a 
+way, if you think that the driver has enough liquidity, enough
+
+82
+00:16:00,886 --> 00:16:10,516
+resources to actually pay for the lawyers, and then wait to get 
+reimbursed when they win the case, and we assume that the driver is not
+
+83
+00:16:10,937 --> 00:16:22,670
+risk-averse, then these high legal fees actually increases the 
+bargaining power of the driver. which would make
+
+84
+00:16:25,211 --> 00:16:26,931
+it more likely that Blantana is going to pay.
+
+85
+00:16:41,897 --> 00:16:49,696
+Yeah, so excellent question. So in this case, the answer to this depends 
+on the assumptions. And the question is whether I'm going to give you
+
+86
+00:16:49,736 --> 00:16:55,700
+those assumptions in the exam. I'm not going to give you the 
+assumptions. And you have to make those assumptions. And you have to
+
+87
+00:16:55,760 --> 00:17:05,623
+realize that here, for this particular question, the conclusion 
+depends on your assumption. And to have a really good answer, you should
+
+88
+00:17:06,344 --> 00:17:13,629
+acknowledge that in the answer, say, well, if you change this 
+assumption, then the conclusion changes. So that's the answer to
+
+89
+00:17:13,689 --> 00:17:22,335
+realize that, well, here, I mean, first you have to explicitly say what 
+you assume. Maybe you assume that the workers, they don't have money to
+
+90
+00:17:22,715 --> 00:17:34,958
+pay for lawyers even at all. But then you can say, well, but actually if 
+they have some money to pay for lawyers and they are risk neutral, maybe
+
+91
+00:17:35,278 --> 00:17:38,821
+the conclusion flips. So that's the ideal answer.
+
+92
+00:17:44,486 --> 00:17:44,946
+More questions?
+
+93
+00:17:49,050 --> 00:18:01,007
+Vlantana prefers to delay payment. This is... correct in the sense 
+because that this is increasing the likelihood that Lantana is not
+
+94
+00:18:01,047 --> 00:18:14,672
+complying with the labor laws. Let me explain you why. Because a lawsuit 
+basically enables Lantana to delay payment because it takes, say, one
+
+95
+00:18:14,692 --> 00:18:23,050
+or two years for the lawsuit to resolve. They don't have to pay I mean, 
+they have to pay the lawyers, but they don't have to pay the actual amount
+
+96
+00:18:23,070 --> 00:18:35,400
+that they owe to the workers until the lawsuit is finished. And with 
+appeals, the lawsuit can take many years, potentially, if it's a
+
+97
+00:18:35,460 --> 00:18:37,901
+complex lawsuit.
+
+98
+00:18:39,282 --> 00:18:48,606
+So actually, if they prefer to delay the payment, the cost of the lawsuit 
+is not as high for Blantana because the costs are in the future. And that
+
+99
+00:18:48,706 --> 00:18:58,973
+increases the bargaining position of Lantana, which again makes it 
+possible for Lantana to bargain for a lower settlement value. And
+
+100
+00:18:59,093 --> 00:19:08,559
+again, that makes it less likely that Lantana will pay the workers in the 
+first place. Okay, so this is like a very complicated chain of thought.
+
+101
+00:19:09,139 --> 00:19:19,757
+You have to think about how the bargaining is influenced by this and then 
+how the settlement value is influenced by this. by the bargaining
+
+102
+00:19:19,797 --> 00:19:30,901
+positions and then think about how that changes the incentives to 
+comply with the law in the first place. So this part is maybe the most
+
+103
+00:19:31,321 --> 00:19:36,262
+complex part of the course to be able to think through this.
+
+104
+00:19:39,763 --> 00:19:48,655
+Let's see. So we have Lantana wants a reputation as a tough bargainer. 
+Does anyone want to try this? to tell me what they're thinking.
+
+105
+00:20:21,135 --> 00:20:31,403
+So think about how that influences the settlement value. That is the 
+key. Once we know how that influences the settlement value, we can just
+
+106
+00:20:32,184 --> 00:20:35,667
+back out how that influences the incentives to actually comply with the 
+law.
+
+107
+00:20:59,709 --> 00:21:09,393
+I can give you my way of thinking. There might be other ways of thinking 
+about reputation here, but my way of thinking about reputation here,
+
+108
+00:21:09,513 --> 00:21:20,597
+that's the easiest way of thinking about it, I think, is that if there is 
+actually a lawsuit, it costs money for Lantana, but it strengthens
+
+109
+00:21:20,637 --> 00:21:29,998
+their reputation. Because... Future workers will realize that if they 
+threaten a lawsuit, then Lantana is not going to be willing to settle at a
+
+110
+00:21:30,059 --> 00:21:38,604
+higher amount. They're going to drag the driver to the court. It's going 
+to be costly, and that is going to decrease the likelihood of workers
+
+111
+00:21:38,644 --> 00:21:49,146
+suing the company in the future. So if Lantana wants such a reputation, 
+which they might want if they want to sort of be in the business for a long
+
+112
+00:21:49,186 --> 00:21:59,695
+time and they want to make sure that future workers are not tempted to 
+sue, then actually the cost of the lawsuit is not as high because there's
+
+113
+00:21:59,755 --> 00:22:09,781
+a benefit of the lawsuit, which is the reputation effect. So if you can 
+think of reputation as sort of like... This reputation effect has a
+
+114
+00:22:09,861 --> 00:22:19,886
+benefit of actually going through with the lawsuit because it scares 
+future workers from suing. And if there is such a benefit for the
+
+115
+00:22:19,946 --> 00:22:29,851
+lawsuit, then actually it strengthens the bargaining position of 
+Lantana because now the cost of the lawsuit for them is not so high. And we
+
+116
+00:22:29,891 --> 00:22:38,178
+know that the settlement... according to the Nash bargaining 
+solution, the settlement is in between the cost, what is the cost of the
+
+117
+00:22:38,198 --> 00:22:45,722
+lawsuit for Vlantana and what is the benefit of the lawsuit for the 
+worker. And if the cost of the lawsuit for Vlantana goes down, then it
+
+118
+00:22:45,802 --> 00:22:56,629
+shifts the settlement value down. So if they want a reputation as a tough 
+bargaining, they actually get, they are going to be a tougher
+
+119
+00:22:56,649 --> 00:22:59,391
+bargainer, in a sense. Okay.
+
+120
+00:23:05,334 --> 00:23:15,680
+So it's kind of almost a self-fulfilling prophecy. But of course, in 
+order to actually want this reputation, it needs to be the case that they
+
+121
+00:23:15,720 --> 00:23:26,806
+are going to be in the business in the future and they are thinking about 
+that other workers might watch this conflict going on and so on.
+
+122
+00:23:31,884 --> 00:23:41,150
+All right, so this is my correct answers. But legal fees can go in either 
+way. So this one is actually ambiguous.
+
+123
+00:23:43,672 --> 00:23:44,412
+Any questions?
+
+124
+00:23:59,962 --> 00:24:16,019
+Okay, so... I already explained to you the answers, but maybe it's worth 
+doing this, showing you this in the game tree. So let's look at the
+
+125
+00:24:16,119 --> 00:24:19,881
+impatient driver. The impatient driver, how
+
+126
+00:24:23,083 --> 00:24:28,346
+do I set it up here? This is the driver. So the driver wins.
+
+127
+00:24:31,769 --> 00:24:45,596
+let's assume that, well, since this is a long time in the future, I mean, 
+in monetary terms, what they win is 100, but let's assume that they sort
+
+128
+00:24:45,616 --> 00:24:52,579
+of discount that because it's in the future. So in terms of today's 
+money, it's not so much worth because they're desperate for money now.
+
+129
+00:24:54,020 --> 00:25:09,483
+And then the settlement, which is the... the mean between the driver's 
+benefit of the lawsuit and the cost of the lawsuit for the company, then
+
+130
+00:25:09,523 --> 00:25:21,187
+the settlement value goes down. And then it's more lucrative for 
+Lantana not to pay. Because they know they can actually get a very nice
+
+131
+00:25:21,227 --> 00:25:26,049
+settlement with the drivers because they really want some money now.
+
+132
+00:25:32,468 --> 00:25:36,010
+Similar story with Blantanda preferring to delay payment.
+
+133
+00:25:39,372 --> 00:25:39,933
+So here,
+
+134
+00:25:52,380 --> 00:26:05,606
+assume that paying 100 later, in terms of today, 120 later means paying, 
+I think it should be 60 here, means actually 60 in today's money. So they
+
+135
+00:26:05,646 --> 00:26:13,972
+want to delay the payment that is going to influence the Nash bargaining 
+solution again down to a lower settlement value.
+
+136
+00:26:22,358 --> 00:26:23,820
+Here is the high legal fees.
+
+137
+00:26:27,309 --> 00:26:36,311
+assuming that the threat of a lawsuit is credible and, again, assuming 
+that, of course, the driver is risk-neutral, which might not be the
+
+138
+00:26:36,331 --> 00:26:46,752
+case. If the driver is risk-averse, then this conclusion could flip 
+because there is a chance that the driver has to pay all the legal fees and
+
+139
+00:26:46,812 --> 00:26:55,534
+get nothing, and that's risky. So it's kind of risky. If the legal fees 
+are higher, the lawsuit becomes more risky because of the looser pay
+
+140
+00:26:56,014 --> 00:27:11,335
+rule. But if the driver is risk neutral, then this means that the lawsuit 
+is less interesting for the driver, but even less interesting for
+
+141
+00:27:11,415 --> 00:27:20,023
+Lantana because Lantana pays the cost with 90% certainty. And that 
+shifts the bargaining in favor of the driver.
+
+142
+00:27:24,675 --> 00:27:30,519
+High probability of driver winning, that's an easy case. Let me skip 
+that.
+
+143
+00:27:33,941 --> 00:27:38,563
+If not all drivers sue, that's also an easy case. Let me skip that as well.
+
+144
+00:27:41,405 --> 00:27:45,448
+So here is how I'm thinking about reputation as a theft bargainer. I
+
+145
+00:27:48,509 --> 00:27:58,621
+assume that if there's a lawsuit, there's a 10 in reputational benefit 
+case. from the lawsuit for Vlantana, and this means that the cost of the
+
+146
+00:27:58,661 --> 00:28:08,566
+lawsuit taking into account this benefit also is decreasing, so the 
+bargaining position of Vlantana strengthens.
+
+147
+00:28:13,628 --> 00:28:17,350
+All right. Any questions, by the way, on this?
+
+148
+00:28:23,946 --> 00:28:37,870
+So this is kind of complicated things, but I think once you think through 
+it, it makes sense. So I think this framework is necessary in order to
+
+149
+00:28:37,950 --> 00:28:44,692
+think through these complicated issues on how things are affecting the 
+bargaining and the incentives to comply with the law.
+
+150
+00:28:47,620 --> 00:28:57,926
+I don't see ways of thinking about this without invoking some kind of 
+structure like this. So I think being able to think systematically in
+
+151
+00:28:57,966 --> 00:29:03,509
+this way is probably quite useful, even though there's a lot of, I
+
+152
+00:29:08,172 --> 00:29:15,296
+mean, the math is kind of simple, but the structure here with this 
+complex game is a bit complex.
+
+153
+00:29:20,245 --> 00:29:22,066
+Let me briefly talk about appeals.
+
+154
+00:29:26,589 --> 00:29:38,155
+Of course, or not of course, but these drivers, they won in the trial 
+court, Tingretten, but the company appealed to the appeals court,
+
+155
+00:29:38,615 --> 00:29:52,851
+Lagmansretten, which means that it will take even longer before the 
+drivers get paid, and the company can sort of delay payment even more. So
+
+156
+00:29:52,991 --> 00:29:57,075
+anything that has to do with delaying payment gets
+
+157
+00:30:02,942 --> 00:30:14,906
+worse once we take into account the appeals, basically. So if the 
+workers are desperate for money now, the prospect of having to sit
+
+158
+00:30:14,946 --> 00:30:25,375
+through the court case in the trial court and then the appeal court is 
+less interesting and they're more willing to settle at a low amount. So
+
+159
+00:30:25,435 --> 00:30:31,120
+if the appeal process is very long and complex, that could sort of...
+
+160
+00:30:34,677 --> 00:30:40,341
+change the bargaining in favor of the more patient side.
+
+161
+00:30:44,964 --> 00:30:55,571
+Or actually, I'm wrong. If the company is impatient, then this is 
+actually good because they can delay the payment. So if both sides are
+
+162
+00:30:55,612 --> 00:31:01,396
+impatient, it's going to shift bargaining position in favor of the 
+company.
+
+163
+00:31:06,426 --> 00:31:11,750
+because the company can delay the payment, and the drivers, they have to 
+wait for the payment, which they don't like.
+
+164
+00:31:18,434 --> 00:31:20,496
+So this is what I said.
+
+165
+00:31:23,778 --> 00:31:33,944
+And Vlandana might just enter with these appeals just to sort of scare 
+future workers from suing if they want a reputation for that. So you see
+
+166
+00:31:33,984 --> 00:31:44,448
+that legal procedure can be abused here in order to create this 
+reputation of you're not, so people are not willing to sue you in the
+
+167
+00:31:44,488 --> 00:31:47,309
+future because you're going to drag them all the way to the Supreme 
+Court.
+
+168
+00:31:51,491 --> 00:32:00,834
+The point of the appeal system is of course to correct errors but it might 
+be abused in this sense. Even if you know that you're going to lose on
+
+169
+00:32:00,894 --> 00:32:11,364
+appeal, you might want to appeal just to delay the case and make the case 
+more costly to the other side, which is kind of an abuse of the appeal
+
+170
+00:32:11,725 --> 00:32:12,045
+system.
+
+171
+00:32:15,068 --> 00:32:17,270
+In the end, Lantana lost.
+
+172
+00:32:21,093 --> 00:32:34,415
+Actually, the chairman was personally liable. I think the company went 
+bankrupt, but the chairman was personally liable to pay $13 million in
+
+173
+00:32:34,455 --> 00:32:47,218
+compensation and almost $7 million in legal costs. So you see here that 
+the cost of the lawyers actually is over half the actual amount that they
+
+174
+00:32:47,298 --> 00:32:56,339
+owed. So extremely costly lawsuit, and this is probably common that 
+legal fees are this high in the end.
+
+175
+00:33:02,182 --> 00:33:12,026
+All right, so let me sum up what we learned about the legal process. We 
+have discussed how litigants' preferences for lawsuit shape
+
+176
+00:33:12,086 --> 00:33:25,554
+settlement outcomes. These are the key insight. being able to think 
+about what influences settlement, because most conflicts, they end up
+
+177
+00:33:25,614 --> 00:33:37,144
+in a settlement, so this is very key to think about. We've also discussed 
+why not all people always settle. The key theory is in the law and
+
+178
+00:33:37,164 --> 00:33:45,448
+economics literature is private information about preferences. I'm 
+not sure how patient you are, so I try to bargain, but sometimes it breaks
+
+179
+00:33:45,488 --> 00:33:58,033
+down. And that's one example. There are other theories that we also 
+discussed. And then today we discussed that actually settlements can
+
+180
+00:33:59,533 --> 00:34:09,078
+decrease the incentives to comply with law, especially in cases where 
+there is asymmetric bargaining positions. So this is one reason why
+
+181
+00:34:09,158 --> 00:34:22,721
+settlements are not always allowed. And I think that this settlement 
+where the drivers agreed to just get their October wage in exchange for
+
+182
+00:34:22,761 --> 00:34:32,784
+not suing, I think that kind of settlement was not valid. So in 
+situations with asymmetric bargaining powers, settlements might not
+
+183
+00:34:32,844 --> 00:34:35,525
+be allowed for exactly this reason.
+
+184
+00:34:41,153 --> 00:34:50,207
+or certain kinds of settlements. Sometimes you might need a judge or 
+something to say that this is a fair settlement.
+
+185
+00:34:53,972 --> 00:34:56,937
+All right, any questions about the legal process?
+
+186
+00:35:18,356 --> 00:35:23,818
+All right, so let's do a review of what we have covered.
+
+187
+00:35:26,499 --> 00:35:32,222
+Of course, you have to do a careful review yourself, but here is sort of a 
+summary of what we have covered.
+
+188
+00:35:36,583 --> 00:35:48,010
+So the aim of this course has been to teach you this framework of law and 
+economics, or the economic analysis of law, which uses economic theory
+
+189
+00:35:48,110 --> 00:36:00,013
+to understand how people respond to legal rules, how behavior, so how 
+legal rules shape behavior. And it can also be used to think about how to
+
+190
+00:36:00,073 --> 00:36:12,096
+design legal rules, what is a good law, what is a good clause in a 
+contract. And the tool here has been called cost-benefit analysis.
+
+191
+00:36:17,887 --> 00:36:27,054
+So I hope that law and economics has provided you with a new way of 
+thinking about the law that is distinct from what you learn in your
+
+192
+00:36:27,794 --> 00:36:40,003
+regular law courses. Maybe likely you already have the same similar 
+kinds of intuitions in those courses, but law and economics gives you
+
+193
+00:36:40,043 --> 00:36:43,805
+more of a structured framework to think about how the law
+
+194
+00:36:47,625 --> 00:36:51,727
+how the law operates in society and how we should understand the law.
+
+195
+00:36:55,529 --> 00:36:59,191
+All right. This is my complicated summary.
+
+196
+00:37:02,912 --> 00:37:04,653
+I'm going to go over all of this.
+
+197
+00:37:18,780 --> 00:37:23,064
+Let me not talk about it because I'm going to go over it. So the methods.
+
+198
+00:37:26,687 --> 00:37:36,595
+One of the very key concepts in this course has been efficiency. We've 
+talked about Pareto improvements, Pareto efficiency, color Higgs
+
+199
+00:37:36,655 --> 00:37:45,583
+improvement, color Higgs efficiency. So make sure that you understand 
+these concepts and you're not mixing them on the exam. Really,
+
+200
+00:37:47,780 --> 00:38:00,404
+everything, the most useful thing is Calder-Hicks improvement. So if 
+you want to just, you don't even have to use this term, you can use
+
+201
+00:38:00,484 --> 00:38:10,694
+cost-benefit analysis, which is basically the way this is 
+operationalized in practice. So if the gainers gain more than the
+
+202
+00:38:10,734 --> 00:38:19,018
+losers lose, the benefits are higher than the costs, then we want to 
+implement the rule.
+
+203
+00:38:22,299 --> 00:38:22,519
+But
+
+204
+00:38:26,741 --> 00:38:37,466
+unless there is some concern about inequality, so sometimes those who 
+benefits from a rule are the rich and those who...
+
+205
+00:38:40,852 --> 00:38:52,800
+bear the cost are the poor, in which case one might think about whether 
+it's actually a good idea or not. And whether the losers from the rule can
+
+206
+00:38:52,840 --> 00:39:03,448
+be compensated somewhere else, like in the general tax and welfare 
+system. And we've argued that you shouldn't use cost-benefit analysis
+
+207
+00:39:03,568 --> 00:39:15,213
+in settings like health care that is in meant for redistribution. 
+Especially in Norway, the health care system is a big part of our way of
+
+208
+00:39:15,333 --> 00:39:24,995
+redistributing in society. If you apply cost-benefit analysis there, 
+it could go seriously wrong. If you apply cost-benefit analysis on how
+
+209
+00:39:25,175 --> 00:39:33,117
+to design, say, good contracts and good regulations for businesses, 
+inequality is much less of a concern.
+
+210
+00:39:41,692 --> 00:39:54,440
+The third method is game theory. On the exam, you can draw games like 
+this. If you want, you don't have to. Sometimes that makes it more clear
+
+211
+00:39:54,520 --> 00:40:04,746
+what you have in mind if you draw a game tree. The way you're doing it in 
+Viceflow is that you have... So you need to have a web camera on your
+
+212
+00:40:04,786 --> 00:40:14,647
+computer. Then you draw on paper and you take... a picture with your 
+webcam, and then you upload it on Wiseflow. I just posted on itslearning
+
+213
+00:40:14,667 --> 00:40:23,674
+how you do it. If you don't have a laptop with a camera, then you should be 
+able to
+
+214
+00:40:26,496 --> 00:40:36,543
+rent one or to get one. If you look into those descriptions, I think there 
+is something there, but I don't think that applies to that many.
+
+215
+00:40:43,395 --> 00:40:47,739
+We have talked a lot about legal institutions, but we have also 
+discussed
+
+216
+00:40:50,481 --> 00:41:04,132
+what I've called non-legal punishments or non-legal ways in which 
+people are incentivized to follow rules and the law. And basically what
+
+217
+00:41:04,152 --> 00:41:16,403
+we talked about is reputation and third-party certification. So these 
+are sort of things that exist in society that is not part of the court
+
+218
+00:41:16,463 --> 00:41:25,467
+system or the formal legal system, but nevertheless it's important to 
+think about whether people are going to comply with laws or follow
+
+219
+00:41:25,647 --> 00:41:34,911
+contracts. So these are sort of things to keep in mind and they might be 
+relevant.
+
+220
+00:41:37,712 --> 00:41:44,860
+And we saw that in the legal process, the reputation can actually be an 
+important factor, for instance.
+
+221
+00:41:49,305 --> 00:41:58,216
+So here are some examples we saw. Credit scores, ratings, credit 
+ratings.
+
+222
+00:42:00,841 --> 00:42:09,908
+And the key feature of reputation mechanisms is that the information 
+about your past behavior has to be public somehow. So banks are
+
+223
+00:42:09,968 --> 00:42:21,758
+collecting your past history of repaying debts, and they make that 
+public or share that with the other banks, for instance. If there is no
+
+224
+00:42:21,818 --> 00:42:30,944
+way of sharing this information about past conduct, then reputation 
+is... unlikely to be an important factor because people are not going to
+
+225
+00:42:30,984 --> 00:42:33,646
+be aware of your past conduct.
+
+226
+00:42:36,968 --> 00:42:46,595
+Third-party certification, we talked about this guy trying to sell 
+used cars that you might not trust him, so he hires some third-party
+
+227
+00:42:47,856 --> 00:42:52,899
+companies to certify the condition of the car. And the most 
+important...
+
+228
+00:42:56,434 --> 00:42:58,775
+Application we talked about was audits.
+
+229
+00:43:01,796 --> 00:43:14,840
+People might not trust what you say about your company, so you might want 
+to hire some third-party firms that have a good reputation to certify
+
+230
+00:43:16,060 --> 00:43:21,042
+your claims, which is the economic reasons why we have audits.
+
+231
+00:43:26,944 --> 00:43:37,430
+All right. I'm going to stop here because there's just one minute before 
+the break and continue with tort law and the other parts that we
+
+232
+00:43:37,470 --> 00:43:41,532
+discussed. And we're going to have time also to discuss the fourth 
+assignment today.
+
+233
+01:00:27,205 --> 01:00:29,347
+Okay, so let's continue reviewing
+
+234
+01:00:31,930 --> 01:00:46,242
+what we have covered in the course. The first substantive topic that I'm 
+going to talk about now, this is a bit different order than what we did in
+
+235
+01:00:46,282 --> 01:00:59,628
+the lecture, is tort law. which is basically a tort is any harmful 
+behavior where you can sue in a civil lawsuit and ask for compensation.
+
+236
+01:01:01,090 --> 01:01:09,198
+The economic theory that you should be comfortable with, you don't have 
+to use X and W and A if you don't want on the exam, but you should understand
+
+237
+01:01:09,218 --> 01:01:09,338
+this.
+
+238
+01:01:13,258 --> 01:01:22,160
+There's some level of precaution and some cost of that precaution. And 
+if you engage in more precautions, the probability of an accident goes
+
+239
+01:01:22,200 --> 01:01:33,243
+down. And then there's also the harm of the accident. And the optimal 
+precaution is minimizing the cost of the precaution and the cost of the
+
+240
+01:01:33,323 --> 01:01:33,783
+accident.
+
+241
+01:01:36,684 --> 01:01:37,784
+That is what...
+
+242
+01:01:41,572 --> 01:01:50,476
+the cost-benefit analysis would suggest that we should optimize. And 
+the question is, of course, if tort law maximizes that or not. And we
+
+243
+01:01:50,516 --> 01:01:53,898
+think it's close to doing that.
+
+244
+01:01:56,879 --> 01:02:09,025
+We used the example of auditing as one example. On the exam, you could see 
+any kind of case, different kind of case, where people engage in
+
+245
+01:02:09,706 --> 01:02:20,316
+precaution, In the auditing case, precaution means how careful audit 
+you're doing. In another setting, precaution might map onto something
+
+246
+01:02:20,376 --> 01:02:32,845
+else. So make sure that you train yourself to see in a new setting what is 
+precaution here and what is the accident. The accident in the auditing
+
+247
+01:02:32,865 --> 01:02:46,932
+case is some loss from undetected fraud for investors. in a different 
+setting, the accident is something else. And it's up to you to realize
+
+248
+01:02:46,992 --> 01:02:51,095
+how to map a specific case onto this framework.
+
+249
+01:02:56,339 --> 01:03:08,663
+So in the auditing case, we assume that there were some fraudulent firms 
+and some honest firms. And you're checking some bank accounts, say, and
+
+250
+01:03:08,703 --> 01:03:21,928
+verify that the money is there. And then the more accounts you check, and 
+given that the money is there, the probability that the firm is a fraud
+
+251
+01:03:21,968 --> 01:03:30,791
+goes down, and there's some optimal stopping point at which the cost of 
+verifying more accounts
+
+252
+01:03:31,732 --> 01:03:36,373
+becomes higher than the benefit in terms of the reduction of the 
+probability of fraud.
+
+253
+01:03:40,452 --> 01:03:42,172
+And in our example, that was 21.
+
+254
+01:03:45,233 --> 01:03:54,875
+But this level depends on the cost of precaution, how costly it is to 
+verify more accounts,
+
+255
+01:03:57,836 --> 01:04:11,928
+how much this probability of an accident is reduced by checking more, 
+and actually the What is the cost if there is an accident? So if investors
+
+256
+01:04:12,048 --> 01:04:21,431
+are investing a lot more money, then it might be optimal to check more 
+accounts. So how much precaution you engage in depends on the cost of
+
+257
+01:04:21,491 --> 01:04:26,673
+engaging in precaution and the cost of the accident and the probability 
+of the accident.
+
+258
+01:04:30,154 --> 01:04:31,674
+And there's some optimal number.
+
+259
+01:04:34,797 --> 01:04:44,880
+On the exam, you don't have to draw graphs like this, but if you find it 
+more useful or if that makes it more easy for you to understand what's
+
+260
+01:04:44,920 --> 01:04:54,782
+going on, then I recommend drawing graphs because then you can show your 
+understanding. If you don't understand graphs, if you think it's easy
+
+261
+01:04:54,842 --> 01:05:01,784
+to do some kind of table like this or even using the...
+
+262
+01:05:05,737 --> 01:05:15,599
+using algebra, if you're comfortable, that's also fine. The point is 
+that you have to show that you actually understand this in some kind of
+
+263
+01:05:15,639 --> 01:05:15,759
+way.
+
+264
+01:05:19,920 --> 01:05:25,541
+You probably don't want to set up a table with 21 rows like this, but you 
+can set up maybe with
+
+265
+01:05:30,101 --> 01:05:33,282
+four rows or something like that to show you understand.
+
+266
+01:05:43,256 --> 01:05:52,623
+And then we talked about tort law and whether tort law gives incentives 
+for this optimal level of precaution. And we argued that actually
+
+267
+01:05:52,683 --> 01:06:05,452
+strict liability, if the injurer is liable for any harm that she causes 
+the victim, then that is giving the injurer incentives to actually
+
+268
+01:06:05,572 --> 01:06:12,220
+engage in precaution at this optimal level. This is assuming that the 
+injurer is risk neutral,
+
+269
+01:06:15,184 --> 01:06:16,845
+but it's quite general.
+
+270
+01:06:19,889 --> 01:06:30,121
+It's a quite general result, and it's a pretty nice result. That 
+basically tort law seems to be designed to give optimal incentives.
+
+271
+01:06:34,410 --> 01:06:47,338
+So economic theory is a useful tool to understand why the law that we have 
+exists. But of course, strict liability is not the typical rule in tort,
+
+272
+01:06:48,979 --> 01:07:02,184
+and we had an economic explanation for why we don't see strict liability 
+all the time, and we instead see a negligence. which is, and the reason is
+
+273
+01:07:02,204 --> 01:07:05,465
+that we have to think about the incentives of the victim as well.
+
+274
+01:07:12,109 --> 01:07:26,136
+So the victim of a fraud or of an accident could sometimes also engage in 
+precaution. If you're a pedestrian, you just like run across the high
+
+275
+01:07:26,156 --> 01:07:35,484
+speed highway, and you get run over by a car, it's not only that the car 
+could have been more precautious, but you could also have been more
+
+276
+01:07:35,564 --> 01:07:44,926
+precautious and not engage in this risky activity. So typically for 
+accidents, both the injurer and the victim can engage in precaution to
+
+277
+01:07:44,986 --> 01:07:53,249
+prevent accidents from happening. And strict liability doesn't give 
+the victim any incentives because the victim is going to get
+
+278
+01:07:53,309 --> 01:08:01,609
+compensated. If there's an accident, so if there is actual 
+compensation, then they... don't care if there's an accident. So
+
+279
+01:08:02,169 --> 01:08:14,617
+victims won't have incentives to be precautious. And that is sort of the 
+economic explanation for why we have these negligence rules.
+
+280
+01:08:19,020 --> 01:08:27,105
+Where the injurer will only pay the damage if the precaution was below 
+some due care. Why does this work? Well, because in...
+
+281
+01:08:35,237 --> 01:08:44,343
+If the victim knows that the injurer has incentives to engage in 
+precaution, then it's the victim who has to pay for the actual cost of any
+
+282
+01:08:44,423 --> 01:08:54,130
+accident, so the victim also has incentives to be careful because 
+they're not going to get compensated as long as the injurer was engaging
+
+283
+01:08:54,191 --> 01:08:54,711
+in due care.
+
+284
+01:08:58,203 --> 01:09:09,590
+But, of course, what due care is, what is negligence, these are legal 
+terms that are very vague, not well-defined.
+
+285
+01:09:12,772 --> 01:09:25,120
+Economic theory suggests one possible interpretation of how we should 
+interpret this term, which is to define anything that is...
+
+286
+01:09:28,958 --> 01:09:38,265
+that is below optimal precaution in terms of economic theory should be 
+negligent. And if you're above that optimal level, then it should not be
+
+287
+01:09:38,325 --> 01:09:45,470
+negligent. But, of course, that's the economic theory. It might not be 
+what judges apply in practice.
+
+288
+01:09:48,792 --> 01:09:48,932
+But...
+
+289
+01:09:53,573 --> 01:10:04,300
+But there is some sense that judges think implicitly about, well, if the 
+cost of accident is very high, then you should be more precautious. If
+
+290
+01:10:04,960 --> 01:10:13,946
+the cost of precaution is very high, then maybe you shouldn't be that 
+precautious. So this economic theory probably maps a little bit onto
+
+291
+01:10:14,227 --> 01:10:22,392
+how judges think, even though they might not use that terminology. So it 
+could be a useful way to understand tort law.
+
+292
+01:10:28,371 --> 01:10:45,241
+So this is the economic definitions of these vague terms, reasonable, 
+negligent. This is how economists would hope that judges will
+
+293
+01:10:45,521 --> 01:10:46,842
+interpret these terms.
+
+294
+01:10:56,127 --> 01:11:06,609
+So I already mentioned this. Strict liability, the problem with strict 
+liability is that it doesn't give the victim, should be victim here, the
+
+295
+01:11:06,669 --> 01:11:20,175
+injured any incentives. But the benefit is that it's a very clear rule. 
+So if victim incentives isn't that much of an issue, then maybe strict
+
+296
+01:11:20,195 --> 01:11:30,397
+liability is the best rule because it's much more easy to understand and 
+much more predictable. because negligence rules are quite vague. It's
+
+297
+01:11:30,417 --> 01:11:39,943
+hard to know what being negligent actually means. All
+
+298
+01:11:39,963 --> 01:11:42,045
+right. Second topic, contracts.
+
+299
+01:11:46,648 --> 01:11:56,915
+We have discussed why you need contracts, so the economic theory behind 
+why we have contracts. And we have seen games like this where someone is
+
+300
+01:11:56,955 --> 01:12:08,425
+moving first and the other one is moving after. And in order to get an 
+efficient outcome, the first player needs to be able to trust the other
+
+301
+01:12:08,485 --> 01:12:19,906
+player. And to do that, they can write a contract that is legally 
+enforceable. So if the second player doesn't do what was promised, HADA
+
+302
+01:12:19,946 --> 01:12:30,609
+is not constructing the road as promised, then the state can sue. And 
+that gives HADA incentive to actually follow, actually do what they
+
+303
+01:12:30,649 --> 01:12:45,392
+promised and the state can trust them and actually pay them and they can 
+get a better solution, which is 200 million to the state and 300 million
+
+304
+01:12:45,432 --> 01:12:59,281
+to Haare instead of this bad state where the road is not constructed and 
+both get zero. So the economic theory behind why we have contracts is
+
+305
+01:12:59,361 --> 01:13:09,567
+that it enables to solve these games and get good cooperative solutions 
+in games that wouldn't otherwise have a good solution.
+
+306
+01:13:16,048 --> 01:13:26,653
+We've also talked about the cost theorem, which is, I mean, there are 
+many ways of thinking about the cost theorem. The one way is to think
+
+307
+01:13:26,693 --> 01:13:40,634
+about it is that, well, we want transaction costs to be low because 
+contracts between parties is a good thing. If people sign contracts and
+
+308
+01:13:40,674 --> 01:13:49,778
+agreements, it probably means that they both benefit from it, because 
+otherwise they wouldn't have done it. So we should promote
+
+309
+01:13:50,158 --> 01:13:56,621
+transactions, agreements, by reducing the cost of entering into 
+agreements.
+
+310
+01:14:01,243 --> 01:14:11,873
+The other way of thinking about the cost theorem is that, well... 
+transaction costs exist, so we can't be sure that society will reach an
+
+311
+01:14:11,933 --> 01:14:24,313
+efficient outcome in the end. So it's not... the case that parties can 
+just freely contract around the law and even if the law is not efficient,
+
+312
+01:14:24,373 --> 01:14:36,278
+then people can enter into agreement to sort of circumvent the law and 
+they get efficient outcomes no matter because it's costly to engage, to
+
+313
+01:14:36,518 --> 01:14:46,405
+write and negotiate these contracts. which means that we should try to 
+make the default rules of, say, contract law sensible. So people don't
+
+314
+01:14:46,445 --> 01:14:50,347
+have to sort of always have to bargain around the default rules.
+
+315
+01:14:57,873 --> 01:15:05,666
+So the normative call theorem means that we should try to structure the 
+laws to remove impediments to private agreements. make it easier to
+
+316
+01:15:05,727 --> 01:15:18,694
+enforce and to negotiate agreements. Many ways to do that, like default 
+terms in contracts, standardized contracts, and of course making sure
+
+317
+01:15:18,734 --> 01:15:24,697
+that the system of enforcing contracts, the courts, work as we want.
+
+318
+01:15:31,862 --> 01:15:42,385
+I should have added some caveats here because not all private 
+agreements are good, especially agreements where people don't
+
+319
+01:15:42,445 --> 01:15:47,527
+understand what they're signing. Or
+
+320
+01:15:48,867 --> 01:16:02,132
+if there are some third parties who are badly influenced by the 
+agreement. So there could be some instances where we don't want private
+
+321
+01:16:02,172 --> 01:16:12,036
+agreements because we fear that one side is not going to reveal all the 
+information to the other side and try to force people or fool people into
+
+322
+01:16:12,076 --> 01:16:20,359
+signing contracts they don't understand, or that there are some third 
+parties who are influenced by these contracts, like a cartel agreement
+
+323
+01:16:20,419 --> 01:16:27,242
+between grocery stores who is bad for the consumers, for instance.
+
+324
+01:16:38,734 --> 01:16:54,637
+So a very useful use case of law and economics is how to think about the 
+signing contracts and sort of the general result that we found that
+
+325
+01:16:54,837 --> 01:17:02,639
+typically both parties would want a Calder Hicks efficient contracts. 
+Parties would want to increase the total pie
+
+326
+01:17:05,780 --> 01:17:17,095
+and we should include a clause in the contract if it increases that total 
+pie. And then they can separately bargain for the price. So this is sort
+
+327
+01:17:17,115 --> 01:17:25,762
+of the first order. This is sort of the, I mean, there are more 
+complications like asymmetric information that might interfere with
+
+328
+01:17:25,802 --> 01:17:39,398
+this, but we're not dealing with all these complications in this 
+course. This rule is something that probably is very useful, and it's a
+
+329
+01:17:39,498 --> 01:17:47,039
+useful way of thinking about how to design contracts. And one should 
+think about designing contracts as more of a collaborative effort to
+
+330
+01:17:47,099 --> 01:17:55,081
+try to figure out what are the clauses, actually, that we should have in 
+the contract that will maximize what we can collectively create with
+
+331
+01:17:55,101 --> 01:17:59,042
+this contract. And then we can, in the end, have a bargaining over the 
+price.
+
+332
+01:18:05,067 --> 01:18:14,549
+So we can do cost-benefit analysis, where you take into account both the 
+cost and the benefits of both sides of the contract. A typical mistake
+
+333
+01:18:15,649 --> 01:18:23,371
+that you're making is you only take into account the cost and benefits of 
+one side of the contract, because typically the exam question would be
+
+334
+01:18:24,111 --> 01:18:32,072
+phrased in terms of what would party A prefer as a clause in this 
+contract, and it makes you think that, well, we should take into account
+
+335
+01:18:32,232 --> 01:18:45,362
+only the cost and the benefits of party A, But actually, I mean, that is in 
+a way correct, but the more powerful way of thinking about it is to do a
+
+336
+01:18:45,402 --> 01:18:57,112
+cost-benefit analysis taking into account both sides of the contract, 
+because if actually the total benefit... of the clause is higher than
+
+337
+01:18:57,132 --> 01:19:07,958
+the total cost, then it will increase the total pie, and you can make sure 
+that both sides of the contract can benefit from this clause. If you just
+
+338
+01:19:08,078 --> 01:19:17,384
+do the cost-benefit analysis for one side, you have to think about how is 
+the price of the contract going to be adjusted, which is very hard to
+
+339
+01:19:17,424 --> 01:19:26,507
+know, and you need to think through that using some kind of bargaining 
+theory or something. You will end up with the exact same answer because
+
+340
+01:19:28,408 --> 01:19:36,830
+if the clause is increasing the total pie, there should be ways of 
+bargaining to make sure that both sides are better off. So this is the key
+
+341
+01:19:37,730 --> 01:19:41,731
+tool to think about contract clauses.
+
+342
+01:19:45,792 --> 01:19:53,695
+And there's a shortcut, least cost avoider principle. Liability 
+should be assigned to the party that can prevent or reduce a risk at
+
+343
+01:19:53,755 --> 01:20:06,798
+lowest cost. So once you think about some contract clauses, like who 
+should bear the cost of repairs, who should bear the cost of accidents,
+
+344
+01:20:07,718 --> 01:20:17,564
+typically the cost-benefit analysis will lead you into this 
+conclusion that, well, the party who can control this risk at the lowest
+
+345
+01:20:17,604 --> 01:20:25,743
+cost should bear the responsibility because then they have incentives 
+to reduce that cost. And that's good for the contract. On the exam, you
+
+346
+01:20:25,783 --> 01:20:38,166
+could cite this principle, but you need to demonstrate that you 
+understand why it's the case. So the best way of showing your
+
+347
+01:20:38,206 --> 01:20:45,568
+understanding is to do the cost-benefit analysis and not just cite the 
+least-cost-avoider principle. Because you need to show that you
+
+348
+01:20:45,588 --> 01:20:55,473
+understand this principle. You can't just say, well, the 
+least-cost-avoider here is party A, so party A should bear the cost. You
+
+349
+01:20:55,493 --> 01:21:06,919
+need to explain why. So you could use this term on the exam, it's fine, but 
+you need to explain why. And the way to explain it is to use some sort of
+
+350
+01:21:07,080 --> 01:21:08,040
+cost-benefit analysis.
+
+351
+01:21:12,843 --> 01:21:23,372
+So we have discussed many different classes in the course. On the exam, 
+you will see some new classes that you haven't seen in the course. So make
+
+352
+01:21:23,412 --> 01:21:35,499
+sure that you're able to sort of analyze almost any clause in a contract 
+using economic theory. So practice, ask the notebook LM to give you some
+
+353
+01:21:36,099 --> 01:21:47,186
+example clauses for you to analyze and so on, and make sure that you can 
+consistently say something useful about any kind of contract clause.
+
+354
+01:21:48,067 --> 01:21:56,851
+So basically, this tool that I've given you is so powerful that you can 
+use it to analyze any contract clause, almost any.
+
+355
+01:22:04,755 --> 01:22:15,017
+The other perspectives on contract clauses is asymmetric 
+information. And this famous guy trying to sell you the car would maybe
+
+356
+01:22:15,077 --> 01:22:23,465
+want to include a guarantee clause to make sure that you can trust that 
+the condition of the car is in good shape. And
+
+357
+01:22:26,607 --> 01:22:35,791
+this is a separate issue from this idea of maximizing the total price. 
+This is about reducing the asymmetric information and making sure that
+
+358
+01:22:35,831 --> 01:22:46,276
+parties can trust the information that they provide about what they're 
+trying to trade, or in the case of the construction company, it was the
+
+359
+01:22:47,016 --> 01:22:57,380
+ground conditions where the tunnel was going to be constructed. So this 
+perspective could apply in many settings, and you should analyze that
+
+360
+01:22:57,820 --> 01:23:07,804
+as a separate issue from the maximizing the pie issue. In reality, this 
+issue of asymmetric information and maximizing the pi could interact,
+
+361
+01:23:08,925 --> 01:23:21,936
+but that's very difficult to think about. So the issue is that sometimes 
+you might want to try to figure out which clause is the best for
+
+362
+01:23:21,976 --> 01:23:31,923
+maximizing the pi, but In those negotiations or discussions, you might 
+reveal something about your private information that might be
+
+363
+01:23:31,963 --> 01:23:43,027
+beneficial or not for the price that you're ultimately going to get 
+because it affects the bargaining position. So there could be some
+
+364
+01:23:43,767 --> 01:23:54,506
+complex interactions between the asymmetric information story and 
+the maximizing the pie story. But I don't want you to try that on the exam.
+
+365
+01:23:54,526 --> 01:24:03,613
+Of course, if you try, you're not going to be penalized, but you don't 
+have to deal with those complexities. We haven't discussed that. That
+
+366
+01:24:03,633 --> 01:24:08,758
+would be a very advanced contract course to talk about.
+
+367
+01:24:14,263 --> 01:24:26,262
+All right. The legal process, we just did that, so let me just quickly 
+review that. Here is the full complexity of the game that we just saw.
+
+368
+01:24:29,963 --> 01:24:37,686
+The key thing is to make sure that you understand settlement bargaining 
+and which factors are influencing the bargaining outcome.
+
+369
+01:24:43,650 --> 01:24:47,032
+And we also discussed why people don't always settle.
+
+370
+01:24:50,914 --> 01:24:52,695
+And we related that to the Kohl's theorem.
+
+371
+01:24:55,736 --> 01:25:03,360
+So the Kohl's theorem, which suggests that people are just going to 
+settle always, but asymmetric information is going to provide some
+
+372
+01:25:03,500 --> 01:25:08,803
+transaction costs that makes it such that you're not always going to 
+settle.
+
+373
+01:25:12,969 --> 01:25:23,696
+We argued that the mutual optimism story, that both people think 
+they're going to win, it's not a credible story for why we see lawsuits.
+
+374
+01:25:26,218 --> 01:25:28,720
+Of course, people are going to say, I think I'm going to win,
+
+375
+01:25:32,202 --> 01:25:40,426
+because that is going to influence their... I mean, they try to act like 
+they think they're going to win in the bargaining process. But really,
+
+376
+01:25:40,527 --> 01:25:49,014
+deep down, they probably understand that they don't have that big of a 
+chance of winning. That's my thinking. Because if they really have good
+
+377
+01:25:49,034 --> 01:25:57,462
+information that makes it so that they are so optimistic, then they have 
+incentives to share that with the other side.
+
+378
+01:26:04,822 --> 01:26:14,573
+But private information can be important because of information that 
+you cannot easily share, and the prime example is your preferences. If
+
+379
+01:26:14,593 --> 01:26:21,160
+you're patient or not patient, that's hard to communicate, and 
+bargaining might break down.
+
+380
+01:26:27,182 --> 01:26:34,687
+And there's also the story about the lawyers who might not be totally 
+honest with their clients about the likelihood of winning.
+
+381
+01:26:38,830 --> 01:26:50,818
+And then what we talked about today, how this settlement bargaining 
+unfolds have implications for people's incentives to actually abide
+
+382
+01:26:50,878 --> 01:26:53,220
+by the law and by contracts.
+
+383
+01:26:58,135 --> 01:27:12,503
+Okay. So the first topic that we saw was criminal law. We talked about why 
+do we need criminal law. And the main reason is that certain harmful
+
+384
+01:27:12,543 --> 01:27:22,929
+behavior are not detected with 100% certainty. So if all harmful 
+behavior was detected with certainty, then the victim of a crime can
+
+385
+01:27:22,949 --> 01:27:34,897
+just sue the criminal in court And the threat of these lawsuits is going 
+to be sufficient for the criminal to not engage in crime. But if there's a
+
+386
+01:27:34,937 --> 01:27:43,302
+chance that the criminal can get away without being caught, then the 
+threat of a civil lawsuit is not going to be sufficient and you need some
+
+387
+01:27:43,402 --> 01:27:54,504
+stronger penalties. And we discussed that maybe tort law can provide 
+this by some what's called punitive damages that you pay you more than
+
+388
+01:27:54,564 --> 01:28:05,307
+compensate the victim for the crime. So say you pay the double of what you 
+stole. But we discussed some issues with that, like criminals not being
+
+389
+01:28:05,367 --> 01:28:13,509
+able to pay this large amount of damages, for instance. So we need some 
+stronger punishment like imprisonment.
+
+390
+01:28:16,350 --> 01:28:21,591
+So that was the economic explanation for why we need criminal law and why 
+tort law is not sufficient.
+
+391
+01:28:32,153 --> 01:28:45,601
+We also used economic theory to understand criminal law in general, and 
+the basic theory is this. You can call it the Becker theory or just
+
+392
+01:28:45,681 --> 01:28:57,665
+economic theory of crime. We assume that criminals are rational. They 
+engage in a crime if the benefit of the crime is higher than the expected
+
+393
+01:28:57,765 --> 01:28:58,246
+punishment.
+
+394
+01:29:04,009 --> 01:29:12,173
+So to fight crime, you can do it in three different ways. You can increase 
+the probability of detection, or you can increase the punishment, or
+
+395
+01:29:12,233 --> 01:29:14,455
+you can decrease the profit from crime.
+
+396
+01:29:17,693 --> 01:29:26,615
+So decreasing the profit from crime would be things like AML, 
+anti-money laundering, making it hard for criminals to actually use
+
+397
+01:29:27,175 --> 01:29:36,978
+the profits from crime. The other two is straightforward to think 
+about. And we can think about, well, what is the cheapest way of fighting
+
+398
+01:29:37,018 --> 01:29:48,215
+crime? Is it best to just increase the probability of detection or 
+increase the punishment or decrease the profits? We discussed
+
+399
+01:29:48,275 --> 01:29:52,478
+primarily which of the two first is more efficient.
+
+400
+01:29:58,123 --> 01:30:06,070
+We argued that increasing the probability of detection is actually 
+quite expensive because there's the police effort involved.
+
+401
+01:30:07,267 --> 01:30:15,430
+Increasing the punishment is just basically changing the statute, so 
+it seems much cheaper. But the problem is that once you increase the
+
+402
+01:30:15,470 --> 01:30:21,951
+punishment, it's more likely that people are not going to be able to pay 
+the fines, and you have to put people in prison, which is extremely
+
+403
+01:30:21,991 --> 01:30:22,411
+costly.
+
+404
+01:30:27,953 --> 01:30:35,015
+And even if you put long prison sentences, you have the problem that I'm 
+going to show in a few slides.
+
+405
+01:30:42,658 --> 01:30:53,520
+So in order to think about what is a good ways of fighting crime, we can use 
+cost-benefit analysis. So basically, in this course, we use
+
+406
+01:30:53,560 --> 01:31:05,742
+cost-benefit analysis to answer any question about what is a good law, 
+what is a good, in this case, what would be a good criminal laws, and also
+
+407
+01:31:05,942 --> 01:31:08,663
+about what is a good clause in a contract.
+
+408
+01:31:16,136 --> 01:31:28,442
+So here is Gary Becker, who argued for very high fines. The problem is 
+that people can't pay the fines, and imprisonment is very costly. Fines
+
+409
+01:31:28,723 --> 01:31:37,367
+are essentially free for society because the state benefits, but 
+there's no benefit of putting people in prison.
+
+410
+01:31:42,499 --> 01:31:50,261
+And then the problem of having long prison sentences for small crimes is 
+that, well, once you have committed the small crime, you have
+
+411
+01:31:50,321 --> 01:32:01,183
+incentives to, you have strong incentives to escalate because you're 
+already close to the max possible punishment. So in the end, fighting
+
+412
+01:32:01,223 --> 01:32:03,284
+crime would require some
+
+413
+01:32:06,984 --> 01:32:15,825
+substantial detection probability, likely. or that we make it 
+impossible for the criminals to actually spend their money.
+
+414
+01:32:20,548 --> 01:32:34,795
+Alright, so this is the map again. Maybe you would want to make your own 
+map to organize the material. Let me briefly talk about the exam. Three
+
+415
+01:32:34,815 --> 01:32:44,359
+hours, you can bring all the printed materials. Here you see the link for 
+how to use the webcam. I also posted that link on its learning.
+
+416
+01:32:48,340 --> 01:33:00,465
+Bringing all printed materials means you can print out the full Kutter 
+and Uhlen book, or my book. All the assignments and all the solutions to
+
+417
+01:33:00,485 --> 01:33:07,117
+the assignment, you can print out everything if you want. I don't 
+recommend doing that because you won't have time on the three-hour exam
+
+418
+01:33:07,138 --> 01:33:19,566
+to read that material. So probably a better idea is to have a small cheat 
+sheet so you can remind yourself about the key things that you're afraid
+
+419
+01:33:19,606 --> 01:33:24,109
+of forgetting. But feel free to bring whatever you want.
+
+420
+01:33:28,675 --> 01:33:38,423
+Okay, so the key issue to think about in the exam is that you're using, 
+that you have to demonstrate your understanding. You have to convince
+
+421
+01:33:38,503 --> 01:33:46,289
+me, who's going to grade the exam, that you actually understand the 
+material. So you have to write it in a way that conveys that
+
+422
+01:33:46,349 --> 01:33:58,268
+understanding. And if it looks like you just copied the notes from your 
+answer to the question, whatever, assignment three, and you're not
+
+423
+01:33:58,669 --> 01:34:07,132
+adjusting it to the case, you don't see how it fits that particular case, 
+you can get a bad grade because it looks like you really don't understand
+
+424
+01:34:07,212 --> 01:34:16,616
+how to apply the theory in a new case. You're just copying over what you 
+have in your notes. So make sure that you're able to convince me that you
+
+425
+01:34:16,716 --> 01:34:24,700
+actually understand and you're able to use the theory in a new setting. 
+Yep.
+
+426
+01:34:31,223 --> 01:34:45,750
+Yeah, so you don't have to think about attributing things to, like, this 
+is from the Kudron Ulnberg page, blah, blah, or something like that,
+
+427
+01:34:46,211 --> 01:34:50,853
+unless you use a quote from the book. Yeah.
+
+428
+01:34:54,647 --> 01:34:59,070
+But if you're just copying
+
+429
+01:34:59,130 --> 01:35:12,601
+things from the answer, say my solution outline to the second 
+assignment, I'm going to not be convinced that you... I'm not going to
+
+430
+01:35:12,641 --> 01:35:25,407
+punish you for not... I mean, maybe if you copy it without changing 
+anything... You should have cited it, but if you're adjusting that a
+
+431
+01:35:25,447 --> 01:35:35,775
+little bit, but it's clear that this doesn't really fit the case, but it 
+fits this second assignment case, I'm not going to be convinced that
+
+432
+01:35:35,795 --> 01:35:45,080
+you're able to use the theory in a new setting. It looks like you're just 
+copying it over from the old setting. but you're not seeing how to adjust
+
+433
+01:35:45,200 --> 01:35:55,144
+things for the new setting. So that's why I want you to have some 
+numerical examples related to the case and explicitly discuss the case
+
+434
+01:35:55,184 --> 01:36:07,449
+and so on. Because you have all the materials you want that you can bring, 
+so it's easy to just copy things over. And you need to explain to me that
+
+435
+01:36:07,469 --> 01:36:08,630
+you haven't done just that.
+
+436
+01:36:13,510 --> 01:36:14,410
+Any more questions?
+
+437
+01:36:26,634 --> 01:36:33,656
+So you can practice on all the past exams in this course.
+
+438
+01:36:36,617 --> 01:36:44,820
+There was one topic or basically two topics that we didn't cover this 
+course that I covered in the last years.
+
+439
+01:36:47,923 --> 01:36:57,293
+The first was relationships. So we have talked about reputations here. 
+We haven't talked about reputation. We have talked about reputations
+
+440
+01:36:57,934 --> 01:37:05,594
+in this course, year's course, but not about relationships. So if 
+there's something about relationships in the past exams, you can just
+
+441
+01:37:05,654 --> 01:37:14,278
+ignore that question. I don't think there is, and I should have checked 
+this, but be aware that there are some topics that are not covered in this
+
+442
+01:37:14,318 --> 01:37:18,919
+year that was covered in last year. The other topic was that we had
+
+443
+01:37:22,561 --> 01:37:27,178
+a session on how to contract with lawyers. We had a lecture on that.
+
+444
+01:37:30,219 --> 01:37:40,660
+But those questions are something that you could answer with the tools 
+that you have from the contracts part here. So you should be able to
+
+445
+01:37:40,720 --> 01:37:46,381
+tackle those, even though maybe there are some things in the solution 
+that you don't remember from the course.
+
+446
+01:37:49,822 --> 01:37:53,383
+I also posted a practice exam on its learning.
+
+447
+01:38:01,130 --> 01:38:11,594
+There is a practice exam and there's an example solution. Don't look at 
+the solution before you have tried to answer it. There's also a slide
+
+448
+01:38:11,614 --> 01:38:21,413
+deck with more practice exam questions that you can also look at. And of 
+course, if you need further practice exam questions, you can always try
+
+449
+01:38:21,453 --> 01:38:29,914
+to ask the Notebook LM to generate some questions for you. The quality of 
+those questions vary a bit, so some might be a bit too easy, some might be
+
+450
+01:38:29,934 --> 01:38:40,816
+too difficult. But I think it's a good practice. If you run out of actual, 
+real practice exam questions, you can also do that. Yeah.
+
+451
+01:38:47,030 --> 01:38:50,913
+Great, so how long the answer should be on the exam?
+
+452
+01:38:54,175 --> 01:39:05,783
+You have three hours, so... And I would advise to... I mean, it's better 
+to have a shorter answer and be sure that everything you write is correct
+
+453
+01:39:05,964 --> 01:39:14,750
+than to have a long answer where you're just, like, filling it up with 
+something. Because...
+
+454
+01:39:20,603 --> 01:39:33,771
+If I see things that is wrong, you're going to be penalized by that. Of 
+course, if you can add more things that is correct, you'll get a reward
+
+455
+01:39:33,791 --> 01:39:43,754
+for that. So if you have a very short answer that is correct, but you're 
+missing maybe the asymmetric information story, then... you'll get
+
+456
+01:39:43,794 --> 01:39:52,396
+penalized. So think about how confident are you about what you're 
+adding here. Is it more likely to give you more credit or actually is it
+
+457
+01:39:52,676 --> 01:40:04,558
+likely that this is wrong so you're going to get penalized? So just think 
+about using the time that you have to sort of maximize the amount of
+
+458
+01:40:05,018 --> 01:40:12,099
+correct things that you're writing and the understanding that you 
+convey. So don't think in terms of length.
+
+459
+01:40:15,880 --> 01:40:16,340
+More questions?
+
+460
+01:40:25,808 --> 01:40:34,455
+All right. You're going to get the course evaluation at one point. 
+Please remember to respond. I'm going to send you probably a reminder on
+
+461
+01:40:34,475 --> 01:40:42,558
+this learning. It's important that we get this evaluation and that 
+sufficiently many people response so that we're more or less confident
+
+462
+01:40:42,578 --> 01:40:46,421
+that the answers represent the full class.
+
+463
+01:40:49,764 --> 01:40:59,191
+Great. I don't think we have time to go over the fourth assignment. So I'm 
+just going to say good luck on the exam and thanks for taking part in the
+
+464
+01:40:59,231 --> 01:41:05,716
+discussions in the course and for everyone who has participated 
+actively. So thanks. Good luck.
+

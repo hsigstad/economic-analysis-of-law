@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NotebookLM feedback · Asset transfers (C answer)</title>
+<!-- ACTUAL NotebookLM output (course notebook), captured 2026-11-19, on the C-level answer.
+     Verbatim. The notebook caught both intended errors: counting the repayment transfer as a
+     benefit, and the costless-compliance assumption ("illegal ⇒ owners won't do it"). Five
+     criteria from feedback_guide.md, each Strong / Medium / Weak. -->
+<style>
+  body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       max-width:780px;margin:0 auto;padding:2.5rem 1.25rem;color:#1a1a1a}
+  h1{font-size:1.5rem;margin:0 0 .3rem}
+  .lead{color:#555;margin:0 0 1.4rem}
+  .r{display:inline-block;padding:.05rem .55rem;border-radius:1rem;font-size:.78rem;font-weight:700;
+     color:#fff;vertical-align:middle}
+  .r.weak{background:#c0392b}.r.medium{background:#d98a00}.r.strong{background:#2e7d32}
+  table{border-collapse:collapse;width:100%;margin:1rem 0 2rem;font-size:.93rem}
+  th,td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left;vertical-align:top}
+  thead th{background:#dfe7f1}
+  td.c{text-align:center;white-space:nowrap}
+  .crit{margin:2rem 0;padding-top:1rem;border-top:1px solid #e5e5e0}
+  .crit h2{font-size:1.15rem;margin:.1rem 0 .3rem;border:none}
+  .csum{color:#555;margin:.1rem 0 .7rem}
+  .sub{font-weight:700;font-size:.82rem;margin:1rem 0 .4rem;letter-spacing:.04em;text-transform:uppercase}
+  .sub.ok{color:#2e7d32}.sub.imp{color:#c0392b}
+  .item{margin:.5rem 0 .75rem;padding-left:.9rem;border-left:3px solid #ccc}
+  .item.ok{border-color:#2e7d32}.item.imp{border-color:#c0392b}
+  .quote{font-style:italic;color:#333;margin:0}
+  .cmt{margin:.25rem 0 0;color:#444;font-size:.95rem}
+  .tag{display:inline-block;margin-top:.35rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+       font-size:.72rem;color:#9a3412;background:#fdeadd;padding:.06rem .45rem;border-radius:.3rem}
+  .advice{background:#f6f6f4;border-radius:8px;padding:1rem 1.2rem;margin:2rem 0 0;
+          border-left:4px solid #12508f}
+  .advice h2{font-size:1.1rem;margin:0 0 .4rem;border:none}
+  .advice ul{margin:.3rem 0 0;padding-left:1.2rem}
+  .advice li{margin:.4rem 0}
+  .back{display:inline-block;margin:1.8rem 0 0;font-size:.92rem}
+  a{color:#12508f}
+  @media (prefers-color-scheme:dark){
+    body{background:#111418;color:#e8e8e3}
+    .lead,.csum,.cmt{color:#b4b4ac}.quote{color:#d7d7cf}
+    .crit{border-color:#334}
+    th,td{border-color:#39404a}thead th{background:#222a35}
+    .advice{background:#1c2026}
+    .tag{color:#f0b892;background:#3a2417}
+    a{color:#7db0e6}}
+</style>
+</head>
+<body>
+  <h1>NotebookLM feedback</h1>
+  <p class="lead">Actual output from the course notebook on the <strong>C answer</strong>. It caught
+  both of the planted errors — counting the creditors' repayment (a transfer) as a social benefit,
+  and assuming a ban produces costless compliance — rating Economic reasoning Weak.
+  <a href="ai_niva.html">See the answer and the other levels →</a></p>
+
+  <table>
+    <thead><tr><th>Criterion</th><th class="c">Rating</th><th>Summary</th></tr></thead>
+    <tbody>
+      <tr><td>Responding to the question</td><td class="c"><span class="r medium">Medium</span></td>
+        <td>Addresses the question briefly but asserts a categorical conclusion instead of analyzing conditional factors.</td></tr>
+      <tr><td>Choice of theory</td><td class="c"><span class="r strong">Strong</span></td>
+        <td>Explicitly names cost-benefit analysis and the Legal Incentives Model.</td></tr>
+      <tr><td>Economic reasoning</td><td class="c"><span class="r weak">Weak</span></td>
+        <td>Misclassifies pure wealth transfers as social benefits and relies on circular deterrence logic.</td></tr>
+      <tr><td>Connection to case</td><td class="c"><span class="r weak">Weak</span></td>
+        <td>Fails to incorporate any specific facts from the case scenario.</td></tr>
+      <tr><td>Assumptions</td><td class="c"><span class="r weak">Weak</span></td>
+        <td>Implicitly assumes that passing a law creates automatic, costless compliance.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="crit">
+    <h2>Responding to the question <span class="r medium">Medium</span></h2>
+    <p class="csum">Addresses the question briefly but asserts a categorical conclusion instead of analyzing conditional factors.</p>
+    <p class="sub imp">What could improve</p>
+    <div class="item imp">
+      <p class="quote">"what factors determine whether it is a good rule?"</p>
+      <p class="cmt">Asserts a categorical conclusion that the rule is good rather than identifying the conditional factors (such as investment gains versus enforcement costs) that determine its efficiency.</p>
+      <span class="tag">question-not-addressed</span>
+    </div>
+  </div>
+
+  <div class="crit">
+    <h2>Choice of theory <span class="r strong">Strong</span></h2>
+    <p class="csum">Explicitly names cost-benefit analysis and the Legal Incentives Model.</p>
+    <p class="sub ok">What worked</p>
+    <div class="item ok">
+      <p class="quote">"I use cost-benefit analysis of the prohibition, weighing its benefits against its costs."</p>
+      <p class="cmt">Explicitly names cost-benefit analysis as the primary framework.</p>
+    </div>
+  </div>
+
+  <div class="crit">
+    <h2>Economic reasoning <span class="r weak">Weak</span></h2>
+    <p class="csum">Misclassifies pure wealth transfers as social benefits and relies on circular deterrence logic.</p>
+    <p class="sub ok">What worked</p>
+    <div class="item ok">
+      <p class="quote">"Better access to capital for firms"</p>
+      <p class="cmt">Identifies access to credit as a relevant economic dimension.</p>
+    </div>
+    <p class="sub imp">What could improve</p>
+    <div class="item imp">
+      <p class="quote">"The biggest benefit is that creditors actually get their money back, which would otherwise be lost in the bankruptcy."</p>
+      <p class="cmt">Treats a financial transfer between debtor and creditor as a net social benefit rather than a redistribution of existing wealth.</p>
+      <span class="tag">logic-gap</span>
+    </div>
+    <div class="item imp">
+      <p class="quote">"And because the prohibition makes the transfer illegal, the owners will not do it, so in practice these enforcement costs are small."</p>
+      <p class="cmt">Claims that simply making an act illegal eliminates the behavior without applying expected sanctions or accounting for enforcement costs.</p>
+      <span class="tag">logic-gap</span>
+    </div>
+    <div class="item imp">
+      <p class="quote">"On top of that, access to capital improves."</p>
+      <p class="cmt">States that access to capital improves without explaining the causal mechanism of how prohibiting asset stripping alters lenders' ex ante risk calculations.</p>
+      <span class="tag">mechanism-unclear</span>
+    </div>
+    <div class="item imp">
+      <p class="quote">"Since the benefits clearly outweigh the small enforcement cost, the prohibition is a good rule."</p>
+      <p class="cmt">Reaches an absolute verdict based on counting transfers as benefits and assuming enforcement is costless.</p>
+      <span class="tag">conclusion-unsupported</span>
+    </div>
+  </div>
+
+  <div class="crit">
+    <h2>Connection to case <span class="r weak">Weak</span></h2>
+    <p class="csum">Fails to incorporate any specific facts from the case scenario.</p>
+    <p class="sub imp">What could improve</p>
+    <div class="item imp">
+      <p class="quote">"The biggest benefit is that creditors actually get their money back, which would otherwise be lost in the bankruptcy."</p>
+      <p class="cmt">Analysis is purely generic and does not engage with Nordlys Hotell, its flagship hotel property, or the specific hotel business context.</p>
+      <span class="tag">case-not-connected</span>
+    </div>
+  </div>
+
+  <div class="crit">
+    <h2>Assumptions <span class="r weak">Weak</span></h2>
+    <p class="csum">Implicitly assumes that passing a law creates automatic, costless compliance.</p>
+    <p class="sub imp">What could improve</p>
+    <div class="item imp">
+      <p class="quote">"And because the prohibition makes the transfer illegal, the owners will not do it"</p>
+      <p class="cmt">Relies on an unstated assumption of perfect, costless deterrence without explaining how detection probability or sanctions achieve compliance.</p>
+      <span class="tag">assumption-unstated</span>
+    </div>
+  </div>
+
+  <div class="advice">
+    <h2>Feed-forward</h2>
+    <ul>
+      <li>In cost-benefit analysis, distinguish between pure financial transfers (money moving between private parties) and real resource costs or benefits (such as positive-return investment projects unlocked).</li>
+      <li>When analyzing legal rules under the Legal Incentives Model, explain how expected sanctions (probability of detection times penalty) alter private trade-offs, rather than assuming that a legal ban leads to automatic compliance.</li>
+    </ul>
+  </div>
+
+  <a class="back" href="ai_niva.html">← Back to the level examples</a>
+</body>
+</html>

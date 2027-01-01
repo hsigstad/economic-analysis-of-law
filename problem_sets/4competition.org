@@ -1,0 +1,68 @@
+#+TITLE: Assignment 4
+#+SUBTITLE: Competition
+#+DATE: Deadline: Nov 18 2026
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+# STUB — fourth graded assignment: competition (book ch. 8 market power, ch. 18
+# competition), the last of the four pillars. Topic locked to Competition on
+# 2026-09-22 (Canvas alignment, Henrik) — this file used to be the combined
+# "Corporate Governance & Competition" assignment under the abandoned plan where
+# corp-gov and competition shared one PS; the corp-gov question moved to PS3
+# (3corpgov.org) and this file became competition-only when the roadmap was
+# cleaned up (2026-10-08). Draft via the `exam` skill, align to the Foundations
+# Toolkit. Reviewed in class around Session 13 (competition block = S12-S13).
+# Question material: 1 competition question drafted (Q1, price-parity/MFN,
+# vertical restraints under Art 101; based on Booking.com C-264/23, via the exam
+# skill 2026-11-01). Q2 (paying for shelf space / foreclosure under Art 101 by
+# effect; stylized Tine–Synnøve Finden/Rema 1000) replaced the former
+# joint-purchasing Q2 on 2026-11-12 — that question sat too close to the chapter's
+# production-JV question (both shared-stake softening). Spine = harm-to-competitor
+# vs harm-to-competition, market power as the switch, efficiency thin.
+# SOLUTION HANDOUTS ARE FROZEN AS-RELEASED (Henrik 2026-11-12): released PS question
+# wordings must not change, and the book questions have drifted from several released
+# handouts, so PS solution pages are NOT regenerated from the book. Each PS keeps its own
+# hand-authored problem_sets/<ps>_solution.org (here 4competition_solution.org). The book
+# (book/questions/competition/*.org) is the canonical question BANK for FUTURE deliveries,
+# not a retroactive single source. PS4 solution stays gated until 2026-11-19 (day after the
+# Nov 18 deadline); wire session-14 `solution` then. Questions themselves (this file) stay
+# the PS handout; PS4 href wired → problem-sets/4competition.html.
+
+* 1. Price-Parity Clauses on a Booking Platform
+
+A large online platform matches travellers with hotels. Travellers use
+the platform for free. Each hotel pays the platform a commission on
+every room booked through it. Hotels usually list on several competing
+platforms at once, and also take bookings directly through their own
+websites.
+
+The platform's standard contract with hotels contains a price clause,
+and it is considering two versions:
+
+(A) A hotel may not offer a lower room price on its own website than the
+price it offers on the platform.
+
+(B) A hotel may not offer a lower room price on any other channel — its
+own website or a competing platform — than the price it offers on the
+platform.
+
+Which clause, if either, restricts competition unlawfully under Article
+101 (/konkurranseloven/ § 10), and which factors determine your answer?
+Discuss using economic theory.
+
+\clearpage
+
+* 2. Paying for Shelf Space in the Cheese Market
+
+Tine — Norway's largest dairy producer — reaches an agreement with the
+grocery chain Rema 1000: Tine pays for the prime shelf space in Rema's
+stores, and as a result its smaller rival Synnøve Finden is left with
+little or no space on Rema's shelves.
+
+A competition authority is assessing the agreement under the prohibition
+on anti-competitive agreements (Article 101 /konkurranseloven/ § 10).
+Which factors determine whether it should be allowed? Discuss using
+economic theory.

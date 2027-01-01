@@ -1,0 +1,639 @@
+{
+  "_note": "EXAMPLE course config for adopters of this open-access course. The real delivery config lives in an untracked docs/course.json (kept out of this public repo; it holds the live schedule, exam datetime, room/section and Canvas ids). Copy this file to docs/course.json and replace the placeholder dates (year 2000), 'TBA' room, empty section, and null Canvas ids with your own. The public CI build (no build/branding.local.json) is code-free and reads mainly book.draft_chapters; the branded teaching build reads the rest.",
+  "course": {
+    "code": "",
+    "title": "Economic Analysis of Law for Business Students",
+    "credits": "7.5 ECTS",
+    "program": "MSc in Law and Business",
+    "semester": "Autumn 20XX",
+    "instructor": "Henrik Sigstad",
+    "tagline": "How should M&A deals be structured, corporations governed, auditors held liable, and markets kept competitive? This course uses economic reasoning to analyze such questions."
+  },
+  "logistics": {
+    "meeting": {
+      "weekday": "Thursday",
+      "start": "12:00",
+      "end": "13:45",
+      "room": "TBA",
+      "section": ""
+    },
+    "term": {
+      "first_session": "2000-08-20",
+      "last_session": "2000-11-19"
+    },
+    "exam": {
+      "date": "2000-12-17",
+      "start": "09:00",
+      "end": "12:00",
+      "form": "Written digital School Exam",
+      "tool": "WiseFlow",
+      "duration_hours": 3,
+      "aids": "Closed book. Permitted: an approved exam calculator, a simple calculator, a bilingual dictionary, and one A4 sheet of your own notes (handwritten or typed, both sides may be used)."
+    },
+    "canvas_course_id": null
+  },
+  "canvas_base": "",
+  "quicklinks": [
+    {
+      "label": "Textbook",
+      "href": "book.html",
+      "desc": "The full course book (HTML)",
+      "icon": "book"
+    },
+    {
+      "label": "AI study tools",
+      "href": "#ai",
+      "desc": "Chatbot & Gemini Notebook aids",
+      "icon": "ai"
+    }
+  ],
+  "canvas_note": "This site is your hub for the course — the schedule, book, slides, problem sets, practice exams, and exam info all live here. Use Canvas for handing in the assignments (arbeidskrav) and seeing whether they're approved, and for course announcements.",
+  "problem_set_guidelines": {
+    "heading": "Guidelines for answering the exam and assignments",
+    "intro": "It is your task to demonstrate that you have understood the course material. Answer the questions in a way that demonstrates your understanding:",
+    "points": [
+      "Use concrete examples related to the question. (If your examples are connected to the specific case discussed in the question you show that you have not just memorized the course material, but that you have understood it.)",
+      "It is a good idea to use concrete numerical examples to make your points.",
+      "Explicitly use the theory discussed in the course in your answers. For example, if your answer relies on cost-benefit analysis, explicitly state that you use cost-benefit analysis and explain why it is relevant.",
+      "Explicitly state the assumptions behind your analysis. If possible, also state how your conclusions would change if your assumptions do not hold."
+    ]
+  },
+  "problem_sets_page": {
+    "heading": "Problem Sets",
+    "intro": "<b>Three of the five assignments</b> must be approved (<i>godkjent</i>) to sit the exam. Write your answers and hand them in on <b>Canvas</b>; you may work in groups of up to three, but each person submits their own copy. Each set is released and then discussed in class before its deadline.",
+    "deadline_label": "Deadline",
+    "pending_label": "Opens around Session",
+    "hints_label": "Hints",
+    "solution_slides_label": "Slides",
+    "submit_label": "Submit"
+  },
+  "solutions": {
+    "mode": "by_date"
+  },
+  "book": {
+    "draft_chapters": [],
+    "placeholder": "This chapter is still being written and will be published later in the semester."
+  },
+  "sessions": [
+    {
+      "n": 1,
+      "date": "2000-08-20",
+      "block": "A",
+      "title": "Introduction & Cost–Benefit Analysis",
+      "chapters": [
+        "1",
+        "4",
+        "5"
+      ],
+      "slides": "decks/intro.html",
+      "publish_now": true,
+      "reading": "Ch. 1, 4, 5",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 2,
+      "date": "2000-08-27",
+      "block": "B",
+      "title": "The Legal Incentives Model",
+      "chapters": [
+        "6",
+        "11"
+      ],
+      "slides": "decks/wirecard.html",
+      "slides_label": "Wirecard",
+      "slides_extra": [
+        {
+          "href": "decks/ps1.html",
+          "label": "PS1 Q1 — Compliance"
+        }
+      ],
+      "publish_now": true,
+      "slides_release": "2000-08-20",
+      "reading": "Ch. 6, 11",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 3,
+      "date": "2000-09-03",
+      "block": "B",
+      "title": "Auditing & Non-legal Punishment",
+      "chapters": [
+        "12",
+        "9",
+        "10"
+      ],
+      "slides": "decks/auditing.html",
+      "slides_label": "Auditing",
+      "slides_extra": [
+        {
+          "href": "decks/why_criminal_law.html",
+          "label": "Why criminal law"
+        },
+        {
+          "href": "decks/nonlegal_punishment.html",
+          "label": "Non-legal punishment"
+        }
+      ],
+      "deck_order": [
+        "decks/why_criminal_law.html",
+        "decks/nonlegal_punishment.html",
+        "decks/auditing.html"
+      ],
+      "reading": "Ch. 12, 9, 10",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 4,
+      "date": "2000-09-10",
+      "block": "B",
+      "title": "Tort: Strict Liability",
+      "chapters": [
+        "12"
+      ],
+      "slides": "decks/tort.html",
+      "slides_extra": [
+        {
+          "href": "decks/auditing.html",
+          "label": "Auditing"
+        },
+        {
+          "href": "decks/ps1_q2.html",
+          "label": "PS1 Q2 — Auditor wealth"
+        }
+      ],
+      "deck_order": [
+        "decks/auditing.html",
+        "decks/tort.html",
+        "decks/ps1_q2.html"
+      ],
+      "reading": "Ch. 12",
+      "problem_set": {
+        "label": "PS1 — Crime & Tort",
+        "href": "problem-sets/1tort.html",
+        "slides": "decks/ps1.html"
+      },
+      "solution": {
+        "href": "problem-sets/1tort_solution.html",
+        "slides": "decks/ps1_solution.html",
+        "release": "2000-09-24"
+      }
+    },
+    {
+      "n": 5,
+      "date": "2000-09-17",
+      "block": "B",
+      "title": "Tort: Negligence",
+      "chapters": [
+        "12"
+      ],
+      "slides": "decks/negligence.html",
+      "slides_extra": [
+        {
+          "href": "decks/ps1_q3.html",
+          "label": "PS1 Q3 — McDonald's coffee"
+        }
+      ],
+      "deck_order": [
+        "decks/negligence.html",
+        "decks/ps1_q3.html"
+      ],
+      "slides_release": "2000-09-10",
+      "reading": "Ch. 12",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 6,
+      "date": "2000-09-24",
+      "block": "C",
+      "title": "Why Contracts Exist",
+      "chapters": [
+        "13"
+      ],
+      "slides": "decks/contracts.html",
+      "slides_extra": [
+        {
+          "href": "decks/ps1_solution.html",
+          "label": "PS1 — Solutions & feedback demo"
+        },
+        {
+          "href": "decks/limits_private_ordering.html",
+          "label": "Ch. 14 — Limits of private ordering"
+        }
+      ],
+      "deck_order": [
+        "decks/ps1_solution.html",
+        "decks/contracts.html",
+        "decks/limits_private_ordering.html"
+      ],
+      "reading": "Ch. 13",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 7,
+      "date": "2000-10-01",
+      "block": "C",
+      "title": "Limits of Private Ordering",
+      "chapters": [
+        "14",
+        "7",
+        "15"
+      ],
+      "slides": "decks/limits_private_ordering.html",
+      "slides_extra": [
+        {
+          "href": "decks/clauses.html",
+          "label": "Ch. 15 — Designing contracts (started)"
+        }
+      ],
+      "deck_order": [
+        "decks/limits_private_ordering.html",
+        "decks/clauses.html"
+      ],
+      "reading": "Ch. 14, 7, 15",
+      "problem_set": {
+        "label": "PS2 — Contracts",
+        "href": "problem-sets/2contract.html",
+        "slides": "decks/ps2.html"
+      },
+      "solution": {
+        "href": "problem-sets/2contract_solution.html",
+        "slides": "decks/ps2_solution.html",
+        "release": "2000-10-22"
+      }
+    },
+    {
+      "n": 8,
+      "date": "2000-10-08",
+      "block": "C",
+      "title": "Designing Good Contracts",
+      "chapters": [
+        "15"
+      ],
+      "slides": "decks/clauses.html",
+      "slides_extra": [],
+      "deck_order": [
+        "decks/clauses.html"
+      ],
+      "reading": "Ch. 15",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 9,
+      "date": "2000-10-15",
+      "block": "D",
+      "title": "Why Corporations",
+      "chapters": [
+        "16"
+      ],
+      "slides": "decks/corp-gov.html",
+      "slides_label": "Why corporations (start)",
+      "reading": "Ch. 16",
+      "problem_set": null,
+      "solution": null,
+      "slides_extra": [
+        {
+          "href": "decks/clauses.html",
+          "label": "Contracts (ch 15, finished)"
+        },
+        {
+          "href": "decks/ps2.html",
+          "label": "PS2 — ArcticAI (discussion)"
+        }
+      ],
+      "deck_order": [
+        "decks/clauses.html",
+        "decks/ps2.html",
+        "decks/corp-gov.html"
+      ]
+    },
+    {
+      "n": 10,
+      "date": "2000-10-22",
+      "block": "D",
+      "title": "Why Corporations (cont.) & PS2 Solutions",
+      "chapters": [
+        "16"
+      ],
+      "slides": "decks/corp-gov.html",
+      "slides_label": "Why corporations",
+      "slides_extra": [
+        {
+          "href": "decks/ps2_solution.html",
+          "label": "PS2 — ArcticAI (solutions)"
+        }
+      ],
+      "deck_order": [
+        "decks/corp-gov.html",
+        "decks/ps2_solution.html"
+      ],
+      "reading": "Ch. 16",
+      "problem_set": {
+        "label": "PS3 — Corporations",
+        "href": "problem-sets/3corpgov.html",
+        "slides": "decks/ps3.html"
+      },
+      "solution": null
+    },
+    {
+      "n": 11,
+      "date": "2000-10-29",
+      "block": "D",
+      "title": "The Controlling Owner",
+      "chapters": [
+        "17"
+      ],
+      "slides": "decks/controlling-owner.html",
+      "slides_extra": [
+        {
+          "href": "decks/corp-gov.html",
+          "label": "Why corporations (ch 16, finished)"
+        }
+      ],
+      "slides_label": "The controlling owner",
+      "reading": "Ch. 17",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 12,
+      "date": "2000-11-05",
+      "block": "D",
+      "title": "Debt & Distress",
+      "chapters": [
+        "18"
+      ],
+      "slides": "decks/debt-and-distress.html",
+      "slides_label": "Debt and distress",
+      "slides_extra": [
+        {
+          "href": "decks/ps3.html",
+          "label": "PS3 — Corporations (discussion)"
+        }
+      ],
+      "deck_order": [
+        "decks/debt-and-distress.html",
+        "decks/ps3.html"
+      ],
+      "reading": "Ch. 18",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 13,
+      "date": "2000-11-12",
+      "block": "D",
+      "title": "Competition",
+      "chapters": [
+        "8",
+        "19"
+      ],
+      "slides": "decks/competition.html",
+      "slides_label": "Agreements (Art 101)",
+      "slides_extra": [
+        {
+          "href": "decks/ps4.html",
+          "label": "PS4 — Competition (discussion)"
+        }
+      ],
+      "deck_order": [
+        "decks/competition.html",
+        "decks/ps4.html"
+      ],
+      "reading": "Ch. 8 (Market Power) & Ch. 19 (Competition)",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 14,
+      "date": "2000-11-16",
+      "block": "E",
+      "title": "PS3 Solutions & Review",
+      "chapters": [],
+      "slides": "decks/review.html",
+      "slides_label": "Review — the whole course",
+      "slides_extra": [
+        {
+          "href": "decks/ps3_solution.html",
+          "label": "PS3 — Corporations (solutions)"
+        }
+      ],
+      "deck_order": [
+        "decks/ps3_solution.html",
+        "decks/review.html"
+      ],
+      "reading": null,
+      "problem_set": {
+        "label": "PS3 — Corporations",
+        "href": "problem-sets/3corpgov.html",
+        "slides": "decks/ps3.html"
+      },
+      "solution": {
+        "href": "problem-sets/3corpgov_solution.html",
+        "slides": "decks/ps3_solution.html"
+      }
+    },
+    {
+      "n": 15,
+      "date": "2000-11-19",
+      "block": "E",
+      "title": "Exam Review — PS4 Solutions & AI for Exam Prep",
+      "chapters": [
+        "20"
+      ],
+      "slides": "decks/ai_exam_prep.html",
+      "slides_label": "Using AI for exam prep",
+      "slides_extra": [
+        {
+          "href": "decks/course_evaluation.html",
+          "label": "Course evaluation"
+        },
+        {
+          "href": "decks/ps4_solution.html",
+          "label": "PS4 — Competition (solutions)"
+        }
+      ],
+      "deck_order": [
+        "decks/course_evaluation.html",
+        "decks/ps4_solution.html",
+        "decks/ai_exam_prep.html"
+      ],
+      "reading": "Ch. 20 (Exam Questions)",
+      "problem_set": {
+        "label": "PS4 — Competition",
+        "href": "problem-sets/4competition.html",
+        "slides": "decks/ps4.html"
+      },
+      "solution": {
+        "href": "problem-sets/4competition_solution.html",
+        "slides": "decks/ps4_solution.html"
+      }
+    }
+  ],
+  "coursework": {
+    "submit_via": "Canvas",
+    "submit_note": "You may work in groups of up to three, but each person submits their own copy on Canvas.",
+    "deadline_time": "23:59",
+    "rule": "Three of five assignments must be approved (godkjent) to sit the exam.",
+    "assignments": [
+      {
+        "label": "Regular assignment 1",
+        "code": "PS1",
+        "short": "PS1",
+        "topic": "Crime & Tort",
+        "note": "incl. the incentives model & financial crime",
+        "deadline": "2000-09-23",
+        "reviewed_session": 5
+      },
+      {
+        "label": "Regular assignment 2",
+        "code": "PS2",
+        "short": "PS2",
+        "topic": "Contracts",
+        "deadline": "2000-10-21",
+        "reviewed_session": 10
+      },
+      {
+        "label": "Regular assignment 3",
+        "code": "PS3",
+        "short": "PS3",
+        "topic": "Corporations",
+        "deadline": "2000-11-11",
+        "reviewed_session": 11
+      },
+      {
+        "label": "Regular assignment 4",
+        "code": "PS4",
+        "short": "PS4",
+        "topic": "Competition",
+        "deadline": "2000-11-18",
+        "reviewed_session": 14
+      },
+      {
+        "label": "Open assignment",
+        "code": "Open assignment",
+        "short": "open",
+        "topic": "Open",
+        "href": "problem-sets/0open.html",
+        "note": "introduced ~Session 3; clinic Session 14",
+        "deadline": "2000-11-18",
+        "reviewed_session": 14
+      }
+    ]
+  },
+  "discussions": {
+    "items": [
+      {
+        "assignment": "PS1",
+        "question": "Q1",
+        "labels": [
+          "q1a",
+          "q1b"
+        ],
+        "discuss": 2,
+        "title": "Enforcement, compliance & firm liability (AML / Danske Bank)"
+      },
+      {
+        "assignment": "PS1",
+        "question": "Q2",
+        "labels": [
+          "q2a",
+          "q2b"
+        ],
+        "discuss": 4,
+        "title": "Auditing — choice of auditor & Big Four dominance"
+      },
+      {
+        "assignment": "PS1",
+        "question": "Q3",
+        "labels": [
+          "q3a",
+          "q3b"
+        ],
+        "discuss": 5,
+        "title": "McDonald's — negligence vs strict liability"
+      },
+      {
+        "assignment": "PS2",
+        "question": "Q1",
+        "labels": [
+          "q1"
+        ],
+        "discuss": 8,
+        "title": "How much should the founder raise?"
+      },
+      {
+        "assignment": "PS2",
+        "question": "Q2",
+        "labels": [
+          "q2"
+        ],
+        "discuss": 9,
+        "title": "Board control"
+      },
+      {
+        "assignment": "PS2",
+        "question": "Q3",
+        "labels": [
+          "q3"
+        ],
+        "discuss": 9,
+        "title": "Non-compete clauses"
+      },
+      {
+        "assignment": "PS3",
+        "question": "Q1",
+        "labels": [
+          "q1"
+        ],
+        "discuss": 12,
+        "title": "Sofies Kaffe — separate company or not?"
+      },
+      {
+        "assignment": "PS3",
+        "question": "Q2",
+        "labels": [
+          "q2a",
+          "q2b"
+        ],
+        "discuss": 12,
+        "title": "Directed share issue & pre-emption rights"
+      },
+      {
+        "assignment": "PS3",
+        "question": "Q3",
+        "labels": [
+          "q3a",
+          "q3b"
+        ],
+        "discuss": 12,
+        "title": "Distressed airline — restructure or liquidate?"
+      }
+    ]
+  },
+  "blocks": {
+    "A": "Introduction",
+    "B": "Crimes and Torts",
+    "C": "Contracts",
+    "D": "Firms & markets",
+    "E": "Review"
+  },
+  "exam": {
+    "caveat": "Practice questions covering the full syllabus are in the book (Ch. 20).",
+    "past_exams": [],
+    "rubric": null
+  },
+  "ai_tools": [
+    {
+      "label": "Gemini Notebook source files",
+      "href": "notebooklm/",
+      "desc": "Download the course source files to build your own Gemini Notebook — ask questions, get feedback, and practice exam answers. See the book's [\"Using Gemini Notebook\" chapter](book.html#using-ai)."
+    }
+  ],
+  "resources": []
+}

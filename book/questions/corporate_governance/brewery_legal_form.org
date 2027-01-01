@@ -1,0 +1,30 @@
+#+ATTR_HTML: :data-question-id why-corporations-eq1
+#+begin_examquestion
+#+EXAM_TITLE: A Brewery: ANS or AS?
+#+PROPERTY: chapter 16
+#+PROPERTY: source Why-corporations exam slot (2026)
+#+PROPERTY: points 25
+
+A craft brewery is run by three friends who founded it together. All three work in it full-time and share the decisions. To buy the brewhouse and fit out the premises they need about NOK 9 million. A bank will lend most of it against the equipment and the founders' personal guarantees. Each of the three has personal savings and a house with a mortgage, and no one else is putting money in.
+
+Should they organise the brewery as a partnership in which the three are personally liable for its debts (an /ansvarlig selskap/, ANS), or as a limited company (/aksjeselskap/, AS)? What determines the answer? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should reason in terms of transaction costs rather than tally the two forms' pros and cons. The key step is to see that an ANS and an AS are both separate legal persons, so the only thing that really differs between them is limited liability — and then to ask what that feature is actually worth to this venture. A strong answer will recognise that the usual reasons for wanting limited liability are largely absent here, and note what would change the recommendation.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this we use Transaction costs and the Coasean benchmark.
+
+*Object and counterfactual*
+The founders are choosing between an /ansvarlig selskap/ (ANS), a partnership in which the three are personally liable for the firm's debts, and an /aksjeselskap/ (AS), a limited company in which each owner can lose only what she has put in. The decisive point is what the two forms share: both are separate legal persons, so in either the brewery itself owns the brewhouse and owes the bank, the firm's assets answer first to the firm's own creditors, and a founder's personal creditor — her mortgage lender — can reach only her stake in the business, not the brewhouse. That asset partitioning, the usual reason several owners need an entity at all, is therefore present in both forms and is not what is at stake. The only thing that differs between them is limited liability, so the question reduces to whether this brewery needs that one feature.
+
+*Transaction costs and private ordering*
+In the Coasean benchmark the founders could reproduce any division of liability by contract, so limited liability earns its place only by the transaction costs it saves that contracting cannot cheaply reach. Taken channel by channel, each of those savings is switched off here. The main creditor is the bank, and the bank has taken personal guarantees: whatever the default rule, the founders are bound to it by contract, so against this creditor limited liability changes nothing. There are no passive outside investors: the three owners run the brewery and know it from the inside, so there is no monitoring or information cost for a liability cap to economize. And limited liability shifts real risk only onto involuntary creditors who never agreed to bear it. To the extent the brewery's risks are the ordinary kind insurance covers, there is little such exposure. So the feature the founders will instinctively reach for — "an AS protects our homes" — does almost no work on these facts: the bank has already reached their homes by guarantee, and there is no other large creditor to be shielded from. The personal liability that distinguishes the ANS is correspondingly close to nominal here.
+
+With limited liability doing little, the choice turns on the smaller transaction costs on either side. On the AS side, freely transferable shares make it easy to bring in a new owner or investor — who takes a clean, limited stake, unlike a new ANS partner who would assume personal liability. For a founder wanting out the gain is smaller, since her personal guarantee to the bank follows her until the bank agrees to release it. This matters only to the extent the three foresee a change in ownership. Against it stands only a slight extra formality — a minimum share capital and somewhat stricter accounts — not a real running-cost gap, since an ANS of this size is itself a registered, book-keeping entity.
+
+*Conditional conclusion*
+Because the feature that normally decides the choice is switched off, either form is defensible on these facts. The case for an AS rests not on the liability shield the founders would cite but on the convenience of transferable shares and the standard form. The case for an ANS is that its personal-liability exposure is, here, largely nominal. Once limited liability is set aside the two forms differ little in running cost, so what determines the answer is which creditors the firm faces and whether passive capital or new owners are in prospect — not the number of owners or the size of the loan. The recommendation flips if a fact changes: take in a passive outside investor and limited liability begins to economize monitoring (→ AS), or expose the brewery to a large uninsurable harm to third parties and limited liability now shields real involuntary risk, while the judgment-proof problem it creates (Legal Incentives Model) weakens the owners' incentive to take care (→ AS, though the risk it shifts is then a social cost, not a private gain).
+#+end_examplesolution
+#+end_examquestion

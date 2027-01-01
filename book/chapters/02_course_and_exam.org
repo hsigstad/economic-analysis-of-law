@@ -1,0 +1,36 @@
+** About the Course and the Exam
+:PROPERTIES:
+:CUSTOM_ID: course-and-exam
+:END:
+
+This course teaches you how to think about legal rules using economic reasoning. The goal is not to memorize doctrine or reproduce textbook arguments, but to learn how to analyze legal and business problems in a structured, transparent, and convincing way.
+
+At the exam, you will be asked to analyze realistic cases involving contracts, regulation, or compliance. There is rarely a single correct answer. What matters is whether your reasoning is clear, well structured, and grounded in economic theory.
+
+*** What We Are Testing
+
+You are expected to demonstrate that you understand the course material by applying it. In particular, good answers:
+
+- Use concrete examples, preferably tied directly to the case.
+- Explicitly use economic theory (for example cost–benefit analysis, optimal deterrence, bargaining theory) and explain why it is relevant.
+- State assumptions clearly, and explain how conclusions might change if those assumptions do not hold.
+- Use your own words rather than quoting the book or lecture slides.
+- When helpful, use simple numerical examples to clarify the logic.
+
+Memorizing definitions or reproducing standard arguments is not sufficient.
+
+*** Structure of the Exam
+
+The exam is a three-hour written, closed-book exam. The only permitted aids are an approved exam calculator, a simple calculator, a bilingual dictionary, and one A4 sheet of your own notes (handwritten or typed, both sides may be used). The questions are case-based and closely resemble the practice exam assignments given during the semester. Most questions fall into one of three types:
+
+- *Legal rules, institutions, and interpretation* — evaluating, justifying, or interpreting legal rules using cost–benefit reasoning.
+- *Ex ante incentive design* — analyzing how contracts or governance mechanisms should be designed to maximize total surplus.
+- *Private behavior under legal incentives* — predicting how rational actors behave given the legal environment.
+
+*** How Answers Are Graded
+
+Answers are graded based on demonstrated understanding, not on whether you reach a particular conclusion. Clear structure, explicit reasoning, and correct use of economic concepts are rewarded. Different answers can receive full credit if the underlying logic is sound.
+
+*** How to Prepare
+
+The best way to prepare is to actively work through exam-style questions and practice structuring clear analyses under time pressure. Use the assignments, the practice exam, and [[#using-ai][Gemini Notebook-generated questions]] as your main sources of practice material. Past exams are available on Canvas.

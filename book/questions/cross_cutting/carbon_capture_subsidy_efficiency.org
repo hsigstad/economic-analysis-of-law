@@ -1,0 +1,49 @@
+#+ATTR_HTML: :data-question-id limits-eq4
+#+begin_examquestion
+#+EXAM_TITLE: Carbon Capture Subsidies
+#+PROPERTY: chapter 14
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+The cement company Vestkalk AS plans to install a carbon capture system at its plant in western Norway to meet increasingly strict emission targets. Vestkalk has signed a letter of intent with Karbon Teknologi AS, a Norwegian technology company specializing in CO2 capture solutions for industrial applications.
+
+The system promises to capture around 350,000 tonnes of CO2 per year—roughly 55% of Vestkalk's current emissions—using an amine-based chemical process.
+
+An employee at Vestkalk AS criticizes the government's large subsidies for carbon capture and says:
+
+"I don't really understand the government's thinking. They are spending billions to subsidize carbon capture here, but we don't get any support if we want to cut emissions in other, much cheaper ways—like switching fuels or producing different types of cement."
+
+Under what conditions is the employee right to worry that subsidizing carbon capture—rather than supporting emissions reductions more generally—leads to an inefficient use of public resources? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model to explain how a targeted subsidy changes Vestkalk’s private choice of abatement method relative to a technology-neutral policy. The core comparison is whether public spending buys the largest feasible CO\(_2\) reduction (or other social benefits) per krone, given that real resource costs—not the subsidy transfer itself—determine efficiency. Strong answers make clear that the employee’s concern is strongest when cheaper abatement options exist at the same firm (or sector) and a carbon-capture-only subsidy crowds those options out. They also identify conditions under which carbon capture could still be efficient because it produces additional benefits beyond the immediate emissions reduction, such as reducing future abatement costs through learning or overcoming investment frictions.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is a targeted subsidy that covers Vestkalk’s costs of installing and operating carbon capture. The relevant counterfactual is a technology-neutral subsidy that pays for CO\(_2\) abatement regardless of method (fuel switching, different cement types, or capture), so that Vestkalk can choose the least-cost way to reduce emissions.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model logic, a subsidy changes the firm’s private payoff by reducing the private cost of the subsidized action. If carbon capture is subsidized but other abatement is not, Vestkalk is pushed toward carbon capture even when it is not the lowest real-cost way to cut emissions. A technology-neutral subsidy instead preserves the incentive to pick the cheapest available abatement method (or mix of methods), because Vestkalk can apply support to whichever option reduces emissions at the lowest real resource cost.
+
+A simple illustration (from the prompt’s assumptions) shows the mechanism. If carbon capture costs 1,800 NOK per tonne and fuel switching costs 600 NOK per tonne, then with a fixed subsidy budget of 1.8 billion NOK:
+- Targeted carbon-capture subsidy buys \(1.8 \text{ billion} / 1{,}800 = 1{,}000{,}000\) tonnes CO\(_2\) abatement.
+- Technology-neutral subsidy can buy \(1.8 \text{ billion} / 600 = 3{,}000{,}000\) tonnes CO\(_2\) abatement (if the cheaper measures are available at that scale).
+If the main benefit is the emissions reduction itself, the technology-neutral policy generates larger benefits for the same public spending because it delivers more tonnes abated.
+
+*Real costs and benefits*
+- *Real abatement (resource) costs:* A capture-only subsidy steers spending toward a higher-cost abatement technology (1,800 NOK/tonne in the example) rather than lower-cost measures (600 NOK/tonne). This raises the real resource cost per tonne abated relative to a technology-neutral policy that can fund the cheapest reductions first.
+- *Climate benefits from abatement:* The benefit of reduced CO\(_2\) is increasing in total tonnes reduced. Holding the benefit per tonne fixed, a policy that achieves 3,000,000 tonnes rather than 1,000,000 tonnes yields larger total benefits.
+- *Administrative and implementation costs:* Targeted programs can require specialized monitoring of eligible equipment and performance. Technology-neutral programs may require measurement of abatement across heterogeneous methods. Whichever approach has lower measurement/administration costs (for the same integrity) is preferred on this margin.
+- *Additional dynamic benefits (if present):* A capture subsidy could generate real benefits beyond current abatement, such as knowledge spillovers that reduce future capture costs (making later abatement cheaper) or accelerating deployment that would otherwise be delayed. These benefits can offset higher current resource costs.
+
+Transfers note: subsidy payments themselves are not real resource costs. They matter because they change private incentives and therefore behavior.
+
+*Conditional conclusion*
+The employee is right to worry about inefficiency when (i) there exist substantially cheaper abatement options (like fuel switching) that could have delivered the same emissions reductions at lower real cost, (ii) those options are scalable for Vestkalk (or in the relevant sector) within the policy’s budget, and (iii) carbon capture does not generate significant additional benefits beyond the tonnes abated. In that case, a technology-neutral abatement subsidy dominates because it achieves more emissions reduction per krone and therefore higher total surplus for a given public budget.
+
+Conversely, subsidizing carbon capture rather than general abatement can be efficient if carbon capture delivers extra benefits not captured by “tonnes today,” such as large knowledge spillovers that lower future abatement costs, or if (despite higher unit costs) capture is the only practical way to achieve a needed level of reductions because other methods are limited, risky, or blocked by high upfront costs and liquidity constraints under a technology-neutral scheme.
+#+end_examplesolution
+#+end_examquestion

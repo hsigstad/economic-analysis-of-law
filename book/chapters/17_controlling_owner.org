@@ -1,0 +1,132 @@
+** The Controlling Owner
+:PROPERTIES:
+:CUSTOM_ID: corporate-governance
+:END:
+# Chapter 2 of the corporate-governance trio (deck: controlling-owner.html "The Controlling
+# Owner"). Anchor kept as #corporate-governance so the foundations back-links resolve.
+# Toolkit-pure body; the Fredriksen/SFL case lives in the worked-example box; no theory
+# imports (tunnelling / asset-partitioning / principal-agent theory are instructor-depth).
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#legal-incentives-model][Legal Incentives Model]]
+- [[#cba][Cost–Benefit Analysis]]
+- [[#information-verifiability][Information and Verifiability]]
+- [[#transaction-costs][Transaction Costs]]
+- [[#self-enforcement][Self-Enforcement]]
+
+*Learning goal:*
+analyze how governance mechanisms and legal rules constrain a controlling owner's extraction of value from minority shareholders.
+
+#+end_chapterorientationbox
+
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- Is legal rule or governance mechanism X a good idea for protecting minority shareholders?
+- What is the economic explanation of corporate-law rule or governance mechanism X?
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id controlling-owner-prereq :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: On the Legal Incentives Model, an actor is deterred only when the expected sanction exceeds the private gain. A law sets a severe penalty \(S\), but the act is almost never detected (\(p \approx 0\)). What does the model predict?
+
+#+OPTION: a
+The severe penalty deters the act, because \(S\) is large
+
+#+OPTION: b :correct t
+The act is not deterred, because the expected sanction \(pS\) is near zero
+
+#+OPTION: c
+The act is deterred only if it is also morally wrong
+
+#+OPTION: d
+The model cannot say without knowing the size of the harm to victims
+#+end_activationquestion
+
+Listed companies in Norway and much of Europe are typically dominated by a *controlling owner* (/kontrollerende aksjonær/) who directs the firm, while outside *minority shareholders* (/minoritetsaksjonærer/) supply much of the capital. The question of this chapter is how legal rules and governance mechanisms constrain what the controller can do at the minority's expense, which of these ways of managing the conflict are the most efficient, and why even the best of them can only manage it rather than remove it.
+
+*** The Controller–Minority Conflict
+
+An *agency problem* (/prinsipal–agent-problem/) arises whenever the party who makes a decision does not bear its full consequences. A controlling owner decides, but shares the consequences with the minority. He may therefore pursue a *private benefit of control* — value he captures alone — even when it reduces the firm's total value, because the minority bears part of the cost.
+
+The purest channel is *self-dealing* through a *related-party transaction* (/nærstående transaksjon/): the controller sits on both sides of a deal between two firms he is connected to, and sets the terms. Suppose he owns the whole of the firm on the receiving ("destination") side of a transfer — 100% — and only half, 50%, of the firm on the paying ("source") side. By mispricing a contract between them he shifts 100 of value from the source to the destination: he loses 50 as a shareholder of the source but gains the full 100 as owner of the destination, a net private gain of 50. The gain is positive precisely because he owns *more* of the destination than of the source.
+
+The same logic covers the controller's other channels — diverting a profitable opportunity to a company he owns more of, lending the firm's money to himself, or taking assets at off-market prices.
+
+*** Why the Controller Bears the Cost
+
+It is tempting to conclude that the controller simply wins: he extracts \(B\) and the minority loses. But value diverted from the minority is a *transfer* and forward-looking investors anticipate it. If they expect to be expropriated, they pay less for their shares — or do not buy at all. The expected extraction is *priced into* the share price as a discount. On the transfer alone, then, the controller is roughly indifferent: what he takes later, he gives up now in a lower price today.
+
+So why does he care? Because he cannot *credibly commit* not to expropriate, the discount is permanent, and it has a real cost: the firm raises less capital, or raises it only by selling more of itself. Assuming the marginal investment would create value, that is a genuine loss — *reduced access to capital* and *misallocation* — and it falls on the controller himself, because a persistent discount caps how far he can expand his empire. Each new venture he wants outside money for is priced as if he will take value from it.
+
+This is why a controlling owner would *want* to promise good behavior. The difficulty is that the promise is not credible: any promise to go easy on the minority he can later revoke. We can think of much of corporate *law* and corporate governance as ways to make that promise more credible. The rest of the chapter examines these mechanisms.
+
+*** The Legal Incentives Model Applied
+
+The controller's choice is a direct application of the baseline [[#legal-incentives-model][Legal Incentives Model]]. He engages in extraction if and only if the private benefit exceeds the expected sanction:
+
+\[ B > pS, \]
+
+where \(B\) is the private gain from extraction, \(p\) the probability that it is detected and effectively challenged, and \(S\) the sanction if it is — legal remedies, damages, loss of office, or reputational harm. This is the same inequality as in criminal law (Chapter 11). Only the institutional setting differs, since enforcement here is largely private, brought by shareholders rather than the state.
+
+Read as a design problem, the inequality names the [[#three-levers][three levers]] of the toolkit — *reduce \(B\)*, *raise \(p\)*, *raise \(S\)*. But the first is beyond the law's reach. \(B\) would shrink only as the controller came to own the whole of the firm being milked. Forcing that would *eliminate the very minority investors the law is trying to protect*, leaving the firm unable to raise outside capital — the same failure that unchecked extraction produces. So the law works on the other two: it *raises \(p\)*, the chance that extraction is detected and effectively challenged, and *raises \(S\)*, the sanction if it is.
+
+Much of corporate law and governance can be read as a device for one or the other. Working on \(p\) are the mechanisms that bring extraction to light: audited accounts and related-party disclosure, independent directors and audit committees, and the minority's rights to inspect the books and to demand a special investigation. Working on \(S\) are the mechanisms that make it cost: liability for breach of the duty of loyalty and care (/lojalitetsplikt/), the minority's derivative suit, voidability of an abusive resolution, and the threat of replacement through a vote — though private enforcement is itself costly: cases settle on terms reflecting bargaining power and delay rather than entitlement, which lowers the effective \(S\).
+
+Raising \(p\) is hard: monitoring a controller is a public good. The gains from detecting and challenging extraction are shared by all shareholders, while the cost falls on whoever acts, so a dispersed minority under-monitors and under-sues — each investor rationally leaving the effort to others, and extraction that all of them would pay to stop goes unchallenged. Two things concentrate the incentive and so raise \(p\): a minority holding large enough to internalize the gains from acting (an activist blockholder), and a *paid gatekeeper* — an auditor, an independent committee, a certifier — engaged to check once on behalf of all. Disclosure carries a further limit throughout: it can make a deal's terms *observable* without making them *verifiable* — whether a price is fair is hard to prove against a thin or specialized market — so detection alone does not secure an effective challenge in court.
+
+*** Prevention: Blocking the Deal
+
+Raising \(p\) and \(S\) both work by *deterrence*: they change whether the controller *chooses* extraction, on the assumption that the harm follows if he tries. A different kind of response works by *prevention*. A prevention rule — prior certification of a deal, an independent-committee veto, or approval by the disinterested minority — *blocks the transaction regardless of the controller's incentive*: even if \(B > pS\), the deal does not go through.
+
+The right tool is [[#cost-benefit-analysis][Cost–Benefit Analysis]]. A gate that blocks deals has a benefit — the extraction it prevents — and a cost — the *efficient* related-party deals it blocks along with the bad ones (a below-market charter that genuinely rescues a distressed counterparty, say). The benefit is ultimately measured in capital: less expected extraction means a smaller discount and cheaper outside equity, so the firm can raise more. Whether the gate is worth having turns on how much extraction it stops against how many good deals it also blocks — and on how costly the gatekeeping itself is.
+
+Such gates take familiar forms: an *independent valuation* of a related-party deal, approval by an *independent committee* or by the *disinterested minority*, *pre-emption rights* that let existing holders block a dilutive share issue, and *supermajority* thresholds for major decisions.
+
+#+ATTR_HTML: :data-title Two Companies, One Owner
+#+begin_workedexample
+
+A real case has exactly this shape, with its own numbers. A controller holds about *48%* of a listed shipping operator — the destination — and about *18%* of a separately listed company that owns many of the vessels the operator charters — the source. He stands on both sides of the charter, and sets its terms. Pricing the charter *below* market moves value to the operator, where he owns more — the same mechanism as in the text.
+
+/The real terms./ In one restructuring the operator paid the asset owner about USD 106 million up front, cut the daily charter rate by about USD 6 500 per vessel, and raised the profit-sharing percentage from 20% to 25%. The asset owner later disclosed that it "earned and recognized no revenue under the 25% profit sharing" over the following three and a half years.
+
+/Why it is hard to challenge./ The terms were disclosed, so they are *observable*. But whether the rate was below market is hard to *verify*: charter rates are volatile and vessel-specific, and the same cut could be an efficient rescue of a strained customer rather than extraction. From outside, rescue and extraction look alike. So \(p\) — the chance of an effective challenge — is low, and no one sued.
+
+/What it sets up./ Faced with this, a drafter must choose between *deterring* such a deal (let the minority sue if the rate is unfair) and *preventing* it (require an independent broker to certify the rate before it takes effect). That choice is the exam question at the end of the chapter.
+
+#+end_workedexample
+
+*** Limiting the Harm
+
+Where none of the mechanisms above prevents the loss, the law can still limit the harm the minority bears, without changing the controller's incentive. The clearest is a *way out at fair value* — a mandatory bid on a change of control, and squeeze-out or appraisal at fair value. The same remedies that raise \(S\) also bound the harm after the fact: the minority's suit for *damages* makes it whole for a loss already suffered, and *voidability* unwinds an abusive transaction — harm-bounding whether or not the threat was strong enough to deter.
+
+#+begin_examplebox
+Norwegian law supplies the exit. A shareholder who passes one-third of the votes must make a *mandatory bid* (/tilbudsplikt/, vphl § 6-1) for the rest, so a change of control comes with an exit at the control price. A holder reaching nine-tenths may *squeeze out* the remainder (§ 4-25), but only at *fair value* (/virkelig verdi/) — the courts allow no minority discount. Together these let the minority leave at a fair price rather than remain locked in with a controller they no longer trust.
+#+end_examplebox
+
+*** Reputation
+
+Beyond the law, *reputation* is *self-enforcement*: a controller who expects to return to the market for capital has a private reason to treat minorities well, because the discount they charge depends on his record. It substitutes for the commitment to a lower \(B\) he cannot make by contract — but it is a bond that frays near distress, when the one-time gain from extraction can exceed the value of future access.
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-controlling-owner
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- A controlling owner can extract value from the minority in several ways, taking a private benefit of control the minority partly bears.
+- The diverted value is a transfer the minority prices into a discount, so the controller's real cost is reduced access to capital. The law responds by raising \(p\), raising \(S\), blocking the worst deals, and limiting the harm the minority bears.
+- No mechanism removes the conflict: monitoring is a public good that keeps \(p\) low, and reputation only imperfectly substitutes for the commitment the controller cannot make. The realistic aim is to hold the discount low enough that outside capital still flows.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-corp-gov
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/corporate_governance/related_party_charter_clauses.org"

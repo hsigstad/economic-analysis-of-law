@@ -1,0 +1,140 @@
+#+TITLE: Assignment 3 Questions
+#+AUTHOR: Henrik Sigstad
+#+DATE:
+#+startup: beamer
+#+LaTeX_CLASS: beamer
+#+OPTIONS: H:2 toc:nil
+#+LATEX_header: \input{../preamble.tex}
+# +LATEX_header: \usetheme{default}
+# +LATEX_header: \setbeameroption{show notes}
+# +LATEX_header: \setbeameroption{show only notes}
+#+LATEX_header: \usepackage{pgfpages}
+# +LATEX_header: \setbeameroption{show notes on second screen}
+#  +BEAMER_HEADER: \AtBeginSection[]{\begin{frame}<beamer>\frametitle{} \LARGE \centering  \secname \end{frame}}
+
+* Guidelines for answering the exam and assignments
+** Guidelines for answering the exam and assignments
+
+  It is your task to demonstrate that you have understood the course
+  material. Answer the questions in a way that demonstrates your
+  understanding:
+
+  1. Use concrete examples related to the question. (If your examples
+     are connected to the specific case discussed in the question you
+     show that you have not just memorized the course material, but
+     that you have /understood/ it)
+  2. It is a good idea to use concrete numerical examples to make your
+     points
+  3. Explicitly use the theory discussed in the course in your
+     answers. For instance, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+  4. Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+
+* Background
+** Background: ArcticAI and NordVentures
+
+ArcticAI AS is a Norwegian startup developing an AI-based logistics
+optimization system for mid-sized shipping companies. The founder,
+Ingrid, has developed a working prototype with two pilot customers.
+
+\bigskip
+
+The venture capital fund NordVentures is considering investing in
+ArcticAI.
+
+** Background: Investment options
+
+The product still requires further engineering development,
+expansion of the sales team, and regulatory compliance work for
+international markets. Ingrid estimates that:
+
+\medskip
+
+- With NOK 20 million: complete the product, moderate growth in Norway
+- With NOK 60 million: scale aggressively across Europe
+- With NOK 100 million: rapid global expansion, build data infrastructure early
+
+\bigskip
+
+NordVentures indicates that a larger investment would require a lower
+valuation --- meaning Ingrid must give up more ownership per krone
+invested.
+
+\bigskip
+
+Ingrid will be CEO after investment. Her effort, strategic focus, and
+long-term commitment are critical to the company's success.
+
+* Question 1
+** Question 1 --- How Much Should the Founder Raise?
+
+Ingrid must decide how much capital to raise in the first investment
+round. Which factors determine how much capital she should raise?
+Discuss using *economic theory*.
+
+** Hints --- Question 1
+
+- Think about /real/ *costs and benefits* of raising more capital (Ignore transfers!) \medskip
+- How does the amount raised affect Ingrid's /incentives/? \medskip
+- Does the amount raised convey any /information/ to NordVentures?
+
+* Question 2
+** Question 2 --- Board Control
+
+Assume NordVentures invests NOK 60 million in ArcticAI. As part of
+the investment contract, NordVentures demands majority control of
+ArcticAI's board of directors. This means NordVentures can outvote
+Ingrid on major company decisions, such as approving the annual budget
+and deciding whether to sell the company. The board can also replace
+Ingrid as CEO.
+
+\bigskip
+
+Should Ingrid accept this clause? Discuss using *economic theory*.
+
+** Hints --- Question 2
+
+- Use *cost-benefit analysis* of the clause \medskip
+- What is the /benefit/ of board control? \medskip
+- What are the /real resource costs/ of board oversight? \medskip
+- Does accepting or resisting the clause signal anything?
+
+* Question 3
+** Question 3 --- Non-Compete Clauses
+
+Assume ArcticAI hires several engineers and data scientists. As part
+of their employment contracts, the company requires employees to sign
+a non-compete clause. The clause prevents them, for two years after
+leaving ArcticAI, from working for a competing firm developing similar
+logistics software.
+
+\bigskip
+
+Ingrid argues the clause is necessary: ArcticAI will invest heavily in
+training employees and sharing proprietary algorithms, customer
+insights, and product plans, and without the clause employees could
+immediately take this knowledge to a competitor.
+
+** Question 3 --- Non-Compete Clauses (cont.)
+
+Norwegian policymakers are currently discussing whether non-compete
+clauses should be more strictly limited or banned. Critics argue that
+such clauses restrict labor mobility and make it harder for new
+companies to enter the market. They point to technology clusters such
+as Silicon Valley, where non-compete clauses have historically been
+largely unenforceable, as evidence that innovation can thrive without
+them.
+
+\bigskip
+
+Using *economic theory*, discuss whether the state should ban or
+restrict non-compete clauses.
+
+** Hints --- Question 3
+
+- Why might ArcticAI and the employee /both/ benefit from the clause? \medskip
+- Use the *Coasean benchmark*: when could contracts fail to make both parties better off? \medskip
+- Could the same goal be achieved with a less restrictive instrument?

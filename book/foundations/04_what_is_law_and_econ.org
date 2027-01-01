@@ -1,0 +1,116 @@
+** What Is Law and Economics?
+:PROPERTIES:
+:CUSTOM_ID: what-is-law-and-economics
+:END:
+*** What Is Law and Economics?
+
+Law and economics is an approach to legal analysis that uses economic theory to understand how legal rules affect behavior. At its core, economics studies how individuals and organizations respond to incentives. Law, in turn, is one of the most powerful systems for creating, shaping, and enforcing incentives in society. Law and economics brings these two perspectives together.
+
+From an economic point of view, legal rules are not merely statements of rights and obligations. They are incentive mechanisms. Rules about liability, contract enforcement, criminal punishment, competition, or corporate governance all influence how people behave before anything goes wrong: how much they invest, how carefully they act, whether they comply with the law, and how they interact with others.
+
+The central idea of law and economics is therefore simple:
+
+- Legal rules influence behavior.
+- Because behavior responds to incentives, legal rules can be analyzed using economic tools.
+
+This approach is often referred to as *law and economics* (/rettsøkonomi/) or *the economic analysis of law*. While the terminology differs, the underlying method is the same: applying economic reasoning to legal institutions.
+
+Law and economics pursues two closely related goals. The first is **positive analysis** (/positiv analyse/): understanding and predicting how people respond to legal rules. For example, how does a higher probability of detection affect criminal behavior? How do different liability rules affect precaution and risk-taking? How does contract enforcement influence investment decisions?
+
+The second goal is **normative analysis** (/normativ analyse/): evaluating and designing legal rules. If legal rules shape incentives, then different rules will lead to different outcomes. Economic analysis helps us ask whether a legal rule encourages socially desirable behavior, discourages harmful behavior, or creates unintended distortions.
+
+Importantly, law and economics does not treat the law as an abstract system detached from reality. Instead, it emphasizes how legal rules operate in practice. A rule that looks strict on paper may have little effect if it is rarely enforced. Conversely, a seemingly mild rule may strongly affect behavior if enforcement is credible and predictable.
+
+Throughout this book, we will treat law as a system of incentives and constraints. By doing so, we can use a relatively small set of economic tools to analyze a wide range of legal fields --- from contracts and torts to competition law, corporate law, criminal law, and the legal process itself.
+
+*** A New Way to Think About Law
+
+Law and economics offers a new way to think about law. Rather than starting from legal doctrines, categories, or formal rules, it starts from a simple question: *how do legal rules affect behavior?*
+
+Traditional legal analysis often focuses on interpretation. What does a rule mean? How should it be applied to a particular set of facts? How does it fit within a broader doctrinal structure? These questions are essential for legal practice and adjudication. Law and economics does not replace them. Instead, it complements them by shifting attention to consequences.
+
+The economic perspective asks how individuals and organizations respond to legal rules given their incentives and constraints. It treats legal rules as part of the environment in which people make decisions. From this perspective, the effect of a legal rule depends not only on its wording, but also on how it changes payoffs, risks, and strategic interaction.
+
+This change in perspective has two important implications.
+
+First, law and economics is largely *forward-looking*. Legal sanctions often apply after harm has occurred, but their main purpose is to influence behavior beforehand. Liability rules aim to induce precaution, contract remedies aim to support cooperation and investment, competition law aims to deter anti-competitive strategies, and criminal law aims to prevent crime. Understanding these forward-looking effects is central to economic analysis.
+
+Second, law and economics emphasizes *behavioral responses* rather than formal compliance. A rule may be formally violated but rarely enforced, or strictly enforced but easily avoided through strategic behavior. Economic analysis therefore pays close attention to enforcement, detection, litigation costs, and institutional design.
+
+A key distinction in law and economics is between **positive** and **normative** analysis. Positive analysis seeks to explain and predict behavior under existing legal rules. Normative analysis evaluates legal rules and asks how they should be designed. Throughout this book, we will move back and forth between these two perspectives.
+
+Importantly, law and economics does not claim that efficiency is the only value relevant for law. Legal systems also care about fairness, rights, distribution, legitimacy, and moral considerations. Economic analysis does not deny the importance of these values. Rather, it provides a disciplined way to analyze trade-offs and to make the consequences of legal choices explicit.
+
+Nor does law and economics assume that individuals are perfectly rational or purely self-interested in a narrow sense. The models we use are simplifications, designed to clarify mechanisms rather than to describe every detail of real-world behavior. Their value lies in helping us understand how incentives work, where they fail, and how institutions can be designed to perform better.
+
+Seen in this light, law and economics is best understood as a framework for reasoning. It provides tools that can be applied across legal fields and institutional contexts. Once adopted, this way of thinking allows us to analyze very different areas of law using a common set of concepts --- incentives, strategic interaction, information, and enforcement.
+
+In the Norwegian legal tradition, /reelle hensyn/ (policy considerations or substantive reasoning) is a recognized source of law. Economic arguments about incentives, efficiency, and behavioral effects fit naturally within this category. When courts or legislators consider whether a rule produces good outcomes, they are engaging in reasoning that law and economics makes explicit and systematic.
+
+*** The Core Question of the Book: How Law Shapes Incentives
+
+The central question of this book is how legal rules shape incentives and, through them, behavior. Across very different legal fields, the same underlying logic applies: individuals and organizations respond to the costs, benefits, risks, and opportunities created by the law.
+
+Legal rules influence behavior long before courts, regulators, or enforcement authorities become involved. The prospect of enforcement, liability, or sanction affects decisions about effort, investment, pricing, compliance, and cooperation. From an economic perspective, the primary function of law is therefore not to punish past behavior, but to shape future behavior.
+
+This incentive-based perspective allows us to analyze a wide range of legal fields using a common framework.
+
+In contract law, legal rules determine whether parties are willing to invest in relationships that involve delayed exchange. If contracts are enforceable and remedies are predictable, parties are more willing to make relationship-specific investments. If enforcement is weak or uncertain, cooperation may fail or be replaced by alternative governance structures such as vertical integration or relational contracts.
+
+In tort law, liability rules shape incentives for precaution. Rules about negligence and strict liability determine how much care injurers take and how much risk victims bear. The goal is not merely to compensate victims after accidents occur, but to reduce the expected social cost of accidents by influencing behavior beforehand.
+
+In criminal law, sanctions affect the expected payoff from illegal behavior. The probability of detection and the severity of punishment jointly determine deterrence. Criminal law is often necessary when private enforcement through civil liability is insufficient, for example because detection probabilities are low.
+
+In competition law, firms interact strategically in markets. Legal rules influence pricing, output, entry, and innovation by shaping the incentives for collusion, exclusion, and abuse of market power. Competition law can be understood as the regulation of strategic behavior in repeated games between firms.
+
+In corporate law, legal rules govern the internal organization of firms and the relationships between managers, shareholders, creditors, and other stakeholders. Corporate governance mechanisms --- such as fiduciary duties, boards, disclosure rules, and liability --- are best understood as tools for addressing agency problems and aligning incentives within the firm.
+
+Finally, the legal process itself shapes incentives. Procedural rules affect whether disputes are settled or litigated, how much parties invest in evidence and legal representation, and whether legal threats are credible. Litigation costs, delay, and uncertainty all influence behavior outside the courtroom.
+
+Despite the diversity of these fields, the same economic logic applies throughout. Legal rules change payoffs, constrain choices, and structure strategic interaction. By focusing on incentives, we can analyze why legal rules take the form they do, how they affect behavior, and how they might be improved.
+
+This book therefore adopts a deliberately unified approach. Rather than treating each area of law in isolation, we will repeatedly return to the same economic concepts --- incentives, information, strategic interaction, and enforcement --- and apply them across different legal contexts. The goal is not to master every doctrinal detail, but to develop a transferable way of reasoning about law.
+
+*** The Basic Economic Tools Used in This Book
+
+Although the legal fields covered in this book differ in substance and doctrine, the economic tools used to analyze them are remarkably similar. Rather than introducing new theory for each area of law, this book relies on a small and reusable set of analytical tools.
+
+The most basic assumption underlying these tools is that individuals and organizations respond to incentives. This does not imply perfect rationality or complete information. Instead, it means that behavior tends to change in systematic ways when costs, benefits, risks, and constraints change.
+
+A central tool throughout the book is **strategic reasoning**. In many legal contexts, outcomes depend not only on one actor's choices, but also on how those choices interact with the choices of others. Game theory provides a structured way to analyze such strategic interaction. We will use simple games and game trees to study behavior in contracts, litigation, competition, and crime.
+
+Closely related is the idea of **repeated interaction**. When parties expect to interact again in the future, current behavior affects future payoffs. Repeated games help explain the role of reputation, relational contracts, collusion, and long-term cooperation.
+
+Another key tool is **bargaining theory**. Many legal disputes are resolved through negotiation rather than adjudication. Bargaining models help us understand settlement behavior, contract renegotiation, and the division of surplus. We will rely on simple bargaining frameworks to analyze how legal rules affect bargaining positions and outcomes.
+
+**Information problems** play a central role in law and economics. Legal disputes often arise because one party has information that another lacks. We will study asymmetric information, moral hazard, and adverse selection, and examine how legal rules, disclosure requirements, and liability regimes address these problems.
+
+Finally, many legal issues involve **principal–agent relationships**. Managers act on behalf of shareholders, lawyers represent clients, and employees work for firms. Agency theory helps us understand how contracts, monitoring, liability, and governance structures are used to align incentives when interests diverge.
+
+These tools are deliberately simple. Their purpose is not to capture every aspect of reality, but to isolate key mechanisms. By repeatedly applying the same tools across different legal fields, the book aims to build intuition and analytical discipline rather than technical sophistication.
+
+*** An Economic Tour of Legal Fields
+
+This book applies a common set of economic tools to a wide range of legal fields. Although these fields differ in doctrine and institutional setting, they can all be understood through the same lens: how legal rules shape incentives, information, and strategic interaction.
+
+This section provides a brief tour of the main areas covered in the book. Its purpose is not to teach legal detail, but to show how the same economic reasoning reappears across different parts of the legal system.
+
+In **tort law**, the central question is how legal rules influence behavior that creates risks of harm. Liability rules affect how much precaution individuals and firms take and how risks are allocated between injurers and victims. Economic analysis focuses on how different liability regimes change incentives before accidents occur, not only on compensation after harm has been done.
+
+In **contract law**, the key problem is cooperation under delayed exchange. Parties often must make investments or perform actions before receiving the other party's performance. Contract law influences whether such cooperation is possible by shaping incentives to perform, to invest, and to renegotiate. Economic analysis highlights how enforcement, remedies, and contract design affect these incentives.
+
+The **legal process** determines how disputes are resolved. Most disputes never reach trial, but are settled through bargaining in the shadow of the law. Procedural rules, litigation costs, delay, and uncertainty affect whether parties sue, settle, or comply voluntarily. From an economic perspective, procedure is itself a system of incentives that shapes behavior outside the courtroom.
+
+In **criminal law**, the focus is on deterring harmful behavior when private enforcement is insufficient. Criminal sanctions affect behavior by changing the expected costs of illegal actions. Economic analysis emphasizes the interaction between detection probabilities, punishment severity, and enforcement resources, as well as the limits of relying solely on civil liability.
+
+**Competition law** regulates strategic interaction between firms in markets. Firms may have incentives to collude, exclude rivals, or abuse market power. Economic analysis uses game theory and repeated interaction to study such behavior and to understand how legal rules influence pricing, entry, and innovation. Competition law can thus be seen as the regulation of strategic behavior among firms.
+
+In **corporate law**, legal rules govern the internal organization of firms and the relationships between managers, shareholders, and creditors. Because decision-making authority is separated from ownership, corporate law must address agency problems. Economic analysis focuses on how governance mechanisms, liability rules, and disclosure requirements shape managerial incentives and control private benefits.
+
+Across all these fields, the same questions recur. How do legal rules change payoffs? How do they affect strategic behavior? How do they interact with information and enforcement? By approaching different areas of law with the same economic tools, this book aims to provide a unified understanding of how law works in practice.
+
+*** Sources
+
+- Coase (1960) and Calabresi (1961) are founding statements of the economic approach to legal rules, Becker (1968) founded the economic analysis of crime, and Posner (1973) systematized these ideas into a general framework applied across legal fields.
+
+Full citations are in the [[#references][References]].

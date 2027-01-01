@@ -1,0 +1,99 @@
+{
+  "assignment": "Coursework Requirement 1",
+  "questions": [
+    {
+      "label": "q1a",
+      "title": "Question 1a: Enforcement, Compliance, and Firm Liability — Designing Compliance",
+      "text": "Large financial institutions can face substantial penalties for failures in their anti-money laundering (AML) systems. A well-known real-world example is the enforcement actions against Danske Bank following large-scale money laundering through its Estonian operations, where very large fines were imposed on the bank even though neither senior management nor the firm's owners were directly involved in the misconduct at the Estonian subsidiary.\n\nSuppose a bank faces a large monetary sanction if employees fail to comply with required anti-money laundering procedures, such as customer due diligence and reporting obligations, even in the absence of direct involvement by senior management. Analyze how the bank should ensure that its employees comply with required anti-money laundering procedures under this liability regime. In your answer, discuss which factors determine how the firm should design its compliance arrangements. Use economic theory.",
+      "goodanswer": "A strong answer uses the Legal Incentives Model (B, p, S) plus cost-benefit analysis. An employee shortcuts compliance when the private benefit B exceeds the expected internal sanction pS. The bank should choose the cheapest mix of three levers so that compliance holds at lowest total expected cost: (i) lower the employee's private benefit from non-compliance B (workflow/process design, reduced discretion, task separation, compensation not rewarding risky volume); (ii) raise the internal detection probability p (KYC/transaction monitoring, audits, independent escalation/whistleblowing); (iii) raise the internal consequence S (dismissal, demotion, clawbacks). Which lever dominates depends on: employees being wealth-constrained (favours p and non-monetary S), the bank's monitoring cost relative to regulators (banks are often low-cost monitors), and verifiability of failures (when failures are hard to prove/distinguish from error, favour lowering B via standardized procedures and moderate targeted S rather than extreme sanctions). Fines are transfers, not real costs, but they drive the firm's incentive to invest in compliance. Concrete numerical example of B vs pS earns credit; a conditional conclusion (which levers when) is expected.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q1a\\s*---",
+        "(?mi)^\\s*(?:question|task)\\s+1\\b",
+        "(?mi)^\\s*1\\.?\\s*(?:enforcement|compliance)",
+        "(?mi)^\\s*1\\.\\s*a\\)",
+        "(?mi)^\\s*1[.\\)]\\s"
+      ]
+    },
+    {
+      "label": "q1b",
+      "title": "Question 1b: Enforcement, Compliance, and Firm Liability — Why Fine the Firm",
+      "text": "Why might policymakers impose large fines on the firm for failures to comply with AML obligations by individual employees or subsidiaries, even when neither firm owners nor top management were directly involved? Why not rely solely on sanctions against the individual employees who engaged in the misconduct? Discuss using economic theory.",
+      "goodanswer": "A strong answer again uses the Legal Incentives Model (deterrence requires B < pS). Three linked arguments: (1) Wealth constraints cap the feasible individual sanction S, so deterring a given B via individual-only liability would require a very high detection probability p, which is expensive to achieve through public enforcement; firms can pay large fines, letting policymakers substitute sanction severity for costly detection. (2) Firm liability shifts monitoring to the party with comparative advantage — firms observe day-to-day transactions and can raise the effective p on employees more cheaply than regulators, who then only need to 'monitor the monitor' (audit compliance systems). (3) Firms can reshape employees' payoffs ex ante (lower B, add internal sanctions) in ways the state cannot. Under individual-only liability the firm does not bear the expected cost of AML failures and underinvests in compliance relative to the social optimum (external harm not internalized); firm liability forces internalization. A good answer notes caveats (over-compliance/chilling costs, cases where firms are not better monitors) and gives a conditional conclusion.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q1b\\s*---",
+        "(?mi)^\\s*1\\.\\s*2\\.?\\b",
+        "(?mi)^\\s*1\\.\\s*b\\)",
+        "(?mi)^\\s*2[.\\)]\\s",
+        "(?mi)Why\\s+might\\s+policymakers",
+        "(?mi)Why\\s+not\\s+rely\\s+solely"
+      ]
+    },
+    {
+      "label": "q2a",
+      "title": "Question 2a: Auditing — Choice of Auditor",
+      "text": "Your firm consider hiring audit firm A or audit firm B to audit the firm's accounts. The two audit firms are equally competent and charge the same price. The only difference is that audit firm A is wealthier. Firm A has more assets and less debt than firm B. Should this fact matter for which auditor you choose? Why? Explain using economic theory.",
+      "goodanswer": "A strong answer explains that investors can sue negligent auditors for damages, but recovery is capped by the auditor's assets (judgment-proof problem). A wealthier auditor (Firm A) faces higher expected liability and thus stronger incentives to follow audit standards. Investors trust Firm A's audit more, leading to more investment in the firm. Therefore, hire Firm A.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q2a\\s*---",
+        "(?mi)^\\s*(?:question|task)\\s+2\\b",
+        "(?mi)^\\s*(?:question|task)?\\s*2\\s*[.:\\)\\-–—]",
+        "(?mi)^\\s*2\\.?\\s*(?:auditing|audit)",
+        "(?mi)^\\s*2\\.\\s*a\\)",
+        "(?mi)^\\s*[\\(\\[]?a[\\)\\]]"
+      ]
+    },
+    {
+      "label": "q2b",
+      "title": "Question 2b: Auditing — Big Four Dominance",
+      "text": "Use your answer to Question 2a to provide an economic argument for why auditing is dominated by four large firms (the \"big four\").",
+      "goodanswer": "A strong answer connects the judgment-proof logic from 2a to the Big Four: large firms can pay larger damages, giving them stronger incentives for quality audits. The market trusts their audits more, creating a competitive advantage from sheer size and asset base. This explains concentration in auditing.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q2b\\s*---",
+        "(?mi)^\\s*[\\(\\[]?b[\\)\\]]",
+        "(?mi)^\\s*b\\)",
+        "(?mi)^\\s*2\\.2\\b",
+        "(?mi)^\\s*2\\.\\s+(?![Aa]udit)",
+        "(?mi)^\\s*2\\)",
+        "(?mi)^\\s*\\(2\\)",
+        "(?mi)question\\s*2\\s*b",
+        "(?mi)Use\\s+you.{0,5}\\s+answer\\s+to\\s+Question\\s+1",
+        "(?mi)The conclusion gives us a strong economic argument"
+      ]
+    },
+    {
+      "label": "q3a",
+      "title": "Question 3a: McDonald's — Negligence",
+      "text": "Stella Liebeck, a 79-year-old US woman, suffered third-degree burns when she accidentally spilled coffee in her lap after purchasing it from a McDonald's restaurant in 1992. She was hospitalized for eight days followed by two years of medical treatment. Liebeck sought to settle with McDonald's for $20,000 to cover her medical expenses. When McDonald's refused, Liebeck's attorney filed suit accusing McDonald's of gross negligence. Liebeck's attorneys argued that, at 180-190 degrees F (82-88 degrees C), McDonald's coffee was defective, and more likely to cause serious injury than coffee served at any other establishment.\n\nAssume \"negligent\" means socially inefficient. Which factors then determine whether McDonald's should be considered negligent? Use economic theory.",
+      "goodanswer": "A strong answer uses cost-benefit analysis (Hand formula logic): compare the social cost of very hot coffee (probability of burn times harm) against the benefit (customers' willingness to pay more for hotter coffee). McDonald's is negligent if the expected harm exceeds the benefit. Key factors: severity of burns, probability of burns at high vs. low temperature, consumer valuation difference. A sophisticated answer also considers revealed preference: consumers' willingness to purchase the coffee suggests that perceived benefits exceed perceived costs. To argue that benefits are in fact lower than costs, one must therefore explain why consumer choice may be unreliable — for example, because consumers may not fully understand the burn risk.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q3a\\s*---",
+        "(?mi)^\\s*(?:question|task)\\s+3\\b",
+        "(?mi)^\\s*(?:question|task)?\\s*3\\s*[.:\\)\\-–—]",
+        "(?mi)^\\s*3\\.?\\s*(?:the\\s+)?mcdonald",
+        "(?mi)^\\s*3\\.\\s*a\\)",
+        "(?mi)^\\s*3[.\\)]\\s"
+      ]
+    },
+    {
+      "label": "q3b",
+      "title": "Question 3b: McDonald's — Strict Liability",
+      "text": "Assume McDonalds had strict liability for any harm caused by their coffee. Would that be a good rule? Why/why not? Explain using economic theory.",
+      "goodanswer": "A strong answer explains that strict liability would remove victim incentives to take care. Customers would not try to prevent spills since they are fully compensated. This leads to too many accidents compared to the social optimum. A negligence rule is better here because both parties (McDonald's and the customer) can reduce accident risk — bilateral care situation.",
+      "start_patterns": [
+        "(?mi)^---\\s*QUESTION\\s+q3b\\s*---",
+        "(?mi)^\\s*[\\(\\[]?b[\\)\\]]",
+        "(?mi)^\\s*b\\)",
+        "(?mi)^\\s*3\\.\\s*2\\.?\\b",
+        "(?mi)^\\s*2\\.\\s+(?![Aa]udit)",
+        "(?mi)^\\s*2\\)",
+        "(?mi)^\\s*\\(2\\)",
+        "(?mi)(?:question|task)\\s*3[\\.\\s]*(?:2|b)\\b",
+        "(?mi)^\\s*2\\.\\s+(?:Strict|Assume)",
+        "(?mi)Assume\\s+McDonalds\\s+had\\s+strict"
+      ]
+    }
+  ],
+  "end_patterns": [
+    "(?mi)^\\s*(?:references|bibliography|appendix)"
+  ]
+}

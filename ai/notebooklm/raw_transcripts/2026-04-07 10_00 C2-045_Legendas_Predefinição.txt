@@ -1,0 +1,2154 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:42,944 --> 00:01:51,210
+Today, I'm going to go over a bit the third assignment, and then we're 
+going to continue with the stuff about the legal process.
+
+3
+00:01:57,535 --> 00:02:12,322
+So I think this was a nice assignment with a lot of interesting issues 
+related to venture capitalism or venture capital firms. The first
+
+4
+00:02:12,383 --> 00:02:23,330
+question was about how much the founder should raise, and you should use 
+economic theory. I'm going to briefly give you my example solution, and
+
+5
+00:02:23,350 --> 00:02:38,381
+then I'm going to give you the AI-generated feedback later today. I also 
+looked over those feedbacks, and I'm going to present some common
+
+6
+00:02:38,421 --> 00:02:39,982
+mistakes and things like that.
+
+7
+00:02:42,897 --> 00:02:52,826
+So in my example solution that I'm also going to post later today, I'm 
+going to use the cost-benefit analysis as the primary way to solve it.
+
+8
+00:02:53,007 --> 00:03:05,695
+And then the key is to look at the real cost and benefits and not just like 
+monetary benefits like the value of the firm. but the actual real
+
+9
+00:03:05,735 --> 00:03:17,544
+values, not the valuation of the firm. So the real benefit is that with 
+more financing, you can actually develop a better product. That's the
+
+10
+00:03:17,604 --> 00:03:21,527
+real effect, a real benefit. The real cost...
+
+11
+00:03:24,694 --> 00:03:35,424
+that I'm discussing, and maybe there are other calls, but the main calls 
+that I'm focusing on is that as Ingrid, the founder, is getting a smaller
+
+12
+00:03:35,764 --> 00:03:40,708
+ownership share, her incentives to sort of actually push the company
+
+13
+00:03:43,411 --> 00:03:54,701
+is going to be reduced because all the benefits, all the profits are 
+going to go to those who provided the financing and not to her. So she will
+
+14
+00:03:54,721 --> 00:03:59,866
+have much less incentives to actually exert the effort that is required 
+to actually
+
+15
+00:04:02,728 --> 00:04:13,249
+make this company successful. And that's the real effect as well. And 
+whether it's a good idea to get more capital depends on weighing these
+
+16
+00:04:13,289 --> 00:04:19,471
+two against each other.
+
+17
+00:04:19,831 --> 00:04:29,995
+So the key insight and where many of you are making mistakes is that to 
+treat the lower valuation as a component in this cost-benefit
+
+18
+00:04:30,015 --> 00:04:44,446
+analysis. So yes, if she wants to raise more capital, the amount of 
+shares that the investors get per dollar or euro or krona that they
+
+19
+00:04:44,506 --> 00:04:53,708
+invest is going to be higher. In other words, the share price, if you 
+will, of the company is going to go down.
+
+20
+00:04:56,649 --> 00:05:10,796
+But that is... a transfer between the founder and the people providing 
+the finance, and it doesn't sort of have a real effect in itself. And as we
+
+21
+00:05:10,836 --> 00:05:18,399
+discussed, when you're thinking about what is a good contract, you 
+should think about what is increasing the total pie, what is creating
+
+22
+00:05:18,439 --> 00:05:25,502
+most value, real values, and then we can think about how to split that 
+value separately, ideally.
+
+23
+00:05:29,595 --> 00:05:39,324
+So if actually raising more capital increases the pie, then they can 
+adjust the evaluation, the price, so that both sides are better off and
+
+24
+00:05:39,704 --> 00:05:53,543
+then it's a good idea to increase the amount that is raised. So that was 
+the first part of my answer. Second part. Well, let me skip this. The
+
+25
+00:05:53,563 --> 00:05:59,870
+second part is about asymmetric information or what I call signaling in 
+the book.
+
+26
+00:06:03,173 --> 00:06:15,568
+This is about those providing the financing, not knowing if the idea is 
+good or not. And the fact, if Ingrid wants to actually have a larger share
+
+27
+00:06:15,608 --> 00:06:26,235
+of the company, maybe that is a signal that the idea is very good. She 
+doesn't want to sell it that easily. So actually not selling off that big
+
+28
+00:06:26,275 --> 00:06:36,322
+of a share of the company is a signal that the idea is good, and she can 
+probably get better terms by raising less. So that is a separate issue.
+
+29
+00:06:37,182 --> 00:06:48,653
+This is... a bit conflicting with this real cost-benefit analysis 
+because here we say that we don't care about the distribution. We can
+
+30
+00:06:48,753 --> 00:06:56,947
+treat the distribution separately. But once you think about this 
+asymmetric information, maybe it's not that easy because there's also
+
+31
+00:06:57,007 --> 00:06:58,808
+this information value
+
+32
+00:07:03,032 --> 00:07:15,263
+in what she wants to raise. And so maybe it's not that easy to disentangle 
+increasing the total pi and then getting the highest share of the pi as
+
+33
+00:07:15,303 --> 00:07:15,603
+possible.
+
+34
+00:07:18,402 --> 00:07:30,328
+So these are two perspectives that I wanted you to discuss. Actually, 
+discussing these two jointly and how they interact is a bit too
+
+35
+00:07:30,368 --> 00:07:33,330
+complicated, and I didn't expect you to do that.
+
+36
+00:07:36,472 --> 00:07:48,515
+OK. You can read these good examples from your answers. In general, 
+you're doing a good job also in this assignment. Lots of good things.
+
+37
+00:07:53,277 --> 00:08:02,341
+I'm going to post these slides on its learning so you can read if you have 
+time or you want.
+
+38
+00:08:05,343 --> 00:08:08,444
+As I said, a common mistake is to treat
+
+39
+00:08:11,746 --> 00:08:27,432
+the ownership dilution as a cost. Well, it's a cost for Ingrid, and it's a 
+benefit for the venture capital firm. In the cost-benefit analysis,
+
+40
+00:08:27,472 --> 00:08:37,338
+those two cancel out. And if we care about maximizing the total pie, then 
+we shouldn't care about that in that step. Of course, Ingrid wants to
+
+41
+00:08:37,378 --> 00:08:40,080
+have a higher share as possible of the pie. Yes?
+
+42
+00:08:45,693 --> 00:08:45,853
+Yep.
+
+43
+00:08:50,877 --> 00:08:58,264
+Yes, definitely. So let me repeat this for the recording. So the 
+question was, how much should she raise?
+
+44
+00:09:01,046 --> 00:09:13,151
+So doesn't that mean that we should only care about her benefits in a 
+sense? Or maybe I'm phrasing it wrongly. It is correct that, well, we
+
+45
+00:09:13,231 --> 00:09:22,356
+only care in the end about her benefits because the question is about 
+what should she do. But the idea behind this cost-benefit analysis idea
+
+46
+00:09:22,417 --> 00:09:31,462
+is that you increase the total pie, and then she can demand a higher share 
+of that pie. And she can get better off by going for the clause that
+
+47
+00:09:31,562 --> 00:09:41,997
+increases the total pie, and then they can sort of negotiate the 
+valuation so both sides are getting better off. That's the idea. But
+
+48
+00:09:42,057 --> 00:09:51,799
+it's a bit complicated because of the asymmetric information story 
+that also goes on at the same time. That might not make it that easy to
+
+49
+00:09:51,879 --> 00:10:04,121
+separate increasing the pie and then the negotiation part. Because the 
+fact that she wants a high or small share, ownership also gives some
+
+50
+00:10:04,161 --> 00:10:13,256
+information that is affecting the bargaining position. But that's a 
+bit too complicated for this course to think about. But there's
+
+51
+00:10:13,316 --> 00:10:17,039
+attention there. More questions?
+
+52
+00:10:22,143 --> 00:10:31,031
+So the second common mistake is to list which factors are important but 
+not relating it to the economic theory.
+
+53
+00:10:36,690 --> 00:10:48,285
+Second question was a similar question about board control, but here 
+you did worse than the first question. So the question was whether the
+
+54
+00:10:48,445 --> 00:10:52,611
+venture capital firm should get majority control of the board.
+
+55
+00:10:59,673 --> 00:11:08,459
+Here I wanted you to do a similar cost-benefit analysis, seeing if this 
+board control can actually increase the total pie or not.
+
+56
+00:11:11,841 --> 00:11:22,267
+So the real benefit of them having control is that they can control 
+Ingrid so she's not slacking, she's doing a good job. So there is some
+
+57
+00:11:22,347 --> 00:11:35,491
+element of control, especially if she has a small share We know she has 
+incentives to maybe put in too little effort. Giving the...
+
+58
+00:11:38,473 --> 00:11:46,296
+..financing firm board control can sort of make it easier for them to 
+control Ingrid so she doesn't slack and then they can get a different CEO
+
+59
+00:11:46,817 --> 00:11:49,898
+if she is not engaged in the company anymore.
+
+60
+00:11:52,843 --> 00:12:06,754
+So that is a real benefit that is increasing the total pie produced by 
+this firm. Because we want Ingrid to actually engage with effort. But
+
+61
+00:12:06,854 --> 00:12:12,179
+there are costs, which is sort of the cost, the monitoring cost, the cost 
+of actually
+
+62
+00:12:15,181 --> 00:12:19,825
+checking what Ingrid is doing and so on. A lot of maybe paperwork.
+
+63
+00:12:24,929 --> 00:12:33,796
+You can also discuss maybe there's a risk that the board is sort of 
+overriding Ingrid's decisions because they don't trust in her and that
+
+64
+00:12:34,096 --> 00:12:43,984
+actually she's making really good decisions and they're making 
+decisions first. So you can think of things like that. And then the key
+
+65
+00:12:44,044 --> 00:12:54,897
+insight is that you should, Ingrid would want to include the clause if it 
+increases the total surplus of the company. and then she can negotiate
+
+66
+00:12:55,838 --> 00:12:58,540
+compensation through some other terms.
+
+67
+00:13:07,188 --> 00:13:09,210
+And also here, there's a signaling story.
+
+68
+00:13:12,112 --> 00:13:23,085
+So in this case, it goes, the signaling story is in favor of accepting the 
+clause, So if she doesn't want to accept that clause, maybe that's a
+
+69
+00:13:23,165 --> 00:13:33,196
+signal she's not going to do a good job. If she's going to do a good job, 
+then having the venture capital firm controlling the board might not be
+
+70
+00:13:33,237 --> 00:13:42,080
+a problem because they're never going to fire her as a CEO if she's doing a 
+good job. But if she plans to do a bad job, maybe she doesn't want that
+
+71
+00:13:42,200 --> 00:13:58,369
+oversight. So if she resists that, then that has some information value 
+and can distort her bargaining position in an adverse way.
+
+72
+00:14:03,072 --> 00:14:11,856
+Let me know if you have questions on this. So there are much more things 
+you could potentially discuss. for the cost of board control. Maybe you
+
+73
+00:14:12,577 --> 00:14:18,841
+could argue that there is some psychological cost or something like 
+that you can add here. She wants to be
+
+74
+00:14:22,444 --> 00:14:33,773
+her own boss. Maybe there is some inherent value of that. You could argue 
+that, maybe. Maybe
+
+75
+00:14:33,793 --> 00:14:36,935
+there are other costs that I'm not listing here or other benefits.
+
+76
+00:14:41,658 --> 00:14:47,201
+You can also read these good examples from your answers when you have 
+time.
+
+77
+00:14:53,004 --> 00:15:03,929
+Some common mistakes is only discussing the cost of word control but not 
+realizing the benefits, the moral hazard story, the fact that it might
+
+78
+00:15:03,949 --> 00:15:11,073
+be good to have someone to control Ingrid, especially when she has a 
+small ownership stake in the company.
+
+79
+00:15:22,158 --> 00:15:34,841
+Well, here's another example where she should not accept it because she 
+will lose control. Well, control isn't... you need to sort of think
+
+80
+00:15:34,881 --> 00:15:43,648
+about, well, what is the benefit of her having control? Maybe you can 
+think of that, the psychological sort of, there's some psychological
+
+81
+00:15:43,708 --> 00:15:47,471
+benefit or some like really inherent value of being in control.
+
+82
+00:15:50,473 --> 00:15:50,733
+But
+
+83
+00:15:53,635 --> 00:16:00,681
+you should also discuss whether actually having control, her having 
+control has some benefits, some real benefits for the company.
+
+84
+00:16:08,561 --> 00:16:18,147
+Third question, so just stop me anytime if you have questions, was the 
+non-compete clause. And this is a very different type of question about
+
+85
+00:16:18,207 --> 00:16:22,670
+whether Norwegian authorities should ban these non-compete clauses.
+
+86
+00:16:27,693 --> 00:16:33,136
+In my example solution, I am using the cost theorem or what we discussed. 
+So we had
+
+87
+00:16:36,337 --> 00:16:47,363
+slides discussing when would contracting between private parties 
+lead to good outcomes and when would it not happen. Basically, the cost
+
+88
+00:16:47,403 --> 00:16:59,261
+theorem says that usually it's a good idea to let people contract freely 
+with each other. and there's no reason to interfere with private
+
+89
+00:16:59,301 --> 00:16:59,821
+contracting.
+
+90
+00:17:04,923 --> 00:17:14,628
+And here one can argue that, well, it could be good for these parties to 
+enter into this contracting arrangement, the non-compete clause,
+
+91
+00:17:15,609 --> 00:17:26,945
+because If there's no such clause, then maybe the company would invest 
+less in their employees, knowing that they can at any time move to
+
+92
+00:17:26,965 --> 00:17:36,833
+another company. But if they know that they cannot run to another 
+company with this knowledge that they gain, then the company has more
+
+93
+00:17:36,893 --> 00:17:48,417
+incentives to invest in them, which is good. and it can increase the 
+joint surplus. It can increase the pie for those employees plus the
+
+94
+00:17:48,457 --> 00:18:03,267
+company. So privately for these two sides, it might be optimal to have 
+this clause. So why would we want to ban it? Well, in order to argue that a
+
+95
+00:18:03,347 --> 00:18:11,496
+contract term is bad, it needs to either be the case that there's some 
+information problem, the people who sign these contracts, they don't
+
+96
+00:18:11,536 --> 00:18:22,262
+understand what they're signing, or maybe there are some third parties 
+who are adversely affected by this agreement. So think about a cartel
+
+97
+00:18:22,663 --> 00:18:30,905
+agreement between grocery stores that's good for them but bad for 
+consumers. In this case, one can argue that there might be some third
+
+98
+00:18:30,945 --> 00:18:41,392
+parties who are adversely affected by this clause, and those parties 
+would be the other firms operating in this sector that cannot hire
+
+99
+00:18:42,152 --> 00:18:53,780
+people, would have difficulty hiring people because of these 
+non-compete bans. So this would be sort of the case for government
+
+100
+00:18:54,180 --> 00:19:03,984
+intervention in this private contracting is to argue that there is some 
+kind of bad effects on the economy as a whole, on other firms, that these
+
+101
+00:19:04,084 --> 00:19:14,069
+two parties signing these non-compete clause contracts don't take 
+into account. So this is sort of the argument that you need to make in
+
+102
+00:19:14,109 --> 00:19:25,163
+order to argue that there's a case in favor of intervention, that we 
+should ban this clause. It seems unlikely that information problems
+
+103
+00:19:25,223 --> 00:19:35,271
+are severe. These are professional actors. They would know what they 
+sign. Of course, if there's something hidden with a very small print in
+
+104
+00:19:35,311 --> 00:19:42,897
+the contract saying that there's a non-compete ban and you don't 
+disclose that, that would be kind of an information problem story. But
+
+105
+00:19:42,997 --> 00:19:46,380
+usually that's not the case. Typically, when you sign this, you know 
+what you're signing.
+
+106
+00:19:54,760 --> 00:20:05,767
+So, well, whether the clause should be banned is not... You have to weigh 
+the benefits against the costs. So there could be some costs on third
+
+107
+00:20:05,807 --> 00:20:15,772
+parties, but there is also a benefit of these clauses for those two 
+parties that write the contract. So you need to weigh these two against
+
+108
+00:20:15,993 --> 00:20:19,755
+each other. And, well, if you...
+
+109
+00:20:23,754 --> 00:20:30,959
+maybe a really good answer could also discuss, well, there could be some 
+alternative to banning these clauses that could solve the problem in a
+
+110
+00:20:30,999 --> 00:20:31,400
+different way.
+
+111
+00:20:35,322 --> 00:20:37,904
+So maybe we don't need to ban the clause, but we can
+
+112
+00:20:41,487 --> 00:20:50,253
+have other fixes. So if someone is revealing a trade secret, then they 
+can just sue them or something like that.
+
+113
+00:20:59,195 --> 00:21:11,585
+Okay, so many of you missed these key third-party effects. So this is 
+sort of the key to that question, to realize that there's a case for
+
+114
+00:21:11,665 --> 00:21:21,813
+intervention in these contracts only if there is some third parties who 
+are adversely affected, because the very fact that the employee and the
+
+115
+00:21:21,873 --> 00:21:30,164
+firm signs this contract should mean that this is good for them. So, I 
+mean, it's nice to discuss whether this is good or bad
+
+116
+00:21:35,085 --> 00:21:41,546
+for the company and the employee, but since they're signing the 
+contract and they probably understand what they're signing, it's
+
+117
+00:21:41,586 --> 00:21:47,887
+probably good for them. And then the key question is whether there are 
+some third parties who are affected in a bad way.
+
+118
+00:21:53,548 --> 00:22:03,404
+Any questions? So this was the hardest question, and it was a different 
+kind of question than what we've seen in the lecture. But I would expect
+
+119
+00:22:03,444 --> 00:22:11,266
+you on the exam to be able to answer this kind of question about when the 
+state should or should not intervene in private contracting.
+
+120
+00:22:18,667 --> 00:22:32,732
+So I looked over the AI feedback that you're going to get soon. Just some 
+issues that I saw. So the feedback did typically not flag the error of
+
+121
+00:22:32,852 --> 00:22:43,174
+treating, in question one, of treating the dilution of the company as a 
+cost. That's not a real cost. That's a transfer between the two parties.
+
+122
+00:22:43,514 --> 00:22:46,134
+And it should not be counted in the cost-benefit analysis.
+
+123
+00:22:49,912 --> 00:22:51,875
+So if you
+
+124
+00:22:56,100 --> 00:23:05,972
+get that your question one answer was strong, but you did treat this 
+delusion as a cost rather than a transfer, then maybe it should have been
+
+125
+00:23:06,012 --> 00:23:07,114
+medium instead.
+
+126
+00:23:11,694 --> 00:23:17,819
+Assumptions, I tried to improve the prompt with respect to 
+assumptions. It's still too harsh on assumptions.
+
+127
+00:23:20,522 --> 00:23:34,690
+So if you got a weak score or medium score on assumptions, don't panic. 
+And you should only... defend assumptions or discuss assumptions or
+
+128
+00:23:34,771 --> 00:23:45,798
+explicitly state assumptions that are not obvious and where the 
+conclusion would change if you change that assumption and so on. So the
+
+129
+00:23:45,818 --> 00:23:48,420
+same comments I gave last time.
+
+130
+00:23:51,862 --> 00:24:03,722
+Final thing, some of you maybe not intentionally use theories outside 
+of the curriculum, That's fine. You're not penalized for that, but
+
+131
+00:24:04,082 --> 00:24:13,207
+you'll also not get extra credits for doing something that's outside of 
+the curriculum. So if you're using theories that are not part of the
+
+132
+00:24:13,307 --> 00:24:21,631
+course curriculum, then you're not going to get any extra credit for 
+that, and that's not expected, just so you know. But I'm not going to
+
+133
+00:24:21,731 --> 00:24:30,935
+penalize if you're using a theory that's not on the curriculum and 
+you're using it correctly. I'm not going to penalize that.
+
+134
+00:24:36,657 --> 00:24:42,280
+Okay, so finally just some general points.
+
+135
+00:24:45,821 --> 00:24:55,666
+The AI feedback is not perfect. I also noted that the feedforward 
+suggestions are often very generic and almost all of you got the same
+
+136
+00:24:56,006 --> 00:25:03,249
+feedback, feedforward feedback. So it's maybe not so useful.
+
+137
+00:25:08,685 --> 00:25:12,070
+Right. Any more questions?
+
+138
+00:25:43,235 --> 00:25:53,107
+All right. So since it's two weeks since last lecture, I'm going to recap 
+a little bit so you remember what we're talking about.
+
+139
+00:26:12,678 --> 00:26:27,629
+Okay, so we were discussing settlements and which factors are 
+influencing settlements, and we're thinking about the probability of
+
+140
+00:26:27,689 --> 00:26:40,912
+winning in court as something that is affecting that, and then the cost. 
+of the lawsuit is influencing who wins, and also the rule about who pays
+
+141
+00:26:40,972 --> 00:26:50,874
+about the lawsuit. So in Norway, the loser pays, but in the US, for 
+instance, each party pays their own costs. All of this is going to
+
+142
+00:26:50,934 --> 00:26:55,475
+influence the settlement, and we are using
+
+143
+00:26:59,196 --> 00:27:10,549
+Nash bargaining. as the theory for how people settle. Basically, Nash 
+bargaining assumes that you settle in the middle. In the middle of what?
+
+144
+00:27:11,110 --> 00:27:19,515
+In the middle between the highest settlement value that one party is 
+willing to accept and the lowest settlement value that the other party
+
+145
+00:27:19,676 --> 00:27:30,019
+is willing to accept. So there's always going to be a range of values of 
+possible settlements that both sides will be happy with instead of
+
+146
+00:27:30,339 --> 00:27:35,245
+having a lawsuit, and we just assume that we end up in the middle of that 
+range.
+
+147
+00:27:39,610 --> 00:27:51,545
+And we discussed the probability of winning is influencing the 
+settlement value. The legal fees... If the legal fees are higher, then
+
+148
+00:27:52,626 --> 00:27:57,591
+the settlement value is going to be higher in this case because the 
+worker
+
+149
+00:28:00,194 --> 00:28:10,023
+who is the plaintiff has a higher than 50% chance of winning, so the legal 
+fees are going to be mostly paid by the company who is going to lose.
+
+150
+00:28:16,926 --> 00:28:19,427
+Did we not do this?
+
+151
+00:28:26,449 --> 00:28:32,972
+I think we didn't do this. Did we do this American rule? Can anyone 
+remember? I think this is where we stop.
+
+152
+00:28:37,210 --> 00:28:48,680
+So now, assume that we are in the U.S., and each side is going to pay for 
+their own lawyers, no matter the outcome of the lawsuit. How is that
+
+153
+00:28:49,340 --> 00:28:57,327
+influencing the settlement bargaining? And are we going to get a higher 
+or a lower settlement in this case?
+
+154
+00:29:00,709 --> 00:29:12,218
+So go to menti.com and feel free to discuss with your neighbors before 
+you answer this. Do you think this is going to increase the settlement
+
+155
+00:29:12,279 --> 00:29:14,060
+value or lowering the settlement value?
+
+156
+00:29:44,816 --> 00:29:45,257
+Thank you.
+
+157
+00:30:20,184 --> 00:30:22,264
+Okay, last chance.
+
+158
+00:30:29,086 --> 00:30:29,426
+Higher.
+
+159
+00:30:34,207 --> 00:30:34,487
+Wrong.
+
+160
+00:30:40,949 --> 00:30:56,554
+Good, so let's think about this together. So this is not obvious, and it 
+shows why having this theory is useful, because once you see the theory,
+
+161
+00:30:56,934 --> 00:31:05,980
+it's going to be obvious that the answer is lower in this case. Of course, 
+this is assuming risk neutrality.
+
+162
+00:31:12,845 --> 00:31:22,649
+But I think even with risk aversion, the answer is lower. Yep. . I'm not 
+sure if I- .
+
+163
+00:31:48,435 --> 00:31:49,256
+Yes. Yes.
+
+164
+00:32:03,122 --> 00:32:05,523
+So you're thinking the
+
+165
+00:32:07,563 --> 00:32:15,906
+amount of legal fees is going to change? That you pay more in lawyers in 
+one of the cases?
+
+166
+00:32:17,106 --> 00:32:31,292
+That's a good point. And I'm assuming that the total legal fee is still 
+20%. in my case. But you're right to think about whether actually who is
+
+167
+00:32:31,372 --> 00:32:40,036
+paying for the lawsuit might affect how much you actually pay for your, 
+how much you actually spend on your lawyer. If you know you're going to
+
+168
+00:32:40,096 --> 00:32:50,302
+win, maybe you spend more on your lawyer in the looser pay system because 
+you know the other side is going to pay for it. If you have to pay yourself,
+
+169
+00:32:50,402 --> 00:33:01,345
+maybe then you are more you are less inclined to overspend on your 
+lawyers. So I think the direction would be that in the looser pay system,
+
+170
+00:33:01,565 --> 00:33:09,610
+you see people spend more on lawyers, especially the one, the side who 
+expects to win. That's my prediction.
+
+171
+00:33:13,153 --> 00:33:22,916
+And how that is going to influence the settlement value, I'm not sure. I 
+cannot calculate that in my head. But that is an interesting issue. but
+
+172
+00:33:22,956 --> 00:33:24,818
+it's not something that I'm going to discuss.
+
+173
+00:33:28,540 --> 00:33:42,011
+But that fact is somehow what the arguments that... So that issue is a bit 
+the argument that they have in the US for their system. They think that
+
+174
+00:33:44,473 --> 00:33:49,937
+the system that we have in Norway is leading to too high lawyer costs, in a 
+sense.
+
+175
+00:33:54,120 --> 00:34:03,703
+But I'm not sure if that is really true. Losses are probably much 
+costlier, even as costly in the U.S. as here.
+
+176
+00:34:08,044 --> 00:34:09,805
+Okay, so let me, any more comments?
+
+177
+00:34:13,206 --> 00:34:20,828
+I can explain the intuition for why each party is paying their own legal 
+fee should lead to lower settlement value.
+
+178
+00:34:28,533 --> 00:34:43,421
+So it's easiest to see here in the diagram. Let's see it mathematically 
+first. So now if there's a lawsuit and the driver loses, the driver will
+
+179
+00:34:43,441 --> 00:34:59,259
+still have to pay the 10 in legal fees. If the driver wins, they will get 
+100, but they have to pay 100. 10 in legal fee. So the difference here is
+
+180
+00:34:59,279 --> 00:35:15,563
+that before we had minus 20 here and 100 here. What does that mean for the 
+driver? It means that the lawsuit is becoming less valuable for them in
+
+181
+00:35:16,003 --> 00:35:24,585
+expectation. Because they know with 90% likelihood they're going to 
+win, so losing 10 here
+
+182
+00:35:26,932 --> 00:35:38,842
+is worse than gaining 10 here. So for someone who thinks about suing and 
+they know they have a high likelihood of winning, they know in the loser
+
+183
+00:35:38,882 --> 00:35:51,713
+pay system they don't have to pay their legal fees because the other side 
+is going to pay. But once you have to pay for your own lawsuit, then the
+
+184
+00:35:51,753 --> 00:36:06,519
+lawsuit becomes less interesting to you. So that means that you're 
+willing to settle for less. So the driver is actually going to be willing
+
+185
+00:36:06,599 --> 00:36:15,463
+to accept a lower settlement value because actually the lawsuit 
+doesn't give as much in expectation. So that is one intuition for why the
+
+186
+00:36:15,503 --> 00:36:27,809
+settlement value goes down. The other intuition comes from the company 
+side, For the company who are going to lose with 90% chance, for them,
+
+187
+00:36:29,970 --> 00:36:40,415
+it's good that each side pay their own costs because they know that 
+they're likely to lose. Previously, they would have to pay 20 in legal
+
+188
+00:36:40,735 --> 00:36:41,956
+fees with 90% probability. Now,
+
+189
+00:36:47,587 --> 00:36:58,992
+It's 10%, no matter what happens. So the lawsuit is less costly for 
+Montana. So they are willing to pay less in a settlement. They're
+
+190
+00:36:59,032 --> 00:37:08,797
+willing to accept. They're not willing to pay a very high settlement sum 
+because actually the lawsuit is not that costly for them anymore. So
+
+191
+00:37:08,837 --> 00:37:17,903
+that is also pushing down the settlement value. So both of these two 
+forces pushes down the settlement value to 90 instead of 98.
+
+192
+00:37:24,151 --> 00:37:29,758
+Of course, this relies on the fact that the driver wins with a 90% 
+probability.
+
+193
+00:37:34,476 --> 00:37:46,206
+So in a way, the loser pays system is favoring whoever has a likelihood of 
+winning, high likelihood of winning in the bargaining. So moving to the
+
+194
+00:37:46,346 --> 00:37:55,014
+U.S. system, each side pays their own bill, is tilting the bargaining in 
+favor of the party who is more likely to lose.
+
+195
+00:37:58,817 --> 00:38:11,797
+So in my view, that's... at the downside of the US system. And well, we're 
+going to see more possible downsides on the next assignment. But of
+
+196
+00:38:11,857 --> 00:38:21,882
+course, the Americans argue that their system is good for other 
+reasons, including the reason that they argue that this is leading to
+
+197
+00:38:21,922 --> 00:38:26,565
+less lawyer expenses because you're going to pay your own lawyers.
+
+198
+00:38:33,319 --> 00:38:33,659
+Questions?
+
+199
+00:38:40,721 --> 00:38:50,824
+So you see that it's useful to have this theory. The answer to the 
+question wasn't obvious to you. But I hope that after seeing my
+
+200
+00:38:50,884 --> 00:38:56,646
+arguments and maybe reading over it, you agree with me. But let me know if 
+you disagree.
+
+201
+00:39:07,808 --> 00:39:14,831
+Okay, so let's move to the next topic within litigation.
+
+202
+00:39:17,252 --> 00:39:28,017
+And this is the fact, as we've seen, there's always a range of possible 
+settlement values.
+
+203
+00:39:29,177 --> 00:39:40,687
+So the big question is, why don't everyone settle? Our theory so far 
+would predict that all disputes will settle. There's no reason to take
+
+204
+00:39:41,387 --> 00:39:51,013
+the case all the way to the court because that's costly. And you can 
+always find a way to bargain with each other so both are better off than
+
+205
+00:39:51,453 --> 00:39:55,496
+actually going all the way to court. So why don't everyone settle?
+
+206
+00:39:58,817 --> 00:40:09,121
+We're going to do this case again. So the puzzle of why lawsuits happen is 
+similar to the puzzle of why wars happen. Wars are, of course, extremely
+
+207
+00:40:09,161 --> 00:40:19,507
+costly. We wouldn't expect them to happen. We would expect people to 
+threaten to go to war, but then they would expect people to find a
+
+208
+00:40:19,567 --> 00:40:35,637
+peaceful solution that will maximize the pie instead of sort of 
+destroying the pie, which is what a war is. Okay.
+
+209
+00:40:35,657 --> 00:40:35,777
+Okay.
+
+210
+00:40:43,406 --> 00:40:52,708
+In this particular case, there was no settlement. This case went all the 
+way to the courts.
+
+211
+00:40:53,728 --> 00:41:03,250
+The legal bills, the cost of this lawsuit was enormous because it 
+involved a lot of people, a lot of money, a lot of lawyers. Extremely
+
+212
+00:41:03,290 --> 00:41:16,715
+costly lawsuit. And the question to you, why do you think they didn't 
+reach a settlement in this case? And you can discuss together, and then
+
+213
+00:41:16,775 --> 00:41:20,758
+we can do it, everyone together.
+
+214
+00:41:53,190 --> 00:41:53,531
+Yeah.
+
+215
+00:42:47,577 --> 00:42:47,997
+Thank you.
+
+216
+00:43:19,293 --> 00:43:19,793
+um um
+
+217
+00:43:48,538 --> 00:43:49,198
+yeah yeah
+
+218
+00:45:21,030 --> 00:45:22,051
+That was not in the .
+
+219
+00:58:34,610 --> 00:58:45,715
+All right, so any more theories of why people don't always settle than 
+what we discussed before the break?
+
+220
+00:58:52,559 --> 00:58:58,882
+There is one very obvious theory that's sort of like usually the first 
+thing that people think about.
+
+221
+00:59:09,173 --> 00:59:25,142
+I mean, I can tell it basically that, so it's a story that both sides think 
+they're going to win. So we have assumed so far that there's a 90% chance
+
+222
+00:59:25,182 --> 00:59:33,807
+that the worker will win, and both sides know that. But maybe what if the 
+company think it's 50-50?
+
+223
+00:59:37,315 --> 00:59:44,020
+Well, then they have different beliefs about what is going to happen, 
+and it might be that there is no settlements that are possible that can
+
+224
+00:59:44,060 --> 00:59:48,044
+satisfy both of them, given their beliefs. We're going to show that.
+
+225
+00:59:52,747 --> 01:00:04,378
+So here is my list. Well, this one is trivial. Sometimes settlements are 
+not allowed in some settings, including in labor settings. And we're
+
+226
+01:00:04,398 --> 01:00:10,447
+going to discuss later why that might be the case, because settlements 
+could cause some problems.
+
+227
+01:00:13,920 --> 01:00:18,801
+Then there's the breakdown of bargaining, where some sort of 
+asymmetric information.
+
+228
+01:00:21,542 --> 01:00:35,086
+The reputation story is going to be somehow in here. The last, not so 
+important, but sometimes people want the courts to decide a specific
+
+229
+01:00:35,146 --> 01:00:45,572
+issue to create the precedence and to clarify what the law says. This 
+is... minority of cases that is moderated by that, but just for
+
+230
+01:00:45,652 --> 01:00:46,173
+completeness.
+
+231
+01:00:50,436 --> 01:00:59,543
+So let me relate this to the cost theorem first. So the cost theorem says 
+that if transactions costs are low and property rights are clearly
+
+232
+01:00:59,583 --> 01:01:04,167
+defined and tradable, then private bargains are going to ensure that 
+everything is efficient.
+
+233
+01:01:08,767 --> 01:01:20,116
+So if contracts are cheap to negotiate and enforce, they will get good 
+outcomes, and they can apply this to litigation. A lawsuit is socially
+
+234
+01:01:20,496 --> 01:01:29,684
+inefficient. It sort of like destroys value in a sense. All of the money 
+who is spent on the lawyers could have been spent on something else, so
+
+235
+01:01:29,904 --> 01:01:31,926
+it's bad for society
+
+236
+01:01:36,409 --> 01:01:47,335
+in a real sense. Then the cost theorem says that, well, if transaction 
+costs are low and property rights are clearly defined, then people are
+
+237
+01:01:47,355 --> 01:01:56,242
+going to settle to ensure that there are no lawsuits because it's in 
+their interest to reduce these costs, and they're going to be able to
+
+238
+01:01:56,322 --> 01:02:04,708
+find a way to avoid these lawsuits that will increase the total pie, and 
+then the settlement value is just how they divide that pie. Okay.
+
+239
+01:02:09,172 --> 01:02:18,929
+So since lawsuits do happen, then there is a problem with the call serum. 
+There's something there. that is not satisfied, some of the
+
+240
+01:02:18,949 --> 01:02:28,212
+assumptions. So either we could argue that there are transaction costs 
+that makes it impossible to reach settlements in some certain cases, or
+
+241
+01:02:28,393 --> 01:02:38,777
+too expensive to bargain, so people would rather have the judge decide, 
+or one can argue that property rights are not tradable or not
+
+242
+01:02:38,857 --> 01:02:52,613
+well-defined, and I'm going to show you what that means. In this case, it 
+could be the case where actually settlement is not allowed. The right to
+
+243
+01:02:52,673 --> 01:03:07,079
+sue cannot be sold. Basically, a settlement, for it to be valid, you need 
+to be able to sell the right to sue because if you settle and you still have
+
+244
+01:03:07,099 --> 01:03:16,842
+the right to sue, then you can sue after settling. So a settlement 
+wouldn't be credible unless you have the ability to sell the right to
+
+245
+01:03:16,882 --> 01:03:21,265
+sue. And that might not be allowed in certain cases.
+
+246
+01:03:28,510 --> 01:03:38,536
+So that was settlements not being allowed. Easy case. The second case is 
+the high bargaining cost.
+
+247
+01:03:41,488 --> 01:03:50,292
+basically very expensive or very hard to negotiate and reach a 
+settlement. Even though in theory one could reach a settlement that
+
+248
+01:03:50,352 --> 01:04:02,737
+would make both parties better off, there's some bargaining costs that 
+makes this not happen. And the key reason we're going to think about is
+
+249
+01:04:02,817 --> 01:04:05,498
+asymmetric information, people having different pieces of 
+information.
+
+250
+01:04:11,796 --> 01:04:21,799
+Okay, so here is the very simple example. Assume that Volantana believe 
+they will win with a 50% probability. The worker believe they will win
+
+251
+01:04:21,819 --> 01:04:30,522
+with probability 90%. They don't have the same beliefs about the 
+chances of success in this court case.
+
+252
+01:04:34,944 --> 01:04:37,584
+So here you see, this is Volantana's belief, 50-50.
+
+253
+01:04:41,263 --> 01:04:55,916
+the cost of the lawsuit is in expectation 60. With 50% chance, they have 
+to pay 120. With 50% chance, they don't have to pay anything. So they are
+
+254
+01:04:55,956 --> 01:05:05,663
+not going to be willing to offer any settlements above 60 because they 
+think if they go to court, they have to pay in expectation 60, so they're
+
+255
+01:05:05,704 --> 01:05:17,375
+not willing to pay anything above that. For the driver, it's the same as 
+before. The expected value of the lawsuit is 88 because they think that
+
+256
+01:05:17,395 --> 01:05:26,867
+they're going to win with 90% probability. So they are not willing to 
+accept any settlement offers below 88. And you see there's no
+
+257
+01:05:26,907 --> 01:05:39,169
+settlement offers that are above 88 but below 60. So there are no 
+possible settlements that both sides will accept. And thus, the case
+
+258
+01:05:39,209 --> 01:05:50,091
+will have to go to court because they cannot find any settlement that is 
+acceptable to both sides. This is sort of the very simple asymmetric
+
+259
+01:05:50,131 --> 01:05:51,211
+information theory.
+
+260
+01:05:55,968 --> 01:06:06,572
+So let's think a bit more about this theory. So we need to sort of have a 
+theory for why they have these different beliefs.
+
+261
+01:06:09,153 --> 01:06:20,218
+And here is one plausible theory. Maybe Vlantana thinks that their 
+chances of winning is higher than what the driver thinks because
+
+262
+01:06:20,638 --> 01:06:31,005
+Vlantana has access to some evidence that the driver is not aware of. 
+that they can use to convince the judge of their innocence. Or maybe they
+
+263
+01:06:31,025 --> 01:06:40,413
+have some legal arguments or access to some sort of nice legal arguments 
+that they know that will increase the chance of them being acquitted,
+
+264
+01:06:41,054 --> 01:06:52,224
+and maybe the driver is not aware of that. So those two things, and of 
+course there could also be things that the driver knows that the company
+
+265
+01:06:52,264 --> 01:07:00,085
+doesn't know. The things like that could sort of drive different 
+beliefs in the probability of winning. Because you have different
+
+266
+01:07:00,125 --> 01:07:02,986
+information, that means that you can have different beliefs.
+
+267
+01:07:06,828 --> 01:07:14,972
+Okay, so do you see any problems with this explanation? So do you buy this 
+theory of lawsuits?
+
+268
+01:07:18,995 --> 01:07:29,031
+of people having different beliefs driven by different information, 
+and this is causing the lawsuits. There is a key problem with this
+
+269
+01:07:29,131 --> 01:07:34,099
+theory, and spend some time to see if you can see that, see the problem 
+with this theory.
+
+270
+01:08:06,871 --> 01:08:09,553
+Okay, anyone? Anyone want to try?
+
+271
+01:08:20,432 --> 01:08:33,578
+I'm going to give it away. The key problem with this theory is why does the 
+company not share this information with the worker? I'm going to show
+
+272
+01:08:33,598 --> 01:08:40,181
+you that they have all the incentives in the world to share this 
+information with the worker. If they really sit on this evidence, they
+
+273
+01:08:40,701 --> 01:08:48,675
+have incentives to show that to the worker. If they really have these 
+amazing arguments that the worker is not aware of, they have all the
+
+274
+01:08:48,715 --> 01:08:59,181
+incentives in the world to tell the worker, well, here are some strong 
+arguments that makes it very likely that you will lose, so let's settle.
+
+275
+01:09:11,698 --> 01:09:22,904
+Okay, so assume that if Lantana shares the information they have with 
+the worker, then the worker is going to agree that, well, the chances of
+
+276
+01:09:22,964 --> 01:09:23,905
+winning is really 50-50.
+
+277
+01:09:29,669 --> 01:09:37,055
+What happened after sharing this information? Well then, both sides 
+understand that the chance of winning is 50-50.
+
+278
+01:09:39,837 --> 01:09:50,506
+The expected cost of the lawsuit is 60 for Vlantana, and the expected 
+value of the lawsuit is 40 for the worker, because now the worker is more
+
+279
+01:09:50,546 --> 01:09:58,153
+pessimistic about the lawsuit. And then Nash bargaining implies that 
+they will end in the middle and settle at 50.
+
+280
+01:10:10,580 --> 01:10:21,583
+If Vlantana does not share the information, then there's going to be a 
+lawsuit, and the lawsuit will cost Vlantana 60.
+
+281
+01:10:22,003 --> 01:10:32,386
+So it's much better for Vlantana to share the information, and then they 
+can settle at 50, which is lower, they would have to pay the worker lower
+
+282
+01:10:32,686 --> 01:10:43,914
+amount than if they don't share the information. So here we see that if 
+they really have information that makes them optimistic about their
+
+283
+01:10:43,974 --> 01:10:48,415
+case that the worker doesn't know about, they have incentives to share 
+that information.
+
+284
+01:10:51,316 --> 01:10:59,679
+And similarly, one can argue for the worker. If the worker knows about 
+things like evidence or something like that that the company is not
+
+285
+01:10:59,759 --> 01:11:10,059
+aware of, they have incentives to show that evidence to the company and 
+say, hey, really, your chances of winning in this I'm
+
+286
+01:11:23,951 --> 01:11:26,693
+not sure why this happened.
+
+287
+01:11:43,115 --> 01:11:53,702
+Okay, I hope the recording is going to go well. There was a breakdown of 
+the, or the computer was shutting down, but it's up again now.
+
+288
+01:11:59,847 --> 01:12:08,292
+So here is the comparison. If Lantana is sharing information, they have 
+to pay 50 in settlement. If they don't share information, they pay 60
+
+289
+01:12:09,673 --> 01:12:11,975
+because the lawsuit will happen. Okay.
+
+290
+01:12:16,820 --> 01:12:18,741
+So it seems unlikely
+
+291
+01:12:21,282 --> 01:12:28,824
+because of this argument that lawsuits are due to asymmetric 
+information, both parties being optimistic about their case because
+
+292
+01:12:28,844 --> 01:12:33,326
+they sit on different information. That's my argument, at least now.
+
+293
+01:12:37,227 --> 01:12:52,171
+Okay, so do you agree that this argument that asymmetric information is 
+unlikely to... to play a role in explaining why we see lawsuits is
+
+294
+01:12:52,251 --> 01:13:02,096
+correct, or do you disagree? So think a little bit. Maybe you can see some 
+other ways where asymmetric information can play a role, or you
+
+295
+01:13:02,116 --> 01:13:05,578
+disagree with my argument that people can just share information.
+
+296
+01:14:40,885 --> 01:14:45,486
+Okay, so I'm going to see what you have. So one of you agrees.
+
+297
+01:14:49,987 --> 01:15:00,287
+Anyone who wants to say something? I guess since you agree, then you 
+don't have any other idea of how asymmetric information can explain
+
+298
+01:15:00,747 --> 01:15:04,868
+lawsuits. But there is more.
+
+299
+01:15:24,992 --> 01:15:33,241
+great so but why don't you share that big picture um
+
+300
+01:15:36,885 --> 01:15:45,094
+so well maybe there could be things that you know about the case that is 
+like not so easy to share i mean you have like a
+
+301
+01:15:49,854 --> 01:15:57,578
+So one way to argue that asymmetric information can still play a role is 
+to argue that there is some kind of information that's not so easy to
+
+302
+01:15:57,618 --> 01:16:00,920
+share. Maybe that's the direction you're heading.
+
+303
+01:16:09,205 --> 01:16:09,925
+Any more thoughts?
+
+304
+01:16:16,529 --> 01:16:17,189
+Right, let me go.
+
+305
+01:16:21,461 --> 01:16:30,809
+Okay, so that's my first point. So here's a way where asymmetric 
+information can still play a role because there's some kind of
+
+306
+01:16:30,889 --> 01:16:42,198
+information that's not so easy to share. And I'm going to argue that the 
+key example is your own preferences. And I'm going to explain to you why
+
+307
+01:16:42,258 --> 01:16:48,683
+that is important. There could be other kinds of information that is not 
+so easy to share also.
+
+308
+01:16:51,953 --> 01:16:52,213
+Other
+
+309
+01:16:55,176 --> 01:17:03,164
+point you can make is that, well, sometimes if you share information 
+before the trial, that can influence your, that can make it easier for
+
+310
+01:17:03,204 --> 01:17:15,073
+the other side to prepare the counterarguments, something like that. 
+But if you really think that The other side just wants to go for the
+
+311
+01:17:15,133 --> 01:17:22,314
+lawsuit because they have different information. If you share the 
+information, then you're not going to get the trial. So I'm not sure if
+
+312
+01:17:22,334 --> 01:17:33,356
+this is a very convincing story. But it could be because it could 
+influence the bargaining. If you show all your cards before the
+
+313
+01:17:34,017 --> 01:17:40,778
+lawsuit, maybe it could somehow influence your bargaining position in 
+settlement bargaining. I'm not sure. Comment?
+
+314
+01:18:08,475 --> 01:18:15,437
+Great. Yeah, so it could interact with the third point here that the 
+lawyers... they are also in the picture and they have information that
+
+315
+01:18:16,618 --> 01:18:19,220
+their clients don't know. And maybe
+
+316
+01:18:23,142 --> 01:18:34,350
+their incentives, of course, could be to say, don't settle. This is a too 
+low settlement offer. You have a very good chance of winning the court.
+
+317
+01:18:34,931 --> 01:18:48,350
+In court, let's reject this, and then you end up in court. And so... And 
+knowing that the other side has a lawyer and they might not even sharing
+
+318
+01:18:48,370 --> 01:18:57,460
+this information could just help them prepare good arguments in court, 
+but it's not going to influence the settlement behavior. So these two
+
+319
+01:18:57,540 --> 01:19:00,763
+points, two and three, can interact in interesting ways, I guess.
+
+320
+01:19:04,367 --> 01:19:05,268
+Any more comments?
+
+321
+01:19:12,935 --> 01:19:25,102
+Okay, so let's talk about information you cannot easily share. And 
+let's focus on private preferences. Okay,
+
+322
+01:19:25,402 --> 01:19:31,986
+so assume that both sides agree that the probability of winning is 90%. 
+So they don't disagree about the probability of winning.
+
+323
+01:19:35,768 --> 01:19:47,267
+But... And we then know that in monetary terms, the cost of the lawsuit is 
+108 in expectation for Vlantana. But the subjective cost of the lawsuit
+
+324
+01:19:47,327 --> 01:20:03,152
+might be different because of their preferences. So, for instance, if 
+Vlantana is risk-averse, then it's... The cost, the actual cost, in
+
+325
+01:20:03,212 --> 01:20:12,977
+real terms, is higher than 108, because this is the expected value. If 
+you're risk-averse, then the actual felt cost of the lawsuit is higher.
+
+326
+01:20:16,299 --> 01:20:24,544
+But it can also be... The cost of actually going through with the lawsuit 
+could also be lower if Lantana wants the reputation of being tough in
+
+327
+01:20:24,664 --> 01:20:31,665
+settlement bargaining and say, like... show to future workers, if you 
+try to sue us, we're not going to settle, we're going to drag you all the
+
+328
+01:20:31,685 --> 01:20:39,689
+way to court. So actually, going all the way to court can have some value 
+for Blantana for reputational reasons.
+
+329
+01:20:45,292 --> 01:20:54,876
+We also have the time perspective, so if Blantana really wants to delay 
+the payment Of course, if they delay payment, the court will apply some
+
+330
+01:20:54,936 --> 01:21:04,684
+interest, but maybe if that interest rate is something that Lantana is 
+happy with and they actually prefer to delay the payment even with
+
+331
+01:21:04,724 --> 01:21:15,193
+interest rate, then they might want to prefer the lawsuit. And the cost 
+of the lawsuit, 108, is actually lower because this cost comes largely
+
+332
+01:21:15,353 --> 01:21:28,047
+in the future, not today. So there's also time preferences here that the 
+company has. And of course, the same applies to the driver. The driver
+
+333
+01:21:28,087 --> 01:21:37,294
+might also have some subjective personal preferences, such as risk 
+aversion, patience, being patient or not. Maybe they really want to get
+
+334
+01:21:37,334 --> 01:21:44,096
+their payment now. They're desperate to get payment, so they are 
+willing to accept a low settlement offer. Maybe they are really
+
+335
+01:21:44,136 --> 01:21:54,023
+patient, so they actually don't worry that much if they're getting paid 
+in the future with interest. They can also have reputational
+
+336
+01:21:54,063 --> 01:22:02,770
+incentives and so on. So the subjective value and cost of the lawsuit 
+could differ from this expected value that we're talking about.
+
+337
+01:22:09,675 --> 01:22:09,895
+So...
+
+338
+01:22:15,160 --> 01:22:25,088
+I listed here that the worker might derive some pleasure of seeing 
+Vlantanas suffer. This is not really an economic explanation, but
+
+339
+01:22:25,528 --> 01:22:35,156
+intuitively the feeling of revenge is something that, I mean, if 
+someone has done something wrong to you, the feeling that they suffer as
+
+340
+01:22:35,216 --> 01:22:47,410
+a consequence is sort of a It could be a good feeling. It's like a feeling 
+of revenge. And the economic explanation for that feeling could be some
+
+341
+01:22:47,430 --> 01:22:58,184
+sort of reputational story that people in the future will not... bully 
+with you because they see that if you get bullied with, you will take it
+
+342
+01:22:58,224 --> 01:23:07,952
+all the way to court. You will impose a lot of costs on that person. And 
+that could be a reason why we feel like, at least sometimes, that if
+
+343
+01:23:08,033 --> 01:23:16,940
+people have done something wrong to us that they suffered, then that is a 
+good feeling because it will prevent other people from bullying you in
+
+344
+01:23:16,960 --> 01:23:17,301
+the future.
+
+345
+01:23:22,175 --> 01:23:31,622
+Well, in this particular case, maybe this could also backfire because 
+having a reputation of suing your employer could also be bad for a
+
+346
+01:23:31,662 --> 01:23:47,430
+worker. And well, just interesting fact, in Brazil, which is a country 
+that I study, firms will search employees if they have ever sued their
+
+347
+01:23:47,490 --> 01:23:58,096
+employer before when they decide whether to hire you. I don't think 
+that's legal and probably doesn't happen in Norway, but
+
+348
+01:24:00,237 --> 01:24:03,299
+just a point that this reputational effect can go both sides.
+
+349
+01:24:07,962 --> 01:24:19,202
+Okay. So why can't you just share this information about your own 
+preferences? So the issue here is that you know your own preferences,
+
+350
+01:24:19,242 --> 01:24:24,063
+but the other side doesn't know it, and I'm going to argue that that can 
+sometimes lead to lawsuits
+
+351
+01:24:28,365 --> 01:24:31,045
+because you cannot easily share that information.
+
+352
+01:24:33,826 --> 01:24:47,685
+Okay, so assume that The driver can either be patient or impatient. The 
+value of the lawsuit is 88 if the driver is patient, but only 50 if the
+
+353
+01:24:47,725 --> 01:24:59,367
+driver is impatient. Why? Because the lawsuit will only lead to a 
+payment sometime in the future, like two years from now. If the driver is
+
+354
+01:24:59,427 --> 01:25:06,428
+desperate for money, then the value of getting 88 in two years is much 
+less than that.
+
+355
+01:25:09,718 --> 01:25:20,426
+So if both sides know that the driver is patient, then the Nash 
+bargaining solution is 98, as we showed before. If both sides know that
+
+356
+01:25:20,446 --> 01:25:32,504
+the driver is impatient, then that's going to reduce the settlement 
+value because it weakens the bargaining position of the driver. and the
+
+357
+01:25:33,305 --> 01:25:41,067
+company Lantana can exploit that. They know the driver is impatient, 
+and they can sort of push for a lower settlement value, and they know that
+
+358
+01:25:41,087 --> 01:25:42,027
+the driver will accept.
+
+359
+01:25:46,688 --> 01:25:54,150
+So we here see that these preferences could impact the bargaining.
+
+360
+01:26:01,279 --> 01:26:11,048
+So we see here also that if the driver is patient, it has all the 
+incentives in the world to tell Lantana that they're actually patient,
+
+361
+01:26:11,569 --> 01:26:13,651
+then they will get the settlement of 98 instead of 79.
+
+362
+01:26:16,914 --> 01:26:24,121
+The problem is that the driver might not be able to communicate that, to 
+share that piece of information that they're actually patient.
+
+363
+01:26:31,985 --> 01:26:41,908
+So the problem is that the driver has incentives to bluff. So even if the 
+driver is impatient, the driver has incentives to bluff and say, I'm
+
+364
+01:26:41,968 --> 01:26:50,950
+actually patient. So saying that you're patient doesn't provide any 
+information because anyone would say they're patient.
+
+365
+01:26:54,191 --> 01:27:03,655
+So imagine a driver who is actually impatient could try to say something 
+like this, I'm actually very patient, I'm not going to accept any
+
+366
+01:27:04,416 --> 01:27:15,384
+settlement offer below 88. Well, Anton, I can realize that, well, you 
+say this, but you would have incentives to say this even if you're
+
+367
+01:27:15,424 --> 01:27:24,230
+impatient. I think you're bluffing, I think you're really impatient, 
+and I think you will be willing to accept 79, and that's our final offer.
+
+368
+01:27:25,531 --> 01:27:32,840
+And then the impatient driver will sort of realize that, well, 
+actually, we're really desperate for the money, so we're going to
+
+369
+01:27:32,880 --> 01:27:33,180
+accept 79.
+
+370
+01:27:41,265 --> 01:27:55,131
+But that could be a good idea for Lantana to be trying to call the bluff 
+here. But they're making a risk because they don't know if the driver is
+
+371
+01:27:55,191 --> 01:28:05,200
+impatient or patient. It could have been that the driver was patient, in 
+which case the final offer would be rejected and they would go to court.
+
+372
+01:28:07,082 --> 01:28:18,964
+And that is sort of the asymmetric information theory for why lawsuits 
+can happen. So if the driver is actually patient... The driver will
+
+373
+01:28:19,185 --> 01:28:28,174
+reject the offer and the case will go to court. So you see the fact that the 
+driver is not able to share the information about their private
+
+374
+01:28:28,234 --> 01:28:38,976
+preferences, in this case being patient or impatient, can make it such 
+that bargaining breaks down. It's optimal for Vlantana to try to push
+
+375
+01:28:39,136 --> 01:28:46,398
+the settlement and even risk going to court because they can get the 
+lower settlement. And sometimes...
+
+376
+01:28:51,109 --> 01:29:01,072
+this might fail and you actually end up in court. So this is kind of a 
+bargaining failure story driven by asymmetric information that you
+
+377
+01:29:01,092 --> 01:29:02,012
+cannot easily share.
+
+378
+01:29:06,993 --> 01:29:15,478
+Okay, and that's the conclusion. And this is sort of the more credible 
+theory of asymmetric information leading to lawsuits. And this is sort
+
+379
+01:29:15,498 --> 01:29:21,580
+of the main theory in the law and economics literature out there.
+
+380
+01:29:27,422 --> 01:29:39,547
+Okay. You don't have to know this theorem, but there's a famous theorem, 
+very general theorem in economics, saying that it basically says that
+
+381
+01:29:40,727 --> 01:29:42,207
+it's not possible to always have...
+
+382
+01:29:45,095 --> 01:29:55,538
+efficient trading if there is asymmetric information about private 
+preferences. Applied to lawsuits, the theorem says that there's no way
+
+383
+01:29:55,718 --> 01:30:06,001
+of solving this problem, basically. You can think of mediation, you can 
+think of any kind of mechanism where you're putting like whatever your
+
+384
+01:30:06,081 --> 01:30:15,700
+preference in the sealed envelope and there's some third party who 
+tries to sort of like looks at it and determines the settlement or any
+
+385
+01:30:15,740 --> 01:30:22,682
+kind of mechanism, there's no possible mechanism that can solve this 
+problem completely.
+
+386
+01:30:28,003 --> 01:30:37,606
+And we will need to get some efficiency either bargaining will drag 
+along for a long time until you're able to reveal the information
+
+387
+01:30:38,866 --> 01:30:52,927
+because if you are really patient then you might want to show that by 
+being willing to let the bargaining drag on for a long time. So you could
+
+388
+01:30:53,547 --> 01:31:09,553
+solve this in the bargaining stage, but it's going to be inefficient, 
+it's going to be costly, and you might also end up in court.
+
+389
+01:31:10,013 --> 01:31:13,994
+So mediation can probably help, but not solve this problem.
+
+390
+01:31:17,058 --> 01:31:21,940
+you'll have incentives to lie to the mediator and say that you're 
+patient, for instance.
+
+391
+01:31:25,602 --> 01:31:32,604
+Okay. The third way in which asymmetric information can lead to lawsuit 
+is through the lawyers.
+
+392
+01:31:36,266 --> 01:31:46,210
+Lawyers, of course, in Norway, typically paid by the hour, and they 
+might want to advise their clients to litigate instead of settling.
+
+393
+01:31:49,112 --> 01:32:01,397
+There's a very cool experiment in Mexico where some researchers told 
+workers the probability of winning their case based on the statistical
+
+394
+01:32:01,437 --> 01:32:10,201
+probability of winning their case, and it doubled the rate of 
+settlements, which suggests that the workers didn't know that their
+
+395
+01:32:10,241 --> 01:32:11,561
+probability of winning was so low.
+
+396
+01:32:16,178 --> 01:32:23,940
+if they told the lawyers this information, the probability of 
+settlement didn't change at all, which seems to suggest that the
+
+397
+01:32:24,000 --> 01:32:32,243
+lawyers, they already knew that the probability of winning was low, and 
+they didn't share this information with the worker. So this story of
+
+398
+01:32:32,603 --> 01:32:43,967
+lawyers... having information about the probability of winning that 
+they're not sharing with the worker or with litigants, and we just get
+
+399
+01:32:44,167 --> 01:32:55,117
+lawsuits that could have been avoided if the lawyer had told the truth 
+about the likelihood of winning to the worker, then maybe we could
+
+400
+01:32:56,939 --> 01:32:58,240
+reduce the number of lawsuits.
+
+401
+01:33:12,182 --> 01:33:20,024
+Okay, so I didn't add here my story about reputations, but I really think 
+that you could make a theory
+
+402
+01:33:23,985 --> 01:33:27,186
+that is purely about reputation.
+
+403
+01:33:36,749 --> 01:33:48,690
+I'm going to go here. So you see here that Vlantana can value the lawsuit. 
+The cost of the lawsuit can be lower than 108 if Vlantana wants the
+
+404
+01:33:48,730 --> 01:33:57,638
+reputation of being tough. There can also be reputational incentives 
+on the worker's side. And with those reputational incentives, it could
+
+405
+01:33:57,698 --> 01:34:07,165
+be that it's sort of beneficial for both sides to actually go through 
+with the lawsuit because it boosts the reputation of both sides. So in
+
+406
+01:34:07,305 --> 01:34:16,654
+monetary terms, they might lose, but if you take into account the 
+benefit for their reputations, it could be that the lawsuit is
+
+407
+01:34:16,734 --> 01:34:28,714
+attractive enough for both parties that it's worth it to pay the 
+lawyers. Of course, for society, it destroys value in a sense because of
+
+408
+01:34:28,754 --> 01:34:39,837
+the cost of the lawyers, but because of wanting to have a reputation, it 
+could be that it's privately optimal for the two sides to actually go
+
+409
+01:34:39,877 --> 01:34:49,139
+through with the lawsuit. And that's a theory that I think is quite 
+reasonable, but it's not there in the law and economic research
+
+410
+01:34:49,499 --> 01:34:57,684
+literature, so I'm not going to push it on you. But I might write a 
+research paper on this myself to argue that this is like a likely
+
+411
+01:34:58,846 --> 01:35:00,128
+explanation of many lawsuits.
+
+412
+01:35:15,505 --> 01:35:24,487
+Right, so far we have showed that litigants' preferences for the 
+lawsuit shapes the settlement outcomes. We have discussed that
+
+413
+01:35:24,527 --> 01:35:32,049
+settlements are always possible in theory, but private information 
+about preferences means that bargaining sometimes breaks down and
+
+414
+01:35:32,089 --> 01:35:42,591
+lawsuit actually happen. And we also argued that lawyers can fool their 
+clients into rejecting settlements. So these are the two main
+
+415
+01:35:42,631 --> 01:35:48,886
+theories. I would probably add a third theory about reputations
+
+416
+01:35:51,568 --> 01:35:56,831
+maybe after I'm writing up this research paper that I'm planning to do. 
+All
+
+417
+01:36:00,754 --> 01:36:09,099
+right. So we have 10 minutes left. I'm going to start on the next slide 
+deck, which is just a follow-up on this.
+
+418
+01:36:36,817 --> 01:36:50,175
+Okay, so now we're going to think about how the legal process shapes 
+incentives to obey the law. So we have, now we have a good understanding
+
+419
+01:36:50,215 --> 01:36:59,963
+of the legal process, now we're going to think about how that process is 
+shaping, in this case, Vlantana's incentives to pay the drivers. So
+
+420
+01:37:00,064 --> 01:37:07,150
+does the threat of a lawsuit give Vlantana sufficient incentives to 
+actually comply with labor laws?
+
+421
+01:37:11,715 --> 01:37:22,858
+And we're going to focus on legal incentives. There could be non-legal 
+incentives such as reputation that also plays a role. You don't obey the
+
+422
+01:37:22,898 --> 01:37:31,780
+law just because of the fear of a lawsuit, but also because not obeying 
+the law might be bad for your reputation. If you don't pay your workers,
+
+423
+01:37:32,440 --> 01:37:44,474
+then it might be hard for you to hire workers in the future. So there's 
+also... other reasons to comply with the law than the legal incentives.
+
+424
+01:37:45,494 --> 01:37:53,896
+But we are going to now just think about the legal incentives. On the 
+exam, it's nice also to mention non-legal incentives like reputation.
+
+425
+01:37:57,337 --> 01:38:09,288
+Okay, so we're going to think more of this full game and specifically 
+thinking about the first node here. Vlantana's decision to pay or not
+
+426
+01:38:09,348 --> 01:38:21,298
+pay their drivers, we have analyzed the driver's decision to sue, 
+threatened with a lawsuit, and the settlement process. We are not going
+
+427
+01:38:21,318 --> 01:38:26,422
+to discuss that much, the appeal process, but just briefly in the end.
+
+428
+01:38:29,484 --> 01:38:30,805
+So this is what we're going to do now.
+
+429
+01:38:35,153 --> 01:38:46,020
+Okay, so assume that Lantana can choose to pay the driver 100 or zero, 
+just simplification. In reality, the decision might be to pay them like
+
+430
+01:38:48,062 --> 01:38:59,670
+100 versus 80. Maybe they pay a little bit less than they promised, 
+something like that. Or they don't count all the overtime hours or
+
+431
+01:38:59,690 --> 01:39:10,435
+something like that. Then the driver is deciding whether to sue or not. 
+Then there's going to be a settlement bargaining. If the bargaining
+
+432
+01:39:10,535 --> 01:39:18,417
+fails, there's going to be a lawsuit. We're going to assume that there is 
+no asymmetric information here. So basically, we're going to get
+
+433
+01:39:19,057 --> 01:39:19,538
+settlements.
+
+434
+01:39:26,860 --> 01:39:37,841
+OK, so here is the game with the numbers. If Blantana pays the driver, the 
+game ends. Driver is happy. There is no reason to sue. If Blantana
+
+435
+01:39:37,861 --> 01:39:47,884
+doesn't pay, then the driver would decide either to sue or not to sue. If 
+the driver doesn't sue, they don't get paid anything. If they sue, there
+
+436
+01:39:47,904 --> 01:39:54,967
+will be settlement bargaining, and they will end up settling at some 
+value.
+
+437
+01:39:59,210 --> 01:40:04,495
+And we know that the settlement value, Nash bargaining settling value, 
+is 98. Okay,
+
+438
+01:40:13,124 --> 01:40:22,193
+so do you think Vlantana has incentives to pay the driver and abide by the 
+law in this case? You can talk to your neighbors.
+
+439
+01:41:29,522 --> 01:41:34,629
+So are you able to respond? Yeah,
+
+440
+01:41:34,649 --> 01:41:37,733
+okay. Yeah, so just think until you respond.
+
+441
+01:42:11,673 --> 01:42:18,276
+Okay, so the answer is no. Vlantana in this case does not have incentives 
+to pay the driver.
+
+442
+01:42:25,258 --> 01:42:39,871
+So going back here, if they pay the driver, they will have to pay 100. If 
+they don't pay, well, the driver is going to sue, but We know that both
+
+443
+01:42:39,911 --> 01:42:50,940
+sides have incentives to settle. They agree on their shares, the 
+likelihood of winning, and they're going to settle at 98. So instead of
+
+444
+01:42:51,020 --> 01:43:05,031
+paying 100, the company can pay 98 instead. So by not paying their worker 
+and waiting for them to threaten to sue, they can sort of pay less than if
+
+445
+01:43:05,051 --> 01:43:17,693
+they actually pay the workers. And next week, we're going to talk more 
+about when this problem is more severe. You also already see why
+
+446
+01:43:17,853 --> 01:43:26,080
+sometimes settlements are not allowed, because sometimes this 
+problem might be very severe, that people have incentives to not comply
+
+447
+01:43:26,120 --> 01:43:35,335
+with the law and then settle at a low value. So depending on the 
+assumptions we're making, the settlement value can be much lower. in
+
+448
+01:43:35,375 --> 01:43:44,983
+which case it might make sense to make settlements illegal. Even though 
+they will lead to lawsuits, by making settlements illegal, we make it
+
+449
+01:43:45,043 --> 01:43:56,633
+much more costly for Vlantana to not comply with the law. So we see that 
+settlements is a double-edged sword. It's good in the sense that we save
+
+450
+01:43:57,738 --> 01:44:06,222
+Money is spent on lawyers, but it can be bad because it can erode 
+incentives to comply with the law sometimes. And we're going to discuss
+
+451
+01:44:06,262 --> 01:44:13,385
+that issue in the next week. And then we're going to also have a review 
+session. So see you next week.
+

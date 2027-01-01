@@ -1,0 +1,40 @@
+#+ATTR_HTML: :data-question-id debt-distress-eq2
+#+begin_examquestion
+#+EXAM_TITLE: An Asset-Cover Covenant
+#+PROPERTY: chapter 18
+#+PROPERTY: source (new; offshore-drilling distress case)
+#+PROPERTY: points 25
+
+*Nordrigg AS* owns a fleet of offshore drilling rigs and is controlled by a single wealthy investor. To expand the fleet, the company wants to borrow a large amount, secured by a mortgage (/pant/) on the rigs. The lenders are worried: if rig prices later fall and the company comes close to the point where it cannot pay, its owner — who has limited liability (/begrenset ansvar/) — may take large risks with the borrowed money, betting on a recovery. Fearing this, the lenders may refuse to lend, or demand a very high interest rate.
+
+To reassure them, the owner is considering offering a clause in the loan agreement (a covenant, /låneklausul/): if the market value of the rigs ever falls below, say, 125% of the outstanding loan, the company must post additional cash (new equity from its owner) or repay part of the loan to restore that ratio — and if it cannot, the whole loan falls due at once and the lenders may take control.
+
+Should the owner offer such a covenant? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis, and may draw on the Legal Incentives Model. The central question is whether a covenant that shifts control to the lenders when rig values fall prevents enough value-destroying risk-taking to be worth the cost of sometimes forcing action on bad luck rather than on any misbehaviour. A strong answer explains why limited liability makes an owner near distress prefer to gamble, judges the covenant by its real costs and benefits rather than by the interest rate (which is a transfer).
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the asset-cover covenant: a value-triggered right for the lenders to demand cure or take control. The counterfactual is the same secured loan without it, where the owner keeps full control until an actual missed payment. Note first that the lenders' first-priority security already fixes their place in the payout order, so more junior debt would not erode it. Their real exposure is the rigs themselves falling below the loan, and the covenant targets exactly that.
+
+*Incentives and behavioral responses*
+Near distress the owner has little equity left. Because of limited liability they keep the upside of a risky bet but pass the downside to the lenders, so they prefer to keep operating and gamble on a market rebound rather than wind down — a gamble for resurrection. In the terms of the Legal Incentives Model, limited liability lowers the loss the owner bears for a bad outcome, so they are not deterred from value-destroying risk. For example, suppose rigs worth 150 back a loan of 100 and then fall to 110. An orderly sale now realises 110, leaving the owner 10 after repaying the loan. A gamble that pays 140 if the market rebounds and 60 otherwise, each with probability one-half, is worth only 100 on average — it destroys about 10 of value — but the owner prefers it, because limited liability lets them keep the upside (20 on average) while the loss in the bad state falls on the lenders. Triggered at 125% cover, the covenant forces the orderly response before this choice is made. But the trigger keys on rig value, which falls both when the owner gambles and when the whole market falls for reasons outside their control.
+
+*Real costs and benefits*
+- *Value saved from curbed gambling (real benefit):* preventing negative-expected-value bets preserves real resources — cash not burned keeping uneconomic rigs running, and timely sale or wind-down while the fleet is still worth more.
+- *Forced-distress losses (real cost):* the same trigger can force a sale or wind-down when a price fall is temporary and continuing would have been efficient, destroying going-concern value and incurring the transaction costs and misallocation of a forced sale.
+- *Valuation and monitoring costs (real cost):* the rigs must be appraised regularly, and the figure can be noisy or disputed.
+
+Whether the covenant is worth it turns on whether the first category outweighs the other two. The interest rate is a transfer, not a real cost or benefit: in a competitive credit market the lenders pass the change in expected losses back to the borrower as a lower rate, which is why the owner, not just the lenders, would want the efficient term.
+
+*Verifiability and enforcement*
+The covenant works by conditioning on something observable — the market value of the rigs — rather than on whether the owner is actually gambling, which cannot be verified in advance. Enforcement is cheap because acceleration is automatic and needs no proof of wrongdoing, unlike suing after the fact. The cost is that the proxy is imperfect: valuation consumes resources, and a fall in value does not distinguish gambling from bad luck. A cure right (posting cash) and a sensible threshold reduce false triggers.
+
+*Conditional conclusion*
+The owner should offer the covenant if the real value saved by curbing the gamble exceeds the expected cost of forced distress on false triggers plus the cost of valuation. This is likely when leverage is high and the gamble incentive strong, when rig appraisals are reliable and cheap, and when the threshold and a cure period let temporary dips pass while still catching genuine impairment. If rig values are very volatile for reasons unrelated to the owner's choices, the covenant may force value-destroying sales too often, and a looser threshold, a longer cure period, or a different term may be better.
+#+end_examplesolution
+#+end_examquestion

@@ -1,0 +1,398 @@
+#+TITLE: Chapter Structure Specification
+#+LANGUAGE: en
+
+* Purpose
+
+This document specifies the required structure of chapters in this book.
+It defines mandatory components, their ordering, and prohibited structures.
+
+This document governs *structure only*. Box semantics and interaction principles
+are defined in =workflow/interaction_principles.org=.
+
+* Chapter types
+
+The book distinguishes between:
+- Foundations chapters
+- Application chapters
+
+Each type has its own required structure.
+
+* Application chapters
+
+** Required components (in order)
+
+Every application chapter must contain the following components in this order:
+
+1. Chapter Orientation box (=chapterorientationbox=)
+2. Exam-style question block (=questionblock=)
+3. Activation question (=activationquestion=)
+4. Substantive chapter content
+5. Structural section: *Assumptions and Robustness* (mandatory)
+6. Structural section: *Worked Examples* (optional)
+7. Structural section: *Takeaways* (mandatory)
+8. Structural section: *Exam Questions* (mandatory)
+
+No content may appear before (1). No content may appear after (8).
+
+** Chapter Orientation box
+
+The Chapter Orientation box is a chapter-level metadata header. It declares the
+chapter’s toolkit dependencies and learning goal. It is declarative and minimal.
+
+Rules:
+- Appears exactly once, at the very start of the chapter
+- Contains only:
+  - *Foundations used:* Org-mode links to the most specific relevant foundations
+    chapters/subsections (using =CUSTOM_ID=)
+  - *Learning goal:* one exam-testable capability stated with an action verb
+    (e.g., apply, analyze, assess)
+- Must not include explanations, examples, assumptions, awareness material, or new theory
+
+** Canonical start-of-chapter template (required)
+
+The following template must be used verbatim. Only bullet items and text content
+may be edited.
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#foundation-custom-id][Foundation name]]
+- [[#foundation-custom-id][Foundation name]]
+
+*Learning goal:*
+apply [core analytical method] to [domain-specific problem].
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- [Short, abstract exam-style question]
+- [Short, abstract exam-style question]
+#+end_questionblock
+
+[Begin substantive chapter text here, without an “Introduction” heading.]
+
+** Exam-style questions (=questionblock=)
+
+Rules:
+- Presentation-only (not a pedagogical box type)
+- Appears exactly once, immediately after the Chapter Orientation box
+- Contains only short, abstract exam-style questions
+- No explanations, answers, or examples
+- Must not be used outside this context
+
+** Activation question (mandatory)
+
+Rules:
+- Appears exactly once, immediately after the exam-style question block
+- Tests understanding of prerequisite foundation(s) listed in orientation box
+- Uses special org-mode syntax (see CONTRIBUTING.md for syntax)
+- Locks chapter content when activation mode is enabled
+- Foundation chapters do not include activation questions
+
+Purpose:
+- Forces engagement with prerequisite concepts before reading chapter content
+- Verifies student understanding of required foundations
+- Supports active retrieval practice
+
+** Substantive chapter content
+
+The main body contains the analytical development: models, applications,
+examples, widgets, and exam-relevant Assumptions boxes.
+
+Rules:
+- No additional introductory section is permitted
+- Box usage must follow the box semantics specification
+- Assumptions boxes appear where assumptions become relevant to conclusions
+- Core prose must be concise, abstract, and method-focused
+- Extended examples, detailed applications, and intuition-building
+  illustrations should appear primarily in the structural sections
+  “Worked Examples” and “Exam Questions”
+- The purpose of the core prose is to define benchmarks, decision rules,
+  and constraints—not to teach through repeated or detailed examples
+
+** STRUCTURAL SECTION: Assumptions and Robustness
+
+This is a mandatory structural section (not part of the analytical argument).
+It should be unnumbered and visually distinct from analytical sections.
+
+Every application chapter must include this section after the substantive analysis
+and before Takeaways.
+
+*** Assumptions and Robustness
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: assumptions
+:HTML_CONTAINER_CLASS: structural-section assumptions-section
+:END:
+
+Rules:
+- Always include this heading and properties block, even if content is minimal
+- Contains exam-relevant analysis of how conclusions change when key assumptions are relaxed
+- May also contain non-exam awareness material (must be marked with awareness boxes)
+- Provides a consistent anchor for robustness content across all chapters
+- Heading should NOT be numbered (properties enforce this)
+
+** STRUCTURAL SECTION: Worked Examples (optional)
+
+This is an optional structural section (not part of the analytical argument).
+It should be unnumbered and visually distinct from analytical sections.
+
+Some application chapters include worked examples that demonstrate the analytical
+framework in action. When present, this section appears after "Assumptions and
+Robustness" and before "Takeaways".
+
+*** Worked Examples
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+Rules:
+- Optional section (not required in all chapters)
+- When present, appears after "Assumptions and Robustness" and before "Takeaways"
+- Contains detailed worked examples demonstrating the chapter's analytical method
+- Examples should model how to apply the framework to specific problems
+- Each example typically uses a workedexample box with a descriptive title
+- Heading should NOT be numbered (properties enforce this)
+
+** STRUCTURAL SECTION: Takeaways
+
+This is a mandatory structural section (not part of the analytical argument).
+It should be unnumbered and visually distinct from analytical sections.
+
+The Takeaways section defines the chapter's exam-facing interface: reusable
+decision rules, conditional statements, and analytical steps.
+
+Rules:
+- Appears exactly once, after "Worked Examples" (if present) and before "Exam Questions"
+- Contains bullet-point list directly in the section (no box wrapper)
+- Must not include examples, intuition, awareness material, caveats, or prose summaries
+- Heading should NOT be numbered (properties enforce this)
+
+** Canonical Takeaways template (required)
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- [Core decision rule or analytical principle]
+- [Conditional statement linking assumptions to conclusions]
+- [Reusable analytical step or framework]
+
+** STRUCTURAL SECTION: Exam Questions
+
+This is a mandatory structural section (not part of the analytical argument).
+It should be unnumbered and visually distinct from analytical sections.
+
+The Exam Questions section provides practice problems that demonstrate how to
+apply the chapter's analytical framework. Each question includes guided support
+and a full worked solution behind learning friction gates.
+
+Rules:
+- Appears at the very end of the chapter (after Takeaways)
+- Contains one or more =examquestion= blocks
+- No content may appear after this section
+- Heading should NOT be numbered (properties enforce this)
+
+** Canonical Exam Questions template (required)
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id chapter-name-eq1
+#+begin_examquestion
+#+TITLE: [Question title]
+...
+#+end_examquestion
+
+Purpose:
+- Provides exam-style practice problems
+- Models complete reasoning process through worked solutions
+- Uses learning friction (confirmation gates) to encourage independent attempt before viewing solutions
+
+** Structure of each exam question
+
+Each exam question has three components:
+
+1. *Question text* - The exam-style problem (initially collapsed)
+2. *What a good answer includes* - Descriptive paragraph about elements of a strong answer (collapsed, no confirmation needed)
+3. *Example solution* - Full worked solution using canonical headings (collapsed, requires two-stage confirmation)
+
+The confirmation gate implements learning friction:
+- Stage 1: "Have you attempted this question yourself?" [Yes / No]
+- Stage 2 (if No): "Example solutions are most valuable after you've attempted the question yourself. Are you sure you want to see the solution now?" [Yes / No]
+
+For detailed specifications, see:
+- =workflow/what_good_answer_includes_template.org= - Format for answer guidance
+- =workflow/example_solution_template.org= - Canonical solution structure
+
+** Canonical Exam Questions template (required)
+
+*** Exam Questions
+
+#+ATTR_HTML: :data-question-id chapter-name-q1
+#+begin_examquestion
+#+TITLE: Descriptive Problem Name
+
+[Exam-style question text here...]
+
+#+begin_goodanswer
+A good answer should [use specific framework(s)] to [analyze key aspect]. Your analysis should [identify relevant actors/incentives], [explain core mechanism], and [discuss key determinants]. The key factors are [2-4 determinants that drive the conclusion].
+#+end_goodanswer
+
+#+begin_examplesolution
+
+**** Baseline and Change
+
+[What happens without intervention? What changes with intervention?]
+
+**** Actors and Incentives
+
+[Who decides? What choices? Which margin matters?]
+
+**** Economic Mechanism
+
+[Which framework applies? What is the mechanism?]
+
+**** Illustration
+
+[Numerical example or stylized scenario]
+
+**** Assumptions and Robustness
+
+[2-4 key assumptions and how conclusions change if they fail]
+
+**** Conditional Conclusion
+
+[Answer with key determinants]
+
+#+end_examplesolution
+
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id chapter-name-q2
+#+begin_examquestion
+#+TITLE: Another Problem
+
+[Second question if desired...]
+
+#+begin_goodanswer
+[Descriptive paragraph about what a good answer includes...]
+#+end_goodanswer
+
+#+begin_examplesolution
+[Solution using canonical headings...]
+#+end_examplesolution
+
+#+end_examquestion
+
+** STRUCTURAL SECTION: Draft Exam Questions (optional)
+
+This is an optional structural section for exam questions that are not yet ready
+for publication. Questions in this section are excluded from HTML and PDF export.
+
+Use this section for:
+- Questions still being reviewed or edited
+- Questions awaiting translation
+- Questions with incomplete solutions
+- Questions being held for future course iterations
+
+*** Draft Exam Questions :noexport:
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: draft-exam-questions
+:END:
+
+#+INCLUDE: "../questions/category/draft_question.org"
+
+Rules:
+- The =:noexport:= tag on the heading excludes this entire section from export
+- Move questions to the main "Exam Questions" section when ready for publication
+- Maintains same include format as published questions
+- Appears after the main "Exam Questions" section (if both exist)
+
+* Foundations chapters
+
+** Required components (in order)
+
+Every foundations chapter must contain the following components in this order:
+
+1. Foundations Orientation box (=foundationorientationbox=)
+2. Substantive chapter content
+3. End-of-chapter Takeaways box (=takeawaybox=)
+
+No content may appear before (1). No content may appear after (3).
+
+** Foundations Orientation box
+
+The Foundations Orientation box is the chapter’s specification header. It
+declares what analytical objects are introduced and which application chapters
+directly depend on them. It is declarative and minimal.
+
+Rules:
+- Appears exactly once, at the very start of the chapter
+- Contains only bullet lists:
+  - *Introduces:* models, concepts, decision rules, or notation primitives defined here
+  - *Used in:* application chapters that directly rely on this foundation
+- No prose
+- Must not include learning goals, exam guidance, motivation, intuition, examples,
+  assumptions, or forward-looking statements
+
+** Canonical start-of-chapter template (required)
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- [Model / concept / decision rule]
+- [Model / concept / decision rule]
+
+*Used in:*
+- [[#custom-id][Application chapter name]]
+- [[#custom-id][Application chapter name]]
+
+#+end_foundationorientationbox
+
+[Begin substantive chapter text here, without an “Introduction” heading.]
+
+** Substantive chapter content
+
+The body of a foundations chapter introduces analytical tools, notation, and
+decision rules.
+
+Rules:
+- No learning goals or exam questions
+- No application-specific detail beyond motivating examples
+- Box usage must follow the box semantics specification
+
+** End-of-chapter Takeaways box
+
+Every foundations chapter must end with exactly one Takeaways box.
+
+** Canonical end-of-chapter template (required)
+
+#+begin_takeawaybox
+- [Formal result, definition, or decision rule]
+- [Conditions under which it applies]
+- [What the tool enables analytically]
+#+end_takeawaybox
+
+* Prohibited structures (all chapters)
+
+The following are not permitted:
+
+- Multiple Chapter Orientation or Foundations Orientation boxes
+- Multiple Takeaways boxes
+- Takeaways boxes outside the end-of-chapter position
+- Local summary or takeaway boxes inside sections
+- Introductory sections preceding the orientation box
+- Content following the Takeaways box

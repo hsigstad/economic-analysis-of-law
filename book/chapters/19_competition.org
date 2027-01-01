@@ -1,0 +1,210 @@
+** Competition
+:PROPERTIES:
+:CUSTOM_ID: competition
+:END:
+
+# ============================================================================
+# Competition chapter — v1 = ARTICLE 101 (agreements) only.
+# LIVE 2026 (Henrik 2026-11-08): wired into book.org (replaced 20_cartels.org,
+# which is now un-included and bound for ELE; cartels → ELE). Body prose complete;
+# Exam Questions now wired (see below). Shows ungated in the
+# instructor cockpit; gated ("coming soon") on the student site via book.draft_chapters.
+# Structure follows workflow/chapter_structure.org (mandatory
+# order). Build reference: docs/competition_101_doctrine_map.md (doctrine↔econ +
+# toolkit map + cases + EU sources).
+# EXAM QUESTIONS (wired 2026-11-08): three, numbered 19.1–19.3 via the
+# "^competition" → "19" entry in book/book-config.el (exam-chapter-number-map):
+#   19.1 Ford/VW production JV — book/questions/competition/jv_production_eq1.org
+#        (deck practice Q; ungated — full solution shown behind the friction gate).
+#   19.2 Price-parity clauses  — book/questions/competition/price_parity_eq2.org  (= PS4 Q1).
+#   19.3 Shelf-space payment   — book/questions/competition/shelf_space_eq3.org (= PS4 Q2).
+#        (Tine pays Rema for prime shelf space, squeezing Synnøve Finden; framed under
+#        § 10 by effect. Spine = harm-to-competitor vs harm-to-competition, market power
+#        as the switch, efficiency thin. Replaced the former joint-purchasing Q2
+#        2026-11-12 — too close to 20.1's shared-stake softening; joint_purchasing_eq3.org
+#        kept as an unused spare.)
+# PS4 Q1/Q2 carry the full solution but RELEASE-GATED via `#+PROPERTY: release 2026-11-19`
+# (exam-solution-gate t): before that date the book shows only the prompt + a
+# "solution released after covered in class" note; on/after it the good-answer +
+# example-solution auto-render. 2026-11-19 = day after the PS4 deadline (Nov 18).
+# These book questions are the SINGLE SOURCE for the PS4 solution prose; the PS4
+# solution link points here (book.html#competition-exam-questions, release-gated).
+# The old hand-copied problem_sets/4competition_solution.org was removed 2026-11-12.
+# v2 adds Art 102 + mergers (dominance_2027_draft.org, merger_2027_draft.org).
+#
+# STRUCTURE (LEAN — restructured 2026-11-01 per HS): main text 2–3 pp, method-
+# focused per chapter_structure.org. The beats are (1) state the rule, (2) a brief
+# economic justification linking Ch 8, (3) an outline of WHICH toolkit frameworks
+# analyse whether conduct falls under 101 (a 2-row map: restriction→Market Power;
+# efficiency defence→CBA+verifiability; Coasean/transaction-costs is the organising
+# frame). The applications live in the Exam Questions, not in standalone doctrinal
+# sections.
+# SCOPE CALLS (2026-11-01 per HS):
+#   - INFORMATION EXCHANGE is OUT OF SCOPE (its harm runs through sustaining tacit
+#     coordination = repeated interaction, reserved elsewhere). The old ch-20
+#     info-exchange prose and the grocery KT-2024-4V case are REMOVED from MST
+#     (hand to the ELE session). Ch 9 (Information) is retained, RE-ROLED to the
+#     verifiability of claimed 101(3) efficiencies.
+#   - "BY OBJECT" / naked cartels = an AWARENESS box only (non-exam, out of scope);
+#     we do not examine what needs no analysis. The chapter analyses "by effect".
+#   - Cases landed (2026-11-08): production JV (Ford/VW, 20.1) + a vertical price-parity
+#     clause (Booking.com, 20.2 = PS4 Q1) + shelf-space payment (20.3 = PS4 Q2; the
+#     former joint-purchasing Q2 was replaced 2026-11-12, see the EXAM QUESTIONS note
+#     above). Coty/selective-distribution was dropped; the vertical slot is filled by price parity.
+# The old ch-20 Vertical-agreements prose is PARKED (commented-out) at the bottom.
+#
+# AUTHORING STATUS of each section is tagged:
+#   [LAW]     = verbatim statutory text (public). ⚠ verify vs EUR-Lex CELEX 12016E101.
+#   [STUB→HS] = NEW doctrinal prose for Henrik to author; I describe what goes here +
+#               the source, but do NOT write the doctrine (per the repo's author rule).
+# ============================================================================
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#coasean-benchmark][Coasean benchmark]]
+- [[#market-power][Market Power]]
+- [[#cba][Cost–Benefit Analysis]]
+
+*Learning goal:*
+apply Article 101 (konkurranseloven § 10) to agreements between firms — assess whether an agreement restricts competition by its effect and whether the efficiency defence justifies it — using economic theory.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- When is agreement X between firms anti-competitive?
+- When can an anti-competitive agreement X be justified by the Article 101(3) efficiency defence?
+#+end_questionblock
+
+# ---------------------------------------------------------------------------
+# SUBSTANTIVE CONTENT (lean, method-focused; no "Introduction" heading).
+# Three beats: the rule → why the law intervenes (econ, link Ch 8) → how to analyse
+# (the framework map). Applications are in Exam Questions.
+# ---------------------------------------------------------------------------
+
+Competition pushes firms to keep prices down and to pass the gains on to customers. Where it is removed, firms can instead raise prices — both removing efficient trades that would otherwise have taken place and shifting surplus from customers to the firms, which increases inequality (see [[#market-power][Chapter 8]]). This chapter is about the law that protects competition against agreements between firms that would weaken it.
+
+*** The legal rule
+
+Norwegian competition law is built on the EU rules: the konkurranseloven mirrors the competition articles of the Treaty on the Functioning of the European Union (TFEU), which apply across the EEA. This chapter focuses on Article 101 TFEU (≡ EØS art. 53 ≡ konkurranseloven § 10), which governs agreements between firms. It reads:
+
+# [LAW] verbatim — Art 101 TFEU (≡ EØS art. 53 ≡ konkurranseloven § 10). Verified against the official Art 101 TFEU text (EUR-Lex CELEX 12016E101) 2026-11-12; ellipses are faithful abridgements, 101(2) deliberately omitted.
+
+#+begin_quote
+*Article 101(1) TFEU.* The following shall be prohibited as incompatible with the internal market: all agreements between undertakings, decisions by associations of undertakings and concerted practices which may affect trade between Member States and which have as their *object or effect* the prevention, restriction or distortion of competition within the internal market, and in particular those which:
+
+- *(a)* directly or indirectly fix purchase or selling prices or any other trading conditions;
+- *(b)* limit or control production, markets, technical development, or investment;
+- *(c)* share markets or sources of supply;
+- *(d)* apply dissimilar conditions to equivalent transactions with other trading parties, thereby placing them at a competitive disadvantage;
+- *(e)* make the conclusion of contracts subject to acceptance … of supplementary obligations which … have no connection with the subject of such contracts.
+#+end_quote
+
+#+begin_quote
+*Article 101(3) TFEU* (the efficiency exemption). The provisions of paragraph 1 may … be declared inapplicable in the case of any agreement … which contributes to improving the production or distribution of goods or to promoting technical or economic progress, while allowing consumers a fair share of the resulting benefit, and which does not:
+
+- *(a)* impose … restrictions which are not indispensable to the attainment of these objectives;
+- *(b)* afford … the possibility of eliminating competition in respect of a substantial part of the products in question.
+#+end_quote
+
+The statute poses economic questions on its face: does the agreement restrict competition by /object or effect/, and do its efficiencies outweigh the restriction? Its formulation thus explicitly calls for economic analysis, and this chapter is about how to carry it out.
+
+*** Why the law intervenes
+
+An agreement between firms is a private bargain, and by the [[#coasean-benchmark][Coasean benchmark]] such a bargain is presumptively efficient — rational parties strike it only if it leaves them better off. What can still justify intervention is harm to third parties who are not at the table: here, consumers and rival firms. Such harm does not condemn the agreement on its own. By [[#cba][cost–benefit analysis]], the agreement is a problem only if the harm to these outsiders outweighs the benefit to the parties — if, counting everyone, it lowers total surplus rather than raising it.
+
+When is that harm larger than the benefit? Consider first an agreement that lets the firms compete /harder/ — cutting costs and then prices. They win sales from their rivals. The rivals are hurt, but they and consumers gain more than the rivals lose, so on balance the agreement creates value — the harm to a rival does not by itself make the agreement bad. Consider instead an agreement that lets the firms raise prices well above the cost of production. This causes a real loss to society: beneficial trades that used to take place no longer happen. Overall value falls, so the harm to consumers outweighs the benefit of the agreement. What separates the two cases is whether competition falls. The amount of competition with the agreement against without it is therefore a good proxy for the net harm — unless that loss of competition is outweighed by efficiency gains the cooperation brings.
+
+*** The law has distributional aims
+
+The metric so far has been total efficiency, but the law also pursues an equity aim. Article 101(3) exempts a restrictive agreement only where it leaves /consumers/ "a fair share of the resulting benefit." The law therefore blocks efficiency-raising agreements whose gains go mostly to firm owners. Since firm owners are typically richer than consumers, this works as a way of pursuing equity. Competition policy thus promotes not only efficiency but also equality (cf. [[#welfare-limits][the limits of the welfare framework]]).
+
+*** How to analyse an agreement under Article 101
+
+Whether an agreement should be allowed under Article 101 turns on two questions. First, is the agreement anti-competitive? And if so, can the Article 101(3) efficiency defence salvage it? Each is answered with one tool from the foundations.
+
+#+ATTR_HTML: :data-title Restrictions by object
+#+begin_awarenessbox
+
+Some agreements — naked price-fixing, market- or customer-sharing, and bid-rigging — are treated as restrictions /by object/: so likely to harm competition that the law condemns them without any analysis of their effects. Because they call for no economic assessment, they are out of scope for this course. This chapter analyses the agreements that remain, by their /effect/.
+#+end_awarenessbox
+
+**** Is the agreement anti-competitive?
+
+The question is one of /effect/, and at bottom it is a single comparison: would there be more competition without the agreement? Compare the market with the agreement in place to the market as it would be /without/ it. The agreement restricts competition if rivalry that would otherwise discipline price, output, or quality is removed or softened, so that the parties jointly gain [[#market-power][market power]] they would not otherwise hold.
+
+Answering the question means checking two things. First, that the parties would otherwise compete — as actual or potential rivals who constrain each other. If there is no rivalry to lose, there is no restriction. Second, that the loss of rivalry is /material/ — large enough that the parties jointly gain real market power. If the loss is too small to matter, the restriction is not appreciable.
+
+#+ATTR_HTML: :data-title Ski Taxi: a joint bid
+#+begin_examplebox
+Two taxi firms submit a single joint tender for a public contract, through a jointly-owned company. Whether this restricts competition turns on the counterfactual. If each could have bid on its own, the joint bid /removes/ a competing bid — anti-competitive. If neither could have bid alone, it /adds/ a bid that would not otherwise have existed — pro-competitive.
+#+end_examplebox
+
+#+ATTR_HTML: :data-title Two gravel pits
+#+begin_examplebox
+Two pits sell identical gravel. Because it is costly to truck, each serves only nearby buyers. They form a joint sales venture and sell at one price. Here there is rivalry to lose, so the question is how much it is worth: if the two are the only pits buyers can reach, their joint market power is real and prices can rise. If many other pits are within reach, the lost rivalry is immaterial.
+#+end_examplebox
+
+**** Can the efficiency defence salvage it?
+
+If the agreement restricts competition, it may still be justified under Article 101(3). At its core this is a [[#cba][cost–benefit]] question: do the efficiency gains the agreement brings — lower costs, a better product — outweigh the harm to competition? Conditions (a) and (b) could be seen as a natural part of such a cost–benefit analysis. A restriction that is not indispensable — one whose gains a less restrictive agreement could deliver just as well — adds harm without added benefit, so it fails the balance, and an agreement that eliminates competition from the market altogether does a harm no efficiency can outweigh.
+
+One requirement stands outside the cost–benefit balance: the gains must reach /consumers/, not stay with the firms. This is the distributional condition of the section above — an agreement can raise total surplus and still fail Article 101(3) if consumers receive no share of it.
+
+# ---------------------------------------------------------------------------
+# STRUCTURAL SECTIONS (Takeaways → Exam Questions).
+# NB: "Assumptions and Robustness" is OMITTED here per HS — same as
+# 17_controlling_owner.org, which runs substantive sections straight into Takeaways.
+# ---------------------------------------------------------------------------
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: competition-takeaways
+:END:
+- To assess an agreement's effect on competition, ask whether it gives the parties real (collective) market power they would not have without it.
+- You can analyse the Article 101(3) defence as a cost–benefit test — do the efficiency gains outweigh the harm to competition — plus a separate requirement that consumers receive a fair share of the gains.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: competition-exam-questions
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/competition/jv_production_eq1.org"
+
+#+INCLUDE: "../questions/competition/price_parity_eq2.org"
+
+#+INCLUDE: "../questions/competition/shelf_space_eq3.org"
+
+# ===========================================================================
+# PARKED — reused ch-20 prose (NOT a chapter section; commented out so it does not
+# render and does not sit after Takeaways/Exam Questions, which the structure spec
+# forbids). Kept verbatim from the former ch-20 in case lines are useful for the
+# "How to analyse" map or the exam-question solutions. Delete once mined.
+#
+# NB: the former "Information Exchange and Facilitating Practices" prose is NOT
+# parked here — information exchange is out of scope for MST (its harm runs through
+# sustained tacit coordination); that prose + the grocery KT-2024-4V case go to the
+# ELE session. See the SCOPE CALLS note at the top of this file.
+#
+# --- former "Vertical Relationships and Contractual Restraints" ----------------
+# Firms rely on vertical contracts to organise production and distribution: pricing terms,
+# exclusivity, shelf placement, promotional support. Many of these restraints are efficient
+# responses to coordination problems and incentive misalignment.
+#
+# Vertical restraints can solve well-known economic problems. Resale-price arrangements may improve
+# coordination between suppliers and retailers; exclusivity can encourage relationship-specific
+# investment by preventing free-riding; restrictions on parallel distribution can protect quality or
+# brand reputation.
+#
+# At the same time, vertical restraints can restrict competition — a dominant chain imposing
+# exclusivity on key suppliers may foreclose smaller rivals; loyalty rebates or most-favoured-nation
+# clauses may raise rivals' costs. Competition law therefore weighs the efficiency justification
+# against the anticompetitive effect. The analysis parallels the contracts chapter; the difference
+# is that competition law must weigh effects on third parties — consumers and rival firms — who are
+# not party to the agreement.
+# ===========================================================================

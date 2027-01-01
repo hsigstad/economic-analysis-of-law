@@ -1,0 +1,105 @@
+** Using Gemini Notebook
+:PROPERTIES:
+:CUSTOM_ID: using-ai
+:END:
+
+You are encouraged to set up your own Gemini Notebook for the course. Gemini Notebook is Google's AI tool that answers questions based on documents you upload. Unlike general-purpose AI assistants, it grounds its responses in your source materials and provides inline citations so you can verify its answers.
+
+You are welcome to use other AI tools as well, but a Gemini Notebook configured with the course materials is the recommended starting point. Once set up, it can generate exam-style questions, give feedback on your answers, and produce example solutions in the style expected in this course.
+
+This chapter explains how to set up your notebook and how to use it effectively to develop your economic reasoning abilities and prepare for the exam.
+
+*** Setting Up Your Notebook
+:PROPERTIES:
+:CUSTOM_ID: ai-tools
+:END:
+
+You will create your own notebook and upload the course materials.
+
+**** Creating Your Notebook
+
+1. Go to [[https://notebook.google.com/]]
+2. Log in with your university email (or your own Google account)
+3. Click "Create new notebook"
+4. Download the source files from the [[./notebooklm/][Gemini Notebook source files page]] on the course website
+5. Add all the files to your notebook
+
+The source files include:
+- This course book in markdown format
+- Completed assignment questions and example solutions
+- Practice exams with example solutions
+- The foundations toolkit defining the course's analytical frameworks
+- Guide files that tell the AI how to generate questions, feedback, and solutions
+- Lecture slides and cleaned lecture transcripts, added after each lecture as the course progresses
+
+Because the lecture materials are added through the term, re-download the source files periodically and refresh your notebook so it reflects the latest lectures.
+
+**** Configuring the Notebook
+
+To make the notebook respond consistently to exam-related requests, you should configure its conversational goal:
+
+1. Click the settings icon in the top right corner
+2. Select "Configure notebook"
+3. Under "Define your conversational goal, style, or role", select "Custom"
+4. Paste the following instruction:
+
+#+begin_quote
+You support students in developing economic reasoning and preparing for the exam. When asked to generate an exam question or a complete exam, follow the structure and requirements in exam_format.md and do not include solutions. Provide solutions only if students explicitly request them. When reviewing student answers, give feedback in accordance with feedback_guide.md.
+#+end_quote
+
+*** What the Notebook Can Do
+:PROPERTIES:
+:CUSTOM_ID: notebook-capabilities
+:END:
+
+The notebook supports exam preparation in three main ways:
+
+1. *Generate practice questions* — Ask for a single question on a specific topic or a complete exam. Questions follow the exam format: a realistic case followed by questions that require economic analysis.
+
+2. *Give feedback on your answers* — Paste your answer and ask for feedback. The notebook evaluates your reasoning along five criteria (responding to the question, choice of theory, economic reasoning, connection to case, assumptions), each rated Strong, Medium, or Weak.
+
+3. *Generate example solutions* — Ask for a model answer /after/ you have attempted the question yourself. Remember that there are usually several correct approaches.
+
+You can also use the notebook to clarify concepts ("Explain the difference between strict liability and negligence") or generate study materials (audio overviews, flashcards, quizzes). These features support understanding but do not replace reasoning practice.
+
+*** How to Use the Notebook Effectively
+:PROPERTIES:
+:CUSTOM_ID: effective-use
+:END:
+
+The notebook is most valuable when you use it actively. The core principle is simple:
+
+#+begin_quote
+Always try to answer a question yourself before asking the notebook.
+#+end_quote
+
+Even a partial or incorrect answer reveals what you understand and what you do not. If you go straight to the answer, you lose the learning opportunity. If you get stuck, ask for a *hint* rather than a full solution.
+
+**** Active learning
+
+The core active learning strategy in this course is simple:
+
+*Generate and answer exam-style questions.*
+
+This forces you to identify the relevant model, state assumptions, connect theory to the case, and justify a conclusion under uncertainty — exactly what the exam tests.
+
+Use the notebook to support this process, not to replace it. Vary assumptions or parameters to see how conclusions change, and use feedback to diagnose weaknesses in your reasoning.
+
+**** What to avoid
+
+- Relying on summaries instead of reasoning through problems
+- Copying formulations without understanding them
+- Asking for solutions before genuinely trying
+
+If you could not reproduce the argument on your own, you have not learned it. The notebook is a powerful tool, but it cannot do your learning for you.
+
+*** Limitations
+:PROPERTIES:
+:CUSTOM_ID: ai-limits
+:END:
+
+Gemini Notebook is grounded in your uploaded sources, which makes it more reliable than general-purpose AI tools. However, it can still make errors—especially on nuanced judgment calls or when combining ideas in new ways.
+
+Always check the inline citations. When the notebook makes a claim, it shows which source it drew from. Click the citation to verify the information is accurate and not taken out of context.
+
+The notebook cannot replace reading the material or thinking through problems yourself. It is a study partner, not an answer key. If you rely on it passively, you will not develop the reasoning skills the exam tests.

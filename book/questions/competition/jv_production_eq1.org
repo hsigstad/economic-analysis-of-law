@@ -1,0 +1,44 @@
+#+ATTR_HTML: :data-question-id competition-eq1
+#+begin_examquestion
+#+EXAM_TITLE: A Production Joint Venture Between Competitors
+#+PROPERTY: chapters Competition (primary)
+#+PROPERTY: source Competition deck (2027 draft) — practice question (mock, not a real exam question); based on Ford/VW, Commission 93/49/EEC
+#+PROPERTY: topics Horizontal cooperation, Collective market power, Efficiency defence
+#+PROPERTY: type Type 1
+#+PROPERTY: points 25
+
+**Question:**
+
+Two of Europe's leading car manufacturers, which currently compete against each other, agree to set up a jointly-owned company (/fellesforetak/) to develop and produce a new people-carrier together in a single factory. Each parent will take its share of the output and sell it to customers under its own brand, in competition with the other. The firms argue that neither could carry the development cost or reach efficient scale on its own.
+
+A competition authority is assessing the arrangement under the prohibition on anti-competitive agreements (Article 101 TFEU ≈ konkurranseloven § 10).
+
+Which factors determine whether this agreement should be allowed? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer uses Market Power and Cost–Benefit Analysis. First, does the venture soften competition between the parents? Each now shares in the other's sales and draws on a common cost, so each has less reason to undercut. But this creates collective market power only if their combined share is large and few rivals remain. Second, does the efficiency justify it? Weigh the real saving — a scale neither parent could reach alone — against the harm to competition, and ask whether consumers get a share. Firms pass savings on to win customers, but the venture stops the two parents competing, so pass-through now depends on outside competition: strong outside rivals mean consumers share the saving. Joint dominance means the parents keep it.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Market Power (/markedsmakt/) and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is a jointly-owned company through which two competing car makers develop and produce a new model together, each then selling its own badged version. The counterfactual is the two firms deciding independently — each developing, producing and pricing on its own, or not entering the segment at all. What is evaluated is whether the authority should permit the venture or treat it as a restriction of competition.
+
+*Incentives and behavioral responses*
+Independent firms compete because each gains by winning the rival's customers. Pooling production blunts that incentive. Because each parent owns half the venture, pricing aggressively to steal the rival's sales now also shrinks the output of a company it half-owns, so part of the gain from competing is internalised, and because both draw the car from the same venture at a common cost, their costs move together, which further dampens the urge to undercut. Through either channel the parents behave, on price, more like a single firm than two — a softening of competition that needs no agreement on final prices and no repeated interaction.
+
+*Market power and competitive constraints*
+Whether softened rivalry actually raises prices depends on competitive constraints. If the two parents are small relative to the market, other producers keep disciplining them and little changes. If together they hold a large share, the cooperation creates or strengthens collective market power and prices can rise, output fall. The question is not market definition for its own sake but whether enough independent competitors remain to constrain the parties once they combine.
+
+*Real costs and benefits*
+- Efficiency gain (benefit): the venture may create a product and reach a scale neither firm could achieve alone — a genuine saving of real resources (shared development cost, minimum efficient scale). Its size grows with the fixed development cost and scale economies relative to what each could do independently.
+- Lost competition (cost): to the extent the parties jointly hold market power and compete less on price, some mutually beneficial sales no longer occur (higher price, lower output) — a real efficiency loss.
+Weighing the two, the venture raises total surplus when the efficiency gain exceeds the efficiency loss from softened competition. The higher price that market power brings also transfers surplus from consumers to the firms — not a real resource cost, so it nets out of total surplus, but it matters for the next step.
+
+A positive balance is not enough: Article 101(3) separately requires that consumers receive a fair share of the gain, and whether they do turns on pass-through. A lower cost makes it profitable for a firm to cut price and win more sales, so competing firms pass savings on — but the venture removes exactly this pressure between the two parents, who now share a common cost and no longer undercut each other. Pass-through then rests on competition from outside. If strong outside competition remains, the parents must still cut price to hold their customers, so consumers get much of the saving and the condition is met. If the two jointly dominate, buyers have nowhere else to go and the parents keep most of the saving as profit, so the agreement fails Article 101(3) even though it raised total surplus. Residual competition thus does double duty — it limits the market power that raises price, and it governs how much of the efficiency reaches consumers.
+
+*Conditional conclusion*
+The venture should be allowed when it yields a real efficiency the parents could not achieve separately, that efficiency is passed through to consumers, enough competition survives that the parties cannot simply raise prices, and the cooperation is no broader than the efficiency requires — they keep competing in selling, for a limited period. It should be blocked when the parties' combined share is large enough that competition is substantially eliminated, because then even a real efficiency cannot be relied on to reach consumers. The recommendation turns on the parties' combined market share, the size and venture-specificity of the efficiency, and how much independent competition remains. An authority uncertain about these should weigh the error cost of wrongly blocking an efficient venture against that of wrongly clearing a harmful one.
+#+end_examplesolution
+#+end_examquestion

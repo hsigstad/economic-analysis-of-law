@@ -1,0 +1,2073 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:27,823 --> 00:00:40,209
+So welcome to the third lecture. Today we're going to take a little bit 
+step back and think about why we need criminal law in the first place. So
+
+3
+00:00:40,289 --> 00:00:50,492
+it seems maybe obvious that we have criminal law, but it's not actually 
+that obvious why we need it when we have tort law. So tort law is in
+
+4
+00:00:50,512 --> 00:01:04,925
+Norwegian. So why can't we just have tort law and you can sue whoever 
+commits a crime in a civil lawsuit? And why is that not always
+
+5
+00:01:05,166 --> 00:01:14,051
+sufficient? and why we need something called criminal law on top of it. 
+And by answering this question, you're going to be able to argue why
+
+6
+00:01:14,271 --> 00:01:22,035
+certain behavior is going to be a crime or just a civil offense. So it's 
+going to be useful, not just philosophical.
+
+7
+00:01:25,758 --> 00:01:40,307
+So let's think about the fraud case. So a fraud is a crime but it's also a 
+civil offense. So if I commit a fraud against you, you can sue me and get
+
+8
+00:01:40,347 --> 00:01:53,097
+back your money. So in a way, there are two different punishments for 
+fraud. One is the damages you need to pay if someone sues you, and the
+
+9
+00:01:53,117 --> 00:01:58,481
+other one is the criminal punishment, the fine, going to prison, 
+whatever.
+
+10
+00:02:02,148 --> 00:02:13,051
+Okay, so in Norwegian we don't have a good word for tort, but basically 
+tort in English is any kind of harmful behavior like crashing into
+
+11
+00:02:13,091 --> 00:02:25,774
+someone's car. So all crimes are torts, but not all torts are crimes. So 
+tort is a bigger term that encompasses all kinds of harms that you might
+
+12
+00:02:26,635 --> 00:02:27,615
+cause to other people.
+
+13
+00:02:31,561 --> 00:02:42,305
+Well, this is what you learn in the law courses about the differences 
+between torts and crimes. Typically, we think that torts harms
+
+14
+00:02:42,605 --> 00:02:52,748
+individuals versus crimes hampers the social order. And this is not an 
+economic theory. This is sort of what a lawyer will say. Well, this is a
+
+15
+00:02:52,788 --> 00:03:04,792
+crime because it goes beyond the individual. We're going to think about 
+why that makes sense from the economic perspective. There's a
+
+16
+00:03:04,832 --> 00:03:15,820
+difference between whether acquiring intentions or not. We're not 
+going to discuss that distinction, but you can also use economic theory
+
+17
+00:03:15,860 --> 00:03:19,002
+to argue why there shouldn't be a distinction like that.
+
+18
+00:03:23,961 --> 00:03:35,446
+The aim of tort law is to compensate, but the aim of criminal law is to 
+punish. That's sort of the typical difference. And importantly,
+
+19
+00:03:36,426 --> 00:03:45,470
+criminal lawsuits are typically filed by the state, by prosecutors. 
+You can file a criminal lawsuit as an individual, but nobody does that.
+
+20
+00:03:47,067 --> 00:04:02,218
+you file civil claims because it's much easier to prove. I mean, it's 
+also because the burden of proof is much higher in a criminal case than in
+
+21
+00:04:02,278 --> 00:04:12,126
+a tort case. And this is also something we could use economic theory to 
+prove. I think in the book there is a question on this that you can try to
+
+22
+00:04:12,506 --> 00:04:16,950
+sort of see if you can explain why in criminal law you have a higher burden 
+of proof.
+
+23
+00:04:19,952 --> 00:04:27,238
+And it actually comes quite easily out of the economic framework that 
+we've been doing.
+
+24
+00:04:32,090 --> 00:04:39,313
+All right, so this is sort of the doctrinal or legal perspective, and now 
+let's go to the economics of this.
+
+25
+00:04:42,175 --> 00:04:50,898
+But first, just to sort of motivate why it's an interesting question, so 
+if you go back in time, there was no distinction between tort law and
+
+26
+00:04:50,979 --> 00:05:03,866
+criminal law. Everything was private lawsuits, and the punishment 
+could be damages, but also some kind of punishment like being outlawed
+
+27
+00:05:03,946 --> 00:05:14,915
+or something like that. So there was only one type of lawsuit you can 
+bring, and it had a punishment aspect and a compensation aspect.
+
+28
+00:05:18,858 --> 00:05:30,949
+Okay, so let's think about the question of fraud. Why is that a criminal 
+offense? compared to just a civil offense. So for instance, breaching a
+
+29
+00:05:30,989 --> 00:05:41,738
+contract is not a criminal offense. It's only a civil offense. If you 
+breach a contract, you don't have to pay any fine. You don't go to prison.
+
+30
+00:05:42,338 --> 00:05:55,780
+But if the other person sues you, you have to pay compensation. So you 
+could think, why don't we do that for fraud as well? If I defraud you, you
+
+31
+00:05:55,960 --> 00:06:06,509
+just sue me and I pay you compensation. And you don't need any kind of 
+criminal reaction to it.
+
+32
+00:06:10,412 --> 00:06:21,008
+So this is the chapter in the book that I'm going to cover today. So let's 
+think about this in a very simple model. There's an investor who lends
+
+33
+00:06:21,048 --> 00:06:34,779
+100 to the company. The CEO can choose whether to steal or invest that 
+money or invest it into the company. Then the investor can decide
+
+34
+00:06:34,799 --> 00:06:50,876
+whether to sue or not. And if there's a fraud, if the CEO had stolen it and 
+this was proven in court, the investor will get back the money. That's
+
+35
+00:06:50,896 --> 00:07:04,624
+the compensation, and that's the civil lawsuit. And this is how tort law 
+will work in this case. There are some litigation costs. Not that
+
+36
+00:07:04,664 --> 00:07:13,486
+important, but you have to pay for the lawyers, but typically the loser 
+of the lawsuit will pay for it. Okay, so
+
+37
+00:07:16,687 --> 00:07:29,809
+let's think this is the world. There's no criminal punishment for 
+fraud. In this case, you should discuss with your neighbors, do you
+
+38
+00:07:29,829 --> 00:07:41,324
+think the CEO is going to steal it or not, the 100%. There's no right or 
+wrong answer here. I'm interested in hearing your arguments later.
+
+39
+00:08:13,888 --> 00:08:15,268
+Thank you.
+
+40
+00:08:43,952 --> 00:08:44,292
+Thank you.
+
+41
+00:09:12,936 --> 00:09:13,296
+Thank you.
+
+42
+00:09:39,916 --> 00:09:48,779
+Okay, last chance to submit your answer. It's not that important. I'm 
+more interested in hearing your arguments. Oh, so it's a tie. Some
+
+43
+00:09:48,819 --> 00:09:57,323
+people think the CEO is going to steal. Some people think he or she will 
+not. So
+
+44
+00:09:57,863 --> 00:10:01,164
+can you share your arguments for why you think the CEO is going to do it or 
+not?
+
+45
+00:10:08,967 --> 00:10:09,087
+Yes.
+
+46
+00:10:20,854 --> 00:10:30,665
+Yes. So we are actually, I mean, depends on whether you think of it as 
+non-economic or not. It's going to be economic, but a lot of the things
+
+47
+00:10:30,705 --> 00:10:42,155
+you might think about is going to be economic in a sense. So, I mean, just 
+pure norms will play a role, but That's something we're not going to
+
+48
+00:10:42,215 --> 00:10:53,034
+discuss, but we're going to discuss some things that are not just 
+directly these monetary terms. But I want to hear your thoughts before I
+
+49
+00:10:53,094 --> 00:10:54,657
+say which ones. Yeah.
+
+50
+00:11:06,232 --> 00:11:20,484
+Yes, excellent. So that's exactly then this factor that we're going to 
+discuss later today, which is reputation. So the CEO might not steal the
+
+51
+00:11:21,044 --> 00:11:27,809
+100 because it's going to damage the reputation of the CEO, and the CEO is 
+going to have a very hard time getting a job in the future and raise money
+
+52
+00:11:27,849 --> 00:11:32,293
+from investors in the future. So that's an argument for no.
+
+53
+00:11:36,694 --> 00:11:36,874
+Yes.
+
+54
+00:11:59,290 --> 00:12:09,232
+Good. So you think the sanction... is going to be too high. So can you 
+explain why you think the sanction is going to be higher than the benefit
+
+55
+00:12:09,272 --> 00:12:09,652
+in this case?
+
+56
+00:12:27,737 --> 00:12:27,937
+Great.
+
+57
+00:12:31,855 --> 00:12:42,981
+the damages is the 100 that you have to pay back. But then on top of that, 
+there's the lawsuit, the cost of the lawsuits, which is higher than the
+
+58
+00:12:43,722 --> 00:12:52,947
+100. So that's an argument for why the investor will not do it because the 
+investor is going to have to pay back the 100 and then pay for the lawyers
+
+59
+00:12:53,147 --> 00:12:59,985
+as well. So very good. Any more thoughts? So we have two arguments for no 
+here.
+
+60
+00:13:05,790 --> 00:13:17,820
+And if the answer is no, then it's kind of a puzzle why fraud is a crime. 
+Because we have by this proven that reputational concerns and the
+
+61
+00:13:17,840 --> 00:13:26,366
+threat of this lawsuit is sufficient to prevent fraud because no one is 
+going to be doing this fraud because they have to pay, compensate the
+
+62
+00:13:26,406 --> 00:13:27,826
+victim and then pay for the lawyers.
+
+63
+00:13:32,149 --> 00:13:37,913
+How much is 100,000? Yeah, I mean, you can think of like 100 million or 
+like, you can think of it as like, or 100,000 or...
+
+64
+00:13:47,799 --> 00:14:00,403
+Excellent. So, and this is one of the things we're going to think about. 
+In some cases, the investor in this case is not going to be willing to sue.
+
+65
+00:14:00,943 --> 00:14:03,704
+Maybe the investor is risk-averse.
+
+66
+00:14:06,084 --> 00:14:12,646
+Could be so many reasons why you don't sue, even if you would, in this 
+case, benefit from it.
+
+67
+00:14:16,680 --> 00:14:26,865
+And in that case, there's not going to be any consequences for the CEO. 
+And this is going to be one of the arguments why, in some cases, we want
+
+68
+00:14:28,185 --> 00:14:31,347
+criminal law. More thoughts?
+
+69
+00:14:40,471 --> 00:14:53,223
+So you could... just to sort of attack that argument. You could think of 
+the same argument for breaching a contract. I breach a contract, not
+
+70
+00:14:53,323 --> 00:15:02,208
+everyone would be willing to sue me for breaching of contract because 
+they are risk averse, they don't want to go to the courts or something
+
+71
+00:15:02,248 --> 00:15:12,013
+like that. But still, breaching a contract is not a crime. So it doesn't 
+seem like this is a sufficient explanation for why fraud is a crime.
+
+72
+00:15:13,197 --> 00:15:16,880
+because then it would apply to breaching of contract as well. Yes.
+
+73
+00:15:31,551 --> 00:15:31,691
+Yes.
+
+74
+00:15:48,452 --> 00:15:57,418
+Great. Excellent. So here it sort of assumes that the judge is going to be 
+able to know perfectly if there was a fraud or not.
+
+75
+00:16:04,672 --> 00:16:13,776
+In reality, the fraud is going to be very hidden and very hard to detect. 
+And maybe even the investor doesn't know that it occurred. The investor
+
+76
+00:16:13,836 --> 00:16:20,439
+is being told that, well, we invested this in the company, but the 
+business was going bad and we lost profits.
+
+77
+00:16:23,243 --> 00:16:31,926
+the investor is not going to know that it was a fraud. The CEO is not going 
+to tell, well actually I stole the money. And the CEO is going to have a
+
+78
+00:16:31,966 --> 00:16:36,247
+story for why the money disappeared or like why the investment went bad.
+
+79
+00:16:40,429 --> 00:16:49,932
+So this story in a way requires the investor to know it happens and it 
+requires it to be possible to prove easily in court.
+
+80
+00:16:52,766 --> 00:17:03,074
+In the case of breach of contract, it's often very obvious that someone 
+did breach a contract. They were supposed to pay, and they didn't pay
+
+81
+00:17:03,114 --> 00:17:15,182
+you. That's much easier to verify, both in court and by you, the victim. 
+But fraud is different because there is a probability that this is not
+
+82
+00:17:15,242 --> 00:17:16,183
+going to be detected.
+
+83
+00:17:20,501 --> 00:17:30,866
+And once you take that into account, you can see that, well, if you're 
+detected, then you have to pay the 100 back plus the 20 in the legal fees.
+
+84
+00:17:31,727 --> 00:17:36,829
+But if the probability of being detected is 1%, then that's in 
+expectation just 1.2. So you see that...
+
+85
+00:17:43,205 --> 00:17:52,808
+If the probability of detection is not 100%, then tort law is not going to 
+give sufficient incentives to comply with the law.
+
+86
+00:17:56,029 --> 00:18:05,873
+Of course, you could hope that the reputational incentives are so 
+strong that the CEO is not going to engage in fraud or that the CEO has so
+
+87
+00:18:06,213 --> 00:18:17,196
+good norms or have a very strong reputation to not do it. But maybe it's a 
+bad idea to count on all CEOs being that honest and that worried about
+
+88
+00:18:17,216 --> 00:18:17,837
+their reputation.
+
+89
+00:18:24,662 --> 00:18:25,763
+Any more arguments?
+
+90
+00:18:33,726 --> 00:18:43,451
+So the probability of detection not being 100% goes in favor of yes, that 
+the CEO is going to steal. That's the only argument so far we have in favor
+
+91
+00:18:43,471 --> 00:18:43,771
+of yes.
+
+92
+00:18:47,773 --> 00:18:53,695
+And the fact that not everyone is going to sue. But these are two reasons.
+
+93
+00:19:02,420 --> 00:19:13,379
+Okay. So I basically said everything I wanted to say, but I'm going to 
+sort of show it again now with some, just with the numbers and to make sure
+
+94
+00:19:13,399 --> 00:19:23,841
+that everyone understands this argument. I don't have anything more 
+than what we have. I'm going to have a little bit more, but not that much.
+
+95
+00:19:26,422 --> 00:19:40,108
+So you don't have to set up trees, decision trees like this. but I like to 
+do it sometimes. Here you can think about like, well, if the CEO steals,
+
+96
+00:19:41,430 --> 00:19:52,950
+and you can think about, well, does the investor have incentives to sue 
+or not? Well, in this case, Assuming that the investor always knows that
+
+97
+00:19:52,970 --> 00:20:04,157
+the fraud took place, suing gives zero, and then not suing means that the 
+investor loses the 100, because here the investor gets back the
+
+98
+00:20:04,177 --> 00:20:16,164
+damages, and also the lawyers are paid for. So the investor is going to 
+have incentives to sue if they know about it. So that's not a concern.
+
+99
+00:20:17,584 --> 00:20:29,766
+except if investors are very risk-averse or if judges are not sort of 
+perfectly reading the evidence or something. So here you see in this
+
+100
+00:20:29,966 --> 00:20:40,708
+very simple game tree, if the CEO steals, the CEO will understand that 
+the investor is going to sue, and the CEO will end up paying the lawyer
+
+101
+00:20:40,748 --> 00:20:55,552
+costs. So it's better to not steal and get zero instead of zero. minus 20. 
+So this is sort of the argument for tort law being sufficient to prevent
+
+102
+00:20:55,612 --> 00:20:55,892
+fraud.
+
+103
+00:21:00,735 --> 00:21:09,757
+But then, once you take into account that there is some probability of 
+being detected, like here, 20% probability, The CEO will think, well,
+
+104
+00:21:09,777 --> 00:21:19,660
+there's a 20% probability that I have to pay the lower cost of minus 20, 
+but the 80% probability that I'm going to be able to keep the 100, and this
+
+105
+00:21:19,880 --> 00:21:26,101
+fraud is going to be undetected. And 80% times 100 minus 20 times 20% is 
+higher than zero from not stealing.
+
+106
+00:21:33,512 --> 00:21:44,198
+So once you take into account that the probability of detection could be 
+small for this kind of behavior, then you see that tort law is not
+
+107
+00:21:44,238 --> 00:21:58,345
+sufficient to provide incentives to comply with the law. This is sort of 
+the key argument for fraud being a crime. You can apply the same argument
+
+108
+00:21:58,505 --> 00:22:08,775
+for why theft is a crime because there's a chance the thief is going to be 
+able to get away with the crime, and you don't know who it is and who to sue,
+
+109
+00:22:09,115 --> 00:22:20,321
+even. You just see that your car is gone, you don't know who to sue to get 
+back your car, because you don't know who the thief is. So for probably
+
+110
+00:22:20,361 --> 00:22:26,585
+all kinds of crime, you would see that the pattern is that for crimes, the 
+probability of detection is not 100%. For whatever is...
+
+111
+00:22:30,587 --> 00:22:35,809
+always easily observable, tort law is the only thing you can do.
+
+112
+00:22:40,031 --> 00:22:44,113
+So say if your neighbor is
+
+113
+00:22:49,956 --> 00:23:03,156
+doing something bad to your house or something, it's easy to see. It's 
+easy to know who it is. It's a It's not a crime. But if someone does
+
+114
+00:23:03,196 --> 00:23:12,780
+something to your house and you don't know who it is, it's hard to know who 
+it is, then it's a crime. So I'm not a lawyer, so maybe this doesn't apply
+
+115
+00:23:12,820 --> 00:23:22,325
+to all kinds of bad behavior, but it can probably explain a lot of the 
+distinction between what are just torts and what are crimes.
+
+116
+00:23:26,918 --> 00:23:35,003
+All right. You can read these slides on your own. This is basically the 
+same thing I said.
+
+117
+00:23:40,807 --> 00:23:49,532
+But you could think of solving this in a different way. We don't have this 
+in Norway, but in the US they have something called punitive damages.
+
+118
+00:23:50,813 --> 00:24:04,181
+And what is that? Well, it's... tort law where you have to pay damages, 
+but you have to pay some extra amount. Why? Because of punishment.
+
+119
+00:24:05,660 --> 00:24:17,704
+because we think that just compensating the victim is not sufficient to 
+deter the bad behavior. So we just say that, well, the damages are going
+
+120
+00:24:17,744 --> 00:24:29,945
+to be compensating the victim plus like times 10 or like something much 
+more. And if you just increase the size of the damages, Then you can solve
+
+121
+00:24:30,005 --> 00:24:40,408
+two problems. First, the problem that investors might not always sue 
+because now they realize that they can gain a lot by suing because they
+
+122
+00:24:40,428 --> 00:24:50,191
+get more than compensated. And second, the CEO, even though the 
+probability of detection is low, they see like, well, if it's detected,
+
+123
+00:24:50,251 --> 00:25:02,975
+I have to pay these enormous damages. So it can kind of work as a 
+deterrent. without criminal law, without needing prosecutors to sort
+
+124
+00:25:02,995 --> 00:25:08,279
+of prosecute them. It's just a private lawsuit by the victim.
+
+125
+00:25:11,381 --> 00:25:21,226
+And you can think of that for theft as well, even though it's hard to 
+discover theft. Maybe... Instead of having prosecutors and the police
+
+126
+00:25:21,766 --> 00:25:29,475
+investigating, we can rely on the victims of the theft to try to figure 
+out who it was and prove it in court. And then I get not just compensation,
+
+127
+00:25:29,515 --> 00:25:34,661
+but sort of 10 times that. So they have incentives to actually try to find 
+the thief.
+
+128
+00:25:43,107 --> 00:25:52,169
+All right, so let's think about how large these punitive damages need to 
+be for this to work. And then we're going to think about, well, why don't
+
+129
+00:25:52,209 --> 00:26:05,313
+we do this? So maintain these assumptions, try to think about how big 
+must the punitive damages be in order to stop the CEO from doing the
+
+130
+00:26:05,333 --> 00:26:05,533
+fraud.
+
+131
+00:26:55,245 --> 00:27:03,776
+So this is kind of a math question. Once you understand it, it's kind of 
+like very simple math with one unknown. And it's the kind of math that
+
+132
+00:27:03,796 --> 00:27:06,560
+you're expected to be able to do on the exam when
+
+133
+00:27:10,144 --> 00:27:12,207
+you give some numerical examples.
+
+134
+00:27:32,265 --> 00:27:35,208
+Okay, so there is not one agreement yet.
+
+135
+00:28:18,012 --> 00:28:21,794
+Okay, I'm going to show you the mat
+
+136
+00:28:25,015 --> 00:28:36,619
+on the next slide just in a moment. Okay, so you're sort of... I'm not sure 
+what things are moving around. Are people changing their answers? Or
+
+137
+00:28:37,520 --> 00:28:38,980
+this kind of plot doesn't work?
+
+138
+00:28:41,861 --> 00:28:51,951
+Can anyone... It's allowed to change your answers. I'm just curious to 
+know if this is why they are moving around. So did anyone change their
+
+139
+00:28:51,971 --> 00:29:03,776
+answer? OK. So maybe that was why they moved around. OK. OK. So to think 
+about this, well, just think about with probability 80%, the CEO keeps
+
+140
+00:29:03,816 --> 00:29:05,076
+100. So the expected benefit of stealing is 80.
+
+141
+00:29:14,037 --> 00:29:15,881
+And the expected punishment is 20
+
+142
+00:29:19,267 --> 00:29:20,409
+plus whatever x.
+
+143
+00:29:23,675 --> 00:29:39,226
+So you just want that to be In order to deter the CEO, to scare him away from 
+doing the fraud, the benefit minus the expected sanction must be less
+
+144
+00:29:39,246 --> 00:29:44,368
+than zero, and you just solve this for x, and you get 380, which looks like 
+what you have here. So, very good.
+
+145
+00:29:55,847 --> 00:30:09,270
+Okay, so punitive damages must be at least 380, in this case, to deter the 
+CO. And you see if the probability of detection is lower, then these
+
+146
+00:30:09,631 --> 00:30:11,071
+punitive damages must be higher.
+
+147
+00:30:17,913 --> 00:30:29,656
+Okay, so... I kind of gave you another solution to this problem of low 
+probability of detection, which is tort law with punitive damages. And
+
+148
+00:30:29,877 --> 00:30:40,364
+in this case, we can just make the punitive damages high enough and we 
+prevent fraud. And we also make sure that the investor have a lot of
+
+149
+00:30:40,424 --> 00:30:53,359
+incentives to actually sue because they gain a lot if they win the 
+lawsuit. So why don't we do that and we still keep fraud a criminal
+
+150
+00:30:53,400 --> 00:31:00,464
+offense? You can discuss with your neighbors and then you can answer 
+here or you can raise your hand.
+
+151
+00:31:33,164 --> 00:31:46,172
+Okay. So we already have ability to pay here, which is what I was after. 
+The problem with these big punitive damages is that very few are able to
+
+152
+00:31:46,333 --> 00:31:54,306
+pay for them. Typically, it can work for big corporations or something 
+like that, but for individuals,
+
+153
+00:31:57,989 --> 00:32:10,999
+it's probably very unlikely that you're able to pay so high punitive 
+damages that those damages are high enough to deter you from the crime.
+
+154
+00:32:15,703 --> 00:32:23,467
+Credible threat. Let me think about that
+
+155
+00:32:23,527 --> 00:32:26,851
+one. Or can anyone... Let me think for a moment.
+
+156
+00:32:33,017 --> 00:32:44,436
+So you could think about, well, is the threat of suing credible? With 
+punitive damages, well, that is a credible threat because the investor
+
+157
+00:32:44,896 --> 00:32:57,203
+gets 400 here if he or she wins the lawsuit. So the threat of going to 
+lawsuit is actually quite credible here. But if you have in mind a
+
+158
+00:32:57,483 --> 00:33:07,068
+different way of, a different threat, please feel free to raise your 
+hand. Okay.
+
+159
+00:33:11,459 --> 00:33:18,646
+You want investors to trust the market, yes. That's the reason why we 
+don't want fraud.
+
+160
+00:33:22,090 --> 00:33:32,350
+But... We argue that, well, if the punitive damages are high enough, 
+they're not going to commit fraud because they are sort of scaring them
+
+161
+00:33:32,430 --> 00:33:42,912
+away from doing it. So my main reason for why we don't have punitive 
+damages instead of criminal law is ability to pay.
+
+162
+00:33:47,473 --> 00:34:00,666
+Well, and here's a... Second reason, which is also very good, if you sort 
+of gain these enormous amounts, if you win the lawsuit, then maybe we
+
+163
+00:34:00,706 --> 00:34:10,310
+will see individuals entering with frivolous lawsuits that doesn't 
+have that much merit because there's a small chance that the judge is
+
+164
+00:34:10,330 --> 00:34:21,533
+going to misunderstand the case and they win. So that's a separate 
+problem with these punitive damages. I think they have these problems
+
+165
+00:34:21,613 --> 00:34:23,015
+in the US because of that.
+
+166
+00:34:26,678 --> 00:34:27,598
+More thoughts?
+
+167
+00:34:35,224 --> 00:34:39,208
+This is true that the legal system can be very slow.
+
+168
+00:34:44,452 --> 00:34:56,291
+Typically, if lawsuits are very slow, you get this amount with the 
+interest to compensate for the slowness. But if the interest rate the
+
+169
+00:34:56,351 --> 00:35:07,576
+courts apply doesn't correspond to your internal discount rate, then 
+of course this can mean that you don't want to sue because it takes so many
+
+170
+00:35:07,596 --> 00:35:20,275
+years before you get it. so that's one potential reason why people don't 
+sue even though it looks like they will benefit from it because they have
+
+171
+00:35:20,295 --> 00:35:27,519
+to pay the lawyers now and then you get the gain in the future you might not 
+have the liquidity to do so
+
+172
+00:35:35,024 --> 00:35:35,264
+great
+
+173
+00:35:40,258 --> 00:35:55,822
+So, well, these are the two reasons that I have. The first is the ability 
+to pay. The second is that they might, for various reasons, not sue, even
+
+174
+00:35:55,842 --> 00:35:56,962
+though they have this big
+
+175
+00:35:59,943 --> 00:36:01,223
+pile of damages they can get.
+
+176
+00:36:06,444 --> 00:36:18,715
+And, well, the very simple reason... Well, in this case, in the Wirecard 
+case, the investors did not sue the management at all. And we're going to
+
+177
+00:36:18,755 --> 00:36:29,318
+see they sued the auditors, Ernst & Young. They didn't sue the 
+management. Why didn't they do that? They didn't even bother to do it.
+
+178
+00:36:31,358 --> 00:36:33,419
+You don't have to answer this, but...
+
+179
+00:36:37,050 --> 00:36:46,779
+The main reason is that they wouldn't be able to pay even the 
+compensation to the investors. So the investors lost 1.5 billion
+
+180
+00:36:47,280 --> 00:36:55,427
+euros. There's no way that the management would be able to even pay that 
+compensation.
+
+181
+00:36:56,268 --> 00:37:04,171
+If the management actually stole the money, it's probably hidden 
+somewhere. It's hard to find. Most probably it was sort of squandered
+
+182
+00:37:04,311 --> 00:37:21,774
+and mismanaged, and it's sort of like impossible to get back. And think 
+of punitive damages here, like 15 billion would be even more impossible
+
+183
+00:37:22,014 --> 00:37:33,167
+in that case. So the only way to scare away the investor from stealing 
+this amount is imprisonment, basically. And I didn't go to prison. I
+
+184
+00:37:33,207 --> 00:37:38,952
+think they are going to go. I'm not sure if the case against them is over 
+yet.
+
+185
+00:37:42,615 --> 00:37:54,484
+All right. So I have now presented to you sort of the economic theory for 
+why certain behavior is considered a crime and why tort law is not
+
+186
+00:37:54,544 --> 00:38:06,408
+sufficient. So this is sort of useful information in order to think 
+about why certain behavior should or should not be a crime. And you could
+
+187
+00:38:06,448 --> 00:38:18,074
+get a question on the exam, should this behavior be a crime or explain 
+using economic theory why insider trading is a crime and not just a civil
+
+188
+00:38:18,114 --> 00:38:25,418
+offense. And you should be able to use similar reasoning to explain why.
+
+189
+00:38:32,005 --> 00:38:32,840
+Any questions?
+
+190
+00:38:49,873 --> 00:39:00,638
+All right, so we have discussed criminal law and tort law as two ways of 
+sort of preventing bad behavior, in our case, fraud.
+
+191
+00:39:05,261 --> 00:39:15,986
+We should also talk about different kinds of punishment that occur that 
+is not sort of through the legal system. So tort law and criminal law,
+
+192
+00:39:16,026 --> 00:39:16,787
+these are like judges
+
+193
+00:39:20,299 --> 00:39:30,846
+saying that you have to pay damages or go to prison or pay a fine. So those 
+are important punishments for doing bad behavior, but there are also
+
+194
+00:39:32,266 --> 00:39:36,349
+other kinds of punishment that we have to take into account when you 
+think about the situation.
+
+195
+00:39:42,613 --> 00:39:47,954
+Reputation is one of them. and perhaps the most important one we're 
+going to think about. So
+
+196
+00:39:52,418 --> 00:40:03,877
+here's an example of a law where you don't need any kind of legal 
+punishment. I think if you drive on the wrong side of the road, I think
+
+197
+00:40:03,917 --> 00:40:15,486
+that is probably a crime or something if you do it. But probably in most 
+cases, it's not necessary in order to give people incentives to drive on
+
+198
+00:40:15,526 --> 00:40:25,095
+the right side of the road. Because if you try driving on this side of the 
+road, you're going to collide into the other cars immediately. So
+
+199
+00:40:25,115 --> 00:40:35,599
+there's sort of an immediate punishment by doing so. You don't need tort 
+law or criminal law to prevent people from doing this. So it's an example
+
+200
+00:40:35,759 --> 00:40:43,282
+of a law that is sort of self-enforcing, and it's sort of like,
+
+201
+00:40:43,302 --> 00:40:53,025
+it's interesting that you can just change the law, it's a piece of paper, 
+and people will start, hopefully, driving on the different side. So it
+
+202
+00:40:53,045 --> 00:40:54,306
+sort of enforces itself.
+
+203
+00:41:01,274 --> 00:41:14,285
+Okay. So can you think about a similar way to make laws against financial 
+fraud self-enforcing or enforcing being enforced by means that is not
+
+204
+00:41:14,505 --> 00:41:19,569
+legal punishment? And we already have I think mentioned
+
+205
+00:41:22,275 --> 00:41:22,636
+one of them.
+
+206
+00:41:25,543 --> 00:41:28,710
+So you can discuss with your neighbors a bit.
+
+207
+00:42:22,854 --> 00:42:28,764
+Okay, so anyone who wants to Tell me what they're thinking about.
+
+208
+00:42:42,108 --> 00:42:52,931
+So it wouldn't be exactly like this. I think this is a very special 
+example. But there could be other ways in which people, even without the
+
+209
+00:42:52,991 --> 00:42:55,792
+legal punishment, will not engage in fraud.
+
+210
+00:43:05,844 --> 00:43:14,968
+It's more difficult to get a new job if you're going to be a fraud. 
+Perfect. So basically, that was what I was after. We already sort of
+
+211
+00:43:15,288 --> 00:43:15,768
+mentioned it
+
+212
+00:43:19,909 --> 00:43:22,110
+last lecture and also earlier today.
+
+213
+00:43:26,152 --> 00:43:32,174
+If you have a reputation of, if it becomes known that you engage in fraud, 
+then people will not do business with you.
+
+214
+00:43:38,361 --> 00:43:53,426
+So there are many ways in which we abide by the law, not just because of the 
+punishment, the legal punishment, but because how people around us
+
+215
+00:43:53,466 --> 00:43:54,167
+will react.
+
+216
+00:43:56,964 --> 00:44:08,352
+to our behavior. So for instance, not paying your loans, it's a civil 
+offense. I mean, if you have a loan and you don't repay, you can sort of,
+
+217
+00:44:08,992 --> 00:44:18,814
+the creditors can seize your assets and so on. So that's one reason, the 
+legal reason why we pay our debts. But there are other reasons as well,
+
+218
+00:44:19,294 --> 00:44:29,237
+which is your credit score. If you don't pay your debts, you're going to 
+get a very bad credit score, and you might be unable to get a loan in the
+
+219
+00:44:29,297 --> 00:44:29,677
+future.
+
+220
+00:44:32,658 --> 00:44:37,360
+And here is what it looks like in Norway, and you see my credit score is 
+very good.
+
+221
+00:44:44,142 --> 00:44:54,430
+And why does this work? It works because all of the banks are 
+communicating with each other. So if I have a loan in one bank and don't
+
+222
+00:44:55,270 --> 00:45:00,452
+pay it, then the banks are going to tell each other. They have a system of 
+sharing
+
+223
+00:45:04,434 --> 00:45:16,760
+this information. And how does this kind of self-enforcement work? 
+Does it work because they actively stop lending to punish you? Probably
+
+224
+00:45:16,820 --> 00:45:17,041
+not.
+
+225
+00:45:20,944 --> 00:45:33,936
+They probably don't lend to you because not paying your debt in the past 
+is sort of predictive of not paying in the future. So it's kind of an
+
+226
+00:45:34,036 --> 00:45:44,081
+information signal, and that's why they sort of have incentive to 
+punish you and actually withhold future loans. So the banks have
+
+227
+00:45:44,141 --> 00:45:49,622
+incentives to punish you and sort of enforce the law in that way.
+
+228
+00:45:52,904 --> 00:46:01,466
+And the key feature that enables this system is this shared information 
+about your credit score.
+
+229
+00:46:02,267 --> 00:46:16,248
+So you have these credit information companies, and interestingly, 
+they look like public companies but they're actually private
+
+230
+00:46:16,429 --> 00:46:23,751
+organizations that are organized by the banks to share this 
+information with each other. And they have incentives to share this
+
+231
+00:46:23,811 --> 00:46:36,916
+information, or they want to know if someone has defaulted on a loan in a 
+different bank. So they created this system to track you. So if you
+
+232
+00:46:36,956 --> 00:46:39,897
+default in one bank, you can't just run to another bank and get a loan.
+
+233
+00:46:48,375 --> 00:46:57,110
+You can think of many similar kinds of mechanisms where you create a 
+public record of your past behavior and it works to give you incentives
+
+234
+00:46:57,170 --> 00:47:07,298
+to comply with to behave in a good way so for instance ratings and for 
+instance airbnb serves the same purpose you you don't scam your
+
+235
+00:47:07,778 --> 00:47:18,046
+customers because you get a bad review and if you get a bad review then 
+people won't come in the future um
+
+236
+00:47:22,792 --> 00:47:37,865
+So in the Wirecard fraud, we already mentioned what the non-legal 
+punishment could be for this, which is that if this gets known, publicly
+
+237
+00:47:37,905 --> 00:47:45,272
+known, then the CEO wouldn't be able to find a job in the future. And 
+importantly, we need it to be sort of publicly known and reported in the
+
+238
+00:47:45,472 --> 00:47:56,019
+news media, not something that is just sort of private information 
+Because when the CEO is going to try to find a new job, then the investors
+
+239
+00:47:56,099 --> 00:48:13,476
+or whatever need to know this information that there was this fraud. 
+Right, we are way past. So let's reconvene four minutes past one so we get
+
+240
+00:48:13,536 --> 00:48:13,917
+a full break.
+
+241
+01:05:23,240 --> 01:05:34,746
+So we discussed these non-legal punishments. I gave the example of 
+credit scores, ratings on Airbnb,
+
+242
+01:05:37,588 --> 01:05:48,994
+and for fraud, specifically, it would be knowing the history of the CEO, 
+if the CEO had engaged in fraud or not in the past.
+
+243
+01:05:52,837 --> 01:06:08,331
+Of course, the problem is that for this to work, you need to know about the 
+fraud. So in the same way as in the Airbnb case, you need to know that there
+
+244
+01:06:08,391 --> 01:06:20,882
+was this scam on Airbnb, and the way you know it is through this rating 
+system. For fraud... you would think of the media making it public and so
+
+245
+01:06:20,982 --> 01:06:34,572
+on. But, of course, it requires the fraud to be detected as well. And in 
+this case, this fraud went on for at least a decade without being
+
+246
+01:06:34,613 --> 01:06:37,415
+detected. So sort of
+
+247
+01:06:41,798 --> 01:06:51,502
+the CEO... Of course, eventually, now we'll have a very hard time 
+finding a job, but over a period of 10 years, they were running the
+
+248
+01:06:51,542 --> 01:06:57,746
+company and got no punishment for the fraud because no one knew about it.
+
+249
+01:07:02,150 --> 01:07:11,916
+So why did the investors continue to lend to Wirecard despite the fraud? 
+Because they didn't know about it. If they had known about the fraud,
+
+250
+01:07:11,936 --> 01:07:17,919
+they would have stopped investing. investing in the company 10 years 
+earlier.
+
+251
+01:07:22,821 --> 01:07:31,184
+So the kind of information is not so automatic as when you default on your 
+loan in this case.
+
+252
+01:07:37,883 --> 01:07:42,566
+firms, they receive credit rating in the same way as humans.
+
+253
+01:07:45,828 --> 01:07:59,956
+So you would maybe expect these credit rating companies to say that 
+don't invest in Wirecard. But actually, the credit rating agencies
+
+254
+01:08:00,016 --> 01:08:13,908
+said that, well, You can trust your money with Wirecard. It's a solid 
+company and so on because, of course, Wirecard always repaid their
+
+255
+01:08:14,068 --> 01:08:23,133
+debts. They didn't default on any debt or anything. Basically, it was 
+kind of a pyramid scheme where they used the new money from the new
+
+256
+01:08:23,153 --> 01:08:34,017
+investors to pay back on the old loans and so on. So even though there 
+wasn't actually a profit in the company, they were able to sort of use the
+
+257
+01:08:34,057 --> 01:08:42,975
+money from the new investors to pay back the loans that they had. So they 
+never defaulted on the loan or anything like that. But, of course,
+
+258
+01:08:43,115 --> 01:08:53,006
+ideally the credit rating agencies should have understood that they 
+were not in a position to pay back those debts because they didn't really
+
+259
+01:08:53,066 --> 01:08:53,286
+have
+
+260
+01:08:56,130 --> 01:08:58,072
+the profits that they claimed.
+
+261
+01:09:01,604 --> 01:09:13,927
+Here is Moody's credit rating in 2019. This was just before, this is like 
+nine years after the fraud started. It was still, I mean, it's not triple
+
+262
+01:09:14,047 --> 01:09:25,109
+A, but still, this is sort of investment grade rating, sort of giving 
+timestamp to the investors to continue investing in it. And the
+
+263
+01:09:25,149 --> 01:09:28,670
+rationale was, well, it reflected the Wirecard's strong market 
+position,
+
+264
+01:09:32,278 --> 01:09:39,984
+sound financial profiles with very high profit margins, strong cash 
+flow generation, and so on.
+
+265
+01:09:49,231 --> 01:09:59,158
+But here is the credit rating after the scandal broke when they had to 
+downgrade to something else.
+
+266
+01:10:04,108 --> 01:10:16,412
+Okay, so how could they make these claims a sound financial profile, 
+very high profit margins, and so on? Well, they read it in the income
+
+267
+01:10:16,452 --> 01:10:30,916
+statement of the company. So the management of the company will sort of 
+say, well, this is our income, these are our revenues, the profits, And
+
+268
+01:10:30,936 --> 01:10:35,337
+you see like the profits were very high, right?
+
+269
+01:10:38,478 --> 01:10:47,221
+But this report is of course written by the management of the company, 
+the very people who committed the fraud. So why did Moody's trust this
+
+270
+01:10:47,261 --> 01:10:47,721
+statement?
+
+271
+01:10:52,582 --> 01:10:58,024
+Well, maybe I'll let you answer. So why would a company like Moody trust 
+this kind of statement?
+
+272
+01:11:19,462 --> 01:11:19,762
+Thank you.
+
+273
+01:11:47,883 --> 01:11:52,445
+So it's a very simple answer why they trust it. I
+
+274
+01:11:56,207 --> 01:11:58,448
+assume at least one of you would know. Yes?
+
+275
+01:12:02,109 --> 01:12:11,534
+Yeah, so the audit, they were audited by Ernst & Young. And
+
+276
+01:12:13,734 --> 01:12:15,515
+so these statements, of course,
+
+277
+01:12:18,534 --> 01:12:27,599
+you can't trust them on their own, but if there is sort of a reputable 
+auditor who have checked the accounts and verified that these profits
+
+278
+01:12:27,719 --> 01:12:40,607
+are correct, then you trust it. So that's why Moody's could sort of just 
+trust his statement because it was audited by Ernst & Young. All right.
+
+279
+01:12:44,456 --> 01:12:50,861
+And here you see the audit opinion of Ernst & Young. Based on the findings 
+of our audit,
+
+280
+01:12:56,665 --> 01:13:03,971
+the statement gives a true and fair view of the net assets, financial 
+position, and results of the operation of the group. So they sort of say
+
+281
+01:13:03,991 --> 01:13:16,859
+like, well, this income statement and the statement of the assets and 
+all of the other statements are correct. And because we trust Ernst &
+
+282
+01:13:16,999 --> 01:13:20,220
+Young, we trust this statement. That's the mechanism.
+
+283
+01:13:27,324 --> 01:13:36,428
+And so, if Ernst & Young had done their job and actually figured out the 
+fraud way back in 2010,
+
+284
+01:13:40,110 --> 01:13:52,033
+Moody's would have given a bad credit score or on the company, investors 
+would not have invested in Wirecard, and they wouldn't have lost their
+
+285
+01:13:52,073 --> 01:14:02,400
+money. And you don't need criminal law or tort law for that to happen. It 
+sort of would
+
+286
+01:14:02,420 --> 01:14:12,507
+happen by the market itself, because people trust Ernst & Young. 
+There's a reputation of Ernst & Young involved here. They make these
+
+287
+01:14:12,547 --> 01:14:23,658
+kind of statements. if they say the numbers can't be trusted, then you 
+don't invest. So there's something... It's not... it's not even only
+
+288
+01:14:23,698 --> 01:14:35,600
+the CEO's future career, it's also that this fraud could never have gone 
+on very long if it has been detected in the very beginning, so there
+
+289
+01:14:35,620 --> 01:14:43,562
+wouldn't have been much to gain from the fraud in the first place. 
+Because if Ernst & Young had done a good job in the audit, they would have
+
+290
+01:14:43,602 --> 01:14:50,583
+seen this going on, that these statements are wrong, they wouldn't have 
+been able to raise money from the investors.
+
+291
+01:14:53,505 --> 01:15:05,297
+So to understand why this fraud goes on, we don't have to only think about 
+the criminal and civil liability of the management, but also about the
+
+292
+01:15:06,097 --> 01:15:10,602
+auditors and why the audit in this case failed.
+
+293
+01:15:20,035 --> 01:15:33,007
+So we are going to talk now about auditing. Why? Well, because first, 
+it's an important topic. Auditing is not a chapter in the book. But
+
+294
+01:15:33,888 --> 01:15:37,251
+thinking about auditing,
+
+295
+01:15:38,112 --> 01:15:45,877
+it's a good case to think about tort law eventually. So we're going to 
+transition into thinking about auditing because it's an important
+
+296
+01:15:45,917 --> 01:15:56,702
+topic and many of you will maybe work in areas related to auditing in the 
+future. So it's sort of an important case. And it's also a nice case to
+
+297
+01:15:56,862 --> 01:16:09,007
+talk about tort law. So we're going to talk about, not today, but 
+probably next week, we're going to talk about the
+
+298
+01:16:09,047 --> 01:16:18,649
+civil liability of auditors. why companies like Ernst & Young, what are 
+the incentives for companies like Ernst & Young to actually do a careful
+
+299
+01:16:18,769 --> 01:16:30,937
+audit? And, well, one of the reasons is that they could be held civil 
+liable for these kinds of frauds, and the investors actually sued Ernst
+
+300
+01:16:30,977 --> 01:16:39,623
+& Young to get back all the money they lost. And I think that lawsuit is 
+going on still.
+
+301
+01:16:44,995 --> 01:16:53,342
+Okay, so auditing is basically to analyze a company's financial 
+records and say if they are right or wrong.
+
+302
+01:16:58,006 --> 01:17:05,892
+We already understood why this is potentially quite important because 
+when investors decide whether to invest in a company, they need to know
+
+303
+01:17:06,692 --> 01:17:12,177
+to be able to trust these financial records to know if this is a solid 
+company to invest in or not.
+
+304
+01:17:15,893 --> 01:17:27,403
+You know, these are the sort of the big four most reputable auditing 
+firms we have. There are, of course, smaller firms as well, but for sort
+
+305
+01:17:27,423 --> 01:17:32,007
+of big companies, these are the typical auditors, you see.
+
+306
+01:17:36,391 --> 01:17:48,657
+So why do firms hire an auditor? First, because it's mandatory. If 
+you're a publicly listed company, you have to be audited. But there's a
+
+307
+01:17:48,737 --> 01:17:59,644
+separate reason, which is why companies probably would have done it 
+anyway, is that if they do it, so the investors can increase the trust in
+
+308
+01:17:59,664 --> 01:18:03,727
+the statements that they make.
+
+309
+01:18:04,568 --> 01:18:16,247
+So think about this guy trying to sell you a used car, saying that, well, 
+the car is like new, Do you trust this guy? Probably not. So he has a
+
+310
+01:18:16,327 --> 01:18:33,152
+problem. How can he make you trust him? And what he does is he reaches out 
+to some third-party reputable institution. This is from... This is not
+
+311
+01:18:33,172 --> 01:18:45,597
+from Norway, but we had something similar in Norway where you can get a 
+certification that the statements about this car is correct. And then
+
+312
+01:18:45,617 --> 01:18:57,382
+the guy can just show you this report by an independent agent that you 
+trust, and you know, like, okay, actually, it's as new, as good as new.
+
+313
+01:18:58,042 --> 01:18:59,243
+And he can sell you the car.
+
+314
+01:19:02,276 --> 01:19:14,645
+So same thing about managers of companies seeking investors. They can 
+sort of try to tell you it's such a great company that they might not trust
+
+315
+01:19:14,685 --> 01:19:27,195
+you. How do you make them trust you? You get some external reputable 
+third-party agent to certify that your statements are true. And that's
+
+316
+01:19:30,494 --> 01:19:34,077
+and you reach out to, say, one of the big four.
+
+317
+01:19:39,040 --> 01:19:47,966
+So there are reasons. So auditing exists not only because it's mandated 
+in many cases, but also because the companies themselves have
+
+318
+01:19:47,986 --> 01:19:53,510
+incentives to hire them, because otherwise their statements would not 
+be credible.
+
+319
+01:19:58,251 --> 01:20:08,110
+Why would auditors be independent This is sort of the big question and 
+sort of the big question that the Wirecard scandal and similar scandals
+
+320
+01:20:08,370 --> 01:20:19,494
+they raise. Because Ernst & Young was paid by Wirecard to do the audit. 
+And you would think if they care about their future business
+
+321
+01:20:19,534 --> 01:20:20,755
+opportunities, they would
+
+322
+01:20:23,456 --> 01:20:34,634
+approve of their accounts. Otherwise, they will lose the possibility 
+to do business with Wirecard in the future. So auditors, they are sort of
+
+323
+01:20:35,215 --> 01:20:44,987
+third-party independent, but they are paid for by the very company that 
+they audit. So you can see the potential conflict of interest that this
+
+324
+01:20:45,027 --> 01:20:45,207
+gives.
+
+325
+01:20:50,728 --> 01:21:01,534
+So this brings me to the story of the big five. So actually there were five 
+big auditing companies until 2002. The last one was Arthur Andersen.
+
+326
+01:21:04,076 --> 01:21:18,962
+And Arthur Andersen was the auditor of the books of Enron, which is sort 
+of the biggest fraud in history. Wirecard is the biggest European one,
+
+327
+01:21:18,982 --> 01:21:26,452
+but this is sort of the biggest in history. This is in the U.S. And sort of 
+it was...
+
+328
+01:21:33,617 --> 01:21:43,463
+well known at that point in time that Arthur Andersen had also a lot of 
+consulting going on and sort of they had, they were auditing Enron but
+
+329
+01:21:43,504 --> 01:21:52,509
+also providing consulting services for Enron so they probably had very 
+good reasons to keep a good relationship with the company because they
+
+330
+01:21:52,549 --> 01:21:53,790
+earned so much from it.
+
+331
+01:21:59,454 --> 01:22:00,975
+Okay, so assume that
+
+332
+01:22:04,718 --> 01:22:06,359
+this kind of activity was legal.
+
+333
+01:22:10,700 --> 01:22:19,024
+You have this business model, you're going to give unqualified audits 
+to Enron as long as you continue to get these consulting contracts.
+
+334
+01:22:25,633 --> 01:22:36,382
+would this be a good business strategy? So assume, of course, it's not 
+legal, but if it was legal, would it be a good idea to behave like this as an
+
+335
+01:22:36,462 --> 01:22:41,427
+auditor? You can discuss with your neighbors before you answer.
+
+336
+01:23:03,659 --> 01:23:03,999
+Thank you.
+
+337
+01:23:27,443 --> 01:23:27,843
+Thank you.
+
+338
+01:24:09,326 --> 01:24:16,192
+Okay, can anyone give me an argument for why this would be a good idea or 
+would not be a good idea?
+
+339
+01:24:33,196 --> 01:24:46,019
+Great. And
+
+340
+01:24:46,040 --> 01:24:49,420
+it would only work to a certain point because of what? Reputation, 
+because it would be preferable to choose someone else. Even though it's
+
+341
+01:24:50,401 --> 01:24:51,181
+legal, it would be
+
+342
+01:24:54,582 --> 01:24:58,863
+more beneficial.
+
+343
+01:25:00,569 --> 01:25:10,272
+Excellent. So the problem with this strategy is that Arthur Andersen 
+would tear down the reputation over time. So remember that sort of the
+
+344
+01:25:10,372 --> 01:25:21,755
+value of the auditor is to be this third party independent auditor. By 
+engaging in this strategy, the auditor is breaking down that
+
+345
+01:25:21,835 --> 01:25:31,997
+reputation and if this this would become known in the market, then 
+people would sort of say, well, it was audited by Arthur Anderson. Well,
+
+346
+01:25:32,697 --> 01:25:44,183
+then that doesn't mean anything because they know they got this 
+unqualified audit just because they're paying for the consultant
+
+347
+01:25:44,223 --> 01:25:56,310
+services. So they wouldn't trust the accounts. I mean, having Arthur 
+Anderson signing their accounts wouldn't give any credibility
+
+348
+01:25:56,590 --> 01:26:08,220
+anymore. So you see, even though this kind of behavior would be legal, 
+auditing firms have incentives to abstain from it to preserve their
+
+349
+01:26:08,280 --> 01:26:08,820
+reputation.
+
+350
+01:26:13,041 --> 01:26:24,108
+So again, this is sort of a non-legal punishment for breaking the law. So 
+this is illegal, but there's also sort of market incentives for
+
+351
+01:26:24,449 --> 01:26:36,457
+auditing companies to not do this, even though they could gain a lot in 
+the short term. But once this is revealed, then they will be out of
+
+352
+01:26:36,477 --> 01:26:47,315
+business. And Arthur Anderson was basically unable to recover after 
+this Enron scandal. So that's why there's only big four now.
+
+353
+01:26:53,130 --> 01:27:02,598
+But in the beginning, Arthur Andersen was extremely independent and 
+sort of this is like when this company was created and how we sort of made
+
+354
+01:27:02,638 --> 01:27:13,467
+it into the big five was sort of a story of being extremely independent. 
+So there's this story. This guy actually has like Norwegian ancestry or
+
+355
+01:27:13,547 --> 01:27:14,728
+is coming from Norway or something.
+
+356
+01:27:19,352 --> 01:27:32,256
+So he sort of didn't, was asked to sort of sign off these accounts by this 
+railroad company or else face loss of a major client and he refused to
+
+357
+01:27:32,316 --> 01:27:37,318
+sign off on these accounts because of the flaws.
+
+358
+01:27:40,880 --> 01:27:52,507
+And probably behavior like this enabled Arthur Andersen to sort of 
+become one of the trusted auditors, right? even though in the short term
+
+359
+01:27:52,547 --> 01:27:55,608
+this looks like very bad because he lost his major client.
+
+360
+01:28:00,370 --> 01:28:11,776
+All right. But what we're going to think about now are the legal 
+incentives to be independent. And auditors, they face both criminal
+
+361
+01:28:11,916 --> 01:28:14,577
+and civil liability if they don't behave.
+
+362
+01:28:18,278 --> 01:28:32,205
+So as I said, the investors of Wirecard is suing Ernst & Young for, I don't 
+know, billions of euros for this scandal.
+
+363
+01:28:37,507 --> 01:28:48,568
+There's also... exceptionally criminal liability of auditors. In 
+Norway, it doesn't happen a lot, but sometimes.
+
+364
+01:28:54,791 --> 01:29:08,434
+None of us remember this scandal, but this is the biggest fraud in 
+Norway. And KPMG had to pay 656 million Norwegian kroner. So it's a huge
+
+365
+01:29:08,534 --> 01:29:08,854
+fine.
+
+366
+01:29:12,616 --> 01:29:24,123
+It's not a fine, it's damages to the creditors because they signed off 
+this book and it was a fraud and they had to pay the consequences. They
+
+367
+01:29:24,163 --> 01:29:38,327
+hadn't done their job. And the auditor had to go to prison. I'm not sure if 
+this is... was actual prison or conditional prison. All
+
+368
+01:29:44,853 --> 01:29:45,093
+right.
+
+369
+01:29:48,276 --> 01:29:54,861
+Okay,
+
+370
+01:29:54,881 --> 01:29:56,142
+there should be a question here.
+
+371
+01:30:03,790 --> 01:30:04,490
+I want you to
+
+372
+01:30:07,872 --> 01:30:19,938
+talk together and think about how would you, as an auditor, verify this 
+statement. We're going to go deep into auditing and what is a good audit
+
+373
+01:30:21,139 --> 01:30:30,863
+and what is a sufficiently detailed audit, when should you be liable, 
+when should you not be liable. But first, let's try to put ourselves in
+
+374
+01:30:30,883 --> 01:30:43,188
+the shoes of the auditor and think about, well, what could the auditors 
+have done in order to discover this fraud before it took so long? So what
+
+375
+01:30:43,288 --> 01:30:54,472
+kind of things could you do as an auditor to discover that these numbers 
+are fake? So talk to your neighbors, and then we're going to discuss
+
+376
+01:30:54,492 --> 01:30:54,792
+together.
+
+377
+01:31:02,067 --> 01:31:02,548
+Thank you.
+
+378
+01:31:19,943 --> 01:31:20,503
+Thank you.
+
+379
+01:32:02,140 --> 01:32:04,641
+All right, so any ideas?
+
+380
+01:32:10,925 --> 01:32:12,086
+What would you do in practice?
+
+381
+01:32:15,628 --> 01:32:28,730
+I'm not an auditor, so I don't know all the tricks in the book, but I wanted 
+you to sort of think about how this can be done in practice and discuss
+
+382
+01:32:28,750 --> 01:32:29,270
+some ideas.
+
+383
+01:32:40,536 --> 01:32:47,800
+There must be a way of verifying this. Otherwise, there's no point in 
+having an auditor if you can't verify these statements.
+
+384
+01:33:10,103 --> 01:33:19,176
+So the key thing you want to know is this. I mean, this is the most 
+important number, like final number. Are these profits real or not?
+
+385
+01:33:46,544 --> 01:33:58,075
+I guess you would have to check systems that are large enough to be 
+relevant and to check if they are valid or where that money comes from.
+
+386
+01:33:58,856 --> 01:34:06,643
+What would constitute as revenue? Would it be, could be like fraudulent
+
+387
+01:34:10,026 --> 01:34:11,647
+bookkeeping? You know, we could...
+
+388
+01:34:21,792 --> 01:34:34,361
+Good. And how do you... So say you have... You say that you... So in this 
+case, a lot of the income is coming from... They were selling this
+
+389
+01:34:34,521 --> 01:34:48,130
+digital payment, and they had operations in different countries, and 
+they would say, like, we sold... this amount in, whatever, Vietnam.
+
+390
+01:34:50,451 --> 01:34:57,833
+That would be sort of like one, I mean, part of the revenues here.
+
+391
+01:35:06,816 --> 01:35:15,321
+I don't know all these terms here. How would you verify a number like that 
+in practice? Yes.
+
+392
+01:35:18,603 --> 01:35:35,735
+Great. So that would be... that you can sort of like see, you can ask to see 
+in the bank of Wirecard to see that this money actually came in or not. So
+
+393
+01:35:35,755 --> 01:35:46,701
+they say they have this amount of revenue in Vietnam and then you can see 
+like, okay, do you have this amount of money going into the Wirecard bank
+
+394
+01:35:46,741 --> 01:35:54,145
+account, for instance. I'm not sure if this is what you have in mind. 
+Yeah. Okay.
+
+395
+01:35:57,245 --> 01:36:07,516
+This would be one way of doing it. You could think about more detailed 
+ways of doing it. You can try to chase down individual customers and see
+
+396
+01:36:07,556 --> 01:36:08,217
+that they exist.
+
+397
+01:36:11,981 --> 01:36:13,703
+Any more ideas? Yes.
+
+398
+01:36:26,610 --> 01:36:28,612
+There's a simpler way of doing it
+
+399
+01:36:31,916 --> 01:36:35,120
+than verifying each transaction, actually.
+
+400
+01:36:40,393 --> 01:36:50,835
+But of course, knowing where the fraud, how to discover the fraud is like 
+easy for me who know where it was discovered. The fraud could take many
+
+401
+01:36:50,895 --> 01:36:55,276
+different ways and it could be hidden in a much better way than it was 
+here.
+
+402
+01:36:59,456 --> 01:37:01,457
+Any final ideas?
+
+403
+01:37:08,218 --> 01:37:18,442
+So the idea is that well, if it's really so profitable, as they claim, 
+they must have a lot of assets somewhere. So you can, instead of
+
+404
+01:37:18,502 --> 01:37:27,929
+verifying each transaction and trying to check if each of the customers 
+are real, you can just ask them, well, where are your profits? You must
+
+405
+01:37:27,989 --> 01:37:38,698
+have this pile of cash somewhere. And basically, that's the asset 
+statement. And they say, well, most of their assets are in cash
+
+406
+01:37:38,718 --> 01:37:47,086
+somewhere. This is this part, cash or cash equivalents. And you can sort 
+of like
+
+407
+01:37:49,649 --> 01:37:56,075
+ask them, well, where is this cash? Of course, it should be here. And the 
+cash was in certain bags.
+
+408
+01:37:59,275 --> 01:38:09,999
+Of course, you have to think about the liabilities as well. And you can 
+send a letter to that bank and ask for them to verify that this money is
+
+409
+01:38:10,059 --> 01:38:25,708
+actually there in the name of Wirecard. And in the case of Wirecard, they 
+claim that they had 1 billion euros in this bank in Singapore. Ernst &
+
+410
+01:38:25,748 --> 01:38:30,429
+Young actually never directly verified that amount, and it was not 
+there.
+
+411
+01:38:33,930 --> 01:38:43,492
+There are more instances where this was. I think it was not only in that 
+bank, but probably other banks as well, where they claimed to have a lot
+
+412
+01:38:43,512 --> 01:38:58,273
+of money, but they didn't have it. And Ernst & Young sort of tried to check 
+with the bank, but they didn't actually do it. So themselves, they just
+
+413
+01:38:58,313 --> 01:39:08,275
+got some screenshots actually from Wirecard itself and some other 
+third party. They actually didn't go directly to the bank and get that
+
+414
+01:39:09,275 --> 01:39:09,835
+verification.
+
+415
+01:39:12,916 --> 01:39:19,578
+So they could have... Of course, very easy to say in hindsight that they 
+should have checked this more carefully.
+
+416
+01:39:25,525 --> 01:39:28,888
+And of course, they could say that
+
+417
+01:39:32,356 --> 01:39:39,961
+An auditor could have a defense like this because when you do an audit, 
+you only say that you're reasonably sure that the statements are
+
+418
+01:39:40,021 --> 01:39:50,429
+correct. You don't say they are correct, and you're actually only 
+liable if you're doing a very bad audit, basically. So they could say,
+
+419
+01:39:50,489 --> 01:40:00,192
+well, we did a careful audit. We verified the random sample of bank 
+accounts, just we didn't check this specifically. We did a good job, but
+
+420
+01:40:00,272 --> 01:40:04,693
+once in a while, there's a fraud we cannot detect, but we shouldn't be 
+liable for this.
+
+421
+01:40:07,754 --> 01:40:12,175
+So they could put up a defense like this, and this is what they're doing in 
+the court case.
+
+422
+01:40:17,294 --> 01:40:31,982
+This brings us to the question about what is a good enough audit? When can 
+they claim that they were doing a good enough audit and just by chance it
+
+423
+01:40:32,022 --> 01:40:35,484
+happened to be a fraud and this happens once in a while?
+
+424
+01:40:38,505 --> 01:40:48,642
+Or is it actually a bad audit and they should be held liable? To answer 
+that question, we need to think about how careful should you be as an
+
+425
+01:40:48,742 --> 01:41:00,605
+auditor. So think about this case with these very simple numbers. This 
+is not the correct numbers, but assume that they had this $1.5 billion in
+
+426
+01:41:00,645 --> 01:41:13,802
+cash, and it spread across 1,000 bank accounts. How many of the bank 
+accounts should the auditor check? Just based on your gut feeling, how
+
+427
+01:41:13,822 --> 01:41:25,090
+many do you think they should check? You don't have the complete 
+mathematical assumptions to derive this mathematically, but just
+
+428
+01:41:25,130 --> 01:41:30,574
+based on your gut feeling, how many do you think they should check? Talk 
+to your neighbor. Okay.
+
+429
+01:41:35,694 --> 01:41:36,355
+Thank you.
+
+430
+01:41:52,698 --> 01:41:52,959
+Thank you.
+
+431
+01:42:10,596 --> 01:42:10,876
+Thank you.
+
+432
+01:42:29,643 --> 01:42:29,943
+Thank you.
+
+433
+01:43:23,971 --> 01:43:29,354
+Okay, so let's use the last one and a half minute to sort of talk about it 
+together. Of course,
+
+434
+01:43:32,832 --> 01:43:46,275
+which number you put might depend on some assumptions that I didn't put 
+here. So what, instead of asking you for the exact number, what are some
+
+435
+01:43:46,355 --> 01:43:52,676
+factors that will sort of lead us to ask auditors to check more or less? 
+Yes?
+
+436
+01:43:56,716 --> 01:44:05,418
+Excellent. So the cost, so one... that would be important to answer this 
+question is how costly is it to check? Is it very cheap to check? Then you
+
+437
+01:44:05,438 --> 01:44:14,586
+should check everyone, like all of their accounts. So that's something 
+that I didn't put here, and it's going to be important. Other factors
+
+438
+01:44:14,626 --> 01:44:16,827
+that would matter for your answer that
+
+439
+01:44:20,050 --> 01:44:20,690
+you can think about? Yes?
+
+440
+01:44:45,296 --> 01:44:52,964
+Great. Yes. So it depends on how many you think are missing. So it's 
+spread equally.
+

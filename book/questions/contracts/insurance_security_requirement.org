@@ -1,0 +1,41 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq9
+#+begin_examquestion
+#+EXAM_TITLE: Insurance Security Requirement
+#+PROPERTY: chapter 15
+#+PROPERTY: source Norwegian course materials, innbo.org Q3
+#+PROPERTY: points 25
+
+*TryggBolig AS* offers home contents insurance to private individuals. In recent years, more customers have chosen to go without insurance, while the number of large claim payouts has increased. The industry also reports a growing incidence of insurance fraud, particularly involving alleged thefts and fire damage.
+
+TryggBolig AS is considering introducing a clause in the insurance contract requiring all customers to install an FG-approved security lock at a cost of at least NOK 7,000. Installation will in many cases require replacing the door. Which factors determine whether TryggBolig should include such a clause? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The key issue is whether a mandatory FG-approved lock (including frequent door replacement) reduces expected theft-related payouts and fraud-related losses by more than it increases real resource costs for customers and the insurer. Strong answers identify how the clause changes customers’ precaution incentives and who is most affected (high-value households and high-theft locations versus low-risk customers), because heterogeneity determines whether a uniform requirement is efficient or instead drives desirable customers out of the pool. Good answers also recognize that the clause only works if installation is cheaply verifiable and enforceable in underwriting and claims handling.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and Moral hazard.
+
+*Object and counterfactual*
+TryggBolig is considering adding a contract clause requiring every policyholder to install an FG-approved security lock costing at least NOK 7,000, often requiring door replacement. The relevant counterfactual is the current contract without this mandatory minimum-security requirement (customers choose their own level of home security).
+
+*Incentives and behavioral responses*
+The clause forces higher precaution. If customers otherwise underinvest in security because they do not bear the full expected cost of theft (the insurer pays), the clause can reduce a moral-hazard problem by imposing a minimum standard. The main behavioral channel is a reduced probability of theft, and potentially fewer “easy” fraudulent theft and fire claims if stronger security makes staged losses harder to carry out or easier to dispute.
+However, a uniform NOK 7,000+ requirement also changes who buys insurance: some low-risk customers (or customers with low insured value) may drop coverage because the up-front cost exceeds their expected benefit from reduced theft risk, worsening the insurer’s pool and reducing risk-sharing for those customers.
+
+*Real costs and benefits*
+- *Precaution/compliance costs (real resource costs):* Customers spend at least NOK 7,000 on the lock and, in many cases, additional resources on replacing the door and installation time/hassle. This is the main cost and varies across homes (some need a full door change, others do not).
+- *Reduced expected harm from theft (real resource benefit):* If the lock materially lowers the probability of theft, real losses from theft (stolen goods, damage to the home, disruption) fall. This is larger when households have higher at-risk value and face higher baseline theft risk.
+- *Reduced resources spent on fraud and disputes (real resource benefit):* If fraud is less frequent or easier to detect, fewer resources are wasted on investigations, claims processing, and contested cases (and fewer real losses from deliberately caused fires/thefts).
+- *Administrative and monitoring costs (real resource cost):* The insurer may need procedures to check compliance (documentation, inspections, handling exemptions), which consumes resources.
+
+A simple way to discipline the comparison is expected-value reasoning. The clause is socially attractive for a given household when the expected reduction in theft-related losses exceeds the real compliance and administration cost. For example, if the baseline theft probability is \(p=0.04\) and the lock reduces it to \(p=0.01\), the probability drop is 0.03. If the relevant at-risk value (expected loss conditional on theft) is NOK 300,000, the expected reduction in loss is \(0.03 \times 300{,}000 = 9{,}000\), which can justify a NOK 7,000 lock (and even some monitoring cost). But if the at-risk value is NOK 100,000, the expected reduction is only \(0.03 \times 100{,}000 = 3{,}000\), so a universal requirement would be inefficient for that customer type.
+(Any premium reduction or shifted payouts are transfers between insurer and customer and are not counted as real costs/benefits, though they matter for incentives to buy insurance and comply.)
+
+*Verifiability and enforcement*
+The clause only changes behavior if compliance is verifiable and can be enforced in practice. If TryggBolig cannot cheaply verify installation (or whether the lock is actually used), customers may not comply while still being covered, so the intended reduction in theft risk and fraud will not occur. Conversely, if FG-approval and documented installation provide clear proof, the insurer can condition coverage/claims on compliance, raising the effective probability \(p\) that non-compliance is detected and sanctioned (e.g., by reduced payout), which strengthens deterrence but can increase monitoring and dispute costs.
+
+*Conditional conclusion*
+TryggBolig should include the clause if, for the relevant customers, the reduction in expected theft and fraud-related losses is larger than the real resource costs of installation/door replacement plus the insurer’s added verification costs. The conclusion is therefore likely to depend on (i) how much the lock reduces the probability of theft and fraudulent claims, and (ii) the level of at-risk value in the home. If risk and value are very heterogeneous, a uniform clause for all customers is less likely to be efficient than a targeted requirement focused on high-risk locations or high insured values. Otherwise the clause may drive low-risk/low-value customers out of the pool while forcing them to buy precautions whose expected benefit is below NOK 7,000.
+#+end_examplesolution
+#+end_examquestion

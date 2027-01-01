@@ -1,0 +1,430 @@
+#+TITLE: Practice Exam — Solution Example
+#+DATE: 
+#+AUTHOR: Henrik Sigstad
+#+LATEX_header: \usepackage[margin=1.25in]{geometry}
+#+LATEX_header: \setcounter{secnumdepth}{0}
+#+OPTIONS: H:3
+
+* General Guidelines
+
+There are many potential answers to these questions and the candidates
+should be graded based on the extent to which they demonstrate that
+they have understood the course material. The students have received
+the following guidelines for answering the exam:
+
+\begin{quote}
+
+  It is your task to demonstrate that you have understood the course
+  material. Answer the questions in a way that demonstrates your
+  understanding:
+
+
+
+\begin{enumerate}
+\item Use concrete examples related to the question. (If your examples
+   are connected to the specific case discussed in the question, you
+   show that you are not just rephrasing material from the slides or
+   from the book, but that you have \emph{understood} it).
+\item It is a good idea to use concrete numerical examples to make your
+     points
+\item Explicitly use the theory discussed in the course in your
+     answers. For example, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+\item Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+\item Do not quote directly from the book or from the slides, but use
+   your own words. If you need to cite from the book or the slides
+   make sure this is properly cited. For example, "The criminal
+   maximizes the net benefits of the crime" (course book, Chapter 11).
+\end{enumerate}
+
+\end{quote}
+
+* Question 1
+
+A waste management company based in a Norwegian municipality is
+accused of illegally dumping hazardous waste in the environment,
+potentially negatively affecting the health of the local
+population. The municipality considers suing the company to obtain
+compensation for the damages.
+
+
+Which factors determine the socially optimal amount that the waste
+management company should spend on seeking to avoid environmental
+damage? Use economic theory and give concrete examples.
+
+** Example answer  
+
+One interpretation of "socially optimal" is that it maximizes total
+surplus. Under this criterion, the waste
+management company should engage in a measure to avoid environmental
+damage if the cost of the measure is lower than the benefit in terms
+of reduced environmental damage. For instance, assume the company can
+use a new technology to store waste containing mercury that decreases
+the probability that mercury enters the local population's drinking
+water with 0.01%. If the cost of a mercury leakage, measured in
+monetary terms, is NOK 1 billion, this technology should be adopted as
+long as it costs less than NOK 100,000. Reason: The benefit of the
+technology is $0.01\% \times 1,000,000,000 = 100,000$. As long as the
+cost of the technology is lower than this benefit, it is a
+net gain in total surplus to adopt the technology. The company should
+increase its spending on avoiding environmental damage as long as
+there are ways to spend that generates a benefit (in terms of reduced
+environmental damage) that is higher than the cost. The company should
+spend more if
+
+- There are many ways to reduce environmental damage at a relatively low cost
+- The consequences of environmental damage is large
+
+# The company should for instance spend more on avoiding spills of very
+# dangerous waste compared to avoiding spills of less dangerous waste
+# (provided that it is equally cheap to prevent the two types of
+# spills).
+
+
+* Question 2
+
+Discuss the extent to which tort law gives the company incentives to
+spend the optimal amount on avoiding environmental damage. In
+particular, which liability rule---strict liability or a negligence
+rule---might be preferable in this case? Discuss using economic theory
+and give concrete examples. Feel free to ignore complications that
+arise from the legal process (legal fees, settlement bargaining, etc)
+in this question.
+# - when? how to deal with the problem? One solution is negligence is better?
+
+
+** Example answer  
+
+First, consider the case of strict liability and perfect
+compensation. The waste management company is held liable for any
+environmental damage it causes and must compensate the victims
+perfectly for the harm they suffer. Going back to the example in the
+answer to Question 1, the company will have to pay NOK 1 billion in
+damages to the local population after a mercury spill.  By investing
+in the technology, the company can reduce the probability of paying
+this amount in damages by 0.01%. The benefit for the company is thus
+$0.01\% \times 1,000,000,000 = 100,000$. The company has incentives to
+invest in the technology if it costs less then 100,000. This is
+exactly the rule that we found was socially optimal in
+Question 1. Strict liability thus gives the company incentives to
+spend the optimal amount on avoiding environmental damage in this
+example. When the company can go bankrupt this conclusion changes (see
+Question 4).
+
+Under a negligence rule, the company has to pay damages only if it was
+found to be "negligent" by a judge. Assume the judge finds the company
+negligent it has refrained from investing in technology that would
+have been socially optimal (based on total
+surplus). Under such a negligence rule the company will also have
+incentives to spend the optimal amount on avoiding environmental
+damage.
+
+There are some differences between strict liability and a negligence rule, however:
+
+1. Strict liability does not give the population incentives to try to
+   avoid environmental damage. They could, for instance, recklessly
+   drink untreated water, knowing that they will get a large sum of
+   money from the company if they get sick. Under a negligence rule,
+   the company will not have to pay damages (because the company will
+   not have incentives to be negligent and will thus not be found to
+   be negligent by the judge). The population will bear all the costs
+   from the environmental damage, and thus has incentives to avoid
+   environmental damage. For most kinds of environmental damage,
+   however, the fact that the population does not face incentives to
+   reduce environmental damage due to the company's hazardous waste
+   seems less relevant. For example, it is not clear what the local
+   population can do to reduce the likelihood of mercury killing the
+   local fish stock.
+2. A difference in who pays for accidents. Under a negligence rule,
+   the local population ends up paying the costs of environmental
+   damage (assuming that the company is not negligent). Under strict
+   liability, on the other hand, the company pays the costs of
+   environmental damage. From an inequality perspective it is thus
+   likely better with a strict liability rule.
+3. Ease of enforcement and legal uncertainty. A negligence rule is
+   harder and more complicated to enforce since it requires the judge
+   to determine whether the company was negligent or not. Lawsuits
+   involving negligence are thus likely costlier. Also, different
+   judges might have different views on what is negligent, causing
+   legal uncertainty. Finally, judges might be too strict or too
+   lenient when determining what is considered negligent. These
+   factors might mean that a negligence rule is less efficient than
+   strict liability. Strict liability is much easier to implement and
+   understand.
+
+Bullet point 1 contains an, in my opinion, relatively weak argument in
+favor of a negligence rule. (Weak, because in most cases the
+population can not do much do reduce the environmental damage due to
+the company's hazardous waste). Bullet points 2 and 3 both point in
+favor of a strict liability rule. Overall, strict liability seems to
+be preferable. (The student's conclusion here does not matter for the
+grade, only the arguments matter).
+
+* Question 3
+
+Which factors influence whether the firm has incentives to seek to
+avoid environmental damage? List as many factors as possible,
+including those you have already mentioned in the previous
+questions. Briefly explain how each factor influences the incentives
+and why. Use economic theory and give concrete examples.
+  
+
+** Example answer  
+  
+We can distinguish between legal and non-legal incentives. The company
+might have non-legal incentives to avoid environmental damage if their
+customers care about their ability to handle the hazardous waste. For
+instance, if the municipality is one of their customers, the
+municipality might want to give the contract to another firms if it
+becomes known that the company is reckless in its handling of the
+waste in a way that negatively affects the local population. This kind
+of reputational concern would be stronger if it is easy for the
+municipality to monitor the company's past behavior. If the company
+can dump hazardous waste over many years without being discovered, the
+reputational incentives of the company might be weak.
+
+For legal incentives, we can distinguish between civil liability (tort
+law) and criminal liability. For tort law, we saw in Question 2 that
+both strict liability and a negligence rule can give the company
+efficient incentives to reduce environmental damage. That analysis
+implicitly assumed that (1) environmental damage is always detected
+and correctly attributed to the firm, (2) the victims have incentives
+to sue the company, (3) there were no legal costs, (4) there is always
+sufficient evidence for the judge to decide the case without errors,
+and (5) there is no delay in judicial decisions. All of these
+assumptions might fail. If any of the assumptions fail, the company
+might have weaker incentives than optimal to avoid environmental
+damage. I will analyze each factor in turn.
+
+For (1), assume the environmental damage is detected in only 50% of
+cases and there is a strict liability rule. By buying the new
+technology, the firm can reduce the chances of paying NOK 1 billion in
+damages by $0.01\% \times 50\% = 0.005\%$. The firm will then use the
+new technology if it costs less then $0.005\% \times 1,000,000,000 =
+50,000$. If the technology costs between 50,000 and 100,000, it is
+socially optimal to use the new technology, but the firm will decide
+not to use it.
+
+For (2) and (3), victims might not sue the company if they do not have a 100%
+probability of winning and they are risk averse or there are
+substantial legal costs. This problem might be severe if there are
+many victims each suffering a little. For instance, if 100,000
+individuals suffered NOK 10,000 each in medical expenses and health
+deterioration and a lawsuit costs NOK 40,000, it only makes sense to
+enter with a lawsuit if the probability of winning is larger than 80%
+(assuming the loser pays the legal fees, the value of the lawsuit is
+$0.8 \times 10,000 - 0.2 \times 40,000 = 0$ when the probability of
+winning is 80%). This problem can be overcome if the victims are able
+to coordinate and organize a joint lawsuit (saving legal expenses).
+
+For (4), if the judge acquits the company due to lack of evidence this
+has the same effect of the environmental damage being detected at a
+lower rate. The likelihood of paying damages is decreased and the
+company has too weak incentives to invest in new technology. Judicial
+errors also has the effect of scaring victims from suing (since they
+risk having to pay the legal costs).
+
+For (5), if lawsuits take four years and victims are impatient (they
+prefer to get money now instead of waiting four years), the company
+might get away with settling at a low value. For example, assume that
+receiving NOK 1 billion (with interests) in four years is equivalent
+to receiving NOK 500 million now for the victims. Then the victims are
+willing to accept any settlement above NOK 500 million. Assume the
+company is indifferent between paying NOK 1 billion (with interests)
+in four years and paying NOK 1 billion now. If settlements are
+determined by Nash bargaining, the parties will settle at NOK 750
+million. The company then will have too weak incentives to invest in
+the technology: It will invest in the technology if it costs less than
+$0.1\% \times 750,000,000 = 75,000$. If the technology costs between
+75,000 and 100,000, the company will not invest in the technology,
+even though it is efficient to adopt it. A similar effect
+happens if the company prefers to delay payment (e.g., paying NOK 1
+billion in four years is equivalent to paying NOK 500 million today
+for the company).
+
+Owners and directors of the company might be held liable for
+environmental damage in criminal cases. Assume the CEO can personally
+gain NOK 1 million (either from bonuses from the company or from
+corruption) by dumping hazardous waste in a place that could
+potentially contaminate the drinking water. Assume the probability of
+being caught is 10%. The CEO (assuming she is risk neutral) has
+incentives to engage in the crime as long as the punishment is below
+NOK 10 million (measured in monetary terms). If the CEO is unable to
+pay NOK 10 million in a fine, imprisonment must be used to give her
+sufficient incentives. Criminal punishment is more likely to work if
+(i) the probability of detection is high, (ii) the profit from the
+crime is low, and (iii) the punishment is high. Criminal and civil
+liability might reinforce each other: For instance, the CEO is
+unlikely to get a bonus from the company by dumping hazardous waste in
+a place that could contaminate drinking water if that exposes the
+company to the risk of paying very large sums in damages.
+
+* Question 4
+
+Assume the company can file for bankruptcy. How does this influence
+the company's incentives to avoid environmental damage? Explain using
+economic theory.
+  
+** Example answer  
+
+Assume the company only has NOK 10 million in net assets. If asked to
+pay more than NOK 10 million in damages, the company can declare
+itself insolvent and file for bankruptcy. The company will thus never
+pay NOK 1 billion in damages, only NOK 10 million, for a mercury
+spill. For the company, investing in the new technology leads to a
+benefit of $0.1\% \times 10,000,000 = 10,000$ (a 0.1% reduction in the
+probability of paying NOK 10 million). The company will thus only
+invest in the technology if it costs less than 10,000. The company has
+too weak incentives to avoid environmental damage. This problem is more
+severe if the company is low on net assets and the potential
+environmental damage is large. In fact, the company has incentives to
+intentionally decrease its net assets (by distributing a lot of
+dividends to shareholders) to escape liability for environmental
+damage.
+
+* More practice questions related to the same case
+
+** Question 1
+
+Assume there is strict liability and perfect compensation---the judge
+orders the company to fully compensate the victims of the
+environmental damage, irrespective of whether the company was
+negligent or not. How does the cost of a lawsuit influence the
+company's incentives to seek to avoid environmental damage?
+  
+*** Example answer  
+
+Assume the cost of the lawsuit is NOK 10 million payed by the loser of
+the lawsuit. Assume the victims have a 90% probability of winning in
+court. The legal costs then make it less attractive to sue: Victims
+might be scared by the 10% probability of having to pay NOK 10
+million. If victims are risk neutral, they still prefer to sue,
+however: Suing gives $0.9 \times 1,000,000,000 - 0.1 \times 10,000,000
+> 0$. As discussed in the answer to Question 3, if there are many
+victims each having to enter with separate lawsuits it might be that
+no individual victim has sufficient incentives to sue. Also, victims
+might be risk averse. Thus legal costs could deter victims from suing
+and thus reducing the company's incentives to seek to avoid
+environmental damage.
+
+The cost of a lawsuit could also function as an additional
+"punishment" for the company giving the company stronger incentives to
+avoid environmental damage: In addition to having to pay the damages
+the company also risks having to pay legal costs. It is not clear how
+strong this effect is, however, since most disputes are settled. If
+the company settles with the victims there will be no lawsuit and the
+company does not have to actually pay the legal costs. Legal costs,
+however, will decrease the company's bargaining position in the
+settlement bargaining. With no legal costs, the victims' value of the
+lawsuit is $0.9 \times 1,000,000,000 =$ 900 million and the company's
+cost of the lawsuit is $0.9 \times 1,000,000,000=$ 900 million. The
+Nash bargaining solution is then 900 million. With legal costs, the
+victims' value of the lawsuit is $0.9 \times 1,000,000,000 - 0.1
+\times 10,000,000=$ 899 million and the company's cost of the lawsuit
+is $0.9 \times 1,000,000,000+0.9 \times 10,000,000 =$ 909 million. The
+Nash bargaining solution is then 904 million. Thus, as long as victims
+are not scared off from suing, legal costs tend to increase the
+company's incentives to avoid environmental damage.
+
+Overall, the effect of legal costs on the company's incentives
+to avoid environmental damage is ambiguous.
+
+** Question 2
+
+In addition to facing civil lawsuits, owners or directors of the
+company might face criminal charges. What might be the economic
+explanation for why environmental damage is considered a crime? In
+other words, why might civil liability (tort law) not give the company
+sufficient incentives to avoid environmental damage?
+  
+*** Example answer  
+
+Here, the candidate could discuss:
+- Victims might not have sufficient incentives to sue
+- The possibility of bankruptcy means that tort law does not give the
+  company sufficient incentives (as discussed in Question 4)
+- Victims might try to sue directors and owners of the company, but
+  these people might be unable to pay very large amounts in damages
+- To give sufficient incentives one needs the threat of imprisonment
+- If the probability of detection is less than 100%, tort law with
+  perfect compensation gives too weak incentives. (Punitive damages
+  could be a solution to this.)
+
+
+** COMMENT From book
+
+Consider the example of a disposal company for hazardous waste. If such a com-
+pany planned to remain in business indefinitely, it might use extreme care in dumping
+hazardous waste in order to avoid future liability. Alternatively, it might follow the
+strategy of dumping recklessly and accumulating potential tort liabilities that exceed
+its assets. Anticipating future liability and bankruptcy, the firm continually distributes
+profits and remains undercapitalized. When harm materializes and suits begin, the
+firm declares bankruptcy, and its tort victims take their place with other unsatisfied
+creditors.
+
+This scenario suggests that firms in risky industries may have too many accidents
+and too little capital, thus lowering production and distorting the capital labor ratio. In
+addition, if tort liability causes bankruptcy and liquidation, the firm’s nontransferable
+assets are destroyed, such as its reputation (“goodwill”), organization, and its employ-
+ees’ knowledge of how the company conducts business (“firm-specific human capi-
+tal”). Thus, avoiding liability through insolvency causes significant inefficiencies.
+
+a corporation can place risky activities in a subsidiary, which is a
+separate company owned by the parent corporation. Courts seldom reach
+past a bankrupt subsidiary to the parent’s assets. Some evidence
+exists that liability causes U.S. firms to divest and locate haz-
+ardous activities in smaller firms.14 Some scholars urge U.S. courts
+to “pierce the cor- porate veil” and extend tort liability to the
+parent of a subsidiary, or even to people who own shares in bankrupt
+corporations. Research by Richard Brooks on the Exxon Valdez, which
+was an Exxon oil tanker whose wreck contaminated the Alaskan coast in
+spring 1989, demonstrates that the oil companies apparently believe
+that courts will pierce the corporate veil.
+
+Second, in bankruptcy the secured creditors get priority over other,
+unsecured creditors, including tort victims. By lending a greater
+proportion of the corporation’s debt to secure creditors, a firm can
+shield a larger portion of its assets from the claims of tort victims.
+
+Third, firms often have expected income, such as future payments from
+buyers of the firm’s products (“accounts receivable”). In a process
+called “securitization,” firms convert expected income into securities
+and sell them to investors.16 After securitizing, the future income
+belongs to the owners of the securities, so tort victims cannot tap
+this income as a source of compensation.
+
+The distortion of incentives for precaution caused by insolvency has
+no perfect so- lution. Imperfect solutions include compulsory
+insurance, posting bond, or replacing ex post liability with ex ante
+regulations. In addition, replacing rules of strict liability with
+negligence rules ameliorates the problem. A negligence rule allows a
+firm to es- cape liability by conforming to the legal standard of
+care. Having escaped liability, the firm has no need to shield assets
+from tort suits.
+
+Consider, first, the impact of costly litigation on potential
+victims. If victims must incur a cost to assert their claims for
+compensation, then they may assert fewer claims.  Consider an extreme
+case in which litigation costs exceed the expected compensatory
+damages. Victims will not bring suit, and so the potential injurers
+will not receive the signal from the tort liability system that what
+they are doing is unacceptable. They may, as a result, take less
+precaution than they should, with the consequence that there may be
+more accidents (and more severe accidents) than there should be.
+
+However, costly litigation may have a contrary effect on the decisions
+of potential injurers. If it is expensive for an injurer to litigate,
+then it may make sense to take more precaution than would be the case
+if litigation were costless. By taking more precau- tion, the
+potential injurer makes an accident less likely or less severe. If the
+cost of this additional precaution is less than the cost of
+litigation, then we should expect potential injurers to take
+additional precaution when litigation is costly. Similarly, high
+litigation costs may cause investors to withdraw funds and reduce
+activities that risk lawsuits. As a result, there should be fewer and
+less severe accidents
+
+

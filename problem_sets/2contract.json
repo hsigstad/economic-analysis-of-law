@@ -1,0 +1,37 @@
+{
+  "assignment": "Coursework Requirement 2",
+  "questions": [
+    {
+      "label": "q1",
+      "title": "Question 1: How Much Should the Founder Raise?",
+      "text": "Ingrid must decide how much capital to raise in the first investment round. Which factors determine how much capital she should raise? Discuss using economic theory.",
+      "goodanswer": "A strong answer frames this as a cost-benefit analysis of raising more capital. Benefits: more resources increase probability of success. Key cost: moral hazard — with a smaller ownership share after dilution, Ingrid's incentive to exert effort is reduced (effort is not contractible), which reduces expected company value. Dilution itself is a transfer, not a social cost. The optimal amount balances marginal benefit of additional capital against marginal cost of weakened incentives. A sophisticated answer also discusses signaling: raising less (retaining more equity) credibly signals confidence in the company's prospects.",
+      "start_patterns": [
+        "(?mi)^\\s*(?:question|task)\\s*1\\b",
+        "(?mi)^\\s*1[.:\\)]\\s",
+        "(?mi)How\\s+Much\\s+Should"
+      ]
+    },
+    {
+      "label": "q2",
+      "title": "Question 2: Board Control",
+      "text": "Assume NordVentures invests NOK 60 million in ArcticAI. As part of the investment contract, NordVentures demands majority control of ArcticAI's board of directors. This means NordVentures can outvote Ingrid on major company decisions, such as approving the annual budget and deciding whether to sell the company. The board can also replace Ingrid as CEO. Should Ingrid accept this clause? Discuss using economic theory.",
+      "goodanswer": "A strong answer frames this as a CBA of accepting the clause. Benefits: reduces moral hazard — the board can monitor Ingrid and replace her if performance is poor, strengthening her incentive to exert effort. Costs: real monitoring costs (time, delays, reporting overhead). Key insight: if the clause increases total surplus, Ingrid should accept and negotiate compensation through other terms (e.g., higher valuation) — efficiency and distribution are separable. A sophisticated answer also discusses signaling: accepting board control signals confidence in her own effort.",
+      "start_patterns": [
+        "(?mi)^\\s*(?:question|task)\\s*2\\b",
+        "(?mi)Board\\s+Control"
+      ]
+    },
+    {
+      "label": "q3",
+      "title": "Question 3: Non-Compete Clauses",
+      "text": "Assume that ArcticAI hires several engineers and data scientists to develop its software. As part of their employment contracts, the company requires employees to sign a non-compete clause. The clause prevents them, for one year after leaving ArcticAI, from working for a competing firm developing similar logistics software. Ingrid argues that the clause is necessary: ArcticAI will invest heavily in training employees and sharing proprietary algorithms, customer insights, and product plans, and without the clause employees could immediately take this knowledge to a competitor. Norwegian policymakers are currently discussing whether non-compete clauses should be more strictly limited or banned. Critics argue that such clauses restrict labor mobility and make it harder for new companies to enter the market. They point to technology clusters such as Silicon Valley, where non-compete clauses have historically been largely unenforceable, as evidence that innovation can thrive without them. Using economic theory, discuss whether the state should ban or restrict non-compete clauses.",
+      "goodanswer": "A strong answer frames this using the Coasean benchmark: when should the state override private contracts? The non-compete is privately optimal — it solves a hold-up problem where ArcticAI would underinvest in training without it. The key argument for intervention is adverse effects on third parties: the clause prevents the employee from working for other firms who are not at the negotiating table, so ArcticAI and the employee do not internalize the surplus those future employers would gain. The clause may be privately efficient but socially inefficient. A sophisticated answer weighs both sides and considers alternatives (trade secret law, garden leave, shorter duration) that preserve training-investment benefits while limiting third-party costs.",
+      "start_patterns": [
+        "(?mi)^\\s*(?:question|task)\\s*3\\b",
+        "(?mi)Non.?Compete"
+      ]
+    }
+  ],
+  "end_patterns": ["(?mi)^\\s*(?:references|bibliography|appendix|sources|works\\s+cited)"]
+}

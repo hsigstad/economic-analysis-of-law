@@ -1,0 +1,204 @@
+name: Publish course site
+
+# Assembles the student site from its single canonical sources
+# (docs/course.json — materialized in CI from the tracked, sanitized
+# docs/course.example.json — plus slides/reveal/ + book/)
+# and deploys it straight to GitHub Pages via the native Actions path
+# (actions/upload-pages-artifact + actions/deploy-pages) — no gh-pages branch.
+# Nothing generated is committed on main; the whole _site is rebuilt from the
+# canonical sources each run, so the published slides can never drift from
+# slides/reveal/. The Pages "source" must be "GitHub Actions" in repo settings
+# (the configure-pages step with enablement:true sets this when the token allows).
+#
+# The textbook is built here from its org source with Emacs (org-contrib for
+# :ignore: tags) so book edits deploy automatically; if that build fails the
+# assembler falls back to mirroring the last-published book.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "slides/reveal/**"
+      - "slides/fetch-kit.sh"
+      - "exams/past_exams/**"
+      - "book/**"
+      - "build/**"
+      - "ai/notebooklm/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:        # manual "Run workflow" button
+  schedule:
+    # Weekly rebuild (Thu 02:00 UTC = 04:00 CEST summer; 03:00 CET in winter) exposes
+    # each lecture's roadmap "Slides" chip on its Thursday session morning. Deck .html
+    # files are always live by URL; the client-side slide_release reveals the button
+    # at lecture time. PS solutions are gated by the solution_released flag (flipped
+    # by a commit), so a push -- not this cron -- publishes them. Any push to main
+    # also triggers a rebuild, so lecture-day and mid-week edits deploy immediately.
+    - cron: "0 2 * * 4"   # Thursday 04:00 CEST
+
+permissions:
+  contents: read            # checkout the repo
+  pages: write              # native Actions deploy to GitHub Pages
+  id-token: write           # OIDC token required by actions/deploy-pages
+
+concurrency:
+  group: publish-course-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    # Public deploy = book + slides only, code-free: CI has no build/branding.local.json,
+    # so build_site.py's PUBLIC (= BRANDING is None) selects the book+slides shape and the
+    # hub/exam/syllabus/roadmap pages move to Canvas. A branded local build keeps the hub.
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history (not a depth-1 shallow clone) so build_notebooklm.py can
+          # read each source's last-commit date via `git log` for the NotebookLM
+          # index "Updated" column. Shallow would make every file look edited now.
+          fetch-depth: 0
+
+      - name: Materialize course.json from the tracked example
+        # The real delivery config (docs/course.json) is untracked — it holds the
+        # live schedule, exam datetime, room/section and Canvas ids and stays out
+        # of this public repo. CI builds the public book+slides site from the
+        # committed, sanitized docs/course.example.json.
+        run: |
+          if [ ! -f docs/course.json ]; then
+            cp docs/course.example.json docs/course.json
+            echo "course.json materialized from docs/course.example.json"
+          fi
+
+      - name: Configure GitHub Pages (source = Actions)
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Fetch shared slide toolkit (teach-kit → slides/reveal)
+        # The reveal poll toolkit + plot widget (poll.js, widget.js, theme.css,
+        # config.js, transcript.js, vote.html, lib/) is NOT committed here — it
+        # lives in the public github.com/hsigstad/teach-kit and is pulled in at
+        # build time (tracks teach-kit@main). Must run before the site is assembled so the
+        # decks' sibling files exist when slides/reveal/ is copied to _site/decks/.
+        run: bash slides/fetch-kit.sh
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Cache the downloaded .deb archives for the apt toolchain (emacs + pandoc)
+      # so runs skip re-downloading them. First-party actions/cache, and
+      # continue-on-error so a cache miss/error can NEVER block the deploy — the
+      # install step below always runs the real apt-get regardless.
+      # Speed-up only; correctness unaffected.
+      - name: Cache apt .deb archives
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ~/.apt-archives
+          key: apt-${{ runner.os }}-v1-${{ hashFiles('.github/workflows/pages.yml') }}
+          restore-keys: |
+            apt-${{ runner.os }}-v1-
+
+      - name: Install build tools (Emacs + org-contrib + pandoc)
+        # Emacs (org-contrib for :ignore: tags) exports the book HTML; pandoc does
+        # the org→markdown conversions. The NotebookLM course book PDF is rendered
+        # from the built book-html.html with headless Chromium (build_notebooklm.
+        # html_to_pdf) — which keeps figures + MathJax and needs NO LaTeX — so the
+        # whole texlive toolchain is gone. Chromium comes preinstalled on the
+        # ubuntu-latest runner (google-chrome-stable); if it is ever absent the
+        # book ships as markdown fallback instead of failing the deploy.
+        #
+        # Seed apt's archive dir from the restored cache (if any), install as usual
+        # (apt skips downloading any .deb already present), then copy the freshly
+        # downloaded .debs back for next run. Every cp is guarded so a cache miss
+        # just means a normal, full apt-get — the deploy still succeeds.
+        run: |
+          sudo cp ~/.apt-archives/*.deb /var/cache/apt/archives/ 2>/dev/null || true
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            emacs-nox elpa-org-contrib pandoc
+          mkdir -p ~/.apt-archives
+          cp /var/cache/apt/archives/*.deb ~/.apt-archives/ 2>/dev/null || true
+
+      - name: Build the textbook (Emacs → book/book-html.html)
+        working-directory: build
+        continue-on-error: true      # a failed book build shouldn't break the whole deploy; the Textbook link 404s until the next build
+        run: |
+          rm -f ../book/book-html.html   # so a failed build leaves no stale/partial file for add_book to pick up
+          ./export_to_html.sh full
+
+      - name: Install pymupdf (slide → PNG for reading pages + annotated PDFs)
+        # build_site.render_deck_reading_page and build_notebooklm/annotate_slides
+        # rasterize each deck slide from its committed PDF; without pymupdf both
+        # silently skip (no reading pages, no annotated PDFs).
+        run: python -m pip install --quiet pymupdf
+
+      - name: Assemble site
+        # Open-access build is the default (code-free). An institution-branded build is opt-in
+        # via a gitignored build/branding.local.json, which never exists in CI.
+        run: python build/build_site.py --assemble _site
+
+      # Warm cache: carry the NotebookLM outputs between runs so the incremental
+      # build below regenerates ONLY what changed — the Chromium book PDF on a
+      # book edit, one deck's annotated PDF on a transcript edit, nothing at all
+      # on a reveal-deck / schedule-only edit (those aren't NotebookLM inputs).
+      # A unique key per commit always saves a fresh bundle; restore-keys pulls
+      # the most recent prior one. The build itself content-hashes each output's
+      # sources (build_notebooklm._Incr), so this cache never serves stale
+      # content. If annotate_slides.py changes, bump v2→v3 (its edits aren't in
+      # the per-output signature); NBLM_NO_INCREMENTAL=1 forces a clean rebuild.
+      - name: Warm cache of NotebookLM sources
+        uses: actions/cache@v4
+        with:
+          path: nblm-cache
+          key: nblm-v2-${{ github.sha }}
+          restore-keys: |
+            nblm-v2-
+
+      - name: Build NotebookLM source files (incremental → nblm-cache)
+        run: |
+          mkdir -p nblm-cache
+          python build/build_notebooklm.py --out nblm-cache
+
+      - name: Place NotebookLM sources into the site
+        run: |
+          mkdir -p _site/notebooklm
+          cp -a nblm-cache/. _site/notebooklm/
+          rm -f _site/notebooklm/.build_manifest.json   # build-internal, not served
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Trigger instructor cockpit rebuild (best-effort)
+        # The teach cockpit bundles this course's book UNGATED, but it only
+        # rebuilds on teach-repo pushes — so a book edit here would otherwise
+        # leave the instructor WiP book stale. Fire a repository_dispatch so the
+        # cockpit picks up this course's latest main. No-ops (with a notice) when
+        # TEACH_DISPATCH_TOKEN is unset, so the course deploy never depends on it.
+        if: always()
+        continue-on-error: true
+        env:
+          TEACH_DISPATCH_TOKEN: ${{ secrets.TEACH_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TEACH_DISPATCH_TOKEN" ]; then
+            echo "::notice::TEACH_DISPATCH_TOKEN not set — skipping cockpit rebuild trigger. Add a PAT with 'contents: write' (or actions) on hsigstad/teach as this repo's TEACH_DISPATCH_TOKEN secret to enable auto-refresh of the instructor cockpit."
+            exit 0
+          fi
+          curl -sf -X POST \
+            -H "Authorization: Bearer $TEACH_DISPATCH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/hsigstad/teach/dispatches \
+            -d '{"event_type":"course-updated","client_payload":{"course":"economic-analysis-of-law"}}' \
+            && echo "cockpit rebuild triggered" \
+            || echo "::warning::cockpit dispatch failed (check TEACH_DISPATCH_TOKEN scope)"

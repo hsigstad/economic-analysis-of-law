@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FeedbackOutput",
+  "description": "Schema for the criteria-first diagnostic feedback JSON. Each criterion has a rating, summary sentence, and optional examples.",
+  "type": "object",
+  "required": ["criteria", "feed_forward", "lecturer_note"],
+  "additionalProperties": false,
+  "properties": {
+    "criteria": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/criterion" },
+      "description": "The five evaluation criteria in order: responsiveness, frameworks, reasoning, case_connection, assumptions"
+    },
+    "feed_forward": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "items": { "type": "string" }
+    },
+    "lecturer_note": {
+      "type": ["string", "null"],
+      "description": "Optional note to the lecturer, or null"
+    },
+    "question_text": {
+      "type": "string",
+      "description": "Added in post-processing: the question text"
+    },
+    "answer_text": {
+      "type": "string",
+      "description": "Added in post-processing: the raw student answer"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Added in post-processing: provenance information",
+      "properties": {
+        "student_id": { "type": "string" },
+        "question_label": { "type": "string" },
+        "model": { "type": "string" },
+        "timestamp": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "rating": {
+      "type": "string",
+      "enum": ["Strong", "Medium", "Weak"]
+    },
+    "criterion_name": {
+      "type": "string",
+      "enum": ["responsiveness", "frameworks", "reasoning", "case_connection", "assumptions"]
+    },
+    "diagnostic_tag": {
+      "type": "string",
+      "enum": [
+        "framework-missing",
+        "framework-misapplied",
+        "logic-gap",
+        "internal-contradiction",
+        "mechanism-unclear",
+        "descriptive-not-economic",
+        "conclusion-unsupported",
+        "case-not-connected",
+        "question-not-addressed",
+        "assumption-unstated"
+      ],
+      "description": "Controlled diagnostic label for 'could improve' examples"
+    },
+    "worked_example": {
+      "type": "object",
+      "required": ["quote", "explanation"],
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "type": "string",
+          "description": "Verbatim character-for-character substring of the student answer"
+        },
+        "explanation": {
+          "type": "string",
+          "description": "One-sentence explanation of why this passage shows good reasoning"
+        }
+      }
+    },
+    "improve_example": {
+      "type": "object",
+      "required": ["quote", "explanation", "tag"],
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "type": "string",
+          "description": "Verbatim character-for-character substring of the student answer"
+        },
+        "explanation": {
+          "type": "string",
+          "description": "One-sentence explanation of what is missing or incorrect"
+        },
+        "tag": {
+          "$ref": "#/$defs/diagnostic_tag"
+        }
+      }
+    },
+    "criterion": {
+      "type": "object",
+      "required": ["name", "rating", "summary", "examples"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/criterion_name"
+        },
+        "rating": {
+          "$ref": "#/$defs/rating"
+        },
+        "summary": {
+          "type": "string",
+          "description": "Short sentence (~10-15 words) explaining why this rating was given"
+        },
+        "examples": {
+          "type": "object",
+          "required": ["what_worked", "could_improve"],
+          "additionalProperties": false,
+          "properties": {
+            "what_worked": {
+              "type": "array",
+              "maxItems": 2,
+              "items": { "$ref": "#/$defs/worked_example" },
+              "description": "0-2 examples showing good reasoning for this criterion"
+            },
+            "could_improve": {
+              "type": "array",
+              "maxItems": 2,
+              "items": { "$ref": "#/$defs/improve_example" },
+              "description": "0-2 examples showing gaps or errors for this criterion"
+            }
+          },
+          "description": "Examples container with what_worked and could_improve arrays (may be empty)"
+        }
+      }
+    }
+  }
+}

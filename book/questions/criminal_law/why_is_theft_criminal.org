@@ -1,0 +1,47 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Why Is Theft Criminal
+#+PROPERTY: chapter 11
+#+PROPERTY: source Eksamensøving 1, Question 1
+#+PROPERTY: points 25
+
+Why is theft a criminal offense? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Legal Incentives Model to explain deterrence in expected-value terms. The analysis identifies theft as socially costly not mainly because it moves an object from A to B, but because non-consensual taking tends to reallocate assets to lower-valuing users, weakens incentives to invest in valuable and theft-prone assets, and induces costly private protection. It then contrasts these benefits of criminalization with the real resource costs of policing, adjudication, and punishment (including the productivity loss from imprisonment). A strong answer ties the conclusion to how sanctions and detection affect behavior, and notes that if deterrence is strong, enforcement and punishment costs may remain relatively small because few offenses occur.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, together with the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the legal rule that theft is criminal (backed by police investigation, prosecution, and punishment). The counterfactual is a setting where taking others’ property is not criminally sanctioned (or is sanctioned so weakly that behavior is close to “no criminalization”).
+
+To make the trade-offs concrete, consider a theft of a company laptop.
+
+*Actors and decision margin*
+Key actors are (i) potential thieves choosing whether to steal, (ii) victims (firms/employees) choosing how much to invest and how much to spend on protection, and (iii) the state choosing enforcement intensity and sanctions. The decision margins are theft/avoid theft and investments in productive assets versus investments in protection.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, a potential thief compares the private benefit \(B\) from stealing to the expected sanction \(pS\). Theft is deterred when \(pS\) is high enough that \(B \le pS\). Criminalizing theft raises expected sanctions relative to the counterfactual (through higher \(S\), higher \(p\), or both), so fewer thefts occur. Fewer thefts in turn reduce victims’ need to divert resources into security and make investments in valuable assets (like IT equipment and long projects) more attractive.
+
+A simple illustration: suppose the thief can quickly resell the laptop for \(B = 500\) (cash), while the expected criminal sanction is \(pS = 0.25 \times 4{,}000 = 1{,}000\). Then \(B < pS\), so theft is deterred. If theft were not criminal (so \(pS \approx 0\)), the same person would steal.
+
+*Real costs and benefits*
+- Misallocation of resources (benefit of criminalization) :: Theft reallocates the laptop without consent, often from a higher-valuing user to a lower-valuing user. If the laptop is worth 2,000 to the firm because it contains customized software, data, and ongoing work, but only 500 to the thief (quick resale value), society loses 1,500 of value when theft occurs. Criminalization reduces this misallocation by preventing thefts.
+- Reduced investment and innovation incentives (benefit of criminalization) :: If theft is common, firms rationally scale back investment in theft-prone but productive assets (equipment, data-intensive projects, long development tasks). Criminalization reduces expected theft, so it supports higher investment and more productive activity.
+- Private protection expenditures (benefit of criminalization) :: When theft risk is high, firms spend real resources on alarms, guards, insurance administration, and security software, diverting resources from production. Criminalization lowers expected theft and can reduce these wasteful protection costs.
+- Public enforcement and adjudication costs (cost of criminalization) :: Making theft criminal requires police prevention/investigation and the use of courts and prosecution. These use labor, time, and capital (vehicles, surveillance, court administration).
+- Punishment costs (cost of criminalization) :: Imprisonment and other punishments require prison resources and supervision, and they remove convicted offenders from productive work. In addition, punishment imposes a substantial welfare cost on the convicted person through loss of liberty.
+
+A central trade-off is that stronger deterrence can reduce the underlying incidence of theft, which can make some of the downstream costs (investigation, trials, imprisonment) smaller in equilibrium because there are fewer cases to process. But raising \(p\) and \(S\) can itself be costly: higher \(p\) requires more policing and detection effort, and higher \(S\) (especially prison) raises punishment costs.
+
+Note that the laptop itself is largely a transfer (it moves from firm to thief). Transfers are not counted as real social costs. The main social losses come from misallocation and the induced protection and underinvestment, while sanctions (fines/damages) matter mainly for incentives rather than as real resource costs.
+
+*Verifiability and enforcement*
+Deterrence depends on \(p\), which is limited by verifiability and enforcement capacity: many thefts are hard to detect, and even detected thefts may be hard to prove. Raising \(p\) typically requires costly monitoring, investigation, and evidence collection. This is why criminalization cannot be evaluated solely by saying “set \(S\) very high”. If \(p\) is low due to detection and proof constraints, expected sanctions may remain low, and achieving higher \(pS\) may require either more enforcement resources (to raise \(p\)) or more reliance on severe sanctions (raising punishment costs).
+
+*Conditional conclusion*
+On economic grounds, theft should be criminal when the expected reduction in the real social costs of theft (misallocation, lower investment, and protection spending) exceeds the real resource and welfare costs of enforcement and punishment. This conclusion is strongest when stolen assets tend to have much higher value in the hands of the owner than to thieves (large misallocation), when theft risk would otherwise significantly depress investment, and when deterrence can be achieved without very large enforcement and imprisonment costs. If instead theft is hard to detect/prove (low \(p\)) so that effective deterrence requires very costly enforcement or very severe punishment, the net case for criminalization becomes weaker at the margin (though it may still be justified depending on how large theft-related losses are).
+#+end_examplesolution
+#+end_examquestion

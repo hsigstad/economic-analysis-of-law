@@ -1,0 +1,239 @@
+** Why Contracts Exist
+:PROPERTIES:
+:CUSTOM_ID: why-contracts
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#transaction-costs][Transaction Costs]]
+- [[#self-enforcement][Self-Enforcement]]
+
+*Learning goal:*
+apply commitment logic to understand when contracts enable cooperation.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+- Why do mutually beneficial transactions sometimes fail to occur?
+- When can legal enforcement solve commitment problems?
+- When is self-enforcement sufficient without courts?
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id why-contracts-prereq :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: When transaction costs are high, what is the primary barrier to efficient outcomes?
+
+#+OPTION: a
+Parties disagree about the fair division of surplus
+
+#+OPTION: b :correct t
+Parties cannot easily negotiate, monitor, or enforce agreements
+
+#+OPTION: c
+Parties are irrational and fail to maximize their payoffs
+
+#+OPTION: d
+Legal rules prevent parties from contracting
+
+#+CORRECT_EXPLANATION:
+Correct. High transaction costs—the costs of identifying partners, negotiating terms, monitoring performance, and enforcing agreements—prevent efficient bargaining even when mutually beneficial trades exist.
+
+#+INCORRECT_EXPLANATION:
+Not quite. The transaction costs framework focuses on the costs of negotiating, monitoring, and enforcing agreements. When these costs are high, efficient outcomes may fail to materialize even when both parties would benefit.
+#+end_activationquestion
+
+Many economically valuable transactions involve cooperation over time. One party must
+take an action today—invest, deliver, or exert effort—while the other party’s reciprocal
+action occurs later. Examples include public procurement, supplier contracts with delayed
+payment, employment relationships, and credit agreements.
+
+From a social perspective, many such interactions are efficient. When both parties
+perform as promised, total benefits exceed total costs. In principle, there exists a
+division of surplus that makes both sides better off.
+
+Yet in practice, these mutually beneficial transactions often fail to occur or are carried
+out inefficiently. The central reason is not disagreement about prices or values, but the
+inability of parties to credibly commit to future behavior.
+
+Promises alone are often insufficient. Once one party has acted, the other may have an
+incentive to behave opportunistically—to withhold performance, cut quality, or refuse
+payment. Anticipating this, rational parties may refuse to cooperate in the first place,
+even when cooperation would create surplus.
+
+This is not a moral problem, but an incentive problem. Law and economics treats distrust
+as a predictable outcome of rational behavior under weak commitment. The economic role
+of contracts is therefore not merely to record promises, but to change incentives by
+making commitments credible.
+
+*** A Simple Example: Public Procurement Without Contracts
+
+To see how cooperation can fail even when it is efficient, consider a simplified public
+procurement example.
+
+The state wants a private contractor to build a new highway and railway:
+- Construction costs the contractor 1.5 (billion NOK).
+- The state values the completed project at 2.
+- Total surplus from completion is therefore 0.5.
+
+From a social perspective, the project should go ahead. There exists a payment—say 1.8—
+that gives the contractor a payoff of 0.3 and the state a payoff of 0.2.
+
+Now consider the interaction without a contract. The timing is as follows:
+1. The state decides whether to pay.
+2. After observing the state’s decision, the contractor decides whether to build.
+
+The payoffs are:
+- If the state pays and the contractor builds: (0.2, 0.3).
+- If the state pays and the contractor does nothing: the contractor keeps the payment.
+- If the state does not pay: nothing happens and both receive 0.
+
+Only one outcome creates positive total surplus: payment followed by construction.
+However, this outcome is not stable when promises are unenforced.
+
+If the state were to pay first, the contractor would then face a choice between building
+and keeping the payment without building. Because construction costs are incurred after
+payment and there is no penalty for non-performance, the contractor prefers not to build.
+Anticipating this incentive, the state rationally refuses to pay in the first place.
+
+The outcome is therefore no payment, no construction, and zero surplus—despite the
+existence of a mutually beneficial transaction.
+
+*** The Commitment Problem
+:PROPERTIES:
+:CUSTOM_ID: commitment-problem
+:END:
+
+The failure of cooperation in the example reflects a general *commitment problem* (/forpliktelsesproblem/).
+At the moment performance is required, the other party’s obligation is already sunk.
+Promises about future actions are therefore easy to make but costly to keep.
+
+This logic is symmetric. If the contractor were required to build first and receive
+payment only after completion, the state would face the temptation not to pay.
+Anticipating this, the contractor would refuse to invest.
+
+The key insight is that rational parties cannot rely on unenforced promises when actions
+are separated in time. Inefficient outcomes arise not because parties are irrational, but because incentives make non-cooperation individually optimal.
+
+When the sunk obligation takes the form of a *relationship-specific investment*—an investment
+worth more inside this relationship than in its next-best use—the commitment problem takes a
+particular, widely studied form known as the *hold-up problem*. Anticipating that the
+counterparty can later expropriate the value of the sunk investment, a party may underinvest
+or refuse to deal, even when the investment would be jointly efficient.
+
+*** Contracts as Commitment Devices
+
+Contracts solve the commitment problem by making promises costly to break. Their
+central economic function is to reshape incentives so that performance becomes
+individually optimal.
+
+Return to the procurement example. Suppose the parties sign a legally enforceable
+contract specifying payment of 1.8 in exchange for construction. If the contractor fails
+to perform, the state can sue for breach of contract.
+
+Assume that:
+- Compensatory damages equal the state’s lost benefit of 2.
+- Legal costs are 0.1 and borne by the losing party.
+
+After receiving payment, the contractor now faces the following choice:
+- Build: incur a cost of 1.5 and earn 0.3.
+- Breach: pay damages of 2 plus legal costs of 0.1, yielding –0.3.
+
+Because breach is now more costly than performance, construction becomes the
+contractor’s optimal action. Anticipating this, the state is willing to pay. 
+Legal enforcement transforms the cooperative outcome into the stable outcome of
+rational behavior.
+
+This result does not depend on trust or moral motivation. Even a purely
+self-interested party will perform when breach is sufficiently costly. Contract law
+substitutes for trust by providing external enforcement.
+
+*** Contracts and Self-Enforcement
+
+Legal enforcement is not the only way to make commitments credible. The same commitment problems can sometimes be addressed through private enforcement mechanisms such as reputation, repeated interaction, and the value of future trade.
+
+*** Summary
+
+This chapter has explained why contracts are necessary from an economic perspective. Many mutually beneficial transactions involve delayed exchange and relationship-specific investments. Without enforceable commitments, rational parties anticipate opportunistic behavior and may refuse to cooperate, even when cooperation would create surplus.
+
+Contracts solve this problem by changing incentives. By making promises legally enforceable, contract law makes breach costly and performance privately optimal. In doing so, contracts convert interactions where cooperation breaks down into interactions where cooperation is sustainable.
+
+The next chapter turns from why contracts exist to when they should be limited.
+Questions about when private contracts should be constrained or overridden are taken
+up in the chapter on the limits of private ordering.
+
+#+ATTR_HTML: :data-activation-id why-contracts-understanding :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: A supplier considers whether to make a relationship-specific investment that would benefit a buyer. Under what condition will the supplier invest without a legally enforceable contract?
+
+#+OPTION: a
+When the supplier trusts the buyer to act fairly
+
+#+OPTION: b :correct t
+When the value of future business exceeds the short-term gain from opportunism
+
+#+OPTION: c
+When the investment cost is low relative to the supplier's total assets
+
+#+OPTION: d
+When the buyer has a good reputation in the market
+
+#+CORRECT_EXPLANATION:
+Correct. Self-enforcement works when the ongoing relationship is valuable enough that neither party wants to jeopardize it. The key condition is that the present value of future cooperation exceeds the one-time gain from opportunistic behavior. This is an incentive condition, not a matter of trust or reputation alone.
+
+#+INCORRECT_EXPLANATION:
+Not quite. The chapter explains that self-enforcement depends on incentives, not trust or reputation per se. The key question is whether the value of continued cooperation exceeds the short-term gain from opportunism. When this condition holds, even self-interested parties will perform.
+#+end_activationquestion
+
+*** Assumptions and Robustness
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: assumptions-why-contracts
+:HTML_CONTAINER_CLASS: structural-section assumptions-section
+:END:
+
+#+ATTR_HTML: :data-title Observable Breach
+#+begin_assumptionbox
+The analysis assumes that breach can be observed and proven in court. When non-performance is difficult to verify—for example, when quality is subjective or effort is unobservable—legal enforcement may be ineffective even if contracts are formally enforceable. In such cases, self-enforcement mechanisms become more important.
+#+end_assumptionbox
+
+#+ATTR_HTML: :data-title Effective Legal Enforcement
+#+begin_assumptionbox
+The commitment logic requires that courts can make breach sufficiently costly. If enforcement is slow, uncertain, or damages are capped below the gains from breach, the commitment problem may persist despite formal contracts.
+#+end_assumptionbox
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-why-contracts
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Mutually beneficial transactions can fail when parties cannot credibly commit to future performance.
+- Contracts solve commitment problems by making breach costly, aligning private incentives with cooperation.
+- Legal enforcement substitutes for trust: even self-interested parties perform when sanctions exceed the gains from breach.
+- Self-enforcement through reputation and repeated interaction can sometimes achieve similar results without courts.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-contracts
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/contracts/workshop_payment_structure_trust.org"
+
+#+INCLUDE: "../questions/contracts/workshop_trust_mechanisms.org"
+
+#+INCLUDE: "../questions/contracts/investment_adviser_trust.org"
+
+*** Draft Exam Questions :noexport:
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: draft-exam-questions-contracts
+:END:
+
+# (drafts promoted to the published section above)
+

@@ -1,0 +1,49 @@
+#+TITLE: Economic Analysis of Law for Business Students
+#+SUBTITLE: Lecture Notes
+#+AUTHOR: Henrik Sigstad
+#+DATE: \today
+#+LANGUAGE: en
+#+LATEX_CLASS: book
+#+LATEX_CLASS_OPTIONS: [11.5pt,oneside]
+#+LATEX_HEADER: \input{lib/preamble.tex}
+
+#+OPTIONS: H:4 num:3 toc:nil ^:nil tags:nil
+#+OPTIONS: title:nil author:nil date:nil
+
+#+begin_export latex
+\frontmatter
+
+\begin{titlepage}
+  \thispagestyle{empty}
+
+  % Top band
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[darkblue] (current page.north west) rectangle ([yshift=-3.2cm]current page.north east);
+  \end{tikzpicture}
+
+  \vspace*{1.2cm}
+
+  \vspace{2.6cm}
+  
+  \noindent{\Huge\bfseries Economic Analysis of Law for Business Students\par}
+  \vspace{0.6cm}
+  \noindent{\Large\color{darkgray}A Course Book\par}
+
+  \vspace{1.4cm}
+  \noindent{\Large\bfseries Henrik Sigstad\par}
+
+  \vfill
+  \noindent{\color{darkgray}\rule{0.6\textwidth}{0.4pt}\par}
+  \vspace{0.3cm}
+  \noindent{\large\color{darkgray}\today\par}
+
+\end{titlepage}
+
+\cleardoublepage
+\tableofcontents
+\cleardoublepage
+
+\mainmatter
+#+end_export
+
+#+INCLUDE: "book.org"

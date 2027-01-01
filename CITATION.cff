@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or adapt this material, please cite it as below."
+title: "Economic Analysis of Law for Business Students"
+abstract: >-
+  An open-access textbook, lecture slides, problem sets, and practice exams for a
+  graduate-level course in the economic analysis of law, aimed at business
+  students. Licensed CC BY 4.0 (third-party figures excepted; see NOTICE).
+type: software
+authors:
+  - family-names: Sigstad
+    given-names: Henrik
+    affiliation: "BI Norwegian Business School"
+license: CC-BY-4.0
+repository-code: "https://github.com/hsigstad/economic-analysis-of-law"
+url: "https://hsigstad.github.io/economic-analysis-of-law/"
+date-released: 2027-01-01
+keywords:
+  - law and economics
+  - economic analysis of law
+  - open textbook
+  - OER
+  - teaching

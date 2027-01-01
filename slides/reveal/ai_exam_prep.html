@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Using AI for Exam Prep</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<!-- Last lecture, AI segment. Minimal link-hub: Henrik teaches orally and opens the
+     companion pages from here. Ported from the Norwegian course ki_eksamen family.
+       · Graded answers A–F: ai_niva.html (each level links to its NotebookLM feedback page)
+       · Full model answer: ../book.html#exam-q-debt-distress-eq4 (book, debt-distress-eq4)
+       · Activity: generate questions live, group-work one, then ASSESS NotebookLM's feedback
+         together on the synthetic A–D answers (students do NOT write their own solution).
+         ai_niva = the synthetic answers; the *_feedback pages = NotebookLM's feedback to judge.
+     Companion pages live in slides/reveal/ → copied to decks/ on deploy, not in nav. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/ai_exam_prep-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Last lecture</div>
+        <h1>Using AI for Exam Prep</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="margin:0 0 .6em">Plan for the session</h2>
+      <ol style="line-height:1.5;max-width:94%;margin:0">
+        <li style="margin-bottom:.5em">Generate exam-style questions with NotebookLM</li>
+        <li style="margin-bottom:.5em">Work one question together in groups</li>
+        <li style="margin-bottom:0">Assess the quality of NotebookLM's feedback — together, on a set of synthetic answers (graded A–D)</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2 style="margin:0 0 .5em">Set up your own notebook</h2>
+      <ul style="line-height:1.5;max-width:94%">
+        <li>Upload the course source files: book, solved assignments, practice exams + solutions, the foundations toolkit, and the guide files.</li>
+        <li>Configure its conversational goal so it follows the exam format and the feedback guide.</li>
+        <li>Full how-to: the <em>Using NotebookLM</em> chapter in the course book.</li>
+      </ul>
+      <p class="src" style="margin-top:.6em">Core rule: always try to answer a question yourself before asking the notebook.</p>
+    </section>
+
+    <section class="center">
+      <div style="display:flex;flex-direction:column;gap:1.1em;text-align:center">
+        <div>
+          <h3 style="margin:0 0 .15em">Graded answers</h3>
+          <p class="big" style="margin:0"><a href="ai_niva.html">A–F + NotebookLM feedback →</a></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .15em">Example solution</h3>
+          <p class="big" style="margin:0"><a href="ai_losning_q1.html">NotebookLM (unchecked) →</a> &nbsp;·&nbsp; <a href="../book.html#exam-q-debt-distress-eq4">vetted, in the book →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dense">
+      <div style="color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.55em;margin-bottom:.5em">Our demo question · 25 points</div>
+      <p style="line-height:1.45;margin:0">Nordlys Hotell AS runs a small hotel chain in northern Norway. After two weak seasons it is close to insolvency. To avoid losing their investment, the owners are considering transferring the company's most valuable asset — its flagship hotel property — to another company they control, so it would not form part of the bankruptcy estate. This is prohibited under Norwegian law.</p>
+      <p style="margin:.6em 0 0"><strong>What could be the reason for the prohibition? What factors determine whether it is a good rule?</strong> Discuss using economic theory.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+</script>
+</body>
+</html>

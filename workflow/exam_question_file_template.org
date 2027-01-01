@@ -1,0 +1,246 @@
+#+TITLE: Exam Question File Template
+#+LANGUAGE: en
+#+OPTIONS: toc:nil num:nil
+
+* Purpose
+
+This template defines the *complete file structure* for exam question files in the
+question bank (=book/questions/=).
+
+Following this structure ensures:
+- Questions compile correctly with exam-questions-filter.el
+- Titles display properly in the HTML output
+- Collapsible "What a Good Answer Should Contain" and "Example solution" boxes work
+- Question IDs are properly formatted for chapter.number display
+
+* Critical Rules
+
+** #+TITLE placement: INSIDE the examquestion block
+
+⚠️ **CRITICAL:** The =#+TITLE:= directive MUST be placed INSIDE the =#+begin_examquestion=
+block, NOT at the top of the file with other properties.
+
+**Correct:**
+#+begin_example
+#+PROPERTY: chapters Criminal Law (primary)
+
+#+ATTR_HTML: :data-question-id criminal-law-eq1
+#+begin_examquestion
+#+TITLE: Question Title Here          ← CORRECT: Inside the block
+
+**Question:**
+#+end_example
+
+**Incorrect:**
+#+begin_example
+#+TITLE: Question Title Here           ← WRONG: Outside the block
+#+PROPERTY: chapters Criminal Law (primary)
+
+#+ATTR_HTML: :data-question-id criminal-law-eq1
+#+begin_examquestion
+
+**Question:**
+#+end_example
+
+If the =#+TITLE:= is outside the block, the question will not display a title and the
+literal text "#+begin_examquestion" may appear in the output.
+
+** Question ID format
+
+The =data-question-id= attribute determines the question numbering:
+
+- Format: ={chapter-prefix}-eq{number}=
+- Chapter prefixes:
+  - =criminal-law= → Chapter 11
+  - =tort-law= → Chapter 12
+  - =why-contracts= → Chapter 13
+  - =limits= → Chapter 14
+  - =designing-contracts= → Chapter 15
+  - =why-corporations= → Chapter 16
+  - =controlling-owner= → Chapter 17
+  - =debt-distress= → Chapter 18
+  - =competition= → Chapter 19
+
+The prefix must match an entry in =book/book-config.el= (=exam-chapter-number-map=), and
+the id must contain =-eq{number}= or the question falls back to sequential numbering.
+
+Example: =designing-contracts-eq7= displays as "Question 15.7"
+
+** No org headings inside examquestion blocks
+
+Do NOT use org headings (=*=, =**=, =***=, =****=, etc.) anywhere inside the examquestion block.
+They interfere with special block processing and cause the literal "#+begin_examquestion" text
+to appear in the output.
+
+This rule applies to ALL content inside the block, including:
+- Question text
+- Case background
+- Solution section headings
+
+**Use bold text instead:**
+- ✓ =**Question:**=
+- ✓ =**Case Background:**=
+- ✓ =**1. Clause and counterfactual**=
+- ✓ =**2. Key assumptions**=
+- ✗ =* Question=
+- ✗ =**** Baseline and Change=
+
+See =example_solution_template.org= for canonical solution headings.
+
+* Complete File Template
+
+#+begin_example
+#+PROPERTY: chapters [Primary Chapter] (primary), [Secondary Chapter] (secondary)
+#+PROPERTY: source [Source information]
+#+PROPERTY: topics [Topic 1], [Topic 2], [Topic 3]
+#+PROPERTY: type Type 1 or Type 2
+
+#+ATTR_HTML: :data-question-id [chapter-prefix]-eq[number]
+#+begin_examquestion
+#+TITLE: [Question Title]
+
+**Case Background:** (if applicable)
+
+[Case description...]
+
+**Question:**
+
+[Question text...]
+
+#+begin_goodanswer
+[Single paragraph describing what a good answer should contain.
+See what_good_answer_includes_template.org for guidance.]
+#+end_goodanswer
+
+#+begin_examplesolution
+[Example solution following canonical structure.
+See example_solution_template.org for structure.]
+#+end_examplesolution
+
+#+end_examquestion
+#+end_example
+
+* File Properties Reference
+
+** chapters
+Primary and secondary chapters where this question is relevant.
+
+Format: =[Chapter Name] (primary), [Chapter Name] (secondary)=
+
+Example: =Contracts (primary), Tort Law (secondary)=
+
+** source
+Where the question originated.
+
+Examples:
+- =Exam 2025, Question 1=
+- =Problem Set 2=
+- =Norwegian course materials=
+
+** topics
+Economic concepts and topics covered (comma-separated).
+
+Examples:
+- =Cost-benefit analysis, Deterrence, Legal Incentives Model=
+- =Asymmetric information, Risk allocation, Contract design=
+
+** type
+Question classification:
+
+- =Type 1=: Foundational questions testing core concepts
+- =Type 2=: Applied questions with realistic scenarios
+
+* Question ID Reference
+
+| Chapter Prefix      | Chapter Number | Chapter Name                |
+|---------------------|----------------|-----------------------------|
+| criminal-law        | 11             | Criminal Law                |
+| tort-law            | 12             | Tort Law                    |
+| why-contracts       | 13             | Why Contracts Exist         |
+| limits              | 14             | Limits of Private Order     |
+| designing-contracts | 15             | Designing Contracts         |
+| why-corporations    | 16             | Why Corporations Exist      |
+| controlling-owner   | 17             | The Controlling Owner       |
+| debt-distress       | 18             | Debt and Distress           |
+| competition         | 19             | Competition                 |
+
+Question numbering within each chapter starts at 1.
+
+Examples:
+- =criminal-law-eq1= → Question 11.1
+- =designing-contracts-eq7= → Question 15.7
+- =debt-distress-eq3= → Question 18.3
+
+* Usage Workflow
+
+** Creating a new question file
+
+1. Copy this template
+2. Fill in all property fields
+3. Assign appropriate question ID following chapter prefix conventions
+4. Place =#+TITLE:= INSIDE the =#+begin_examquestion= block
+5. Write question using bold text for headings (=**Question:**=, not =* Question=)
+6. Write goodanswer section (see what_good_answer_includes_template.org)
+7. Write examplesolution section (see example_solution_template.org)
+8. Save in appropriate directory: =book/questions/{chapter}/filename.org=
+
+** Adding question to chapter
+
+In the chapter file, add under "Exam Questions" section:
+
+#+begin_example
+#+INCLUDE: "../questions/{chapter}/filename.org"
+#+end_example
+
+No wrapper blocks needed in the chapter file—the wrapper is in the question file itself.
+
+** Testing the question
+
+1. Run =cd book && ./export_to_html.sh=
+2. Open =book-html.html= in browser
+3. Navigate to the chapter's exam questions section
+4. Verify:
+   - Question displays with proper title
+   - Question number is correct (chapter.number format)
+   - Collapsible main box works
+   - "What a Good Answer Should Contain" box works
+   - "Example solution" box works
+   - No literal "#+begin_examquestion" text appears
+
+* Common Errors and Fixes
+
+** Error: Title doesn't display
+
+**Cause:** =#+TITLE:= is outside the =#+begin_examquestion= block
+
+**Fix:** Move =#+TITLE:= to be the first line inside =#+begin_examquestion=
+
+** Error: Literal "#+begin_examquestion" appears in output
+
+**Cause:** Org headings (=*=, =**=) inside the examquestion block break special block processing
+
+**Fix:** Replace all org headings with bold text:
+- =* Question= → =**Question:**=
+- =** Case Background= → =**Case Background:**=
+
+** Error: Question numbering is sequential (1, 2, 3) instead of chapter.number
+
+**Cause:** Question ID doesn't match expected pattern ={chapter-prefix}-eq{number}=
+
+**Fix:** Update =data-question-id= to use correct chapter prefix and format
+
+** Error: Goodanswer or examplesolution boxes don't appear
+
+**Cause:** Block names are incorrect
+
+**Fix:** Use exact block names:
+- =#+begin_goodanswer= / =#+end_goodanswer=
+- =#+begin_examplesolution= / =#+end_examplesolution=
+
+* Related Templates
+
+- =what_good_answer_includes_template.org= — How to write the goodanswer section
+- =example_solution_template.org= — Canonical structure for example solutions
+
+Both templates provide detailed guidance for content within the blocks, while this
+template defines the overall file structure.

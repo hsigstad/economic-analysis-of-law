@@ -1,0 +1,658 @@
+{
+  "_comment": "Unified glossary for tooltips. Both 'norwegian' and 'definition' are optional.",
+  "terms": [
+    {
+      "english": "Legal Incentives Model",
+      "norwegian": "modellen for rettslige insentiver",
+      "definition": "The core framework (B, p, S) in which an actor takes an action when its private benefit exceeds the expected legal cost, the probability of a sanction times its magnitude.",
+      "anchor": "legal-incentives-model"
+    },
+    {
+      "english": "law and economics",
+      "norwegian": "rettsøkonomi",
+      "definition": "An approach to legal analysis that uses economic theory to understand how legal rules affect behavior."
+    },
+    {
+      "english": "Cost–Benefit Analysis",
+      "norwegian": "nytte-kostnadsanalyse",
+      "definition": "A structured method for evaluating legal rules by comparing expected benefits to expected costs.",
+      "anchor": "cost-benefit-analysis"
+    },
+    {
+      "english": "transaction costs",
+      "norwegian": "transaksjonskostnader",
+      "definition": "The costs of identifying trading partners, negotiating agreements, monitoring performance, and enforcing obligations.",
+      "anchor": "transaction-costs"
+    },
+    {
+      "english": "total surplus",
+      "norwegian": "samlet overskudd",
+      "definition": "The sum of benefits minus costs across all affected parties.",
+      "anchor": "efficiency"
+    },
+    {
+      "english": "efficiency",
+      "norwegian": "effektivitet",
+      "definition": "A rule or outcome is efficient if no alternative could generate higher total surplus.",
+      "anchor": "efficiency"
+    },
+    {
+      "english": "externality",
+      "norwegian": "eksternalitet",
+      "definition": "Costs or benefits imposed on others that are not reflected in market prices or private payoffs.",
+      "anchor": "internalization"
+    },
+    {
+      "english": "internalization",
+      "norwegian": "internalisering",
+      "definition": "When a legal rule changes private incentives so that decision-makers bear costs they would otherwise impose on others.",
+      "anchor": "internalization"
+    },
+    {
+      "english": "moral hazard",
+      "norwegian": "moralsk risiko",
+      "definition": "Information asymmetry about actions taken after a transaction when those actions are imperfectly observed.",
+      "anchor": "adverse-selection-moral-hazard"
+    },
+    {
+      "english": "adverse selection",
+      "norwegian": "ugunstig utvalg",
+      "definition": "Information asymmetry about characteristics existing before a transaction.",
+      "anchor": "adverse-selection-moral-hazard"
+    },
+    {
+      "english": "asymmetric information",
+      "norwegian": "asymmetrisk informasjon",
+      "definition": "When one party knows something relevant that another party does not.",
+      "anchor": "asymmetric-information"
+    },
+    {
+      "english": "deterrence",
+      "norwegian": "avskrekking",
+      "definition": "The influence of legal sanctions on behavior before harmful actions occur.",
+      "anchor": "legal-incentives-model"
+    },
+    {
+      "english": "enforcement",
+      "norwegian": "håndhevelse",
+      "definition": "The process through which legal rules are applied, including detection, litigation, and adjudication."
+    },
+    {
+      "english": "self-enforcement",
+      "norwegian": "selvhåndhevelse",
+      "definition": "Behavior disciplined through private mechanisms such as reputation and repeated interaction rather than formal legal sanctions.",
+      "anchor": "self-enforcement"
+    },
+    {
+      "english": "expected sanction",
+      "norwegian": "forventet sanksjon",
+      "definition": "The probability of a sanction multiplied by its magnitude (pS).",
+      "anchor": "legal-incentives-model"
+    },
+    {
+      "english": "sanction",
+      "norwegian": "sanksjon",
+      "definition": "A legal or institutional consequence that affects an individual's payoff.",
+      "anchor": "legal-incentives-model"
+    },
+    {
+      "english": "market power",
+      "norwegian": "markedsmakt",
+      "definition": "The ability of a firm to profitably worsen the terms of exchange without losing enough customers to make such behavior unprofitable.",
+      "anchor": "market-power"
+    },
+    {
+      "english": "verifiable",
+      "norwegian": "verifiserbar",
+      "definition": "Information that can be demonstrated to a court using admissible evidence.",
+      "anchor": "information-verifiability"
+    },
+    {
+      "english": "observable",
+      "norwegian": "observerbar",
+      "definition": "Information that relevant parties can see or infer.",
+      "anchor": "information-verifiability"
+    },
+    {
+      "english": "tort law",
+      "norwegian": "erstatningsrett",
+      "definition": "The body of law governing civil liability for harm caused by wrongful acts."
+    },
+    {
+      "english": "contract law",
+      "norwegian": "kontraktsrett",
+      "definition": "The body of law governing the formation, interpretation, and enforcement of agreements."
+    },
+    {
+      "english": "criminal law",
+      "norwegian": "strafferett",
+      "definition": "The body of law defining offenses against the state and prescribing punishments."
+    },
+    {
+      "english": "competition law",
+      "norwegian": "konkurranserett",
+      "definition": "The body of law regulating market competition and prohibiting anticompetitive practices."
+    },
+    {
+      "english": "corporate governance",
+      "norwegian": "eierstyring og selskapsledelse",
+      "definition": "The system of rules and practices by which companies are directed and controlled."
+    },
+    {
+      "english": "liability",
+      "norwegian": "ansvar",
+      "definition": "Legal responsibility for harm or breach of duty."
+    },
+    {
+      "english": "principal",
+      "norwegian": "prinsipal",
+      "definition": "A party whose payoff depends on actions taken by another party (the agent).",
+      "anchor": "principals-agents"
+    },
+    {
+      "english": "agent",
+      "norwegian": "agent",
+      "definition": "A party who takes actions that affect the principal's payoff.",
+      "anchor": "principals-agents"
+    },
+    {
+      "english": "backward induction",
+      "norwegian": "baklengs induksjon",
+      "definition": "A method for analyzing sequential games by reasoning from the end backward to the beginning."
+    },
+    {
+      "english": "credible threat",
+      "norwegian": "troverdig trussel",
+      "definition": "A threat that is optimal to carry out when the time comes. Non-credible threats do not influence behavior."
+    },
+    {
+      "english": "outside option",
+      "norwegian": "reservasjonsalternativ",
+      "definition": "The payoff a party receives if bargaining fails. Shapes bargaining power and negotiated terms."
+    },
+    {
+      "english": "reputation",
+      "norwegian": "omdømme",
+      "definition": "A summary of past behavior that affects access to future transactions.",
+      "anchor": "self-enforcement"
+    },
+    {
+      "english": "relational contract",
+      "norwegian": "relasjonskontrakt",
+      "definition": "Informal agreements sustained by repeated interaction and relationship value.",
+      "anchor": "self-enforcement"
+    },
+    {
+      "english": "screening",
+      "norwegian": "screening",
+      "definition": "Designing choices that induce informed parties to reveal information through their behavior.",
+      "anchor": "screening"
+    },
+    {
+      "english": "signaling",
+      "norwegian": "signalisering",
+      "definition": "Voluntarily taking a costly action to convey information.",
+      "anchor": "signaling"
+    },
+    {
+      "english": "disclosure",
+      "norwegian": "opplysningsplikt",
+      "definition": "Requiring one party to reveal information to another."
+    },
+    {
+      "english": "Coasean benchmark",
+      "norwegian": null,
+      "definition": "If transaction costs were zero, parties would bargain to efficient outcomes regardless of the initial allocation of rights.",
+      "anchor": "coasean-benchmark"
+    },
+    {
+      "english": "strategic interaction",
+      "norwegian": "strategisk interaksjon",
+      "definition": "Situations where each party's optimal action depends on the anticipated behavior of others."
+    },
+    {
+      "english": "positive analysis",
+      "norwegian": "positiv analyse",
+      "definition": "Understanding and predicting how people respond to legal rules."
+    },
+    {
+      "english": "normative analysis",
+      "norwegian": "normativ analyse",
+      "definition": "Evaluating and designing legal rules to achieve desired outcomes."
+    },
+    {
+      "english": "breach",
+      "norwegian": "kontraktsbrudd",
+      "definition": "Failure to perform a contractual obligation."
+    },
+    {
+      "english": "damages",
+      "norwegian": "erstatning",
+      "definition": "Monetary compensation awarded for harm or loss caused by breach or wrongful conduct."
+    },
+    {
+      "english": "expectation damages",
+      "norwegian": "positiv kontraktsinteresse",
+      "definition": "Compensation that puts the injured party in the position they would have been in had the contract been performed."
+    },
+    {
+      "english": "efficient breach",
+      "norwegian": "effektivt kontraktsbrudd",
+      "definition": "Breach that increases total surplus because the cost of performance exceeds its value."
+    },
+    {
+      "english": "risk aversion",
+      "norwegian": "risikoaversjon",
+      "definition": "Preference for certain outcomes over uncertain ones with the same expected value.",
+      "anchor": "risk-aversion"
+    },
+    {
+      "english": "risk neutral",
+      "norwegian": "risikonøytral",
+      "definition": "Indifference between certain outcomes and uncertain ones with the same expected value.",
+      "anchor": "risk-aversion"
+    },
+    {
+      "english": "warranty",
+      "norwegian": "garanti",
+      "definition": "A contractual promise about the quality or characteristics of goods or services."
+    },
+    {
+      "english": "default rules",
+      "norwegian": "deklaratoriske regler",
+      "definition": "Legal rules that apply unless parties contract around them."
+    },
+    {
+      "english": "incomplete contract",
+      "norwegian": "ufullstendig kontrakt",
+      "definition": "A contract that does not specify outcomes for all possible contingencies."
+    },
+    {
+      "english": "force majeure",
+      "norwegian": "force majeure",
+      "definition": "Extraordinary events beyond the parties' control that prevent contractual performance."
+    },
+    {
+      "english": "private ordering",
+      "norwegian": "privat ordning",
+      "definition": "Governance of relationships through voluntary agreements rather than state-imposed rules."
+    },
+    {
+      "english": "commitment problem",
+      "norwegian": "forpliktelsesproblem",
+      "definition": "Inability to credibly promise future behavior, preventing mutually beneficial cooperation."
+    },
+    {
+      "english": "hold-up",
+      "definition": "A form of the commitment problem: once a party makes a relationship-specific investment, the other can expropriate its value, so the party underinvests even when the investment would be jointly efficient.",
+      "anchor": "commitment-problem"
+    },
+    {
+      "english": "opportunism",
+      "norwegian": "opportunisme",
+      "definition": "Self-interested behavior that exploits the vulnerability of a trading partner."
+    },
+    {
+      "english": "precaution",
+      "norwegian": "aktsomhet",
+      "definition": "Care taken to avoid harm or reduce the probability of accidents."
+    },
+    {
+      "english": "compliance",
+      "norwegian": "etterlevelse",
+      "definition": "Conforming to rules, regulations, or contractual requirements."
+    },
+    {
+      "english": "welfare",
+      "norwegian": "velferd",
+      "definition": "The overall well-being or economic surplus of individuals or society."
+    },
+    {
+      "english": "bargaining",
+      "norwegian": "forhandling",
+      "definition": "Negotiation between parties to reach a mutually acceptable agreement."
+    },
+    {
+      "english": "collusion",
+      "norwegian": "konkurransebegrensende samarbeid",
+      "definition": "Secret or explicit coordination among competitors to restrict competition."
+    },
+    {
+      "english": "entry barriers",
+      "norwegian": "etableringshindringer",
+      "definition": "Obstacles that make it difficult for new firms to enter a market."
+    },
+    {
+      "english": "negligence",
+      "norwegian": "uaktsomhet",
+      "definition": "Failure to take reasonable care, resulting in harm to others."
+    },
+    {
+      "english": "strict liability",
+      "norwegian": "objektivt ansvar",
+      "definition": "Liability imposed regardless of fault or intent."
+    },
+    {
+      "english": "settlement",
+      "norwegian": "forlik",
+      "definition": "Resolution of a dispute through negotiation rather than adjudication."
+    },
+    {
+      "english": "litigation",
+      "norwegian": "prosessføring",
+      "definition": "The process of resolving disputes through the court system."
+    },
+    {
+      "english": "injurer",
+      "norwegian": "skadevolder",
+      "definition": "The party whose actions cause harm to another."
+    },
+    {
+      "english": "victim",
+      "norwegian": "skadelidte",
+      "definition": "The party who suffers harm from another's actions."
+    },
+    {
+      "english": "harm",
+      "norwegian": "skade",
+      "definition": "Loss or damage suffered by a party, typically measured in monetary terms."
+    },
+    {
+      "english": "due care",
+      "norwegian": "tilbørlig aktsomhet",
+      "definition": "The level of precaution that a reasonable person would take to avoid causing harm."
+    },
+    {
+      "english": "comparative negligence",
+      "norwegian": "medvirkningsansvar",
+      "definition": "A doctrine reducing damages when the victim's own negligence contributed to the harm."
+    },
+    {
+      "english": "judgment-proof",
+      "norwegian": null,
+      "definition": "A party whose assets are insufficient to pay potential damages, limiting the deterrent effect of liability."
+    },
+    {
+      "english": "cartel",
+      "norwegian": "kartell",
+      "definition": "An agreement or coordinated practice between competing firms to fix prices, limit output, or allocate markets."
+    },
+    {
+      "english": "merger",
+      "norwegian": "fusjon",
+      "definition": "The combination of two or more firms into a single entity."
+    },
+    {
+      "english": "dominant firm",
+      "norwegian": "dominerende foretak",
+      "definition": "A firm with substantial market power that faces weak competitive constraints."
+    },
+    {
+      "english": "leniency program",
+      "norwegian": "lempningsprogram",
+      "definition": "A program offering immunity or reduced fines to the first cartel member to report the violation."
+    },
+    {
+      "english": "vertical restraints",
+      "norwegian": "vertikale bindinger",
+      "definition": "Contractual restrictions in agreements between firms at different stages of production or distribution."
+    },
+    {
+      "english": "exclusionary conduct",
+      "norwegian": "ekskluderende atferd",
+      "definition": "Conduct that weakens competitive constraints by foreclosing rivals or deterring entry."
+    },
+    {
+      "english": "foreclosure",
+      "norwegian": "utestengelse",
+      "definition": "Exclusion of rivals from access to inputs, customers, or markets."
+    },
+    {
+      "english": "divestiture",
+      "norwegian": "avhendelse",
+      "definition": "A structural remedy requiring sale of business assets to restore competition."
+    },
+    {
+      "english": "horizontal merger",
+      "norwegian": "horisontal fusjon",
+      "definition": "Merger between firms that compete in the same market."
+    },
+    {
+      "english": "vertical merger",
+      "norwegian": "vertikal fusjon",
+      "definition": "Merger between firms at different stages of production or distribution."
+    },
+    {
+      "english": "agency problem",
+      "norwegian": "prinsipal–agent-problem",
+      "definition": "A situation where decision-makers do not bear the full consequences of their decisions, creating incentives for opportunistic behavior.",
+      "anchor": "principals-agents"
+    },
+    {
+      "english": "fiduciary duty",
+      "norwegian": "lojalitetsplikt",
+      "definition": "A legal duty to act in another party's interest rather than one's own."
+    },
+    {
+      "english": "self-dealing",
+      "norwegian": "egenhandel",
+      "definition": "Transactions where insiders benefit at the expense of the firm or its shareholders."
+    },
+    {
+      "english": "related-party transaction",
+      "norwegian": "nærstående transaksjoner",
+      "definition": "A transaction between a firm and parties with a pre-existing relationship, such as managers or controlling shareholders."
+    },
+    {
+      "english": "entrenchment",
+      "norwegian": "maktbeskyttelse",
+      "definition": "Actions by managers or controllers that protect their position at shareholders' expense."
+    },
+    {
+      "english": "board of directors",
+      "norwegian": "styret",
+      "definition": "The governing body responsible for overseeing management and major corporate decisions."
+    },
+    {
+      "english": "shareholder",
+      "norwegian": "aksjonær",
+      "definition": "An owner of shares in a corporation who bears residual risk and has voting rights."
+    },
+    {
+      "english": "limited liability",
+      "norwegian": "begrenset ansvar",
+      "definition": "A rule under which shareholders are not personally liable for the firm's obligations beyond their invested capital."
+    },
+    {
+      "english": "insolvency",
+      "norwegian": "insolvens",
+      "definition": "A state where a firm cannot pay its debts as they fall due."
+    },
+    {
+      "english": "bankruptcy",
+      "norwegian": "konkurs",
+      "definition": "A legal proceeding for resolving the affairs of an insolvent firm."
+    },
+    {
+      "english": "residual claimant",
+      "norwegian": "residualkravshaver",
+      "definition": "A party who receives what remains after fixed obligations are paid."
+    },
+    {
+      "english": "collective action problem",
+      "norwegian": "kollektive handlingsproblem",
+      "definition": "A situation where individuals lack incentive to act for common benefit because costs are private while gains are shared."
+    },
+    {
+      "english": "crime",
+      "norwegian": "straffbar handling",
+      "definition": "An act prohibited and punishable under criminal law."
+    },
+    {
+      "english": "punishment",
+      "norwegian": "straff",
+      "definition": "A legal sanction imposed by the state for committing a crime."
+    },
+    {
+      "english": "fine",
+      "norwegian": "bot",
+      "definition": "A monetary sanction imposed for an offense."
+    },
+    {
+      "english": "imprisonment",
+      "norwegian": "fengselsstraff",
+      "definition": "Incarceration as a criminal sanction, used when monetary sanctions are insufficient for deterrence."
+    },
+    {
+      "english": "conviction",
+      "norwegian": "domfellelse",
+      "definition": "A judicial determination that a defendant is guilty of a crime."
+    },
+    {
+      "english": "prosecution",
+      "norwegian": "påtale",
+      "definition": "The legal process of charging and trying someone for a criminal offense."
+    },
+    {
+      "english": "offender",
+      "norwegian": "gjerningsperson",
+      "definition": "A person who commits a criminal or harmful act."
+    },
+    {
+      "english": "fraud",
+      "norwegian": "bedrageri",
+      "definition": "Intentional deception to obtain an unlawful gain or cause loss to another."
+    },
+    {
+      "english": "insider trading",
+      "norwegian": "innsidehandel",
+      "definition": "Trading securities based on material non-public information."
+    },
+    {
+      "english": "corruption",
+      "norwegian": "korrupsjon",
+      "definition": "Abuse of entrusted power for private gain."
+    },
+    {
+      "english": "money laundering",
+      "norwegian": "hvitvasking",
+      "definition": "Concealing the origin of illegally obtained money to make it appear legitimate."
+    },
+    {
+      "english": "tax evasion",
+      "norwegian": "skatteunndragelse",
+      "definition": "Illegally avoiding tax obligations through deception or concealment."
+    },
+    {
+      "english": "embezzlement",
+      "norwegian": "underslag",
+      "definition": "Theft of assets by a person entrusted with those assets."
+    },
+    {
+      "english": "public enforcement",
+      "norwegian": "offentlig håndhevelse",
+      "definition": "Enforcement of legal rules by state authorities rather than private parties."
+    },
+    {
+      "english": "trial",
+      "norwegian": "hovedforhandling",
+      "definition": "The formal court proceeding where evidence is presented and a dispute is adjudicated."
+    },
+    {
+      "english": "plaintiff",
+      "norwegian": "saksøker",
+      "definition": "The party who initiates a lawsuit by filing a claim."
+    },
+    {
+      "english": "defendant",
+      "norwegian": "saksøkte",
+      "definition": "The party against whom a lawsuit is brought."
+    },
+    {
+      "english": "judgment",
+      "norwegian": "dom",
+      "definition": "A court's final decision resolving a dispute."
+    },
+    {
+      "english": "legal costs",
+      "norwegian": "sakskostnader",
+      "definition": "The costs of litigation, including attorney fees and court expenses."
+    },
+    {
+      "english": "civil procedure",
+      "norwegian": "sivilprosess",
+      "definition": "The rules governing how civil disputes are litigated in court."
+    },
+    {
+      "english": "loser-pays rule",
+      "norwegian": "taper betaler",
+      "definition": "A rule under which the losing party pays both sides' legal costs."
+    },
+    {
+      "english": "class action",
+      "norwegian": "gruppesøksmål",
+      "definition": "A lawsuit brought by one or more plaintiffs on behalf of a larger group with similar claims."
+    },
+    {
+      "english": "settlement range",
+      "norwegian": "forliksrom",
+      "definition": "The range of outcomes acceptable to both parties, within which settlement can occur."
+    },
+    {
+      "english": "game theory",
+      "norwegian": "spillteori",
+      "definition": "A framework for analyzing strategic interaction where each party's optimal choice depends on others' choices."
+    },
+    {
+      "english": "payoff",
+      "norwegian": null,
+      "definition": "The benefit or cost resulting from a decision or outcome."
+    },
+    {
+      "english": "transfer",
+      "norwegian": "overføring",
+      "definition": "A payment or shift of resources between parties that does not affect total surplus because gains and losses cancel out."
+    },
+    {
+      "english": "substitution",
+      "norwegian": "substitusjon",
+      "definition": "The extent to which buyers view different products or suppliers as acceptable alternatives."
+    },
+    {
+      "english": "switching costs",
+      "norwegian": "byttekostnader",
+      "definition": "Costs incurred by customers when changing from one supplier or product to another."
+    },
+    {
+      "english": "market share",
+      "norwegian": "markedsandel",
+      "definition": "The proportion of total market sales or output controlled by a firm."
+    },
+    {
+      "english": "incumbent",
+      "norwegian": "etablert aktør",
+      "definition": "An existing firm in a market, as opposed to a potential entrant."
+    },
+    {
+      "english": "repeated interaction",
+      "norwegian": "gjentatt samhandling",
+      "definition": "A setting where parties expect to transact multiple times, creating incentives for cooperation through the value of future dealings.",
+      "anchor": "self-enforcement"
+    },
+    {
+      "english": "reasonable care",
+      "norwegian": "rimelig aktsomhet",
+      "definition": "The level of precaution a reasonably prudent person would take under the circumstances; the negligence standard."
+    },
+    {
+      "english": "performance",
+      "norwegian": "oppfyllelse",
+      "definition": "Fulfillment of contractual obligations as promised."
+    },
+    {
+      "english": "third party",
+      "norwegian": "tredjeperson",
+      "definition": "A party affected by a contract or transaction who is not one of the contracting parties."
+    }
+  ]
+}

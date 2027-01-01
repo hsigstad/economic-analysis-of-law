@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditing</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Lecture 4</div>
+      <h1>Auditing</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#information-verifiability">Chapter 9: Information and Verifiability</a></h2></section>
+
+    <section class="center">
+      <h2>Auditing <span class="muted">(revisjon)</span></h2>
+      <img src="assets/auditing.jpg" alt="Auditing" style="max-height:360px">
+      <p>Analyzing a company's financial records and determining if they are accurate.</p>
+    </section>
+
+    <section class="center"><h2>The Big Four Auditing Firms</h2><div style="display:flex;gap:3rem;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:1.5rem"><img src="assets/deloitte.svg" alt="Deloitte" style="max-height:60px;max-width:30%"><img src="assets/ey.svg" alt="EY" style="max-height:95px;max-width:18%"><img src="assets/kpmg.svg" alt="KPMG" style="max-height:48px;max-width:28%"><img src="assets/pwc.svg" alt="PwC" style="max-height:120px;max-width:22%"></div></section>
+
+    <!-- * Why Do Firms Hire Auditors? -->
+    <section>
+      <h2>Why Do Firms Hire Auditors?</h2>
+      <ol>
+        <li>Because it is mandatory</li>
+        <li>Because it increases investors' trust in the company's statements</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <h2>Analogy: Used Car Dealer</h2>
+      <img src="assets/used_car_dealer.jpg" alt="Used car dealer" style="max-height:400px">
+      <p>Would you trust what he says about the car?</p>
+    </section>
+    <section class="center">
+      <h2>Analogy: Used Car Dealer</h2>
+      <img src="assets/used_car_dealer.jpg" alt="Used car dealer" style="max-height:400px">
+      <p>Since you do not trust him, he will not be able to sell you the car</p>
+    </section>
+    <section class="center">
+      <h2>What Can The Dealer Do To Make You Trust Him?</h2>
+      <figure class="img-omitted" data-file="carfax.png" aria-label="Carfax"><figcaption>Image omitted in the open version · Logo: Carfax</figcaption><!--teach:img <img src="assets/carfax.png" alt="Carfax" style="max-height:400px"> --></figure>
+      <p>The dealer might pay an expert to certify information about the car</p>
+    </section>
+    <section class="center">
+      <h2>A Business Executive Seeking Investors</h2>
+      <img src="assets/holmes.jpg" alt="Executive" style="max-height:400px">
+      <p>Would you trust what she claims about her company?</p>
+    </section>
+    <section class="center">
+      <h2>A Business Executive Seeking Investors</h2>
+      <img src="assets/holmes.jpg" alt="Executive" style="max-height:400px">
+      <p>If you do not trust her you do not want to invest in her company</p>
+    </section>
+    <section class="center">
+      <h2>What Can She Do To Make You Trust Her?</h2>
+      <figure class="img-omitted" data-file="ey_report.png" aria-label="EY report"><figcaption>Image omitted in the open version · Source: EY</figcaption><!--teach:img <img src="assets/ey_report.png" alt="EY report" style="max-height:380px"> --></figure>
+      <p>She can hire an independent auditor to certify her financial statements.</p>
+    </section>
+
+    <!-- * Why Would An Auditor Be Independent? -->
+    <section>
+      <h2>Why Would An Auditor Be Independent?</h2>
+      <ul>
+        <li>Auditors are payed by the firms they audit</li>
+        <li>Audit companies often provide consulting services to the firms they audit</li>
+        <li>An auditor giving an adverse opinion risks losing the firm as a client</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Example: Arthur Andersen</h2>
+      <p>The big <em>five</em> auditing firms (-2002):</p>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:center">
+        <div style="display:flex;gap:3rem;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:1.5rem"><img src="assets/deloitte.svg" alt="Deloitte" style="max-height:60px;max-width:30%"><img src="assets/ey.svg" alt="EY" style="max-height:95px;max-width:18%"><img src="assets/kpmg.svg" alt="KPMG" style="max-height:48px;max-width:28%"><img src="assets/pwc.svg" alt="PwC" style="max-height:120px;max-width:22%"></div>
+        <img src="assets/andersen.svg" alt="Arthur Andersen" style="max-height:180px;max-width:60%">
+      </div>
+    </section>
+    <section class="center">
+      <h2>Example: Arthur Andersen</h2>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:center">
+        <figure class="img-omitted" data-file="andersen_consulting.png" aria-label="Andersen Consulting"><figcaption>Image omitted in the open version · Logo: Andersen Consulting (now Accenture)</figcaption><!--teach:img <img src="assets/andersen_consulting.png" alt="Andersen Consulting" style="max-height:260px"> --></figure>
+        <figure class="img-omitted" data-file="enron.png" aria-label="Enron"><figcaption>Image omitted in the open version · Logo: Enron</figcaption><!--teach:img <img src="assets/enron.png" alt="Enron" style="max-height:260px"> --></figure>
+      </div>
+      <p>Arthur Andersen had signed Enron's fraudulent accounts for years</p>
+    </section>
+
+    <section>
+      <h2>Do Auditors Have Incentives to Be Independent?</h2>
+      <p>Assume Arthur Andersen gives unqualified audits as long as the firm spends $1 million on Andersen consultant services.</p>
+      <p>Assume this is legal.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="t5_andersen"></div></section>
+
+    <section>
+      <h2>No, the business strategy would likely not work</h2>
+      <p>Reason:</p>
+      <ul>
+        <li>Investors would (eventually) understand that financial statements audited by Andersen can not be trusted</li>
+        <li>An audit by Andersen would not attract investors</li>
+        <li>There is no reason for the firm to pay for an audit by Andersen</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Incentives To Be Independent</h2>
+      <div class="cols">
+        <div class="col-narrow" style="text-align:center"><img src="assets/arthur_andersen.jpg" alt="Arthur E. Andersen" style="max-height:300px"><div class="muted" style="font-size:.7em">Arthur E. Andersen (1885–1947) · public domain</div></div>
+        <div class="col-wide">
+          <p>"Andersen ... argued that accountants' responsibility was to investors, not their clients' management. ... it is reputed that Andersen was approached by an executive from a local rail utility to sign off on accounts containing flawed accounting, or else face the loss of a major client. Andersen refused ... The railroad fired Andersen, only to go bankrupt a few months later." (Wikipedia)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="center"><h2>More Incentives To Be Independent</h2><p class="big">Auditors face both criminal and civil liability</p></section>
+
+    <section class="center">
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <figure class="img-omitted" data-file="ey_class_action.png" aria-label="EY class action"><figcaption>Image omitted in the open version · <a href="https://www.bloomberg.com/news/articles/2022-03-15/ernst-young-faces-german-civil-mass-trial-over-wirecard">Headline: Bloomberg</a></figcaption><!--teach:img <img src="assets/ey_class_action.png" alt="EY class action" style="max-height:200px"> --></figure>
+        <img src="assets/ey_logo.svg" alt="EY logo" style="max-height:170px">
+      </div>
+      <p style="font-size:.8em">A Munich court opened a class-action style procedure against Ernst &amp; Young LLP to jointly hear cases brought by Wirecard AG investors who claim the firm violated its duties when auditing the now bankrupt payment company.</p>
+      <div class="src" style="text-align:right">Bloomberg</div>
+    </section>
+
+    <section class="center">
+      <h2>Criminal Liability of Auditors in Norway</h2>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <figure class="img-omitted" data-file="revisor_okokrim1.png" aria-label="Revisor Økokrim"><figcaption>Image omitted in the open version · <a href="https://www.okokrim.no/ansvarlig-revisor-doemt-til-betinget-fengselsstraff.5990476-411472.html">Økokrim (press release)</a></figcaption><!--teach:img <img src="assets/revisor_okokrim1.png" alt="Revisor Økokrim" style="max-height:200px"> --></figure>
+        <figure class="img-omitted" data-file="revisor_okokrim2.png" aria-label="Revisor Økokrim"><figcaption>Image omitted in the open version · <a href="https://www.okokrim.no/ansvarlig-revisor-doemt-til-betinget-fengselsstraff.5990476-411472.html">Økokrim (press release)</a></figcaption><!--teach:img <img src="assets/revisor_okokrim2.png" alt="Revisor Økokrim" style="max-height:200px"> --></figure>
+      </div>
+      <div class="src" style="text-align:right">Økokrim</div>
+    </section>
+
+    <section class="center">
+      <h2>Norway's Biggest Financial Fraud</h2>
+      <figure class="img-omitted" data-file="finance_credit.png" aria-label="Finance Credit"><figcaption>Image omitted in the open version · <a href="https://www.nrk.no/okonomi/--kjente-til-falsk-underskrift-1.555477">Foto: NTB/Scanpix (byråfoto)</a></figcaption><!--teach:img <img src="assets/finance_credit.png" alt="Finance Credit" style="max-height:300px"> --></figure>
+      <p style="font-size:.85em">The firm "Finance Credit" faked profits with fraudulent accounting and obtained NOK 1,4 billion in loans from Norwegian banks (that were never paid back). The founders were arrested in 2002.</p>
+      <div class="src" style="text-align:right">Foto: NTB/Scanpix (byråfoto)</div>
+    </section>
+
+    <section class="center">
+      <h2>KPMG Found Liable for The Losses</h2>
+      <figure class="img-omitted" data-file="kpmg_finance_credit.png" aria-label="KPMG Finance Credit"><figcaption>Image omitted in the open version · <a href="https://www.dagbladet.no/nyheter/ma-betale-656-millioner/66113810">Screenshot: Dagbladet</a></figcaption><!--teach:img <img src="assets/kpmg_finance_credit.png" alt="KPMG Finance Credit" style="max-height:320px"> --></figure>
+      <p>(KPMG to pay NOK 656 millions in damages to Finance Credit's creditors for failed audit)</p>
+    </section>
+
+    <section class="center">
+      <h2>KPMG Auditor 30 Days Prison</h2>
+      <figure class="img-omitted" data-file="haukland.png" aria-label="Haukland"><figcaption>Image omitted in the open version · <a href="https://e24.no/naeringsliv/i/vQ9wzV/finance-credit-revisor-doemt">Screenshot: E24</a></figcaption><!--teach:img <img src="assets/haukland.png" alt="Haukland"> --></figure>
+      <div class="src" style="text-align:right">E24</div>
+    </section>
+
+    <!-- * The Wirecard Audit -->
+    <section class="center">
+      <div style="display:flex;flex-direction:column;gap:5px;align-items:center">
+        <figure class="img-omitted" data-file="opinion1.png" aria-label="Audit opinion"><figcaption>Image omitted in the open version · Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)</figcaption><!--teach:img <img src="assets/opinion1.png" alt="Audit opinion" style="width:72%"> --></figure>
+        <figure class="img-omitted" data-file="opinion2.png" aria-label="Audit opinion"><figcaption>Image omitted in the open version · Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)</figcaption><!--teach:img <img src="assets/opinion2.png" alt="Audit opinion" style="width:72%"> --></figure>
+        <figure class="img-omitted" data-file="opinion3.png" aria-label="Audit opinion"><figcaption>Image omitted in the open version · Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)</figcaption><!--teach:img <img src="assets/opinion3.png" alt="Audit opinion" style="width:72%"> --></figure>
+        <figure class="img-omitted" data-file="opinion5.png" aria-label="Audit opinion"><figcaption>Image omitted in the open version · Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)</figcaption><!--teach:img <img src="assets/opinion5.png" alt="Audit opinion" style="width:72%"> --></figure>
+        <figure class="img-omitted" data-file="opinion4.png" aria-label="Audit opinion"><figcaption>Image omitted in the open version · Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)</figcaption><!--teach:img <img src="assets/opinion4.png" alt="Audit opinion" style="width:72%"> --></figure>
+      </div>
+    </section>
+
+    <section class="center">
+      <h2>Wirecard 2016 Income Statement</h2>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <figure class="img-omitted" data-file="income1.png" aria-label="Income statement"><figcaption>Image omitted in the open version · Source: Wirecard AG — consolidated income statement (annual report)</figcaption><!--teach:img <img src="assets/income1.png" alt="Income statement" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="income2.png" aria-label="Income statement"><figcaption>Image omitted in the open version · Source: Wirecard AG — consolidated income statement (annual report)</figcaption><!--teach:img <img src="assets/income2.png" alt="Income statement" style="width:100%"> --></figure>
+      </div>
+    </section>
+
+    <!-- * How would you uncover the fraud? (free-text discussion) -->
+    <section><div class="pollmount" data-poll="t5_detect_fraud"></div></section>
+
+    <section>
+      <h2>One Answer</h2>
+      <ul>
+        <li>If Wirecard indeed is as profitable as they claim the firm must have a lot of assets!</li>
+        <li>Verify those assets</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Wirecard 2016 Assets</h2>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <figure class="img-omitted" data-file="assets1.png" aria-label="Assets"><figcaption>Image omitted in the open version · Source: Wirecard AG — 2016 annual report (balance sheet)</figcaption><!--teach:img <img src="assets/assets1.png" alt="Assets" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="assets2.png" aria-label="Assets"><figcaption>Image omitted in the open version · Source: Wirecard AG — 2016 annual report (balance sheet)</figcaption><!--teach:img <img src="assets/assets2.png" alt="Assets" style="width:100%"> --></figure>
+      </div>
+    </section>
+
+    <section class="center"><h2>Wirecard 2016 Liabilities</h2><figure class="img-omitted" data-file="liabilities.png" aria-label="Liabilities"><figcaption>Image omitted in the open version · Source: Wirecard AG — 2016 annual report</figcaption><!--teach:img <img src="assets/liabilities.png" alt="Liabilities"> --></figure></section>
+    <section class="center">
+      <h2>Example Bank Confirmation Letter</h2>
+      <style>
+        .bcl{max-width:760px;margin:0 auto;text-align:left;background:#fff;border:1px solid rgba(0,0,0,.15);
+             border-radius:6px;padding:1.1em 1.4em;font-size:.5em;line-height:1.4;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+        .bcl .ph{color:var(--muted)}
+        .bcl p{margin:.5em 0}
+      </style>
+      <div class="bcl">
+        <p class="ph"><strong>(Audit Firm letterhead)</strong></p>
+        <p class="ph">(Bank Address)</p>
+        <p>Dear Sirs/Mesdames</p>
+        <p>In connection with the financial year end audit or (other reasons) of <span class="ph">XXXXXX</span>, we kindly request you to complete the attached bank confirmation letter. Please list all the accounts on the form for this client.</p>
+        <p>If the requested information may require more space than provided in this form, please attach a bank certified schedule with the details required.</p>
+        <p>We have obtained authorisation from the client allowing us access to their banking information and is herewith attached.</p>
+        <p>Once completed please contact <span class="ph">XXXXXX</span> at Tel No <span class="ph">XXX</span> to inform him/her of the readiness of the letter, or alternatively fax the letter to Fax No <span class="ph">XXX</span> and mail the original to the above address.</p>
+        <p>Your cooperation in this regard is sincerely appreciated.</p>
+      </div>
+    </section>
+
+    <section class="center">
+      <h2>EY Did Not Verify Wirecard's Bank Accounts</h2>
+      <img src="assets/ocbc.svg" alt="OCBC Bank" style="max-height:140px;max-width:60%">
+      <ul style="display:inline-block;text-align:left">
+        <li>Wirecard claimed it had €1bn in Singapore's OCBC bank</li>
+        <li>EY never checked this directly with the bank (a routine audit procedure)</li>
+        <li>Relied instead on documents and screenshots provided by a third-party trustee and Wirecard itself</li>
+      </ul>
+    </section>
+
+    <!-- * Should EY Be Held Responsible? -->
+    <section class="center">
+      <h2>Possible defense by EY</h2>
+      <p class="big" style="max-width:24em;margin:0 auto">"We only claimed to be <em>reasonably</em> sure the Wirecard statements were correct. We verified a random sample of bank accounts. Auditors can not be expected to detect all instances of fraud."</p>
+    </section>
+
+    <!-- * How Much Auditing is Socially Optimal? -->
+    <section><div class="pollmount" data-poll="t5_verify_count"></div></section>
+
+    <!-- * Example -->
+    <section>
+      <h2>Cost-Benefit Analysis</h2>
+      <p>An additional account should be checked if the benefit exceeds the cost.</p>
+      <p>To simplify, we will assume:</p>
+      <ul>
+        <li><strong>Cost</strong> — Cost of performing audit procedure</li>
+        <li><strong>Benefit</strong> — Reduced loss for investors</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Simplification</h2>
+      <table>
+        <thead><tr><th>Cost of Crime</th><th>Benefit of Crime</th></tr></thead>
+        <tbody>
+          <tr><td>Investor loses €1 million</td><td>Executive gains €1 million</td></tr>
+          <tr><td>Misallocation of capital</td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Simplification</h2>
+      <table>
+        <thead><tr><th>Cost of Crime</th><th>Benefit of Crime</th></tr></thead>
+        <tbody>
+          <tr><td>Investor loses €1 million</td><td><del>Executive gains €1 million</del></td></tr>
+          <tr><td><del>Misallocation of capital</del></td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Simplification</h2>
+      <table>
+        <thead><tr><th>Cost of Crime</th><th>Benefit of Crime</th></tr></thead>
+        <tbody>
+          <tr><td>Investor loses €1 million</td><td><del>Executive gains €1 million</del></td></tr>
+          <tr><td><del>Misallocation of capital</del></td><td></td></tr>
+        </tbody>
+      </table>
+      <p>We disregard</p>
+      <ul>
+        <li>Other costs of fraud than the investor's loss</li>
+        <li>The benefit of the fraud for the management</li>
+      </ul>
+      <p><strong>Reason:</strong> Keeping it simple and in line with the book</p>
+    </section>
+
+    <section class="dense">
+      <h2>Numerical Example</h2>
+      <ul>
+        <li>You audit a firm's 2022 financial statement</li>
+        <li>Investors invest €1 million if you issue an unqualified opinion</li>
+        <li>If the firm is a fraud the investments are lost</li>
+        <li>5% of firms are frauds</li>
+        <li>The firm claims it has €1 billion in assets divided equally across 1,000 bank accounts</li>
+        <li>Fraudulent firms have 20% of bank accounts fake</li>
+        <li>Honest firms have no fake accounts</li>
+        <li>It costs €100 to verify an account</li>
+      </ul>
+      <p>How many bank accounts should you verify?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="t5_predict_verify"></div></section>
+
+    <section class="center"><h2>A Fraudulent Firm</h2><img src="assets/fraud_firm.png" alt="A fraudulent firm"></section>
+    <section class="center"><h2>An Honest Firm</h2><img src="assets/honest_firm.png" alt="An honest firm"></section>
+    <section class="center"><h2>Unaudited Firm</h2><img src="assets/unaudited_firm.png" alt="Unaudited firm"></section>
+    <section class="center"><h2>One Bank Account Verified</h2><img src="assets/audited1_firm.png" alt="One bank account verified"></section>
+
+    <section><div class="pollmount" data-poll="t5_one_real"></div></section>
+
+    <section class="center"><h2>Five Bank Accounts Verified</h2><img src="assets/audited5_firm.png" alt="Five bank accounts verified"></section>
+
+    <section>
+      <h2>Formula</h2>
+      <p>If you have verified n bank accounts, the probability that the firm is a fraud is roughly</p>
+      <p class="eq">(0.8ⁿ × 0.05) / (0.8ⁿ × 0.05 + 0.95)</p>
+      <ul>
+        <li><strong>0.8 =</strong> fraudulent firms have 80% real accounts</li>
+        <li><strong>0.05 =</strong> 5% of firms are fraudulent</li>
+        <li><strong>0.95 =</strong> 95% of firms are honest</li>
+      </ul>
+      <p class="src" style="text-align:left">(You do not need to remember or understand this formula for the exam)</p>
+    </section>
+
+    <section class="dense">
+      <h2>Verfiying Accounts Reduces Chance Of Firm Being Fraud</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability that firm is a fraud</th><th>Formula</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td></td></tr>
+          <tr><td>1</td><td>4.0%</td><td>(0.8¹ × 0.05) / (0.8¹ × 0.05 + 0.95)</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>(0.8² × 0.05) / (0.8² × 0.05 + 0.95)</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>(0.8³ × 0.05) / (0.8³ × 0.05 + 0.95)</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>(0.8⁴ × 0.05) / (0.8⁴ × 0.05 + 0.95)</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>(0.8⁵ × 0.05) / (0.8⁵ × 0.05 + 0.95)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="center"><h2>Verifying Accounts Reduces Chance Of Firm Being Fraud</h2><img src="assets/prob_fraud.png" alt="Probability of fraud"></section>
+
+    <section class="center">
+      <h2>How Many Accounts To Verify?</h2>
+    </section>
+
+    <section>
+      <h2>The Benefit Of Verifying Accounts</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>0.3 pp</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:right">pp = percentage points (3.2% − 2.6% = 0.6 percentage points, etc)</p>
+    </section>
+
+    <section>
+      <h2>The Benefit Of Verifying Accounts</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>0.3 pp</td><td>€3,000</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:left">The benefit of verifying one more account = reduction in the expected harm from undetected fraud = €1 million × decrease in fraud probability</p>
+    </section>
+
+    <section class="dense">
+      <h2>The Costs and Benefits Of Verifying Accounts</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€100</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>0.3 pp</td><td>€3,000</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:left">The benefit of verifying one more account = €1 million × decrease in fraud probability</p>
+    </section>
+
+    <section class="dense">
+      <h2>The Costs and Benefits Of Verifying Accounts</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€100</td></tr>
+          <tr><td>5</td><td>1.7%</td><td>0.33 pp</td><td>€3,300</td><td>€100</td></tr>
+          <tr><td>6</td><td>1.4%</td><td>0.27 pp</td><td>€2,700</td><td>€100</td></tr>
+          <tr><td>7</td><td>1.1%</td><td>0.22 pp</td><td>€2,200</td><td>€100</td></tr>
+          <tr><td>8</td><td>0.9%</td><td>0.17 pp</td><td>€1,700</td><td>€100</td></tr>
+          <tr><td>9</td><td>0.7%</td><td>0.14 pp</td><td>€1,400</td><td>€100</td></tr>
+          <tr><td>10</td><td>0.6%</td><td>0.11 pp</td><td>€1,100</td><td>€100</td></tr>
+          <tr><td>11</td><td>0.5%</td><td>0.09 pp</td><td>€900</td><td>€100</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="dense">
+      <h2>The Optimal Number of Accounts To Verify</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>18</td><td>0.094%</td><td>0.019 pp</td><td>€190</td><td>€100</td></tr>
+          <tr><td>19</td><td>0.076%</td><td>0.015 pp</td><td>€140</td><td>€100</td></tr>
+          <tr><td>20</td><td>0.061%</td><td>0.012 pp</td><td>€120</td><td>€100</td></tr>
+          <tr><td>21</td><td>0.049%</td><td>0.0097 pp</td><td>€97</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 21 accounts.</p>
+    </section>
+
+    <section>
+      <h2>Notation</h2>
+      <ul>
+        <li><em>x</em> — number of accounts verified</li>
+        <li><em>w</em> — the cost of verifying an account (€100)</li>
+        <li><em>A</em> — the investors' loss from undetected fraud (€1 million)</li>
+        <li><em>p(x)</em> — the probability of undetected fraud</li>
+      </ul>
+      <p>The optimal audit minimizes the <em>expected social cost</em></p>
+      <p class="eq">E(SC) = wx + p(x)A</p>
+    </section>
+
+    <section class="center"><h2>The Optimal Number of Accounts To Verify</h2><img src="assets/optimal_auditing.png" alt="Optimal number of accounts"></section>
+
+    <section>
+      <h2>Marginal Costs and Benefits</h2>
+      <p>The optimal number of accounts to verify (x*) is such that</p>
+      <p class="eq">w = −p'(x*)A</p>
+      <p class="eq">marginal social cost = marginal social benefit</p>
+      <ul>
+        <li><strong>−p'(x) =</strong> the derivative of −p(x)</li>
+        <li><strong>=</strong> the decrease in probability of fraud from verifying one more account</li>
+      </ul>
+      <p>In words, when the benefit of verifying another account exceeds the cost w you should stop.</p>
+    </section>
+
+    <section class="dense">
+      <h2>Marginal Costs and Benefits</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified (x)</th><th>Probability of firm being a fraud (p(x))</th><th>Decrease in fraud prob. by verifying one more (−p'(x))</th><th>Marginal social benefit (−p'(x)A)</th><th>Marginal social cost (w)</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>18</td><td>0.094%</td><td>0.019 pp</td><td>€190</td><td>€100</td></tr>
+          <tr><td>19</td><td>0.076%</td><td>0.015 pp</td><td>€140</td><td>€100</td></tr>
+          <tr><td>20</td><td>0.061%</td><td>0.012 pp</td><td>€120</td><td>€100</td></tr>
+          <tr><td>21</td><td>0.049%</td><td>0.0097 pp</td><td>€97</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 21 accounts.</p>
+    </section>
+
+    <section class="center"><h2>The Optimal Number of Accounts To Verify</h2><img src="assets/margplot.png" alt="Marginal plot"></section>
+
+    <section><div class="pollmount" data-poll="t5_10m"></div></section>
+    <section class="center"><p class="big"><strong>Correct Answer:</strong> More</p></section>
+
+    <section class="dense">
+      <h2>If Investors Consider Investing €10 million</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€100,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€80,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€60,000</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€50,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€40,000</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>30</td><td>0.0065%</td><td>0.0013 pp</td><td>€130</td><td>€100</td></tr>
+          <tr><td>31</td><td>0.0052%</td><td>0.0010 pp</td><td>€100</td><td>€100</td></tr>
+          <tr><td>32</td><td>0.0042%</td><td>0.0008 pp</td><td>€80</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 32 accounts.</p>
+    </section>
+
+    <section class="center"><h2>If Investors Consider Investing €10 million</h2><img src="assets/margplot_10m.png" alt="Marginal plot €10m"></section>
+
+    <section><div class="pollmount" data-poll="t5_cost50"></div></section>
+    <section><h2>Correct answer</h2><p>Optimal to verify more accounts</p></section>
+
+    <section class="dense">
+      <h2>The Cost of Verifying An Account Decreasing To €50</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€50</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€50</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€50</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€50</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€50</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>18</td><td>0.094%</td><td>0.019 pp</td><td>€190</td><td>€50</td></tr>
+          <tr><td>19</td><td>0.076%</td><td>0.015 pp</td><td>€140</td><td>€50</td></tr>
+          <tr><td>20</td><td>0.061%</td><td>0.012 pp</td><td>€120</td><td>€50</td></tr>
+          <tr><td>21</td><td>0.049%</td><td>0.0097 pp</td><td>€97</td><td>€50</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="dense">
+      <h2>The Cost of Verifying An Account Decreasing To €50</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.0 pp</td><td>€10,000</td><td>€50</td></tr>
+          <tr><td>1</td><td>4.0%</td><td>0.8 pp</td><td>€8,000</td><td>€50</td></tr>
+          <tr><td>2</td><td>3.2%</td><td>0.6 pp</td><td>€6,000</td><td>€50</td></tr>
+          <tr><td>3</td><td>2.6%</td><td>0.5 pp</td><td>€5,000</td><td>€50</td></tr>
+          <tr><td>4</td><td>2.1%</td><td>0.4 pp</td><td>€4,000</td><td>€50</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>22</td><td>0.039%</td><td>0.0078 pp</td><td>€78</td><td>€50</td></tr>
+          <tr><td>23</td><td>0.031%</td><td>0.0062 pp</td><td>€62</td><td>€50</td></tr>
+          <tr><td>24</td><td>0.025%</td><td>0.0049 pp</td><td>€49</td><td>€50</td></tr>
+        </tbody>
+      </table>
+      <p>It is optimal to verify 24 bank accounts.</p>
+    </section>
+
+    <section class="center"><h2>The Cost of Verifying An Account Decreasing To €50</h2><img src="assets/margplot_wx50.png" alt="Marginal plot w=50"></section>
+
+    <section><div class="pollmount" data-poll="t5_1pct"></div></section>
+    <section><h2>Correct Answer</h2><p>Optimal to verify fewer accounts</p></section>
+
+    <section class="dense">
+      <h2>If Only 1% of Firms Are Fraudulent</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>1.0%</td><td>0.20 pp</td><td>€2,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>0.8%</td><td>0.16 pp</td><td>€1,600</td><td>€100</td></tr>
+          <tr><td>2</td><td>0.64%</td><td>0.13 pp</td><td>€1,300</td><td>€100</td></tr>
+          <tr><td>3</td><td>0.51%</td><td>0.10 pp</td><td>€1,000</td><td>€100</td></tr>
+          <tr><td>4</td><td>0.41%</td><td>0.082 pp</td><td>€820</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>12</td><td>0.069%</td><td>0.014 pp</td><td>€140</td><td>€100</td></tr>
+          <tr><td>13</td><td>0.055%</td><td>0.011 pp</td><td>€110</td><td>€100</td></tr>
+          <tr><td>14</td><td>0.044%</td><td>0.0089 pp</td><td>€89</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 14 bank accounts.</p>
+    </section>
+
+    <section class="center"><h2>If Only 1% of Firms Are Fraudulent</h2><img src="assets/margplot_1pct_fraud.png" alt="Marginal plot 1% fraud"></section>
+
+    <section><div class="pollmount" data-poll="t5_25fake"></div></section>
+    <section><h2>Correct answer</h2><p>Optimal to verify fewer accounts.</p></section>
+
+    <section class="dense">
+      <h2>If Fraudulent Firms Have 25% Fake Accounts</h2>
+      <table>
+        <thead><tr><th>Bank accounts verified</th><th>Probability of firm being a fraud</th><th>Decrease in fraud prob. by verifying one more</th><th>Benefit of verifying one more account</th><th>Cost of verifying one more account</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>5.0%</td><td>1.2 pp</td><td>€24,000</td><td>€100</td></tr>
+          <tr><td>1</td><td>3.8%</td><td>0.9 pp</td><td>€13,000</td><td>€100</td></tr>
+          <tr><td>2</td><td>2.9%</td><td>0.7 pp</td><td>€6,500</td><td>€100</td></tr>
+          <tr><td>3</td><td>2.2%</td><td>0.5 pp</td><td>€3,200</td><td>€100</td></tr>
+          <tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr>
+          <tr><td>15</td><td>0.070%</td><td>0.017 pp</td><td>€170</td><td>€100</td></tr>
+          <tr><td>16</td><td>0.053%</td><td>0.013 pp</td><td>€130</td><td>€100</td></tr>
+          <tr><td>17</td><td>0.040%</td><td>0.0099 pp</td><td>€99</td><td>€100</td></tr>
+        </tbody>
+      </table>
+      <p>Optimal to verify 17 accounts.</p>
+    </section>
+
+    <section class="center"><h2>If Fraudulent Firms Have 25% Fake Accounts</h2><img src="assets/margplot_25pct_fake1.png" alt="Marginal plot 25% fake"></section>
+    <section class="center"><h2>If Fraudulent Firms Have 25% Fake Accounts</h2><img src="assets/margplot_25pct_fake2.png" alt="Marginal plot 25% fake"></section>
+
+    <section><div class="pollmount" data-poll="t5_found_fake"></div></section>
+    <section>
+      <h2>Answer</h2>
+      <ul>
+        <li>In the simple model above you know that the firm is a fraud once a fake account is found
+          <ul><li>If the model is correct you could write an adverse opinion</li></ul></li>
+        <li>In practice, however, it could be that honest firms have a fake account by mistake
+          <ul><li>In that case you should audit more accounts</li></ul></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How Many Accounts To Verify?</h2>
+      <div class="widgetmount" data-widget="auditing_optimal"></div>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // scan-once follow QR + phones sync to the live slide
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+#+TITLE: Assignment 4 (Competition)
+#+SUBTITLE: Solution Example
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* 1. Price-Parity Clauses on a Booking Platform
+
+#+begin_questiontext
+A large online platform matches travellers with hotels. Travellers use the platform
+for free. Each hotel pays the platform a commission on every room booked through it.
+Hotels usually list on several competing platforms at once, and also take bookings
+directly through their own websites.
+
+The platform's standard contract with hotels contains a price clause, and it is
+considering two versions:
+
+(A) A hotel may not offer a lower room price on its own website than the price it
+offers on the platform.
+
+(B) A hotel may not offer a lower room price on any other channel — its own website
+or a competing platform — than the price it offers on the platform.
+
+Which clause, if either, restricts competition unlawfully under Article 101
+(/konkurranseloven/ § 10), and which factors determine your answer? Discuss using
+economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost-Benefit Analysis and Market Power. It should first
+identify the real efficiency benefit both clauses secure: a traveller can use the
+platform to find a hotel and then book directly on the hotel's own website at a
+lower price, so the platform is never paid for the matchmaking it did — and a
+platform that cannot recover the cost of aggregating hotels and prices will stop
+supplying that socially valuable service. A good answer should then explain why
+clause B, unlike clause A, also bars the hotel from undercutting on rival platforms
+and so softens competition between platforms: a rival can no longer turn a lower
+commission into a lower room price, removing its reason to compete commissions down.
+The decisive step is to compare the two: both clauses deliver the same efficiency
+benefit, so clause B — which adds the harm to competition between platforms — has no
+efficiency justification beyond clause A. A good answer should nonetheless treat clause
+A as a conditional judgment, not a costless rule: it too props up the commission and the
+room price, so whether its free-riding benefit is worth that cost turns on whether the
+platform would still supply its matching service without it.
+
+** Example Solution
+
+To answer this question we will use Market Power and the
+Article 101(3) efficiency exemption (/konkurranseloven/ § 10 tredje ledd), which
+we apply as a cost–benefit analysis.
+
+*Incentives and behavioral responses*
+
+Without any clause two behaviours operate. First, a traveller can search and
+compare on the platform — which the platform pays to build — and then book
+directly on the hotel's own website at a lower price, so the hotel takes the
+booking without paying the commission: it has used the platform's matchmaking
+without paying for it. If this diversion is widespread the platform earns too
+little on the matches it produces, and a platform that cannot be paid for the
+service will supply less of it — or stop offering it — so travellers lose the
+aggregation they value. The same free-riding also disciplines the commission even
+without rival platforms: the higher the commission, the more a hotel gains by steering
+the booking to its own site, so the threat of it holds the commission down — a check
+that clause A, by stopping the undercut, removes. Second, a rival platform can win
+business by charging the hotel a lower commission.
+Suppose a room lists at €100 and the main platform takes a flat €20 commission per
+booking, so the hotel nets €80. A rival platform offers to take only €10. That €10
+lower commission is a €10 lower cost per booking on the rival channel, so the hotel
+rationally posts a lower price there — say €95 — netting €85 (€5 more than on the
+main platform) while the traveller pays €5 less. The cheaper commission has become a
+cheaper room, travellers move to the rival, and the main platform must cut its own
+commission to hold them. Without the clause, then, platforms have an incentive to
+compete in commissions.
+
+Clause A removes only the first behaviour: the hotel can no longer be cheaper on its
+own site, so it can no longer divert the booking it found through the platform, but
+it may still price lower on a rival platform, leaving the second mechanism intact.
+Clause B removes both. With one price required on every channel the room costs the
+traveller €100 whichever platform they use, so no platform can draw travellers by
+turning a lower commission into a lower room price. A rival that cut its commission
+to €10 would still win no extra travellers and no extra bookings — the cut would
+simply be €10 of forgone revenue on each booking it already gets, a pure cost with
+no gain. Its optimal response is therefore to match the main platform at €20 rather
+than undercut it. The hotel, for its part, still lists on both platforms even at the
+same €20 commission, since any booking is worth having and some travellers use each.
+So no platform has reason to compete its commission down, and commissions stay at
+€20.
+
+*Market power and competitive constraints*
+
+That commissions stay at €20, though, assumes hotels cannot escape the clause — and a
+hotel can escape it only by staying off the platforms that impose it altogether, since
+listing on even one binds its prices on every channel. So the harm holds up unless the
+clause-free platforms jointly reach enough travellers for hotels to confine themselves
+to them. This does not require any single platform to be large: a hundred small
+platforms, none powerful on its own, can sustain high commissions together, because a
+hotel lists across them for reach and each one's clause then binds it everywhere, while
+the few clause-free platforms cannot replace the travellers the rest bring. B's harm is
+real wherever hotels cannot realistically avoid the clause platforms, and empty where
+they can.
+
+*Real costs and benefits*
+
+- *Benefit (both clauses):* better traveller–hotel matches and lower search costs. Because the clause lets
+  the platform earn on the bookings it generates, it keeps supplying and investing in
+  the matchmaking travellers use. The benefit is lower search friction and higher-value
+  matches — against the weaker matching travellers would face if the platform, left
+  unpaid, ran it down. Clause A
+  secures essentially all of it, since it targets exactly the own-site diversion that
+  erodes the service — but the benefit is real only to the extent that diversion would
+  actually drive the service down. Where the platform stays viable without the clause,
+  little of it is at stake.
+- *Cost (both clauses):* forgone trades from higher hotel prices. Because the clauses
+  keep prices high (above), some trades that travellers would make at a lower price do
+  not happen — a real efficiency loss. This counts only where the matchmaking would survive without the
+  clause: if the clause is what keeps the platform alive, losing it would also remove the
+  easy price comparison that pushes hotels to compete, so prices could instead be higher
+  without it — the viability question again.
+- *Cost (clause B):* more efficient rivals shut out. A more efficient new platform
+  cannot win business through price, so a less efficient incumbent keeps it — a real
+  waste of resources.
+
+The commissions and room-price levels are transfers (hotel–platform,
+traveller–hotel), not real resource costs — though they drive the incentives above.
+
+*Conditional conclusion*
+
+Clause A (the narrow clause) is a genuine trade-off, not a harmless rule. It is not
+costless: it props up the commission and the room price — the hotel can no longer pass
+the commission it saves on a direct booking into a lower price, so direct customers pay
+more and some bookings are forgone — but it leaves competition between platforms intact
+and targets the sharpest free-riding,
+the own-site diversion that follows a platform-generated match. Whether it is lawful
+turns on a single question: would the platform still supply and invest in its matching
+service without the clause? Free-riding justifies the restraint only if it would
+otherwise drive the service down — not merely because it exists. The answer depends on
+how many travellers free-ride (find the hotel on the platform, then book direct), the
+commission at stake, and whether losing those bookings makes the platform unviable.
+Where the platform stays viable after such clauses are banned — as the evidence from
+markets that have prohibited them suggests — the free-riding is rent the clause protects
+rather than a service it rescues, and even the narrow clause is hard to justify. Where
+the free-riding genuinely threatens the service, clause A is the least restrictive way
+to protect it. Clause B (the
+wide clause) is likely unlawful: it softens competition between platforms without
+adding any efficiency beyond clause A, so nothing about it is indispensable and there
+is nothing extra to pass on to travellers. The one open question is how far B's harm
+reaches, which turns on the joint market power of the platforms imposing the clause —
+whether hotels can avoid them and still reach their travellers. B could be
+justified only by an efficiency the narrow clause does not already secure, and here
+there is none.
+
+* 2. Paying for Shelf Space in the Cheese Market
+
+#+begin_questiontext
+Tine — Norway's largest dairy producer — reaches an agreement with the grocery chain
+Rema 1000: Tine pays for the prime shelf space in Rema's stores, and as a result its
+smaller rival Synnøve Finden is left with little or no space on Rema's shelves.
+
+A competition authority is assessing the agreement under the prohibition on
+anti-competitive agreements (Article 101 /konkurranseloven/ § 10). Which factors
+determine whether it should be allowed? Discuss using economic theory.
+#+end_questiontext
+
+** What a Good Answer Includes
+
+A good answer should use Cost-Benefit Analysis and Market Power. The key step is to
+see that paying for scarce shelf space is ordinary competition for a scarce input. It
+hurts the rival that loses the space, but that is competition working, not a harm to
+it. And because Rema stocks to maximise its own margin, not total value, the payment
+can even be efficient. It becomes a competition problem only where it shuts the
+rival out of the market (foreclosure): where it weakens Synnøve enough to harm
+competition across the market, not merely Synnøve as a firm. So the conclusion turns on
+two things: whether the agreement closes off enough of Synnøve's route to market to
+push it below efficient scale — set by Rema's size, how much of Synnøve's access the
+deal closes, and Synnøve's alternatives — and whether that weakening hands Tine lasting
+market power.
+
+** Example Solution
+
+To answer this question we will use Market Power
+(/markedsmakt/) and the Article 101(3) efficiency exemption (/konkurranseloven/ §
+10 tredje ledd), which we apply as a cost–benefit analysis.
+
+*Object and counterfactual*
+
+The parties are Tine and Rema, and the counterfactual we compare against is simply no
+agreement — no payment, with Rema free to stock its shelves however it judges best.
+
+*Incentives and behavioral responses*
+
+Without the clause, Rema stocks its shelves to maximise its own retail profit — its
+retail margin — not the producer's margin, and not total surplus, and the two can
+diverge. Suppose shoppers value Tine's cheese more than Synnøve's, and Tine is no
+dearer to make: Tine is then the more valuable product. Yet Rema may earn a thinner
+margin on it — as the stronger supplier, Tine charges more at wholesale, so more of the
+value is captured by Tine and by shoppers, leaving Rema's own slice thinner on the
+better product — so, judging by its own margin, Rema would shelve Synnøve.
+
+The clause changes this: Tine pays Rema for the margin it gives up and wins the slot,
+moving it to the product shoppers value more. On the simplest numbers (100 units, Tine
+both a little cheaper to make and valued more), the switch creates €300 of extra value —
+split between shoppers and the firms. The payment that secures it, and the sales shifted
+from Synnøve, are transfers. This is the normal working of competition for a scarce
+input.
+
+Tine may, though, want the deal for a second reason, beyond the sales it wins: to
+weaken Synnøve as a rival. A weaker competitor disciplines Tine's prices less, so a
+Synnøve squeezed off Rema's shelves lets Tine hold its own margins higher across the
+whole market — a motive that can make Tine pay far more for the shelf than the
+placement is worth in sales. Whether that does lasting damage runs through scale:
+because cheese reaches shoppers through only a handful of chains, shelf space in a
+large chain is a big, discrete block of the route to market, and a rival shut out of
+enough of it loses the volume those sales carried. If the loss is large enough it falls
+below efficient scale — it no longer sells enough to spread the fixed costs of plant
+and equipment, so its cost per unit rises — and becomes a weaker competitor everywhere,
+not just in Rema, and in the limit exits. Only then is competition, and not just a
+competitor, harmed.
+
+*Market power and competitive constraints*
+
+Whether the exclusion actually bites turns on market power — concentrated in one
+party. Three factors matter. First, how
+large a share of the route to market Rema represents, so how big a block the
+agreement closes. Second, how much of Synnøve's total access it closes off, and whether
+Synnøve can keep efficient scale through the other chains — if it sells freely
+elsewhere at the same cost, little changes. Third, whether Tine is strong enough that
+weakening Synnøve entrenches its own position, with no comparable supplier left to
+discipline it. If these point to a small, replaceable loss, competition is unharmed.
+If to a large share closed, a rival pushed below scale, and Tine entrenched,
+competition is harmed.
+
+*Real costs and benefits*
+
+- *Real benefit — vertical coordination:* Rema stocks by its own retail margin, which
+  need not match where total value lies. The payment lets a producer bring its own
+  margin into that choice and move the slot to its most valuable use — the product that
+  creates the most total value. Here both sides gain: shoppers get the cheese they value
+  more, and the firms earn more between them too (€300 of value in the fuller model
+  below — €100 to shoppers, €200 to the firms). The gain is real only when the payment
+  moves the slot to that more valuable use. If Tine's real aim is to exclude Synnøve, it may
+  pay to take the slot even where Synnøve is the more valuable use — what shoppers value
+  more and what Rema would otherwise rank higher — moving the slot the wrong way, at a
+  cost to both producer and consumer surplus. That is the harm below, not a benefit.
+- *Real cost — shutting the rival out:* where Tine's willingness to pay instead
+  reflects the value of excluding Synnøve, the payment buys weakened competition, not a
+  better match. Make the two cheeses equally valued, so placement creates no extra value.
+  A dominant Tine whose market-wide margins would rise by €300 once Synnøve is weakened
+  will still pay to take the slot — willingness to pay €300 (placement) + €300
+  (exclusion) — even though the switch creates nothing at the slot. The real costs
+  follow: the productive loss as Synnøve falls below scale, and foregone trades if Tine's
+  entrenched position raises prices.
+
+*Conditional conclusion*
+
+The factors that determine whether the agreement should be allowed weigh its efficiency
+against the harm of shutting a rival out. The efficiency justification is stronger
+when:
+
+- the payment reflects the slot's own worth — Tine wins the space because shoppers
+  value its product more, a better match, so consumers gain too.
+- Rema, left to its own retail margin, would otherwise stock the slot less well, so the
+  payment corrects a real misallocation rather than creating one.
+
+The costs are high, and the agreement should be restricted, when:
+
+- Rema is a large share of the route to market and the agreement closes most of
+  Synnøve's access to it.
+- Synnøve has few alternatives and is pushed below efficient scale, a weaker competitor
+  everywhere.
+- a diminished Synnøve lets Tine entrench and raise prices, so Tine's willingness to pay
+  reflects the value of excluding a rival, not a better match.
+
+It should be allowed where the first set dominates — competition for shelf space working
+as it should, Synnøve hurt as a firm but competition intact — and restricted where the
+second does, because then it harms competition and consumers.
+
+#+begin_awarenessbox
+*A fuller model — beyond what an exam answer needs.*
+
+The argument above is complete without numbers. This just shows they hang together. One
+prime slot sells 100 units to whoever holds it (shoppers buy whatever is on the prime
+shelf). Tine costs €4 to make and Synnøve €5 (the big dairy has scale on its side).
+Shoppers value Tine at €12 and Synnøve at €10. Tine sells at €9 and Synnøve at €8. The
+makers charge Rema €8 (Tine) and €6 (Synnøve) at wholesale. Per unit that leaves:
+
+| (€ per unit)             | Tine | Synnøve |
+|--------------------------+------+---------|
+| Cost (c)                 |    4 |       5 |
+| Maker's margin (w − c)   |    4 |       1 |
+| Rema's margin (p − w)    |    1 |       2 |
+| Consumer surplus (v − p) |    3 |       2 |
+| Total value (v − c)      |    8 |       5 |
+
+Over 100 units, shelving Tine creates €800 of total value against €500 for Synnøve — the
+€300 gap is the extra value Tine creates by being both cheaper and more valued. Tine is
+better for *everyone collectively*: consumers prefer it (€300 vs €200) and the channel —
+Rema and the maker together — earns more on it (€500 vs €300). Yet Rema *alone* earns
+€200 on Synnøve against €100 on Tine, so unpaid it shelves Synnøve. Tine pays Rema the
+€100 it forgoes and takes the slot: Rema is made whole, total surplus rises €300 (€100 to
+consumers, €200 to the firms), and the slot has moved to its highest-value use. Rema
+earns more on Synnøve precisely because Tine captures its advantage at wholesale —
+leaving Rema's own slice thinner on the product that is worth more overall.
+#+end_awarenessbox

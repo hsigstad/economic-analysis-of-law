@@ -1,0 +1,131 @@
+** Exam Questions
+:PROPERTIES:
+:CUSTOM_ID: exam-questions
+:END:
+
+This chapter explains how exam questions in this course are structured and
+how to approach them.
+
+Exam questions in this course rarely have a single correct answer. They reward
+answers that are well structured, grounded in economic reasoning,
+explicit about assumptions, and clear about what the conclusion depends
+on. You are not expected to compute optimal numbers or reach definitive
+verdicts. Instead, you should explain what matters for the answer, why
+it matters, and how different assumptions would change the conclusion.
+
+*** The Three Types of Exam Questions
+
+Most exam questions fall into one of three types:
+
+1. *Legal rules, institutions, and interpretation* — evaluating or interpreting legal rules
+2. *Ex ante incentive design (contracts and governance)* — designing contractual arrangements
+3. *Private behavior under legal incentives* — predicting how actors behave given the law
+
+A useful first step on the exam is to identify the type:
+- Is the question evaluating a legal rule or its interpretation? → Type 1
+- Is the question about designing or interpreting a contract? → Type 2
+- Is the question about how private actors behave given the law? → Type 3
+
+Identifying the type early helps you choose the right structure.
+
+*** Type 1: Legal Rules, Institutions, and Interpretation
+
+*Core question:* How do legal rules affect behavior and welfare, and how
+should they be designed, justified, or interpreted?
+
+Typical questions include:
+- "Why is activity X illegal?"
+- "Which factors determine whether rule X is efficient?"
+- "How should this statute be interpreted using economic reasoning?"
+
+Your task is to compare alternative rules or interpretations by asking
+how they affect behavior *ex ante* and whether they lead to better
+outcomes.
+
+**** How to Approach Type 1 Questions
+
+The appropriate tool is usually cost–benefit reasoning. You should:
+
+- Be clear about what rule is being considered and what it is compared to.
+- Ask how each alternative affects behavior *ex ante*.
+- Identify the main costs and benefits created by these behavioral changes.
+- Explain which factors determine whether benefits outweigh costs.
+- Draw conditional conclusions, stating what the answer depends on.
+
+For the step-by-step recipe, see [[#cba-recipe][A Practical Recipe for Cost–Benefit
+Analysis]]. For common mistakes, see [[#cba-pitfalls][Common Pitfalls When Using CBA]].
+
+*** Type 2: Ex Ante Incentive Design (Contracts and Corporate Governance)
+
+*Core question:* How should private parties design or interpret the
+rules governing their relationship to maximize total surplus?
+
+Typical questions include:
+- "Should this contractual clause be adopted?"
+- "How should risk or liability be allocated?"
+- "How should this contract be interpreted given the gap?"
+
+The key insight is that efficient design maximizes *total surplus*. If a
+clause increases total surplus, the parties can adjust prices so all are
+better off. First maximize the pie, then divide it.
+
+**** How to Approach Type 2 Questions
+
+Analyze how alternative arrangements affect incentives *before*
+uncertainty is resolved. The relevant framework focuses on:
+
+- how a clause changes behavior,
+- which real costs and benefits are created,
+- how information problems affect incentives,
+- and how enforcement limits constrain feasible design.
+
+For the contract-design framework, see [[#contract-clause-recipe][A General Recipe for
+Analyzing Contract Clauses]]. For common mistakes, see [[#contract-pitfalls][Common Pitfalls
+When Analyzing Contract Clauses]].
+
+The same reasoning applies to corporate governance questions, even when
+the mechanisms involved are not formal contracts. Rather than introducing
+a separate method, governance questions reuse the same ex ante
+incentive-design logic in a different institutional setting.
+
+*** Type 3: Private Behavior under Legal Incentives
+
+*Core question:* Given the existing legal environment, how will rational
+private actors behave?
+
+Typical questions include:
+- "Should you trust the investment adviser?"
+- "Is the threat of a lawsuit credible?"
+- "Which factors determine the size of a settlement?"
+
+Your task is not to evaluate whether the law is good, but to analyze how
+it shapes incentives, credibility, and bargaining power. Private actors
+choose strategies by comparing expected payoffs, accounting for
+enforcement probabilities, sanctions, and litigation costs.
+
+**** How to Approach Type 3 Questions
+
+The core task is strategic reasoning about how parties behave under
+legal constraints. You should:
+
+- Identify who is deciding and what options they face.
+- Describe the legal environment (liability rules, remedies, enforcement)
+  and treat it as fixed.
+- Compare expected payoffs of each option, accounting for probabilities
+  and how others will respond.
+- If threats or promises are involved, assess whether they are credible.
+- If negotiation is involved, identify outside options and bargaining power.
+- Draw conditional conclusions explaining which factors determine the choice.
+
+You need not draw formal game trees, but your reasoning should reflect
+strategic thinking about actions, responses, and expected outcomes.
+
+*** What Strong Answers Have in Common
+
+Strong exam answers share these features:
+- They directly address what the question asks.
+- They explicitly name the economic theory being used and explain why it fits.
+- They reason in terms of incentives, trade-offs, and behavioral responses.
+- They connect reasoning to concrete case facts, not just abstract principles.
+- They make key assumptions explicit and explain how conclusions depend on them.
+- They use concrete examples or numerical illustrations where helpful.

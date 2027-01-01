@@ -1,0 +1,66 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq7
+#+begin_examquestion
+#+EXAM_TITLE: AML Enforcement Compliance Firm Liability
+#+PROPERTY: chapter 11
+#+PROPERTY: source Problem Set 1, Question 2a
+#+PROPERTY: points 25
+
+Large financial institutions can face substantial penalties for failures in their anti-money laundering (AML) systems. A well-known real-world example is the enforcement actions against Danske Bank following large-scale money laundering through its Estonian operations. In that case, very large fines were imposed on the bank, even though neither senior management nor the firm's owners were directly involved in the misconduct at the Estonian subsidiary.
+
+Suppose a bank faces a large monetary sanction if employees fail to comply with required anti-money laundering procedures, such as customer due diligence and reporting obligations, even in the absence of direct involvement by senior management.
+
+Analyze how the bank should ensure that its employees comply with required anti-money laundering procedures under this liability regime. In your answer, discuss which factors determine how the firm should design its compliance arrangements. Use economic theory.
+
+#+begin_goodanswer
+A good answer should use both the Legal Incentives Model and Cost–Benefit Analysis. The core of a strong analysis is to treat firm-level AML liability as creating a decision problem for the bank: choose an internal compliance arrangement that minimizes total expected cost by inducing employees to follow due diligence and reporting procedures. The key mechanism is that employees’ compliance depends on their private benefit from shortcutting \(B\), the internal probability of detection \(p\), and the internal consequence conditional on detection \(S\). A good answer discusses how the bank can act on each of these levers—in particular lowering \(B\), for example by not rewarding employees with bonuses for attracting high-wealth or high-risk customers when such incentives tempt them to bypass AML checks, alongside raising \(p\) through monitoring and audits and \(S\) through credible internal sanctions. It also identifies what determines the cheapest mix of these levers in practice—such as monitoring technology and costs, wealth constraints on employees, verifiability and error risk, the bank’s risk exposure, and how subsidiaries and profit centers are organized.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Legal Incentives Model and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is the bank’s internal compliance and monitoring system (training, controls, audit, escalation, sanctions, and workflow design) chosen under a liability regime where the bank faces a large monetary sanction if employees fail to follow AML procedures, even if senior management is not directly involved. The counterfactual is a weaker or cheaper compliance system (less monitoring, looser controls, softer internal sanctions), which reduces compliance cost but increases expected liability.
+
+*Incentives and behavioral responses*
+The bank should design the organization so that employees *actually comply* with required AML procedures (customer due diligence, escalation of red flags, reporting obligations) instead of shortcutting them. Under the Legal Incentives Model, an employee’s temptation to skip compliance is reduced when the bank (i) lowers the private benefit from non-compliance \(B\), (ii) increases the internal probability that non-compliance is detected \(p\), and/or (iii) increases the internal consequence conditional on detection \(S\). The firm’s problem is to choose the mix of these levers that induces compliance at the lowest total expected cost, given the firm-level expected liability from failures.
+
+Lever 1: reduce the employee private benefits from non-compliance \((B)\).
+- Rebalance performance metrics so speed, volume, or revenue in high-risk segments is not rewarded unless compliance quality is met (reduces career/bonus gains from “looking the other way”).
+- Limit discretion by standardizing onboarding and transaction approval, especially for high-risk customers/transactions, and require extra approvals.
+- Separate tasks so that no single employee controls onboarding, approval, and execution without independent checks.
+- Increase documentation and standardized processes, making shortcutting more time-consuming and risky.
+Economic logic: lowering \(B\) is attractive when non-compliance is mainly driven by sales targets and time pressure. But lowering \(B\) often slows legitimate business and increases internal effort, so the bank trades off foregone legitimate surplus against a lower expected liability from AML failures.
+
+Lever 2: increase the probability that non-compliance is detected \((p)\).
+- Invest in KYC and transaction monitoring systems that flag missing documentation, suspicious patterns, and failures to escalate.
+- Conduct regular internal audits and compliance reviews, with extra focus on high-risk units and subsidiaries.
+- Make escalation/reporting lines independent from profit centers so compliance concerns are not suppressed.
+- Build credible whistleblowing channels and follow-up procedures that raise both actual and perceived detection probability.
+Economic logic: increasing \(p\) matters especially when employees are wealth-constrained and cannot be deterred using large monetary penalties alone. Monitoring is costly and can create false positives, delays, and rigidity, but the bank is often a relatively low-cost monitor compared to external regulators because it observes transactions and processes in real time.
+
+Lever 3: increase internal consequences conditional on detection \((S)\).
+- Use clear internal sanctions: demotion, dismissal, loss of responsibilities, exclusion from sensitive roles.
+- Reduce bonuses or apply clawbacks tied explicitly to compliance outcomes, not only financial performance.
+- Use mandatory retraining, adverse evaluations, and internal restrictions for documented failures.
+Economic logic: raising \(S\) can be effective because internal sanctions can be timely and targeted. But \(S\) is constrained by credibility, employment law, fairness concerns, and the risk of overdeterrence (e.g., excessive fear may reduce initiative and harm recruitment and retention).
+
+A simple numerical illustration: suppose an employee gains \(B=5\) (saved effort/time and sales credit) from skipping due diligence. If the bank’s monitoring implies \(p=0.1\) and the expected internal consequence is \(S=20\), then the expected internal sanction is \(pS=2\), so the employee still prefers non-compliance (\(B>pS\)). The bank can restore compliance by raising \(p\) (e.g., better audits so \(p=0.3\Rightarrow pS=6\)) and/or raising \(S\) (e.g., credible dismissal/reassignment so \(S=60\Rightarrow pS=6\)), or by redesigning workflow so \(B\) falls below the expected sanction.
+
+*Verifiability and enforcement*
+AML compliance is partly observable inside the bank (documentation, workflow steps, escalation logs), but not all failures are easy to prove as deliberate misconduct rather than error. This creates two design implications. First, improving verifiability through standardized procedures and audit trails increases the bank’s ability to raise \(p\) cheaply and apply \(S\) credibly. Second, when errors are likely, relying heavily on severe \(S\) risks punishing mistakes and chilling legitimate business, so the bank may rationally emphasize clearer procedures (lower \(B\) by reducing discretion) and better monitoring (higher \(p\)) rather than extreme sanctions.
+
+*Real costs and benefits*
+- *Monitoring and control costs:* investment in KYC/transaction monitoring systems, audits, documentation infrastructure (increase relative to the baseline if the bank raises \(p\)).
+- *Employee compliance/precaution costs:* time and effort spent on due diligence, escalation, reporting, and training (increase when the bank lowers \(B\) by making compliance more mandatory and structured).
+- *Delay and foregone legitimate business:* slower onboarding/transactions and reduced ability to serve high-risk customers or jurisdictions (often increases when lowering \(B\) via stricter process and reduced discretion).
+- *Expected real consequences of enforcement actions:* business disruption from supervisory measures, forced remediation, and internal reorganization (decrease when compliance improves).
+- *Reputational harm translated into real effects:* loss of customers, higher funding/financing costs, and reduced ability to do business with counterparties (decrease when compliance improves).
+
+Monetary fines and damages are primarily transfers and are not counted as real resource costs in this section, but they strongly matter for incentives: large firm-level fines increase the bank’s private payoff from investing in internal compliance and monitoring.
+
+Overall, the bank should increase compliance investment until the marginal real resource cost of additional monitoring/training/process constraints is balanced against the marginal reduction in expected real disruption and reputational damage from AML failures. Which lever is cheapest depends on the setting: when monitoring technology is effective and relatively cheap, increasing \(p\) tends to dominate. When monitoring is noisy and error-prone, reducing \(B\) through process design and using targeted, credible \(S\) becomes more important.
+
+*Conditional conclusion*
+The bank should implement the mix of (i) workflow and incentive design that reduces employees’ private gains from shortcutting \(B\), (ii) internal monitoring that raises detection probability \(p\), and (iii) credible internal consequences \(S\), such that for relevant employee roles \(pS\) is at least as large as \(B\) and the *total* expected cost (compliance costs plus expected liability-related losses) is minimized. This conclusion is strongest when (a) employees are wealth-constrained (making \(p\) and non-monetary \(S\) crucial), (b) the bank can monitor at lower cost than external regulators, and (c) compliance failures are sufficiently verifiable to avoid heavy error costs. If monitoring is very costly or non-compliance is hard to distinguish from mistake, the bank should rely more on simplifying and standardizing procedures (lower \(B\)) and on moderate, well-targeted sanctions rather than extreme \(S\). If the bank operates in higher-risk markets or with decentralized subsidiaries, stronger centralized oversight and independent reporting lines are more valuable because baseline risk is higher and weak reporting reduces perceived \(p\).
+#+end_examplesolution
+#+end_examquestion

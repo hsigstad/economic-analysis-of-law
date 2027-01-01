@@ -1,0 +1,71 @@
+#+TITLE: Notation
+#+DATE: [Academic Year]
+
+This file defines mathematical and symbolic notation used throughout the textbook.
+
+** Legal Incentives Model Notation
+
+*** Baseline Model: Binary Action
+
+The baseline model assumes a binary choice: engage in a harmful/unlawful action or refrain from it.
+
+*** Core Variables
+- \(B\) :: Private benefit from the harmful action
+  - Incorporates all private benefits and costs: monetary gains, effort costs, time, convenience
+  - Normalized to zero if the actor refrains from the harmful action
+
+- \(S\) :: Sanction imposed if the harmful action is detected
+  - May represent: damages, fines, imprisonment, loss of employment, reputational harm, contractual penalties
+
+- \(p\) :: Probability that the harmful action is detected and sanctioned
+  - Reflects the entire enforcement process: detection, investigation, litigation, adjudication
+
+*** Decision Rule (Binary Action)
+
+The actor engages in the harmful action if and only if:
+\[
+B > pS
+\]
+
+That is, when the private benefit exceeds the expected sanction.
+
+Expected payoff from harmful action: \(B - pS\)
+
+Expected payoff from refraining: \(0\) (normalized)
+
+*** Three Enforcement Levers
+
+Legal and governance mechanisms influence behavior through three channels:
+1. Reduce private benefits (\(B\)) — e.g., fiduciary duties, disclosure requirements
+2. Increase detection probability (\(p\)) — e.g., auditing, monitoring, whistleblower protections
+3. Increase sanctions (\(S\)) — e.g., damages, fines, punitive damages, criminal punishment
+
+** Welfare and Efficiency Notation
+
+- Total surplus :: Sum of benefits minus costs across all affected parties
+
+- Efficiency :: A rule is efficient if no alternative rule could generate higher total surplus
+
+- Externality :: Costs or benefits imposed on others that are not reflected in private payoffs
+
+** Strategic Interaction and Bargaining
+
+- Nash bargaining :: Framework for analyzing surplus division based on:
+  - Total surplus available from agreement
+  - Each party's outside option if negotiations fail
+
+- Backward induction :: Method for analyzing sequential interactions by reasoning from the end backward
+
+- Credible threat :: An action that is optimal when the time comes to execute it
+
+** Information Concepts
+
+- Observable :: Information that relevant parties can see or infer
+- Verifiable :: Information that can be demonstrated to a court using admissible evidence
+
+** General Notation Conventions
+
+- Variables representing actions, outcomes, or states use Latin letters
+- Probabilities are denoted by \(p\) (sometimes with subscripts)
+- Costs and benefits are typically monetary but may represent any utility-relevant factor
+- Expected values incorporate both probability and magnitude

@@ -1,0 +1,244 @@
+# Changelog
+
+All notable changes to this course will be documented in this file.
+
+## [Unreleased]
+
+### Added
+- **Collapsible TOC with Section Navigation** (`book/book-html.org`, `book/style.css`): Enhanced HTML book navigation
+  - Increased TOC depth from headlines 2 to 3 to show sections (H4 headings) within chapters
+  - Added expand/collapse arrows (▸/▾) for each chapter to toggle section visibility
+  - Sections appear as smaller, muted text when chapter is expanded
+  - Auto-expands current chapter based on URL location for immediate context
+  - Smooth CSS transitions (0.25s) for professional feel
+  - Touch-friendly interaction for mobile devices
+  - Arrow positioned before chapter number: "▸ 2. Cost-Benefit Analysis" for better visual hierarchy
+- **Mobile-Friendly Drawer TOC** (`book/book-html.org`, `book/style.css`): Made TOC easily accessible on mobile devices
+  - On mobile (< 1000px width): TOC hidden by default to maximize content space
+  - Floating "Contents" button in bottom-right corner with menu icon and label
+  - Slide-in drawer from left (85% width, max 380px) when button is tapped
+  - Semi-transparent backdrop overlay (rgba(0,0,0,0.5)) appears behind drawer
+  - Auto-closes when tapping backdrop or navigating to any section
+  - Prevents body scroll when drawer is open for better UX
+  - Smooth slide-in/out animations (0.3s)
+  - On desktop (>= 1000px): Mobile button and backdrop hidden, TOC remains as permanent sticky sidebar
+- **Dropbox Integration for HTML Export** (`build/export_to_html.sh`): Immediate mobile access to HTML book
+  - Step 4 in export process copies book.html and book-style.css to ~/Dropbox after each rebuild
+  - Provides instant access on mobile via Dropbox app without waiting for GitHub Pages deployment
+  - Updates CSS reference in Dropbox copy to use book-style.css
+  - Both GitHub Pages and Dropbox destinations stay in sync automatically
+- **HTML Book Layout Improvements** (`book/style.css`): Enhanced readability on desktop
+  - Increased TOC width from 340px to 420px to prevent chapter name wrapping
+  - Increased content measure from 70ch to 80ch for better use of screen space
+  - Maintained responsive design with mobile stack layout unchanged
+
+### Added
+- **Canonical Start-of-Chapter Template** (`CONTRIBUTING.md`): Comprehensive template for application chapter openings
+  - Three-part structure: chapterorientationbox → questionblock → substantive text
+  - chapterorientationbox: Declares toolkit dependencies (as org-mode links to CUSTOM_IDs) and single learning goal
+  - questionblock: New presentation-only element for exam-style questions (defined in preamble.tex)
+  - Learning goal format: "apply [core analytical method] to [domain-specific problem]"
+  - Clear rules: orientation box exactly once at start, question block immediately after, no "Introduction" heading
+  - Replaces old "How This Chapter Fits Into the Course" sections with cleaner, more structured format
+- **Chapter Orientation Boxes**: Added chapterorientationbox to application chapters
+  - Chapter 14 (Limits of Private Order): CBA, Transaction Costs, Information/Verifiability foundations; learning goal on identifying when private agreements fail
+  - Chapter 15 (Designing Contracts): CBA, Transaction Costs, Information/Verifiability, Risk Aversion foundations; learning goal on contract design and interpretation
+  - Boxes use org-mode syntax: `#+begin_export latex`, `*bold*`, `[[#id][text]]` links
+  - TODO added for remaining 6 chapters (11, 12, 13, 16, 17, 18)
+- **Risk Aversion in Foundations** (`book/foundations/06_legal_incentives_model.org`): New subsection on risk aversion as robustness consideration
+  - Added "Risk aversion" subsection (CUSTOM_ID: `#risk-aversion`) after Key Assumptions section
+  - Explains risk aversion as modifier of Legal Incentives Model, not independent framework
+  - 3 paragraphs: baseline risk neutrality, how risk aversion amplifies deterrence, cross-chapter applications
+  - No new notation or utility theory—maintains expected-value reasoning as default
+  - Applications: insurance/risk allocation in contracts, settlement behavior, corporate risk-shifting
+  - Also updated `book/foundations/assumptions.org` with "Risk Neutrality as Baseline" subsection
+  - Also updated `book/foundations/foundations_toolkit.org` with risk aversion note in Legal Incentives Model section
+- **Cross-References to Risk Aversion** (`book/chapters/15_designing_contracts.org`): Added three `[[#risk-aversion]]` links
+  - Line 170: "parties are risk averse" in efficient allocation discussion
+  - Line 173: "Risk Aversion and Insurance" box heading
+  - Line 495: "contractors are risk averse" in force majeure discussion
+  - Ensures readers can access foundational explanation when risk aversion appears in applications
+- **Chapter Renumbering**: Removed strategic interaction chapter and renumbered all subsequent chapters
+  - Deleted `book/foundations/07_bargaining.org` (Strategic Interaction and Bargaining)
+  - Renumbered foundation chapters: 08→07 (Transaction Costs), 09→08 (Market Power), 10→09 (Information), 11→10 (Self-Enforcement)
+  - Renumbered application chapters: 12→11 (Criminal Law), 13→12 (Tort Law), 14→13 (Why Contracts), 15→14 (Limits of Private Order), 16→15 (Designing Contracts), 17→16 (Civil Procedure), 18→17 (Corporate Governance), 19→18 (Competition), 20→19 (Exam Questions)
+  - Updated all documentation: master.org, CONTRIBUTING.md, foundations_toolkit.org, book_summary.org, README.md
+  - Foundation chapters now 04-10, application chapters now 11-19
+- **Tunnel Construction Example** (`book/chapters/15_designing_contracts.org`): New Example 3 on geological risk and asymmetric information
+  - Illustrates how risk allocation can address information asymmetries in construction contracts
+  - Shows trade-off between improved bidding incentives and weakened cost-control incentives during performance
+  - Demonstrates cost–benefit analysis of information-forcing clauses
+- **Enhanced Delay Penalty Analysis** (`book/chapters/15_designing_contracts.org`): Expanded Example 4 with new subsections
+  - Added "Force Majeure and Uncontrollable Delay" subsection explaining when penalties should be excused
+  - Added "Multidimensional Effort" subsection on trade-offs when penalties affect multiple margins of behavior
+  - Shows how delay penalties relate to moral hazard and efficient risk allocation
+- **Overdeterrence in Corporate Governance** (`book/chapters/17_corporate_governance.org`): New section "Why Not Just Increase S?"
+  - Explains why very high sanctions can create overdeterrence in managerial decision-making
+  - Discusses risk of penalizing reasonable decisions that turn out badly
+  - Covers selection and retention effects of strong liability
+  - Explains limits of monetary sanctions due to wealth constraints
+  - Shows why corporate governance relies on mix of instruments rather than maximum liability
+- **AI-Assisted Authoring Documentation** (`book/chapters/02_about_the_book.org`): New subsection explaining how the book is created
+  - "How this book is created: AI as a collaborative tool"
+  - Four-part workflow: human guidance → AI assistance → quality control → human review
+  - Emphasizes transparency about AI use in authoring
+  - Connects book creation process to student AI use recommendations (same principles)
+  - Clear statement of instructor responsibility for final content
+  - References workflow/prompts/ directory for examining quality control processes
+  - Purpose: Academic integrity, model responsible AI use for students
+- **"How This Chapter Fits Into the Course" Blocks**: Added alignment sections to all 7 application chapters
+  - Shows primary models used from Foundations Toolkit (Legal Incentives Model, Nash bargaining, adverse selection, moral hazard, Coasean reasoning)
+  - Lists key assumptions for each chapter
+  - Identifies core concepts
+  - Maps to typical exam applications (Type 1, 2, and 3 question types)
+  - Chapters: Criminal Law, Tort Law, Why Contracts, Designing Contracts, Civil Procedure, Corporate Governance, Competition
+  - Benefits: Makes implicit structure explicit, helps students see connections, enables AI to generate appropriate questions
+- **Practical Coasean Test** (`book/foundations/08_transaction_costs.org`): New subsection providing exam-ready decision rule for evaluating private agreements
+  - Three-condition test: (1) voluntary, (2) informed/rational, (3) no third-party harm
+  - Clear distinction between Coase theorem (benchmark) and practical normative application
+  - Explains mapping: conditions (1)+(2) = low transaction costs; condition (3) = externalities
+  - Conceptual and general treatment for reuse across contracts, competition, corporate law
+  - Updated "Applications" section to reference both transaction costs and limits of private bargaining
+- **Private vs Social Optimality and Externalities** (`book/foundations/05_welfare_efficiency_cba.org`): Major expansion of "Externalities and Legal Intervention" section
+  - Added plain-language definition of externalities as "effects on third parties"
+  - Added six concrete examples (pollution, cartels, monopoly, fraud, accidents, exclusionary contracts)
+  - New subsection "Private optimality versus social optimality" with clear definitions
+  - New subsection "When private agreements are socially harmful" with four detailed examples:
+    * Cartels and price-fixing agreements
+    * Exclusionary agreements
+    * Contracts for illegal activities
+    * Agreements with negative environmental externalities
+  - Explains why legal intervention is justified when externalities present
+  - Connects to Coasean test condition (3): no third-party harm
+- **TODO.org Documentation**: Added TODO.org to README.md and workflow/README.md
+  - Documented in repository structure diagram
+  - Added "Task management" section explaining the 11 task categories
+  - Included note for AI assistants to consult TODO.org when idle
+  - Updated workflow/README.md to reference TODO.org and new .org prompts
+- **Foundations Toolkit Extraction Prompt** (`workflow/prompts/extract_foundations_toolkit.org`): Detailed prompt for extracting canonical models, notation, and terminology from Foundations chapters
+  - Structured template for documenting models, decision rules, assumptions
+  - Notation summary table format
+  - Lists of canonical concepts, prohibited theories, and implicit assumptions
+  - Output suitable as permanent reference for chapter compliance checking
+- **Chapter Compliance Checking Prompt** (`workflow/prompts/check_chapter_compliance.org`): Systematic prompt for ensuring chapters comply with Foundations Toolkit
+  - 5-category compliance audit (models, notation, terminology, assumptions, examples)
+  - Clear revision rules preserving pedagogy while enforcing discipline
+  - Output format: revised chapter + explanation of key changes
+  - Common compliance issues watchlist
+- **Numerical Examples Prompt** (`workflow/prompts/add_numerical_examples.org`): Comprehensive prompt for adding illustrative numerical examples to chapters
+  - 6-step template structure for consistent examples
+  - Mappings from mechanisms to example types (deterrence, settlement, adverse selection, etc.)
+  - Calibration guidance for choosing round, pedagogically useful numbers
+  - Quality checklist ensuring examples teach decision rules and connect to legal/business levers
+  - Output format and execution instructions
+- **TODO.org**: Created and expanded comprehensive task tracking file with:
+  - High priority: Core clarity and structure (course goal, opening chapter, scope cleanup)
+  - Foundations Toolkit: Legal Incentives Model clarifications (sanctions, non-legal enforcement)
+  - Foundations Toolkit: Coase Theorem improvements (alternative formulations, contract interference)
+  - Content enhancement: Examples, cases, figures (monopoly example, dynamic efficiency, corporate cases)
+  - Exam questions: Question bank generation, systematic integration, solving guidance
+  - Quality control: Learning objectives extraction, exam alignment, vocabulary consistency
+  - Quality control prompts: Numerical reasoning, redundancy detection, foundations usage checking
+  - AI-friendly structure: Model naming, explicit assumptions, stable terminology, orientation sentences, chapter alignment blocks
+  - Localization: Norwegian term translations
+  - Cross-reference tasks for remaining chapters
+  - Technical tasks (build testing)
+  - Documentation tasks
+  - Completed items archive
+- **CBA Pitfalls Cross-Reference**: Added reference in Chapter 19 (Type 1 questions) to the Common Pitfalls When Using CBA section
+  - Added CUSTOM_ID `cba-pitfalls` to the pitfalls section in Foundations 05
+  - Added sentence directing students to avoid common CBA mistakes when answering Type 1 (legal rules) questions
+- **Cross-references in Chapter 17 (Corporate Governance)**: Added org-mode cross-references throughout the chapter
+  - Links to contracts chapter when discussing contract law and contract design
+  - Links to contract clause recipe section when discussing structured analysis approach
+  - Link to civil procedure chapter when discussing litigation and settlement
+  - Ensures seamless navigation between related concepts across chapters
+- **Custom IDs for navigation**: Added CUSTOM_ID anchors to enable cross-referencing
+  - Chapter 15: `designing-contracts` (main chapter heading)
+  - Chapter 16: `civil-procedure` (main chapter heading)
+- **Chapter 19 (Exam Questions)**: New chapter explaining how to approach and answer exam questions in this course
+  - Introduces three types of exam questions: Type 1 (Legal rules and institutions), Type 2 (Ex ante incentive design), Type 3 (Private behavior under legal incentives)
+  - Provides practical recipes for each question type with step-by-step guidance
+  - Includes detailed recipe for Type 2 questions analyzing contracts and governance from three perspectives: efficiency, asymmetric information, and enforcement/transaction costs
+  - Explains how to identify question types and give conditional conclusions
+- **Chapter 15 (Designing Contracts)**: Added comprehensive "Practical Recipe for Contract Clause Questions" section
+  - 12-step structured approach for analyzing whether contract clauses should be included
+  - Three analytical perspectives: efficiency (total surplus), asymmetric information, and transaction costs/enforcement
+  - Clear guidance on applying least-cost avoider principle, identifying real resource effects, and handling enforcement constraints
+  - Emphasizes efficiency as a benchmark rather than absolute claim, acknowledging real-world transaction costs
+- **Drafts**: Added corporate law exam question bank (drafts/scratch/corporate_law_questions.org) with 25 business-relevant questions covering governance, monitoring, incentive design, disclosure, limited liability, financial distress, and enforcement
+- **Foundations chapter 05 (Welfare, Efficiency, CBA)**: Added comprehensive "Practical Recipe for CBA" section with 7-step guide for students on how to approach cost-benefit analysis questions in exams
+- **Foundations chapter 05**: Added "Common Pitfalls When Using CBA" section documenting frequent student mistakes including:
+  - Confusing private cost-benefit reasoning with CBA
+  - Listing abstract concepts instead of real effects
+  - Confusing mechanisms with outcomes
+  - Mishandling transfers
+  - Jumping to final conclusions without explaining trade-offs
+  - Being vague about what matters
+  - Ignoring assumptions
+
+### Changed
+- **Policy on Pedagogical Principles** (`CONTRIBUTING.md`): Updated "No silent theory imports" rule
+  - Explicitly allows application chapters to formalize named principles (e.g., "efficient allocation principle," "least-cost avoider")
+  - Permitted when principles are direct applications of toolkit models and serve pedagogical purposes
+  - Does not allow independent analytical frameworks
+  - Resolves compliance tension between pedagogical clarity and toolkit boundaries
+- **Pedagogical Boxes Documentation** (`CONTRIBUTING.md`): Added comprehensive section on pedagogical box types
+  - Documents six allowed box types: intuitionbox, examplebox, takeawaybox, assumptionbox, robustnessbox, workedexample
+  - Establishes clear rules: one purpose per box, selective use, no new theory in robustness boxes
+  - Provides Org-mode LaTeX export syntax examples
+  - Prevents box proliferation while maintaining pedagogical clarity
+  - Added missing documentation for `workedexample` box type (full reasoning templates for exam preparation)
+- **Contract Design Chapter Reorganization** (`book/chapters/15_designing_contracts.org`): Restructured sections for improved clarity
+  - Promoted "Efficient Allocation of Tasks, Risks, and Responsibilities" to top-level section
+  - Promoted "Asymmetric Information" to top-level section with enhanced explanations
+  - Promoted "Verifiability and Enforcement" to top-level section
+  - Removed "Key Constraints on Contract Design" wrapper section for flatter, more accessible structure
+  - Enhanced introduction to emphasize transferability to exam questions
+  - Refined explanations of least-cost avoider principle and efficient allocation
+  - Updated risk aversion discussion to use robustnessbox instead of generic box
+  - Improved general recipe (Step 5 renamed to "Consider enforcement and verifiability limits")
+  - Refined breach and remedies section with clearer headings
+  - Removed "(DELETE?)" comment from line 723
+- **Key Assumptions Made Explicit** (`book/foundations/06_legal_incentives_model.org`): Added dedicated subsection stating core assumptions
+  - Six assumptions clearly listed: rational agents, risk neutrality, exogenous detection probability, perfect enforcement, individual decision-making, complete information
+  - Includes concrete example for risk neutrality (10% × €100 = certain €10)
+  - Explains assumptions define a benchmark for analyzing incentive effects
+  - Positioned before "Limits of the model" section for logical flow
+- **Explicit Model Naming**: Added clear "We call this..." statements to canonical models in foundations chapters
+  - Foundations 07 (Bargaining): Named "Nash bargaining framework"
+  - Foundations 10 (Information): Named "adverse selection problem" and "moral hazard problem"
+  - Complements existing explicit naming in Legal Incentives Model and Coasean reasoning
+  - Makes canonical models clear and findable by both students and AI assistants
+- **Foundations 06 (Legal Incentives Model)**: Enhanced sanctions discussion to explicitly distinguish legal and social sanctions
+  - Added clarification when S (sanctions) is first defined in the basic model
+  - Expanded "Step 2: Identify the sanction" section with clear categorization:
+    * Legal sanctions: damages, fines, imprisonment, contractual penalties, regulatory sanctions
+    * Social sanctions: reputational harm, career costs, exclusion from networks, loss of professional standing
+  - Emphasized that social sanctions are especially important for CEOs, professionals, and repeat players
+  - Makes clear that both types affect incentives and can be as powerful as formal legal penalties
+- **master.org**: Added new "Exam" section that includes chapter 19 (exam questions guidance)
+- **Chapter 15 (Designing Contracts)**: Enhanced introduction to clarify that efficiency is a benchmark, not a claim that all efficient clauses are always written in practice
+  - Added discussion of why some clauses may be absent (costly to specify, difficult to verify, expensive to enforce)
+  - Updated toolkit list to include "role of transaction costs and enforcement limits"
+  - Modified learning objectives to emphasize reasoning about contracts under enforcement and information constraints
+- **master.org**: Changed table of contents numbering depth from all levels to 3 levels (num:3) for better document organization
+- **build/export_to_pdf.sh**: Implemented full PDF export automation with error checking and reporting
+- **build/export_to_html.sh**: Implemented HTML export automation
+- **build/README.md**: Added comprehensive build documentation with usage examples and troubleshooting
+
+### Removed
+- **"How This Chapter Fits Into the Course" Sections**: Removed obsolete end-of-chapter sections from 5 application chapters
+  - Removed from: Chapter 11 (Criminal Law), Chapter 12 (Tort Law), Chapter 16 (Civil Procedure), Chapter 17 (Corporate Governance), Chapter 18 (Competition)
+  - These sections listed models, assumptions, concepts, and exam applications but are now replaced by the cleaner chapterorientationbox format at the start of chapters
+  - Chapter 13 (Why Contracts) did not have this section
+  - Chapters 14 and 15 already have new chapterorientationboxes in place
+
+### Fixed
+- **Broken Cross-Reference** (`book/chapters/19_exam_questions.org`): Fixed reference to deleted strategic interaction chapter
+  - Line 197: Removed link to `#strategic-interaction` (chapter was deleted in renumbering)
+  - Updated text to reference "transaction costs, self-enforcement, and information" chapters instead
+  - Maintains pedagogical guidance without broken links
+
+### Previous
+- Initial repository structure created

@@ -1,0 +1,41 @@
+* Introduction and Orientation
+
+#+INCLUDE: "chapters/01_about_the_book.org"
+#+INCLUDE: "chapters/02_course_and_exam.org"
+#+INCLUDE: "chapters/03_using_ai.org"
+
+* Foundations
+
+#+INCLUDE: "foundations/04_what_is_law_and_econ.org"
+#+INCLUDE: "foundations/05_welfare_efficiency_cba.org"
+#+INCLUDE: "foundations/06_legal_incentives_model.org"
+#+INCLUDE: "foundations/07_transaction_costs.org"
+#+INCLUDE: "foundations/08_market_power.org"
+#+INCLUDE: "foundations/09_information_verifiability.org"
+#+INCLUDE: "foundations/10_self_enforcement.org"
+
+* Sanctions and Enforcement
+
+#+INCLUDE: "chapters/11_criminal_law.org"
+#+INCLUDE: "chapters/12_tort_law.org"
+
+* Contracts
+
+#+INCLUDE: "chapters/13_why_contracts.org"
+#+INCLUDE: "chapters/14_limits_of_private_order.org"
+#+INCLUDE: "chapters/15_designing_contracts.org"
+
+* Firms and Markets
+
+#+INCLUDE: "chapters/16_why_corporations.org"
+#+INCLUDE: "chapters/17_controlling_owner.org"
+#+INCLUDE: "chapters/18_debt_and_distress.org"
+#+INCLUDE: "chapters/19_competition.org"
+
+* Exam
+
+#+INCLUDE: "chapters/20_exam_questions.org"
+
+* References
+
+#+INCLUDE: "chapters/21_references.org"

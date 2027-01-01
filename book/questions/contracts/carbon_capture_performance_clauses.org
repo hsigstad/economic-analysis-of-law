@@ -1,0 +1,57 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Performance Clauses
+#+PROPERTY: chapter 15
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+The cement company Vestkalk AS plans to install a carbon capture system at its plant in western Norway to meet increasingly strict emission targets. Vestkalk has signed a letter of intent with Karbon Teknologi AS, a Norwegian technology company specializing in CO2 capture solutions for industrial applications.
+
+The system promises to capture around 350,000 tonnes of CO2 per year—roughly 55% of Vestkalk's current emissions—using an amine-based chemical process. However, the actual capture rate depends on local operating conditions, such as kiln gas composition, temperature stability, and maintenance routines. If capture rates fall below expectations, Vestkalk risks exceeding its permitted emissions limits and will be required to purchase additional CO2 quotas under the EU Emissions Trading System (EU ETS), potentially at a high market price.
+
+What other types of clauses could Vestkalk AS include in the contract to ensure that the carbon capture system performs as promised? Explain your suggestions using economic theory.
+
+#+begin_goodanswer
+A good answer should use Adverse selection. Good answers could also draw on Moral hazard. The strongest answers identify why Vestkalk cannot perfectly observe or verify “quality” at signing (true technical capability) and why performance later also depends on choices taken after signing (operation, maintenance, troubleshooting). They then connect specific contract clauses to these problems by showing how clauses either (i) screen or signal quality before commitment, (ii) align incentives during operation by tying payoffs to verifiable outcomes, or (iii) allocate responsibility to the party who can control the relevant margin. Good answers also note that measuring capture performance is itself costly and imperfect, so contract design must balance stronger incentives against monitoring and dispute costs.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Adverse selection and Moral hazard, focusing on how contract terms can reduce hidden-quality and hidden-action problems that make “performance as promised” hard to guarantee.
+
+*Object and counterfactual*
+Vestkalk is choosing contract clauses for a carbon-capture installation. The counterfactual is a simple fixed-price purchase/install contract with no special performance terms, where Karbon Teknologi is paid largely regardless of realized capture and disputes about causes of underperformance are handled only ex post.
+
+*Incentives and behavioral responses*
+Because capture rates depend on local conditions and ongoing routines, Vestkalk faces two related risks.
+
+- *Hidden quality at contracting (adverse selection):* Karbon Teknologi may know more than Vestkalk about how robust the technology is under Vestkalk’s kiln-gas composition, temperature variability, and realistic maintenance constraints. Without safeguards, Karbon Teknologi can overstate expected performance.
+- *Hidden actions after signing (moral hazard):* After installation, performance depends on effort and care (calibration, maintenance, troubleshooting). If Karbon Teknologi is paid regardless of performance, its incentive to incur these costly actions is weaker. If Vestkalk’s own operation strongly affects performance, Vestkalk may also underinvest in the routines that protect capture efficiency unless it bears the consequences.
+
+Clauses that strengthen performance incentives or improve information before final commitment address these problems:
+
+1. *Performance guarantee (e.g., guaranteed capture efficiency).* If Karbon Teknologi must stand behind a stated capture level, offering a strong guarantee can act as a *signal of product quality* and reduce adverse selection. A seller with low expected performance expects to pay more under the guarantee and therefore is less willing to offer it on the same terms. The guarantee also reduces Karbon Teknologi’s incentive to “oversell” in the letter-of-intent stage.
+
+2. *Performance-based payment (pay tied to verified tonnes captured or verified capture rate).* This makes Karbon Teknologi’s payoff increase with the output Vestkalk cares about, addressing moral hazard by aligning incentives to deliver a working system and to sustain performance (maintenance, adjustments, rapid repair). A simple illustration: if extra maintenance costs Karbon Teknologi \(60\) but increases expected captured CO\(_2\) enough to raise its performance payment by \(90\), it will do the maintenance. Under a fixed price, it would not.
+
+3. *Testing before final acceptance (independent third-party test before full payment / final handover).* This reduces asymmetric information about system quality at the acceptance stage. A credible test changes bargaining and incentives: Karbon Teknologi anticipates that low quality will be revealed before final payment, which pushes it toward delivering higher quality and away from strategic delay or “hand-over and hope” behavior.
+
+4. *Split liability for CO\(_2\) quota costs (allocate based on cause of underperformance).* If underperformance is due to system failure, Karbon Teknologi pays. If due to poor operation by Vestkalk, Vestkalk pays. The economic logic is to place consequences on the party controlling the relevant margin. That improves incentives on both sides: Karbon Teknologi internalizes the costs of design/installation defects it can prevent, and Vestkalk internalizes the costs of poor routines it can prevent. This reduces wasteful blame-shifting and encourages each side to take the efficient precautions it controls.
+
+5. *Make Karbon Teknologi responsible for operation and maintenance after installation.* If Karbon Teknologi controls operation/maintenance, then performance is more directly “its” choice variable, and strong performance clauses become less problematic because responsibility and control are aligned. This reduces the moral-hazard concern that Vestkalk’s (possibly unobservable) poor operation undermines capture rates while Karbon Teknologi is still being judged/paid on performance.
+
+*Real costs and benefits*
+- *Expected performance shortfall (real compliance/abatement burden):* Better clauses reduce the expected gap between promised and realized capture, lowering the real resources Vestkalk must spend to meet emissions constraints (e.g., operational adjustments, additional abatement measures, downtime to fix problems).
+- *Precaution, operation, and maintenance costs:* Performance pay, guarantees, and shifting O&M responsibility can increase real effort and maintenance intensity. These are real costs, but they can be efficient if they prevent larger performance losses.
+- *Monitoring, measurement, and testing costs:* Third-party testing and ongoing verification require engineers, measurement equipment, and administrative effort. These costs rise with more demanding clauses, but they also reduce information problems and disputes.
+- *Dispute and renegotiation costs:* Performance-based clauses and split-liability rules can trigger disagreements about causation (system defect vs. operator behavior), which are real costs (time, experts, delay). Clear metrics and protocols can reduce these costs.
+- *Misallocation risk from distorted incentives:* If the contract puts too much weight on measured capture, Karbon Teknologi may focus narrowly on what is measured (or on short-run test performance) rather than durable performance, unless the clause is designed to reflect long-run outcomes.
+
+Payments for CO\(_2\) quotas (or damages triggered by quota costs) are largely *transfers* between parties or market participants, so they are not counted as real resource costs here. They matter because they shape incentives: making Karbon Teknologi bear some of the quota-cost consequence increases its incentive to prevent underperformance.
+
+*Verifiability and enforcement*
+All of these clauses rely on measuring “performance.” Capture rates and tonnes captured must be verifiable to avoid turning every underperformance event into a costly dispute. Third-party testing works because it creates a verifiable signal at a defined time. For ongoing performance-based payment or split liability, the contract should specify verifiable metrics (measurement method, sampling frequency, baseline operating conditions, documentation of maintenance routines). If measurement is noisy or manipulable, the expected “sanction” from a guarantee is effectively reduced (lower \(p\) that underperformance is established), weakening deterrence and increasing dispute costs.
+
+*Conditional conclusion*
+If capture performance can be measured and attributed with reasonably verifiable metrics, Vestkalk should combine (i) a performance guarantee and/or performance-based payment to address hidden quality and hidden effort, with (ii) third-party acceptance testing to reduce information gaps before full commitment. If underperformance is substantially driven by the operator’s choices, split-liability rules or assigning operation/maintenance to Karbon Teknologi becomes important so that responsibility tracks control. Otherwise strong performance clauses risk inefficient disputes and risk-shifting. The more expensive or unreliable monitoring is, the more valuable clear testing protocols and simpler, more verifiable triggers become relative to complex causation-based liability.
+#+end_examplesolution
+#+end_examquestion

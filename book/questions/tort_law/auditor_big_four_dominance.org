@@ -1,0 +1,36 @@
+#+ATTR_HTML: :data-question-id tort-law-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Auditor Big Four Dominance
+#+PROPERTY: chapter 12
+#+PROPERTY: source Problem Set 2, Question 2b
+#+PROPERTY: points 10
+
+Use your answer to the question about auditor wealth and judgment-proofness to provide an economic argument for why auditing is dominated by four large firms (the "big four").
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Adverse selection. The key move is to connect auditor size (wealth) to credible liability exposure: when damages for a bad audit can be large, small auditors are more likely to be judgment-proof, so their effective expected sanction is low and their incentives to supply high audit quality are weaker. The answer also identifies why clients demand “deep-pocket” auditors even if fees are higher: investors cannot directly observe audit effort/quality and therefore rely on the auditor’s ability to stand behind the audit with meaningful compensation. This generates a competitive advantage for the largest firms and helps explain why demand concentrates on a small number of very large audit firms.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model and Adverse selection.
+
+*Actors and decision margin*
+There are three relevant actors: (i) the audited firm choosing an auditor, (ii) the auditor choosing audit quality (effort/care), and (iii) outside investors who decide how much to invest and at what price based partly on how credible the financial statements are. The decision margin is which audit firm is hired and, indirectly, the auditor’s incentive to supply a high-quality audit.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, an auditor’s incentive to avoid a substandard audit depends on whether the private benefit from cutting corners (lower effort cost, higher profit) is outweighed by the expected sanction \(pS\), where \(p\) is the likelihood the failure leads to liability and \(S\) is the damages/payment if held responsible. If an auditor is judgment-proof, then even if the “legal” damages are large, the “effective” sanction is capped by what the auditor can actually pay. This reduces \(S\) and thus reduces \(pS\). As a result, smaller audit firms (with limited assets) may face weak deterrence against low-quality auditing because the worst-case payout is bounded by their wealth.
+
+A large audit firm with substantial assets can credibly face (and pay) large damages awards/settlements. That raises the effective \(S\), increasing \(pS\), and strengthens incentives to supply high audit quality. The instructor’s example illustrates the scale: smaller audit firms would be unable to pay NOK 600 million in damages of the kind paid by KPMG to investors in Finance Credit. If investors know this, they will rationally treat an audit by a deep-pocket auditor as more credible.
+
+Adverse selection enters because investors cannot directly observe audit quality. If investors cannot distinguish “high-effort” from “low-effort” audits, they use observable proxies for credibility. Auditor wealth/size (and the associated ability to pay large damages) becomes such a proxy because it affects incentives: a rich auditor can be “trusted” more precisely because it is not judgment-proof.
+
+*Verifiability and enforcement*
+This argument requires that some audit failures are verifiable enough to generate liability with non-trivial probability \(p\) (e.g., fraud or misstatements discovered later, and a legal process that sometimes assigns responsibility to auditors). If \(p\) were near zero (failures are rarely detected or cannot be proven), then even large auditors would face low expected sanctions and auditor wealth would matter less. Conversely, when enforcement is meaningful and damages can be large, the “deep pockets” constraint becomes central.
+
+*Market power and competitive constraints*
+Because firms value investor trust and access to capital, they are willing to pay for an audit that investors treat as credible. Deep-pocket auditors therefore enjoy a demand-side advantage that is tied to their size: their audits are worth more to issuers because they raise investor confidence more. This advantage makes it hard for small auditors to compete for large/public clients even if they offer lower fees, because they cannot offer the same credible liability backing. Over time, this feedback (investors trust large auditors → issuers prefer large auditors → large auditors get more business and remain large) can yield a market dominated by a small set of very large firms—consistent with “big four” dominance—without needing to assume that small auditors are intrinsically less competent.
+
+*Conditional conclusion*
+If (i) damages for negligent/substandard audits can be very large, (ii) enforcement is sufficiently likely that \(p\) is not negligible, and (iii) investors cannot directly observe audit quality and therefore care about credible incentives, then auditor wealth becomes a key determinant of perceived audit quality. In that case, issuers will rationally prefer large, non-judgment-proof audit firms, giving the biggest firms a persistent competitive advantage and helping explain why auditing is dominated by four large firms. If instead damages are small, enforcement is weak, or audit quality is easily verified directly by investors, the judgment-proof/wealth mechanism would be much weaker and concentration would be harder to explain on this basis.
+#+end_examplesolution
+#+end_examquestion

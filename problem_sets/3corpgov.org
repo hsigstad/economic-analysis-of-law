@@ -1,0 +1,118 @@
+#+TITLE: Assignment 3
+#+SUBTITLE: Corporations
+#+DATE: Deadline: Nov 11 2026
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* 1. A Separate Company?
+
+Sofies Kaffe AS runs 24 cafés in Oslo, Bergen and Trondheim. Sofie
+founded the chain and owns 80 %. The other 20 % is held by outside
+investors who put in NOK 25 million in 2023 to finance the rollout.
+Today each café buys its bread, cakes and sandwiches from local
+third-party bakeries, with uneven quality and thin margins.
+
+Sofie sees an opportunity: a single central kitchen (a bakery and
+cook-chill facility) supplying all 24 cafés every morning. It would
+cost about NOK 40 million to build and equip, could cut the chain's
+food cost and raise quality, and would have spare capacity to sell to
+other café chains, hotels and grocery stores. It is capital-intensive
+and carries its own risks: food-safety liability, and a workforce and
+lease that must be paid whether or not the cafés are busy, so its
+profit depends on hitting volume.
+
+Either way she will finance it the same way: NOK 24 million of her own
+money and NOK 16 million of fresh equity from outside investors. What
+she has to decide is where the kitchen sits. She could build it inside
+Sofies Kaffe AS, issuing the new shares there — the outside money buys
+into the whole chain, and her own stake falls below 80 %. Or she could
+set it up as a new company, Sentralkjøkken AS, which she would control
+with about 60 % while the outside investors hold about 40 %, and which
+would sell food to Sofies Kaffe at a wholesale price Sofie sets.
+
+Which should Sofie do — build the kitchen inside Sofies Kaffe, or in a
+separate company she controls? What determines the answer? Discuss
+using economic theory.
+
+\clearpage
+
+* 2. A Directed Share Issue
+
+A company listed on the Oslo Stock Exchange needs about NOK 225 million
+to fund an expansion. Its shares trade at about NOK 4.00. Its largest
+shareholder ("the dominant owner") holds 45 % and effectively controls
+the board. The remaining 55 % is spread among many small investors.
+
+Instead of a rights issue open to all shareholders, the board resolves
+a directed share issue (/rettet emisjon/): it sets aside the
+shareholders' pre-emption rights (/fortrinnsrett/) and places 70
+million new shares at NOK 3.20 — a 20 % discount to the market price —
+with a small group of investors. The dominant owner, together with two
+investment funds he has worked with before, takes up most of the new
+shares. His stake rises to about 53 % and the existing minority is
+diluted from 55 % to roughly 40 %. The board justifies the directed
+form by the need to raise the money quickly and with certainty and to
+bring in committed, informed investors. It adds that a smaller repair
+offering (/reparasjonsemisjon/) of up to 7 million shares at the same
+NOK 3.20 may be offered later to the shareholders left out, "subject to
+market conditions."
+
+** (a)
+
+The minority shareholders are unhappy. Should the board have been
+allowed to raise capital in this way? Explain why a directed issue like
+this can be problematic, and why the law gives existing shareholders a
+pre-emption right to take part in new share issues — a right the
+company can set aside only by a two-thirds majority and only for a
+legitimate business reason (/saklig grunn/). Discuss using economic
+theory.
+
+** (b)
+
+Directed issues are about 90 % of all the capital raised on the Oslo
+Stock Exchange. At present, shareholders who are left out are protected
+only by the voluntary repair offering that a company may or may not
+make, together with the general legitimate-business-reason requirement.
+Should the law instead make a repair offering mandatory after every
+directed issue, or keep the current regime? Discuss using economic
+theory.
+
+\clearpage
+
+* 3. A Distressed Airline
+
+A Norwegian airline listed on the Oslo Stock Exchange is hit by a
+sudden collapse in demand and can no longer service its debt. It now
+owes far more than its aircraft and other assets are worth. Its main
+creditors are a bank and several aircraft-leasing companies. The
+airline proposes a restructuring (/rekonstruksjon/): convert most of
+the debt into equity — the creditors become the new owners — and keep
+flying, leaving the existing shareholders with only a small stake. The
+alternative is for the creditors to refuse, enforce their claims, and
+have the airline liquidated — its aircraft and other assets sold off.
+
+** (a)
+
+Which factors determine whether the bank should agree to the
+debt-for-equity restructuring, rather than push to liquidate the
+airline? Discuss using economic theory.
+
+** (b)
+
+The bank had lent on ordinary terms and found itself forced into the
+choice in (a). When it lends to such a company in future, it wants to
+protect itself: it is considering an automatic conversion clause — its
+loan would convert into equity if the airline runs into trouble,
+recapitalising the firm before matters reach the point in (a), instead
+of leaving the bank to accept or liquidate. It must decide what should
+set the clause off. It is weighing three candidate triggers:
+
+- the airline misses a payment on the loan.
+- the airline's assets fall below its debts (its equity is wiped out).
+- the airline's assets fall below 110 % of its debts (a thin equity cushion remains).
+
+Which trigger should the bank choose, and what determines the answer?
+Discuss using economic theory.

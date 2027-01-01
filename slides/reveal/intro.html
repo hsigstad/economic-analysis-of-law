@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economic Analysis of Law for Business Students</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+/* Course-app slides (install card + QR). See app.html for the standalone version. */
+.reveal .onerow{ display:flex; gap:46px; align-items:flex-start; justify-content:center; }
+.reveal .installcol{ text-align:center; }
+.reveal .installcol h3{ margin:0 0 14px; font-size:.8em; }
+.reveal .steps{ font-size:.62em; margin-top:12px; color:#333; }
+.reveal .amenu{ display:inline-block; text-align:left; min-width:212px; background:#fff;
+  border:1px solid var(--line,#e3e5ea); border-radius:14px; overflow:hidden;
+  box-shadow:0 8px 24px rgba(0,0,0,.13); }
+.reveal .amenu .row{ display:flex; gap:12px; align-items:center; padding:13px 17px;
+  font-size:.62em; color:#333; border-top:1px solid var(--line,#e3e5ea); }
+.reveal .amenu .row:first-child{ border-top:0; color:var(--muted,#7a7f8c); }
+.reveal .amenu .row.hl{ background:rgba(18,80,143,.09); color:var(--accent,#12508f); font-weight:700; }
+.reveal .amenu .ic{ font-size:1.2em; width:1.3em; text-align:center; }
+.reveal .qr{ width:196px; height:196px; }
+.reveal .url{ font-family:ui-monospace,Menlo,monospace; font-size:.58em;
+  background:rgba(18,80,143,.07); padding:5px 10px; border-radius:7px; margin-top:12px; display:inline-block; }
+.reveal .homeicon{ display:flex; align-items:center; justify-content:center; gap:13px; margin-top:30px; }
+.reveal .homeicon img{ width:54px; height:54px; border-radius:12px; box-shadow:0 6px 16px rgba(0,0,0,.2); }
+.reveal .homeicon span{ font-size:.6em; color:var(--muted,#7a7f8c); }
+.reveal .vsep{ align-self:stretch; width:1px; background:var(--line,#e3e5ea); }
+.reveal .bigicon{ width:96px; height:96px; border-radius:22px;
+  box-shadow:0 12px 34px rgba(0,0,0,.24); margin-bottom:20px; }
+.reveal a.applink{ display:inline-block; background:var(--accent,#12508f); color:#fff;
+  padding:16px 30px; border-radius:13px; font-size:.82em; font-weight:700;
+  text-decoration:none; box-shadow:0 10px 28px rgba(18,80,143,.38); }
+.reveal a.applink:hover{ filter:brightness(1.08); }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Lecture 1</div>
+      <h1>Economic Analysis of Law for Business Students</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#what-is-law-and-economics">Chapter 4: What Is Law and Economics?</a></h2></section>
+
+    <!-- * Introduction to Law and Economics -->
+    <section class="center">
+      <h2>Economics <span class="muted">(Samfunnsøkonomi)</span></h2>
+      <p class="big">The study of how agents respond to incentives</p>
+    </section>
+
+    <section class="center">
+      <h2>Law and Economics / The Economic Analysis of Law</h2>
+      <img src="assets/lawandecon.jpg" alt="Law and economics" style="max-height:300px">
+      <p>Using economic theory to understand</p>
+      <ul style="display:inline-block;text-align:left">
+        <li>How agents respond to legal rules</li>
+        <li>How to design legal rules</li>
+      </ul>
+      <div class="src" style="text-align:right">In Norwegian: <em>Rettsøkonomi</em></div>
+    </section>
+
+    <section class="center">
+      <h2>A New Way To Think</h2>
+      <img src="assets/lyspaere.png" alt="Idea" style="max-height:280px">
+      <p style="max-width:26em;margin:.4em auto 0">Law and economics gives you a framework to <em>think about</em>, <em>understand</em>, and <em>interpret</em> the law</p>
+    </section>
+
+    <!-- * Some Cases We Will Cover -->
+    <section class="center"><h2>What Is the Best Way to Prevent Misconduct by Employees?</h2><figure class="img-omitted" data-file="danske.png" aria-label="Danske Bank"><figcaption>Image omitted in the open version · Logo: Danske Bank</figcaption><!--teach:img <img src="assets/danske.png" alt="Danske Bank"> --></figure></section>
+    <section class="center"><h2>When Should Auditors Be Held Liable for Corporate Fraud?</h2><figure class="img-omitted" data-file="wirecard_audit.png" aria-label="Wirecard audit"><figcaption>Image omitted in the open version · Screenshot: Financial Times</figcaption><!--teach:img <img src="assets/wirecard_audit.png" alt="Wirecard audit"> --></figure></section>
+    <section class="center"><h2>When Can You Trust Your Investment Adviser?</h2><img src="assets/maddoff.jpg" alt="Madoff"><p class="src">Photo: U.S. Department of Justice (public domain)</p></section>
+    <section class="center"><h2>How To Design A Contract?</h2><img src="assets/contract.jpg" alt="Contract"></section>
+    <section class="center"><h2>How Should Delays Be Penalized in Construction Contracts?</h2><img src="assets/delay.jpg" alt="Construction delay"></section>
+    <section class="center">
+      <h2>Who Should Bear the Risk?</h2>
+      <img src="assets/espa.jpg" alt="Espa tunnel" style="max-height:360px">
+      <p style="margin-top:.4em">Tunnel construction inherently involves uncertainty in ground conditions.</p>
+    </section>
+    <section class="center"><h2>How To Structure an M&amp;A Transaction?</h2><img src="assets/MandA.jpg" alt="M&A"></section>
+    <section class="center">
+      <h2>Should Majority Owners Be Free to Squeeze the Minority?</h2>
+      <img src="assets/oslo_bors.jpg" alt="Oslo Stock Exchange" style="max-height:460px">
+      <div class="src" style="text-align:right">Photo: Wolfmann, CC BY-SA 4.0</div>
+    </section>
+    <section class="center">
+      <h2>When a Company Fails, Who Should Pay &mdash; Owners or Creditors?</h2>
+      <img src="assets/rig_creditors.jpg" alt="Offshore drilling rig" style="max-height:460px">
+      <div class="src" style="text-align:right">Photo: Tom Jervis, CC BY 2.0</div>
+    </section>
+    <section class="center">
+      <h2>How Do You Stop Firms From Forming a Cartel?</h2>
+      <img src="assets/asfaltkartellet.jpg" alt="Asphalt paving" style="max-height:460px">
+      <div class="src" style="text-align:right">Photo: Oregon DOT, CC BY 2.0</div>
+    </section>
+    <section class="center"><h2>Should a Dominant Firm Be Free to Favor Its Own Products?</h2><figure class="img-omitted" data-file="google_shopping.png" aria-label="Google"><figcaption>Image omitted in the open version · Source: Google</figcaption><!--teach:img <img src="assets/google_shopping.png" alt="Google" style="max-height:230px"> --></figure></section>
+
+    <!-- ===== Organization of the Course ===== -->
+    <section class="center"><h2>Organization of the Course</h2></section>
+
+    <section class="center">
+      <h2><a class="bookref" href="../book.html">Course Book</a></h2>
+      <ul style="display:inline-block;text-align:left">
+        <li>A new, course-specific <a class="bookref" href="../book.html"><strong>online course book</strong></a> covers the whole course</li>
+        <li>Read it and do the problem sets and you have <strong>everything you need for the exam</strong></li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Course Website</h2>
+      <p class="big"><a class="bookref" href="https://hsigstad.github.io/economic-analysis-of-law/" target="_blank" rel="noopener"><strong>hsigstad.github.io/economic-analysis-of-law</strong></a></p>
+      <ul style="display:inline-block;text-align:left">
+        <li>The full course book (all readings)</li>
+        <li>Lecture plan with a <strong>reading plan</strong> — each session links to its chapters</li>
+        <li>Slides and practice exams</li>
+        <li><strong>NotebookLM</strong> — an AI study assistant trained on the course material</li>
+      </ul>
+      <p style="margin-top:24px">
+        <a class="applink" href="https://hsigstad.github.io/economic-analysis-of-law/?app" target="_blank" rel="noopener">Open app view →</a>
+      </p>
+    </section>
+
+    <section class="center">
+      <div class="course">Course app</div>
+      <h2 style="margin:0 0 2px">Install the course app</h2>
+      <p style="font-size:.62em;color:var(--muted,#7a7f8c);margin:0 0 24px">Add the course site to your home screen — like an app</p>
+      <div class="onerow">
+        <div class="installcol">
+          <h3>iPhone (Safari)</h3>
+          <div class="amenu">
+            <div class="row"><span class="ic">⬆</span> Share</div>
+            <div class="row hl"><span class="ic">＋</span> Add to Home Screen</div>
+          </div>
+          <div class="steps">Tap <b>Share</b>&nbsp;↑&nbsp; → <b>"Add to Home Screen"</b></div>
+        </div>
+        <div class="installcol">
+          <h3>Android (Chrome)</h3>
+          <div class="amenu">
+            <div class="row"><span class="ic">⋮</span> Chrome menu</div>
+            <div class="row hl"><span class="ic">⤓</span> Install app</div>
+          </div>
+          <div class="steps"><b>Menu</b> (⋮) → <b>"Install app"</b><br>(often a prompt on its own)</div>
+        </div>
+        <div class="vsep"></div>
+        <div class="installcol">
+          <h3>Try it now</h3>
+          <img class="qr" src="assets/app-qr.png" alt="QR code to the course site">
+          <div class="url">hsigstad.github.io/economic-analysis-of-law</div>
+        </div>
+      </div>
+      <div class="homeicon">
+        <img src="assets/app-icon.png" alt="app icon">
+        <span>This icon appears on your home screen.</span>
+      </div>
+    </section>
+
+    <section class="center">
+      <h2>NotebookLM — Your AI Study Assistant</h2>
+      <ul style="display:inline-block;text-align:left">
+        <li>Your own AI assistant trained on the course material</li>
+        <li>Use it for practice questions, explanations, and feedback on your answers</li>
+        <li>Ready-made source files (course book, practice exams) are on the course website</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Preliminary Lecture Plan</h2>
+      <ol style="display:inline-block;text-align:left">
+        <li>Introduction · what is Law &amp; Economics · cost&ndash;benefit analysis</li>
+        <li>Crimes and torts</li>
+        <li>Contracts</li>
+        <li>Firms &amp; markets &mdash; corporate governance and competition</li>
+        <li>Exam review</li>
+      </ol>
+      <div class="src" style="text-align:right">Full plan &amp; reading list on the course website</div>
+    </section>
+
+    <section class="center">
+      <h2>Economic Theory We Will Use</h2>
+      <ul style="display:inline-block;text-align:left">
+        <li>Cost&ndash;benefit analysis (Ch. 5)</li>
+        <li>The Legal Incentives Model (Ch. 6)</li>
+        <li>Transaction costs (Ch. 7)</li>
+        <li>Market power (Ch. 8)</li>
+        <li>Information &amp; verifiability &mdash; adverse selection, moral hazard (Ch. 9)</li>
+        <li>Self-enforcement &mdash; reputation &amp; relational contracts (Ch. 10)</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Mandatory Assignments</h2>
+      <ul style="display:inline-block;text-align:left">
+        <li><strong>Four problem sets</strong> &mdash; one per topic block</li>
+        <li><strong>One open assignment</strong> &mdash; analyze any legal rule with economic theory
+          <ul><li>a good fit for your master's thesis or future career</li></ul>
+        </li>
+        <li>Marked <strong>approved / not approved</strong> (godkjent / ikke godkjent) &mdash; approved if you have clearly made an effort</li>
+        <li><strong>3 of 5 must be approved to sit the exam</strong></li>
+        <li>Groups of up to three students; everyone submits on Canvas</li>
+        <li>Discussed in groups, with feedback from me at the start of each session</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Assignment Deadlines</h2>
+      <ul style="display:inline-block;text-align:left">
+        <li>Problem set 1 &mdash; Wed 23 Sep</li>
+        <li>Problem set 2 &mdash; Wed 21 Oct</li>
+        <li>Problem set 3 &mdash; Wed 4 Nov</li>
+        <li>Problem set 4 &mdash; Wed 18 Nov</li>
+        <li>Open assignment &mdash; Wed 18 Nov</li>
+      </ul>
+      <div class="src" style="text-align:right">All deadlines Wed 23:59 &middot; submit on Canvas</div>
+    </section>
+
+    <section class="center">
+      <h2>Exam</h2>
+      <ul style="display:inline-block;text-align:left">
+        <li>Three-hour written digital exam in <strong>WiseFlow</strong> (Thu 17 Dec, 09:00)</li>
+        <li>Economic analysis of one or more <strong>cases you have not seen before</strong></li>
+        <li>Same format as the problem sets</li>
+        <li>Closed book. Permitted: an approved exam calculator, a simple calculator, a bilingual dictionary, and one A4 sheet of your own notes (handwritten or typed, both sides may be used)</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Office Hours</h2>
+      <p>Send me an email to make an appointment.</p>
+    </section>
+
+    <section class="center"><h1>Questions?</h1></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+</script>
+</body>
+</html>

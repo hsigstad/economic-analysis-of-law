@@ -1,0 +1,119 @@
+#+TITLE: Assignment 2 Questions
+#+AUTHOR: Henrik Sigstad
+#+DATE:
+#+startup: beamer
+#+LaTeX_CLASS: beamer
+#+OPTIONS: H:2 toc:nil
+#+LATEX_header: \input{../preamble.tex}
+# +LATEX_header: \usetheme{default}
+# +LATEX_header: \setbeameroption{show notes}
+# +LATEX_header: \setbeameroption{show only notes}
+#+LATEX_header: \usepackage{pgfpages}
+# +LATEX_header: \setbeameroption{show notes on second screen}
+#  +BEAMER_HEADER: \AtBeginSection[]{\begin{frame}<beamer>\frametitle{} \LARGE \centering  \secname \end{frame}}
+
+* Guidelines for answering the exam and assignments
+** Guidelines for answering the exam and assignments
+   
+  It is your task to demonstrate that you have understood the course
+  material. Answer the questions in a way that demonstrates your
+  understanding:
+
+  1. Use concrete examples related to the question. (If your examples
+     are connected to the specific case discussed in the question you
+     show that you have not just memorized the course material, but
+     that you have /understood/ it)
+  2. It is a good idea to use concrete numerical examples to make your
+     points
+  3. Explicitly use the theory discussed in the course in your
+     answers. Example, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+  4. Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+
+** Assignment 2 Question 1
+
+#+ATTR_LATEX: :width \textwidth
+file:fig/madoff.png
+
+** Assignment 2 Question 1
+
+An investment adviser in the United States offers to help investing
+your money. But you are worried that the investment adviser might
+steal your money instead of investing it. Assume the burden of proof
+is so high in criminal cases that it is very unlikely that the
+investor will suffer any criminal punishment for stealing the
+money. You can, however, sue the adviser in a US court for damages to
+get back your funds. Should you trust the investment adviser with your
+money? *Which factors* matter for your answer? Use *economic theory*
+and give *concrete examples*.
+
+** Hints
+
+- Think of *which factors* determine whether \medskip
+  - The threat of a tort lawsuit is sufficient to deter the advisor
+    from stealing your money \medskip
+  - Your threat of a lawsuit is /credible/? \medskip
+- A good idea to use a game tree \medskip
+- Also think about "non-legal punishment" \medskip
+- Remember: in the US you pay for your own lawyer costs even if you
+  win the case
+
+** Assignment 2 Question 2
+
+1. Your firm consider hiring audit firm A or audit firm B to audit the
+   firm's accounts. The two audit firms are equally competent and
+   charge the same price. The only difference is that audit firm A is
+   wealthier. Firm A has more assets and less debt than firm
+   B. Should this fact matter for which auditor you choose? Why?
+   Explain using economic theory. \bigskip
+
+2. Use you answer to Question 1 to provide an economic argument for
+   why auditing is dominated by four large firms (the "big four").
+
+** Assignment 2 Question 3
+
+#+ATTR_LATEX: :width 0.7\textwidth
+file:fig/mcdonalds.png
+
+Stella Liebeck suffered third-degree burns when she accidentally
+spilled McDonald's coffee in her lap. It lead to eight days in
+hospital and two years of medical treatment. Liebeck's attorney filed
+suit accusing McDonald's of gross negligence.
+
+** Caution Contents Hot
+
+#+ATTR_LATEX: :width 0.5\textwidth
+file:fig/hot_content.png
+
+The Liebeck case is the reason coffee cups in the US carry the
+"caution contents hot" label.
+
+** Assignment 2 Question 3
+
+Liebeck's attorneys argued that, at 180–190 °F (82–88 °C), McDonald's
+coffee was defective, and more likely to cause serious injury than
+coffee served at any other establishment. \medskip
+
+1. Assume "negligent" means socially inefficient. Which factors then
+   determine whether McDonald's should be considered negligent? Use
+   economic theory. \medskip
+
+2. Assume McDonalds had strict liability for any harm caused by their
+   coffee. Would that be a good rule? Why/why not? Explain using
+   economic theory.
+
+** Hint on Question 2
+
+- Think about investors suing the auditor
+
+** Hints on Question 3
+
+- Socially inefficient = reduces total surplus \medskip
+  - $\Rightarrow$ Use cost-benefit analysis \medskip
+  - E.g., when could it be that the costs of hot coffee are larger
+    than the benefits? \medskip
+- How can the costs be higher than the benefits if customers do buy
+  the coffee??

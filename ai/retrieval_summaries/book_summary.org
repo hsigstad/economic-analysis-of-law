@@ -1,0 +1,505 @@
+#+title: Book Summary
+#+options: toc:2
+
+* About This Book
+
+This book teaches a way of thinking about law that is useful for business,
+policy, and legal decision-making under uncertainty. It does not aim to teach
+legal doctrine or to provide correct answers to predefined legal questions.
+Instead, it provides a small set of economic tools for analyzing how legal rules,
+contracts, and institutions shape incentives, behavior, and outcomes.
+
+The unifying idea of the book is that legal rules matter primarily *ex ante*.
+They affect how firms and individuals invest, contract, comply, take care, and
+take risks long before courts or regulators intervene. Understanding law
+therefore requires understanding how rational actors respond to incentives,
+constraints, information, and the probability of enforcement.
+
+Throughout the book, legal problems are analyzed using simplified economic
+models. These models are not literal descriptions of reality, but tools for
+isolating mechanisms, clarifying assumptions, and making trade-offs explicit. A
+closed set of foundation frameworks (Cost–Benefit Analysis, the Legal Incentives
+Model, Transaction costs and the Coasean benchmark, Market power, Adverse
+selection, Moral hazard, Self-enforcement) is reused across criminal law, tort
+law, contracts, corporate law (the corporate form, controlling owners, debt and
+distress), and competition law (agreements under Article 101 TFEU).
+
+The book is written primarily for business-school students who will work in
+firms, consulting, finance, or regulated industries, and also for readers headed
+for public administration, regulation, or the courts. It moves deliberately
+between the private perspective (contract design, compliance, risk management)
+and the public perspective (rule design, enforcement, institutions).
+
+The book is designed to be used actively. Readers are expected to apply models to
+new situations, vary assumptions, and reason through cases where outcomes are not
+obvious. Mastery is demonstrated not by memorizing concepts, but by the ability
+to explain, justify, and adapt economic reasoning to unfamiliar legal and
+business problems.
+
+* Part I: Introduction and Orientation
+
+** Chapter 1: About the Book
+*** Purpose
+- Explain why economic reasoning about law is useful for business and public decisions.
+- Set scope: incentives and consequences rather than doctrinal completeness.
+- Explain how the book's structure is meant to be read.
+
+*** Economic problem
+- Law shapes investment, contracting, risk management, and compliance long before any dispute reaches court.
+- Rules sometimes work as intended and sometimes produce unintended consequences; the aim is to predict which.
+
+*** Core concepts
+- Coverage: foundations; sanctions and enforcement (criminal, tort); contracts (why contracts exist, limits of private ordering, contract design); firms and markets (corporate governance, competition).
+- Private vs public perspective; simple stylized models; a small reusable toolkit.
+- Fixed structural sections in application chapters: Exam Questions, Worked Examples, Assumptions and Robustness (with non-exam *Awareness* material), Takeaways; numbered sections form the analytical spine.
+- Active-learning devices: activation questions, a fixed set of box types (Intuition, Worked Examples, Assumptions, Awareness, Takeaways), foldable HTML sections.
+
+*** Takeaways
+- Law and economics is a disciplined way to predict behavior and compare institutions, not a legal ideology.
+- Simplification is intentional; understanding a model's assumptions matters more than its conclusions.
+
+** Chapter 2: About the Course and the Exam
+*** Purpose
+- Set expectations: learn a way to think, not doctrine.
+- Explain what the exam tests, its format, and how answers are graded.
+
+*** Core concepts
+- Good answers: concrete case-tied examples; explicitly named economic theory (CBA, optimal deterrence, bargaining) and why it fits; stated assumptions and how conclusions change if they fail; own words; simple numbers where helpful.
+- Exam format: three-hour written, closed-book, case-based; permitted aids are an approved calculator, a bilingual dictionary, and one A4 sheet of own notes.
+- Three question types: legal rules, institutions, and interpretation; ex ante incentive design; private behavior under legal incentives.
+
+*** Exam takeaways
+- Graded on demonstrated understanding, not on reaching a particular conclusion; different answers can earn full credit if the logic is sound.
+- Prepare by working exam-style questions under time pressure: assignments, past exams, Gemini Notebook-generated questions.
+
+** Chapter 3: Using Gemini Notebook
+*** Purpose
+- Show how to set up and use a Gemini Notebook grounded in the course materials for exam preparation.
+
+*** Setup
+- Create a notebook and upload the course source files: the book in markdown, assignments and past exams with example solutions, the foundations toolkit, guide files for questions/feedback/solutions, and lecture slides and cleaned transcripts (added through the term; refresh periodically).
+- Configure a custom conversational goal: generate questions per exam_format.md without solutions, give solutions only on request, give feedback per feedback_guide.md.
+
+*** What the notebook can do
+- Generate practice questions or full exams in the exam format.
+- Give feedback on answers along five criteria (responding to the question, choice of theory, economic reasoning, connection to case, assumptions), each rated Strong/Medium/Weak.
+- Produce example solutions after the student has attempted the question; also clarify concepts and generate study aids.
+
+*** Takeaways
+- "Always try to answer a question yourself before asking the notebook"; ask for hints, not full solutions.
+- Core strategy: generate and answer exam-style questions; vary assumptions; use feedback to diagnose weaknesses.
+- Avoid relying on summaries, copying formulations, or asking for solutions too early.
+- The notebook can still err: check its inline citations; it is a study partner, not an answer key.
+
+* Part II: Foundations
+
+** Chapter 4: What Is Law and Economics?
+*** Purpose
+- Reframe legal rules as incentive mechanisms.
+- Provide a common language and preview the tools and fields of the book.
+
+*** Economic problem
+- Rules affect payoffs, risks, and strategic interaction before anything goes wrong.
+- A strict rule rarely enforced may matter little; a mild rule credibly enforced may matter a lot.
+
+*** Core concepts
+- Positive analysis (predicting responses to rules) vs normative analysis (evaluating and designing rules).
+- Law and economics is forward-looking and focuses on behavioral responses, enforcement, and institutional design.
+- Efficiency is not the only legal value; economics makes trade-offs with fairness, rights, and distribution explicit.
+- Economic arguments fit within /reelle hensyn/ in the Norwegian legal tradition.
+- Tools previewed: strategic reasoning, repeated interaction, bargaining, information problems, principal–agent relationships.
+- Tour of fields: tort, contract, legal process, criminal, competition, and corporate law.
+
+*** Takeaways
+- The same incentive logic applies across legal fields; differences are mostly institutional.
+- Models are simplifications that clarify mechanisms rather than describe reality.
+
+** Chapter 5: Cost–Benefit Analysis
+*** Purpose
+- Introduce cost–benefit analysis (CBA) as the central evaluative framework of the book.
+
+*** Economic problem
+- Rules change behavior and so create real gains and losses for many parties; evaluation needs a disciplined benchmark that includes enforcement and compliance costs.
+
+*** Core concepts
+- Total surplus; a rule, clause, or institution is efficient if it maximizes total surplus, taking behavioral responses and enforcement costs into account.
+- CBA evaluates whether a rule is a good idea for society as a whole; it is distinct from private cost–benefit reasoning, which predicts behavior.
+- Externalities and internalization.
+- Six-step recipe: state the change and its comparison; identify who changes behavior; list real effects; handle transfers (they cancel); identify what determines magnitude; give conditional conclusions.
+- Common pitfalls: calling private reasoning "CBA"; listing abstract concepts ("trust") instead of real effects; confusing mechanisms with outcomes; counting one side of a transfer; jumping to a verdict; vagueness about what matters; ignoring assumptions.
+
+*** Limits of the welfare framework
+- CBA asks whether the pie grows, not whether everyone gains (compensation need not occur).
+- Efficiency and distribution are separate questions; the issue is which instrument redistributes at lowest cost (e.g. taxes and transfers vs legal rules).
+- Labor and competition law may be efficient ways to pursue equity; contract, tort, and litigation rules usually are not.
+- In contract design there is typically no efficiency–distribution trade-off: maximize surplus, then adjust the price.
+- Apply with caution in health care and education, where willingness to pay reflects income (kidney-transplant example).
+
+*** Takeaways
+- Enforcement is not free; a rule performs well when the marginal benefits of improved behavior exceed marginal enforcement and compliance costs.
+- Focus on real resource effects, not transfers; give conditional conclusions.
+
+** Chapter 6: The Legal Incentives Model
+*** Purpose
+- Introduce the book's main reusable incentive framework using a binary-action baseline.
+
+*** Baseline model: binary action
+- Actor chooses between a harmful/unlawful action and refraining.
+- Harmful action: expected payoff = B − pS; refraining: payoff normalized to 0.
+- The actor takes the harmful action if and only if B > pS.
+
+*** Core notation
+- B = private benefit from the action, ignoring the legal system (monetary gains, effort, time, convenience).
+- p = probability the action is detected and sanctioned (detection, enforcement decisions, litigation, adjudication).
+- S = sanction if detected (damages, fines, imprisonment, job loss, reputational harm).
+- Principal = party whose payoff depends on another's actions; agent = party who takes those actions.
+
+*** Three enforcement levers
+1. Reduce private benefits (B).
+2. Increase the probability of detection (p).
+3. Increase the sanction if detected (S).
+
+*** Core concepts
+- p and S substitute: what matters is the expected sanction pS.
+- Stylized applications: crime and deterrence; precaution and accidents; breach of contract.
+- p reflects the whole enforcement chain, so procedural rules, evidence, and non-judicial monitoring (audits, boards, compliance) matter for substantive outcomes.
+- Both legal and social sanctions (reputation, career costs, exclusion) count in S.
+- Key assumptions: rational forward-looking agents; risk neutrality; exogenous p; full collection of S; single decision-maker; known legal rules.
+- Risk aversion: uncertain sanctions can amplify deterrence; relevant for insurance, settlement, and risk-shifting; calculations in the book use risk-neutral expected values.
+- Limits: behavioral biases; judgment-proof actors; concealment to lower p; strategic interaction.
+
+*** Takeaways
+- Incentives depend on expected sanctions (pS), not formal rules alone.
+- High sanctions with low detection may deter weakly; moderate sanctions with high detection may deter strongly.
+- How to apply: identify the action, the private benefit, the sanction, and its probability; then ask how a rule shifts B, p, or S.
+- The binary baseline extends to continuous actions (e.g. care levels in tort) with the same logic.
+
+** Chapter 7: Transaction Costs
+*** Purpose
+- Explain why law matters even when parties are rational.
+
+*** Core concepts
+- Transaction costs: costs of finding partners, negotiating, monitoring performance, and enforcing obligations.
+- With positive transaction costs, the initial allocation of legal rights matters.
+- Coasean benchmark: with zero transaction costs and clear, tradable rights, parties bargain to efficiency regardless of the initial allocation; law then affects only distribution.
+
+*** Takeaways
+- Law can reduce transaction costs through clear default rules, lower enforcement costs, less severe information problems, and easier coordination.
+- Use the Coasean benchmark as a diagnostic tool for when voluntary agreement can be treated as evidence of efficiency, not as a literal prediction.
+- Applications: contract defaults, tort liability as a substitute for bargaining, corporate governance, competition rules.
+
+** Chapter 8: Market Power
+*** Purpose
+- Provide the market-power foundation for the competition chapter.
+
+*** Core concepts
+- Competitive benchmark: many small sellers of the same good, so price is driven to marginal cost; rivals and entry discipline firms toward it.
+- Market power: the ability of a firm, or firms acting together (collective market power), to sustain terms worse than the benchmark (higher price, lower output, choice, or quality) without being competed back toward it.
+- Market power is inferred from proxies: market shares, concentration, switching costs, entry conditions.
+
+*** Why market power is a problem
+- Efficiency loss: a monopolist cannot bargain with each buyer (transaction costs), posts one high price, and mutually beneficial trades are lost.
+- Distributional harm: even with perfect price discrimination, surplus moves from customers to the firm's owners; a transfer for total surplus, but a reason competition law protects consumers.
+
+*** Takeaways
+- Market power harms both efficiency and distribution.
+- Awareness only (not examined): fixed/sunk costs and natural monopoly (regulated rather than prosecuted), and innovation (temporary market power as a reward).
+
+** Chapter 9: Information and Verifiability
+*** Purpose
+- Introduce the information concepts that recur in contracts, corporate governance, and enforcement.
+
+*** Core concepts
+- Symmetric vs asymmetric information.
+- Adverse selection (hidden characteristics before contracting) vs moral hazard (hidden actions after contracting); adverse selection calls mainly for ex ante screening and disclosure, moral hazard for incentives, monitoring, and sanctions.
+- Observable (parties can see or infer) vs verifiable (provable to a court with admissible evidence); verifiability is institutional.
+- Standard responses: disclosure, screening (the uninformed party designs choices), signaling (a costly action by the informed party, cheaper for good types).
+
+*** Takeaways
+- Verifiability limits explain reliance on objective, documentable events, formal procedures, and records, and why contracts are incomplete.
+- Law operates in a second-best world: it trades off accuracy, enforcement cost, and behavioral responses; it manages asymmetry rather than eliminating it.
+
+** Chapter 10: Self-Enforcement
+*** Purpose
+- Explain when cooperation and compliance can be sustained without courts, through reputation and repeated interaction.
+
+*** Core concepts
+- Self-enforcement extends the Legal Incentives Model: the expected cost of opportunism is lost future opportunities rather than a legal sanction.
+- Two necessary conditions: information about past behavior; sufficient value of future interaction.
+- Reputations summarize past behavior; long-term relationships allow flexible responses to unforeseen contingencies.
+- Intrinsic motivations and norms can be folded into B; norm formation is outside the toolkit.
+
+*** Takeaways
+- Self-enforcement fails in one-shot or endgame settings, when behavior is hard to verify, when exit after cheating is easy, or when gains from opportunism are large.
+- Law complements private ordering by improving information, raising the cost of opportunism, and stabilizing expectations.
+
+* Part III: Sanctions and Enforcement
+
+** Part III Overview
+*** Core problem
+- Private gains from underinvestment in safety or misconduct (fraud, insider trading, corruption, money laundering) are immediate; costs are diffuse, delayed, or borne by others.
+- When reputation and self-enforcement fail, legal sanctions must realign incentives.
+
+*** Takeaways
+- For firms, sanctions are part of risk management and compliance decisions.
+- Legal sanctions operate on top of reputational and relational mechanisms.
+
+** Chapter 11: Criminal Law
+*** Purpose
+- Apply the Legal Incentives Model to criminal deterrence and the design of enforcement.
+
+*** Direct application of the baseline model
+- B = gain from the criminal act (money, advantage, avoided costs).
+- p = probability of detection, prosecution, and conviction.
+- S = punishment (fine, imprisonment, license loss, reputational harm).
+- Commit the crime if and only if B > pS; criminal law differs only institutionally (public enforcement, imprisonment).
+- Lowering B: anti-money-laundering rules raise launderers' fees and so cut the net value of criminal proceeds.
+
+*** Core concepts
+- Wirecard example: B = 1m, p = 0.05, S = 10m gives pS = 0.5m, so fraud pays for a risk-neutral executive.
+- Detection and punishment substitute in pS, but raising p is costly while raising a fine is nearly free.
+- Becker's argument: impose a very high fine at a very low probability of detection.
+- Limit 1, judgment-proof offenders: the collectible fine is capped at wealth W.
+- Imprisonment imposes costs beyond wealth but is a real social cost, not a transfer; other non-monetary sanctions (license loss, industry bans, records) sit in between.
+- Limit 2, marginal deterrence: punishment must rise with the seriousness of the crime; proportionality and wrongful-conviction costs point the same way.
+- Because S is bounded, deterring serious, hard-to-detect crime requires investing in p.
+- How much to deter: minimize the total social cost of crime (harm plus enforcement cost); body-camera example; some crime is optimal.
+- Hard-to-prove and low-harm crimes justify less enforcement; low offender gain does not.
+
+*** Why public enforcement?
+- Punitive damages run into the same limits (judgment-proofness, victims not suing).
+- Private enforcement fails through detection and information problems, insufficient private incentives (small harms, deterrence as a public good), and judgment-proof offenders.
+- Criminal law complements tort law: public enforcement and non-monetary sanctions where private suits fail.
+
+*** Foundations used
+- Legal Incentives Model; Self-Enforcement.
+
+*** Takeaways
+- Deterrence depends on pS, not severity alone; fines are capped by wealth, prison by marginal deterrence and social cost.
+- Optimal enforcement balances harm prevented against enforcement cost.
+
+** Chapter 12: Tort Law
+*** Purpose
+- Apply the Legal Incentives Model to precaution decisions under accident risk (running example: an auditor deciding how thoroughly to check accounts).
+
+*** Efficient level of care
+- Binary care: w = cost of care, p = accident probability if careless, A = harm (care removes the risk); care is efficient if w < pA.
+- Continuous care: choose x ≥ 0 with per-unit cost w and accident probability p(x) with diminishing returns; minimize wx + p(x)A.
+- Optimum x*: the marginal benefit −p′(x)A falls to the flat marginal cost w.
+- Comparative statics: optimal care rises with larger harm A, more preventable risk, and cheaper care.
+
+*** Strict liability vs negligence
+- Strict liability: the injurer pays A whenever harm occurs, so private and social problems coincide and care is efficient; maps to B > pS with B = avoided care cost, S = A.
+- Damages should equal the victim's actual loss against the counterfactual; too low under-deters, too high over-deters.
+- Strict liability switches off victim care because the victim is fully compensated.
+- Negligence: liability only if x < x*; the injurer meets the standard exactly; victims bear residual loss and so take care.
+- Courts judge care through verifiable proxies (precautions, industry standards, documentation, experts).
+- Hand formula: failing to add care is negligent if its marginal cost is below the marginal reduction in expected harm; a normative reading, with factors that matter in the predicted directions in practice.
+- Comparative negligence apportions loss when both are at fault.
+- Comparison: continuous vs discrete incentives; who can reduce risk; over-precaution under vague standards; negligence costs more to enforce.
+
+*** Foundations used
+- Legal Incentives Model; Cost–Benefit Analysis; Information and Verifiability.
+
+*** Worked examples
+- Safety inspection (w = 5,000 vs pA = 8,000); auditor verifying accounts (optimum 21 accounts at w = €100, A = €1m), with an interactive widget.
+
+*** Takeaways
+- Strict liability gives injurers efficient, continuous incentives but none to victims; negligence can motivate both.
+- The choice of rule depends on who can reduce risk, courts' ability to observe harm and assess care, and enforcement costs.
+- When harm is hard to prove or injurers are judgment-proof, public enforcement takes over (see Chapter 11).
+
+* Part IV: Contracts
+
+** Chapter 13: Why Contracts Exist
+*** Purpose
+- Explain contracts as commitment devices that make delayed exchange possible.
+
+*** Economic problem
+- Procurement example: cost 1.5, value 2, price 1.8; without enforcement the contractor keeps the payment, so the state never pays and the 0.5 surplus is lost.
+- Commitment problem: once one side has acted, the other is tempted to behave opportunistically; it is an incentive problem, not a moral one.
+- Hold-up: the commitment problem applied to relationship-specific investments, leading to underinvestment or refusal to deal.
+
+*** Core frameworks
+- Enforceable contract with damages 2 and loser-pays legal costs 0.1: breach yields −0.3 vs 0.3 from building, so performance becomes privately optimal.
+- Contract law substitutes for trust through external enforcement.
+- Self-enforcement (reputation, repeated interaction) can sometimes do the same job.
+
+*** Foundations used
+- Transaction Costs; Self-Enforcement.
+
+*** Takeaways
+- Mutually beneficial trades fail when parties cannot credibly commit.
+- Contracts make breach costly, so performance is privately rational.
+- The logic assumes breach is verifiable and enforcement effective; otherwise self-enforcement matters more.
+
+** Chapter 14: Limits of Private Ordering
+*** Purpose
+- Identify when private agreements fail to produce efficient outcomes and when law should facilitate or constrain them.
+
+*** Core organizing principle
+- Voluntary agreement is evidence of efficiency only when the conditions of the Coasean benchmark plausibly hold.
+- Two obstacles: contracting is too costly (calls for a facilitative response), or a concluded agreement is an unreliable signal of efficiency (calls for a corrective response).
+
+*** Facilitative role
+- High transaction costs and limited verifiability prevent or hollow out efficient contracts, and incomplete contracts expose parties to hold-up.
+- Responses: enforce agreements predictably, supply default rules and standard terms, fill gaps, good-faith doctrines.
+- Normative Coasean principle: design rules to lower the costs of contracting and enforcement.
+
+*** Corrective role: three conditions
+- Sophistication: parties who cannot understand the terms or are misled give weak consent; responses include disclosure, plain language, cooling-off, non-waivable consumer terms; the threshold rises with sophistication.
+- Default vs mandatory rules: a mandatory rule protects those who cannot protect themselves but forecloses efficient variation; justified when the harm prevented outweighs that cost.
+- Missing affected parties: third-party harm not internalized; responses include third-party liability, restrictions, regulation.
+- Distorted choice environments: coercion, urgency, lock-in, switching costs, or take-it-or-leave-it terms empty consent of informational value.
+
+*** Foundations used
+- Cost–Benefit Analysis; Transaction Costs; Information and Verifiability.
+
+*** Takeaways
+- Where the benchmark holds, freedom of contract plus facilitative rules suffices.
+- Where it fails, intervention can restore the link between private incentives and social costs and benefits.
+- Unequal bargaining power matters because it weakens the signal of consent, not as a distributive goal; redistribution through contract law is a separate question (Awareness: taxes and transfers usually cheaper, labor law a possible exception).
+
+** Chapter 15: Designing Good Contracts
+*** Purpose
+- Analyze contractual clauses as incentive devices, and how courts should interpret incomplete contracts.
+
+*** Core frameworks
+- Efficiency criterion: include a clause if it increases total surplus; the price can then be adjusted so both parties gain.
+- CBA of clauses: how does the clause change behavior, and what real costs and benefits follow; ignore transfers; assess under real enforcement constraints.
+- Efficient allocation principle (least-cost avoider): assign tasks and risks to whoever can handle them at lowest total cost.
+- Asymmetric information: warranties, guarantees, disclosure, and cost-sharing manage adverse selection and moral hazard, at the cost of weaker effort incentives or less insurance.
+- Verifiability: condition on verifiable proxies (dates, quantities, certifications), trading precision against enforceability.
+- Six-step clause recipe: clause and counterfactual; key assumptions; behavioral effects; welfare effects; verifiability; conditional conclusion.
+- Pitfalls: ignoring verifiability; treating transfers as costs; ignoring behavioral responses (including participation); judging a clause by one party's preferences at fixed prices; skipping assumptions.
+- Remedies: expectation damages make the promisor internalize the loss from breach, so breach happens only when performance would destroy value (efficient breach).
+- Interpretation: courts should impute the term the parties would have chosen ex ante; predictable interpretation shapes future behavior.
+- Risk aversion leads to partial rather than full risk allocation; insurance uses deductibles, co-insurance, exclusions, and monitoring (incentive–insurance trade-off).
+
+*** Worked examples
+- Furniture assembly: flat-pack saves 400 in real costs, and any price between 1,700 and 2,100 makes both better off.
+- Defect liability: the contractor internalizes repair costs and chooses high quality, limited to defects it controls.
+- Tunnel geology: the authority bears geological risk to curb bid padding, at the cost of weaker cost control.
+- Delay penalties: a penalty of 2m/day aligns timing with social cost; force majeure excuses uncontrollable delay; multidimensional effort calls for combining clauses.
+
+*** Foundations used
+- Cost–Benefit Analysis; Transaction Costs; Information and Verifiability; Risk aversion (Legal Incentives Model).
+
+*** Takeaways
+- Good clauses raise total surplus by improving ex ante behavior.
+- Risk allocation is mainly about incentives (control), not insurance.
+- Expectation damages and efficiency-oriented gap-filling both favor the least-cost avoider.
+
+* Part V: Firms and Markets
+
+** Chapter 16: Why Corporations Exist
+*** Purpose
+- Explain why the corporate form exists and how to choose and structure one for a given business.
+
+*** Core concepts
+- Puzzle: under the Coasean benchmark, ownership and contract alone would suffice; transaction costs explain why they do not.
+- Why joint ownership: lenders demand an equity cushion because of moral hazard and adverse selection, so large ventures need several owners, which creates new problems.
+- Separate legal person: the firm's assets answer first to its own creditors; owners' personal creditors reach only their shares. Contract cannot do this because it must bind future and involuntary creditors.
+- Limited liability: caps owners' losses; priced back by voluntary creditors (or met with personal guarantees); bites against involuntary creditors (judgment-proof problem, met with compulsory insurance and veil piercing). Its value is that passive, diversified investors need look only at their stake.
+- Transferable shares: limited liability makes a share's value independent of its holder, so shares are liquid and owners exit by selling rather than by breaking up the firm.
+- Going public (ASA): access to dispersed capital at the price of disclosure and the separation of ownership from control; the manager–owner conflict is not taken up; in Norway and much of Europe the relevant conflict is controller vs minority.
+- Choosing a form feature by feature: benefits grow with owners, outside capital, and uninsurable risk while costs stay roughly fixed; splitting a business across several companies follows the same trade-off.
+
+*** Foundations used
+- Transaction Costs; Information and Verifiability; Legal Incentives Model.
+
+*** Takeaways
+- Decision guide: several owners → separate legal person (ANS or company); passive investors → limited liability (AS); free exit → transferable shares; public equity → ASA; large uninsurable risk → limited liability; small single-owner insurable venture → sole proprietorship.
+- Reason from what each feature is for rather than by imitation.
+
+** Chapter 17: The Controlling Owner
+*** Purpose
+- Analyze how legal rules and governance mechanisms constrain a controlling owner's extraction of value from minority shareholders.
+
+*** Economic problem
+- Agency problem: the controller decides but shares the consequences, so he may take a private benefit of control.
+- Self-dealing through related-party transactions: owning 100% of the destination and 50% of the source, shifting 100 nets him 50.
+- Expected extraction is a transfer priced into a share discount; because he cannot credibly commit, the real cost is reduced access to capital, borne by the controller.
+
+*** Direct application of the Legal Incentives Model
+- The controller extracts if and only if B > pS.
+- Reducing B is beyond the law's reach (it would eliminate the minority), so the law works on p and S.
+- Raising p: audits, related-party disclosure, independent directors, inspection rights, special investigations.
+- Raising S: duty of loyalty and care, derivative suits, voidability, removal by vote; private enforcement is costly, which lowers the effective S.
+- Monitoring is a public good that a dispersed minority under-provides; activist blockholders and paid gatekeepers help; disclosure makes terms observable but not necessarily verifiable.
+
+*** Core concepts
+- Prevention (certification, independent-committee veto, minority approval, pre-emption rights, supermajorities) blocks deals regardless of incentives; judged by CBA as extraction prevented vs efficient deals blocked vs gatekeeping cost.
+- Limiting the harm: exit at fair value (mandatory bid, squeeze-out at fair value), damages, voidability.
+- Reputation as self-enforcement partly substitutes for commitment but frays near distress.
+- Worked example: a controller holds about 48% of a shipping operator and 18% of a vessel owner; a below-market charter restructuring is observable but hard to verify, which frames the deter-vs-prevent exam question.
+
+*** Foundations used
+- Legal Incentives Model; Cost–Benefit Analysis; Information and Verifiability; Transaction Costs; Self-Enforcement.
+
+*** Takeaways
+- No mechanism removes the conflict; the aim is to keep the minority discount low enough that outside capital still flows.
+
+** Chapter 18: Debt and Distress
+*** Purpose
+- Understand how limited liability and distress distort a firm's incentives toward creditors and third parties, and how corporate, governance, and bankruptcy rules respond.
+
+*** Core concepts
+- Limited liability lowers the expected sanction S: it supports capital formation but shifts the downside onto creditors and involuntary third parties.
+- Gambling for resurrection: near insolvency, shareholders prefer value-destroying gambles (offshore-drilling example, debt 6: the gamble lowers expected value from 4.8 to 4.2 but gives equity 0.6, and creditors lose 1.2).
+- Judgment-proof problem: a near-distress firm with assets 3 skips a precaution worth 1 in avoided harm that costs 0.5; responses are compulsory liability insurance and veil piercing.
+- Bankruptcy reallocates control to creditors once they become residual claimants, enforces priority (secured, unsecured, owners), and puts a neutral decider in charge.
+- Liquidate vs reorganize: keep the firm going if it is worth more as a going concern, net of transaction costs; the division of value is a transfer that matters only through incentives.
+- Approach: treat rules as ex ante design (charter, debt contract, covenants); CBA from the private joint-value view and the social view (involuntary third parties need mandatory rules); count transaction costs as real costs.
+
+*** Foundations used
+- Legal Incentives Model; Transaction Costs (CBA used in the method section).
+
+*** Takeaways
+- Creditors foresee the distortion, so the firm bears it ex ante as a higher cost of capital; the rules are best read as ways for the firm to commit to limiting it.
+- In distress, control should follow the residual claim; judge a resolution by efficiency, separately from how the loss is divided.
+
+** Chapter 19: Competition
+*** Purpose
+- Apply Article 101 TFEU (EEA Art. 53, konkurranseloven § 10) to agreements between firms: does an agreement restrict competition by its effect, and does the 101(3) efficiency defence justify it?
+
+*** Core concepts
+- The rule: 101(1) prohibits agreements with the object or effect of restricting competition; 101(3) exempts agreements whose efficiencies give consumers a fair share, are indispensable, and do not eliminate competition.
+- Why intervene: a private agreement is presumptively efficient under the Coasean benchmark; intervention is justified only if harm to outsiders (consumers, rivals) outweighs the benefit to the parties.
+- Harm to a rival is not harm to competition; the change in competition with vs without the agreement is the proxy for net harm.
+- Distributional aim: the consumer fair-share condition blocks efficient agreements whose gains stay with firm owners.
+- Anticompetitive by effect: the parties must otherwise be actual or potential rivals, and the loss of rivalry must be material, giving them collective market power (Ski Taxi joint bid; two gravel pits).
+- Efficiency defence as CBA: indispensability and non-elimination fit within the balance; consumer fair share sits outside it.
+- Restrictions by object (naked price-fixing, market sharing, bid-rigging): Awareness only, not examined.
+
+*** Foundations used
+- Coasean benchmark; Market Power; Cost–Benefit Analysis.
+
+*** Takeaways
+- Ask whether the agreement gives the parties real collective market power they would not otherwise have.
+- Treat the 101(3) defence as a cost–benefit test plus a separate consumer fair-share requirement.
+- Exam questions: production joint venture, price-parity clauses, shelf-space payments.
+
+* Part VI: Exam
+
+** Chapter 20: Exam Questions
+*** Purpose
+- Explain how exam questions are structured and how to approach them.
+
+*** Core principle
+- Questions rarely have one correct answer; reward goes to structure, economic reasoning, explicit assumptions, and clarity about what the conclusion depends on.
+- No need to compute optimal numbers or reach definitive verdicts.
+
+*** Three types of exam questions
+1. *Legal rules, institutions, and interpretation*: use cost–benefit reasoning; compare alternatives by their ex ante behavioral effects (CBA recipe and pitfalls, Chapter 5).
+2. *Ex ante incentive design (contracts and corporate governance)*: maximize total surplus first, then divide it by price; use the contract-clause recipe and pitfalls (Chapter 15); governance questions reuse the same logic.
+3. *Private behavior under legal incentives*: take the law as fixed and compare expected payoffs, credibility of threats or promises, and outside options and bargaining power.
+
+*** Takeaways
+- Identify the question type first, then choose the structure.
+- Strong answers address the question, name the theory and why it fits, reason in terms of incentives and trade-offs, tie reasoning to case facts, state assumptions, and use examples or numbers where helpful.
+
+* Part VII: References
+
+** Chapter 21: Works Cited
+- Full citations for the originators credited in the Foundations "Sources" notes (Akerlof, Becker, Calabresi, Coase, Cournot, Dupuit, Hart–Moore, Hicks, Holmström, Kaldor, Klein–Leffler, Macaulay, Posner, Rothschild–Stiglitz, Spence, Telser, Williamson).

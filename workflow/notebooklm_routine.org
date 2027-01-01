@@ -1,0 +1,56 @@
+#+TITLE: Post-lecture routine: update the NotebookLM source files
+#+DATE: 2026-08-13
+
+* What this is
+
+Students build their own NotebookLM from source files hosted on the course site
+at =/notebooklm/= (https://hsigstad.github.io/economic-analysis-of-law/notebooklm/). The *core*
+materials (book, foundations toolkit, guides, syllabus, past exams) are generated
+automatically on every deploy by [[file:../build/build_notebooklm.py][build/build_notebooklm.py]] and need no upkeep.
+
+The *per-lecture* materials — each lecture's transcript, and (later) its slides —
+are added over the term. This is the routine for that.
+
+* Why files, not a fresh zip each time
+
+NotebookLM does *not* replace a source that already has the same name. If a
+student re-uploaded a full zip after every lecture they would get duplicates. So
+every source is hosted as its own stably-named file, and students download only
+the *new* file(s) since last time. Two rules follow:
+
+- Give each published file a *stable, unique* name (e.g. =transcript_01_intro.md=,
+  =transcript_02_crime.md=). Never rename or re-content a file already published —
+  publish a new one instead.
+- The "Download all (zip)" link on the page is only for first-time setup.
+
+* After each lecture
+
+1. *Process the transcript.* Run the =transcript= skill on the lecture's raw captions. Cleaned,
+   slide-aligned transcripts land in =ai/notebooklm/transcripts/=.
+2. *Publish it.* Copy that lecture's cleaned transcript into
+   =ai/notebooklm/published/= with a stable name:
+   #+begin_src sh
+   cp ai/notebooklm/transcripts/2crime_transcript.md \
+      ai/notebooklm/published/transcript_02_crime.md
+   #+end_src
+3. *Deploy.* Commit and push. The =pages.yml= workflow regenerates
+   =_site/notebooklm/= and republishes; the new file appears
+   under "Lecture transcripts & slides" on the page. A push touching
+   =ai/notebooklm/**= triggers the rebuild; the daily rebuild also picks it up.
+4. *(Optional) tell students* the new transcript is up so they add just that file.
+
+* Slides into NotebookLM — TODO
+
+We deferred deciding how to incorporate slides. When decided, the mechanism is
+the same drop point: put the slide file (e.g. a per-lecture PDF/markdown export)
+into =ai/notebooklm/published/= with a stable name and deploy. The generator
+already hosts anything found there. Open question: what slide artifact to publish
+(reveal export vs. a compact PDF/notes file) so it's useful as a NotebookLM source.
+
+* Where things live
+
+- Hosting/generator: =build/build_notebooklm.py= (run in =.github/workflows/pages.yml=
+  right after site assembly).
+- Drop point: =ai/notebooklm/published/= (empty until teaching starts).
+- Student instructions: the /Using NotebookLM/ chapter of the course book
+  (=book/chapters/03_using_ai.org=), which links to the hosted page.

@@ -1,0 +1,457 @@
+** Limits of private ordering
+:PROPERTIES:
+:CUSTOM_ID: limits-private-order
+:END:
+
+#+begin_chapterorientationbox
+
+*Foundations used:*
+- [[#cba][Cost–Benefit Analysis]]
+- [[#transaction-costs][Transaction Costs]]
+- [[#information-verifiability][Information and Verifiability]]
+
+*Learning goal:*
+identify when private agreements fail to produce efficient outcomes and assess when law should facilitate or constrain private ordering.
+
+#+end_chapterorientationbox
+
+*Types of Questions You Should Be Able to Answer*
+
+#+begin_questionblock
+
+- How can legal rules facilitate efficient private agreements?
+- When and how should law intervene in private contracting?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id limits-private-order-prereq :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: In cost–benefit analysis, which costs and benefits should be included when evaluating a legal rule?
+
+#+OPTION: a
+Only the costs and benefits to the parties who contracted
+
+#+OPTION: b
+Only the costs and benefits that can be measured in money
+
+#+OPTION: c :correct t
+All real resource costs and benefits to all affected parties
+
+#+OPTION: d
+Only the costs and benefits that occur within the contract period
+
+#+CORRECT_EXPLANATION:
+Correct. Cost–benefit analysis includes all real resource costs and benefits regardless of who bears them. This is why third-party effects matter: private contracts may be inefficient when they impose costs on parties not at the bargaining table.
+
+#+INCORRECT_EXPLANATION:
+Not quite. Cost–benefit analysis aims to measure total surplus across all affected parties, not just the contracting parties. This broader scope is why private ordering can fail when contracts impose externalities on third parties.
+#+end_activationquestion
+
+
+Enforceable contracts allow parties to solve commitment problems and
+cooperate over time. When contracting is cheap and effective,
+voluntary agreement is a powerful mechanism for creating value and
+allocating risk. In such settings, the fact that parties choose to
+contract is usually informative about whether the arrangement creates
+surplus.
+
+This presumption, however, is not unconditional. Whether voluntary
+agreement can be trusted as a guide to welfare depends on whether the
+conditions underlying the Coasean benchmark plausibly hold. When these
+conditions fail, private agreement may no longer reliably reflect
+efficient incentives or outcomes.
+
+This chapter examines when and why private contracting succeeds, when
+it fails, and how contract law responds. Building on the Coasean
+benchmark introduced in the transaction costs chapter, the central
+organizing principle is transaction costs broadly understood: the
+costs of information, negotiation, enforcement, and participation.
+When high transaction costs prevent efficient agreements from forming,
+the law plays a *facilitative* role by supporting private ordering.
+When contracts exist but agreement cannot be trusted to reflect social
+costs and benefits, the law plays a *corrective* role by shaping or
+constraining contractual outcomes.
+
+*** The Coasean benchmark
+:PROPERTIES:
+:CUSTOM_ID: coasean-benchmark-contracts
+:END:
+
+A useful starting point for analyzing contract law is the Coasean
+benchmark introduced in the transaction costs chapter. As a limiting
+case, it highlights when private bargaining can be relied upon to
+produce efficient outcomes and when legal rules matter.
+
+In applying the Coasean benchmark to real contracts, the key question
+is whether voluntary agreement can be treated as evidence of
+efficiency. Two things can stand in the way. First, contracting itself
+may be costly, so that mutually beneficial agreements fail to form or
+remain incomplete. This calls for a *facilitative* response, taken up
+in the next section: because private ordering is presumptively
+value-creating, contract law's default posture is to enforce
+agreements, supply clear default terms, and reduce the costs of
+contracting and enforcement. Second, even a /concluded/ agreement may
+be an unreliable signal of efficiency—when information, participation,
+or consent is compromised. This calls for a *corrective* response,
+taken up in "When Should Law Intervene in Private Contracts?"
+
+When neither problem is present, private consent is a reliable guide
+to efficiency, and the law need only facilitate. The Coasean benchmark
+is thus not a claim that contracts are always efficient. Rather, it
+provides a structured way of identifying when private agreement can be
+trusted as a signal of efficiency, and when legal intervention may be
+warranted because one of these conditions fails.
+
+*** The Facilitative Role of Contract Law
+:PROPERTIES:
+:CUSTOM_ID: facilitative-role
+:END:
+
+In some settings, the logic of the Coasean benchmark remains valid in
+principle, but high transaction costs prevent efficient agreements
+from forming or being reliably enforced in practice. The potential
+gains from trade exist, yet private ordering fails because contracting
+is too costly or fragile given the available institutions.
+
+As discussed in the transaction costs chapter, private bargaining can
+sustain efficient outcomes only when the costs of identifying trading
+partners, negotiating terms, monitoring performance, and enforcing
+agreements are sufficiently low. When these costs are high, voluntary
+agreements may fail to form altogether or may take an incomplete and
+unstable form, even when the underlying exchange would be mutually
+beneficial.
+
+In such cases, the primary role of contract law is *facilitative*. The
+problem is not that private contracts are undesirable, but that
+efficient contracts are too costly to create or enforce through
+private ordering alone. Legal rules can improve outcomes by reducing
+the costs of contracting and by making commitments credible.
+
+High transaction costs arise for many reasons. Negotiating detailed
+terms requires time and expertise. Anticipating and specifying all
+relevant future contingencies may be impossible or prohibitively
+expensive. Monitoring performance and enforcing obligations also
+consume resources and may be subject to uncertainty.
+
+A closely related friction is *limited verifiability*. Even when both
+parties are well informed, the facts and actions that matter may not
+be provable to a court, and some actions are taken only after signing
+and cannot be monitored. Contracts on such variables are necessarily
+incomplete, which can leave a party exposed to *hold-up* once it has
+sunk a relationship-specific investment. The response is again
+facilitative rather than corrective: background rules, default
+liability, doctrines of good faith, and judicial gap-filling supply
+the discipline the parties could not write for themselves—without
+displacing the terms they did agree. (In the wider law-and-economics
+literature these verifiability and incentive frictions are usually
+grouped with asymmetric information under "information problems". Here
+they sit on the facilitative side, because the remedy is to support
+contracting, not to override the bargain.)
+
+When transaction costs are high, parties may under-contract, rely on
+vague or informal arrangements, or avoid potentially valuable
+transactions altogether. Contract law can mitigate these problems by
+supplying *default rules*, standardized terms, and mechanisms for
+judicial gap-filling. These tools allow parties to economize on
+negotiation and drafting by relying on terms they would likely have
+chosen themselves if contracting were cheaper.
+
+Predictable enforcement plays a central role in this facilitative
+function. Parties must be able to anticipate the legal consequences of
+performance and breach with reasonable certainty. Unpredictable or
+highly discretionary enforcement undermines the credibility of
+commitments and discourages efficient investment and cooperation.
+
+In its facilitative role, contract law does not seek to design
+outcomes, correct bargaining power, or redistribute surplus. Its
+function is to remove impediments to private agreement and to support
+private ordering. This perspective is often summarized as a
+*Normative Coasean* design principle: to promote efficiency, legal
+rules should be structured so as to reduce the costs of contracting
+and enforcement, thereby allowing mutually beneficial agreements to
+occur.
+
+# lint-ok: coase-theorem
+This idea is sometimes called the /normative Coase theorem/ in
+the literature.
+
+*** When Should Law Intervene in Private Contracts?
+:PROPERTIES:
+:CUSTOM_ID: when-intervene
+:END:
+
+Private contracts are generally respected because, under the
+Coasean benchmark, voluntary agreement is a reliable guide to
+efficient outcomes. However, private agreement is not always
+informative. Even when contracts are formally voluntary and legally
+enforceable, institutional constraints may prevent private bargaining
+from internalizing all relevant costs and incentives.
+
+The central question is therefore not simply whether parties
+consented, but whether the conditions of the Coasean benchmark
+hold—whether consent reliably reflects surplus creation. When one or
+more conditions fail, legal intervention can improve welfare by
+reshaping incentives or constraining contractual outcomes.
+
+Contracting frictions—high transaction costs and limited
+verifiability—call for a facilitative response and are addressed
+above. What remains is whether a /concluded/ agreement can be trusted
+as a signal of efficiency:
+
+(i) *sophistication*: each side can understand and assess what it is
+agreeing to—and is not misled into terms it does not grasp.
+(ii) *no external harm*: all materially affected parties are
+represented, so the agreement imposes no uncompensated cost on
+outsiders.
+(iii) *meaningful consent*: parties have real outside options and are
+not subject to coercion, extreme urgency, or severe lock-in.
+
+When one of these fails, there is a case for corrective intervention.
+Each is taken up in turn below.
+
+**** Sophistication and Understanding
+
+Here, the Coasean benchmark fails because the disadvantaged party
+cannot genuinely understand or assess what it is agreeing to, so its
+consent does not reflect a competent judgment about the exchange.
+
+Sophisticated parties can look after themselves. Facing a risk they
+cannot verify—a possible "lemon"—they discount the price, demand a
+warranty, investigate, or walk away. Their agreement already prices in
+what they do not know. The concern is different when one side lacks the
+expertise to understand complex or one-sided terms, or is actively
+misled about them. The signature is not merely that information is
+unequal, but that the weaker party is in no position to protect
+itself: it signs something it does not understand.
+
+The justification for intervention is not that the state knows the
+parties' interests better than they do, but that consent from a party
+who cannot assess the bargain is a weak signal of mutual benefit. The
+law responds by protecting that party—disclosure and plain-language
+requirements, cooling-off periods, warranties, and non-waivable
+consumer terms—while holding sophisticated, well-advised parties to
+what they signed. The threshold for intervention therefore rises with
+sophistication.
+
+These protections take two broadly different forms, and the choice
+between them carries its own cost–benefit logic. A *default rule*
+supplies a term the parties may contract around. Even when it does not
+suit a particular pair it imposes little cost, because those parties
+can simply opt out, and its purpose is to economize on transaction
+costs for the typical case. A *mandatory rule* removes that option. By
+making a term non-waivable, it protects a party who could not have
+protected itself—but it also forces the same term on every pair,
+including those for whom a different arrangement would have been
+efficient. The efficiency cost of a mandatory rule is therefore the
+loss it imposes on the contracts it does not fit: greater when a larger
+share of parties would have chosen differently, and when the loss in
+each such case is larger. Making a rule mandatory is justified when the
+harm it prevents—among the parties who cannot protect themselves—
+outweighs this cost of foreclosing efficient variation.
+
+**** Missing Affected Parties
+
+Here, the Coasean benchmark fails because not all materially affected
+parties are able to participate in bargaining.
+
+Private contracts bind only those who are party to the agreement.
+When contractual performance imposes costs or risks on others who are
+not represented at the bargaining table, private consent is no longer
+sufficient to ensure efficiency. Even when contracting parties are
+well-informed and act voluntarily, their agreement may fail to reflect
+all relevant social costs and benefits.
+
+The core problem in such cases is not bargaining failure among the
+contracting parties, but the absence of affected parties whose
+interests are not internalized. Third-party harms may therefore remain
+unaddressed, and outcomes that are privately efficient for the
+contracting parties may be socially inefficient.
+
+Legal intervention can address these failures by expanding the scope
+of responsibility beyond the contracting parties. Liability to third
+parties, restrictions on certain contractual arrangements, or
+regulatory constraints on contract terms can force parties to take
+account of costs they would otherwise ignore. In economic terms, these
+interventions aim to internalize external effects that private
+contracting alone cannot capture.
+
+**** Distorted Choice Environments
+
+Here, the Coasean benchmark fails because consent no longer reliably
+reflects genuine alternatives or mutual gains.
+
+In some settings, private agreement does not provide reliable evidence
+of efficiency because choice itself is distorted. The problem is not a
+lack of enforcement or hidden information, but the absence of a
+meaningful alternative. When exit or switching is severely constrained,
+agreement may reflect necessity rather than genuine mutual advantage.
+
+At the extreme, a contract signed under a credible threat of
+violence—for example, when one party is forced to sign at
+gunpoint—provides no information about surplus creation. A signature
+exists, but consent is meaningless: agreement no longer signals
+efficiency.
+
+Real-world cases are rarely this extreme, but similar concerns arise
+whenever one party faces severe constraints on exit or switching.
+Take-it-or-leave-it contracts, lock-in, high switching costs, or urgent
+necessity can all weaken the informational content of consent. In such
+situations, agreement may reflect the lack of alternatives rather than
+the efficiency of the contractual terms.
+
+The economic concern here is not inequality as a distributive
+objective, but the effect that inequality can have on choice. Whether
+contract law should be used for [[redistribution-contract-law][redistribution]] is a
+separate question. Unequal bargaining positions matter in this context
+not because unequal outcomes are objectionable in themselves, but
+because persistent asymmetries can undermine the informational value of
+consent.
+
+*** Summary: The Limits of Private Ordering
+
+Private contracts are a powerful mechanism for creating value because,
+when the Coasean benchmark holds, voluntary agreement aligns
+incentives and internalizes costs. In such cases, freedom of contract
+combined with facilitative legal rules can sustain efficient outcomes
+with minimal intervention.
+
+However, private ordering has limits. When transaction costs prevent
+efficient contracts from forming, the appropriate role of contract law
+is *facilitative*: to reduce the costs of contracting and enforcement
+so that mutually beneficial agreements can occur. When contracts exist
+but the Coasean benchmark fails—due to information problems,
+missing affected parties, or distorted choice environments—private
+consent is no longer a reliable guide to efficiency.
+
+In these cases, legal intervention may improve welfare by reshaping
+incentives or constraining contractual outcomes. The central question
+is therefore not whether parties consented, but whether private
+agreement reliably reflects surplus creation. Where it does, freedom
+of contract should prevail. Where it does not, carefully designed
+legal intervention can enhance efficiency by restoring the link
+between private incentives and social costs and benefits.
+
+#+ATTR_HTML: :data-activation-id limits-private-order-understanding :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: Two sophisticated firms freely negotiate a supply contract. From a law and economics perspective, when might legal intervention in this contract still be justified?
+
+#+OPTION: a
+When one firm earns higher profits than the other
+
+#+OPTION: b
+When the contract terms seem unusually harsh
+
+#+OPTION: c :correct t
+When the contract imposes costs on third parties not at the bargaining table
+
+#+OPTION: d
+When the contract could have been written more clearly
+
+#+CORRECT_EXPLANATION:
+Correct. Even when sophisticated parties freely contract, legal intervention may be justified if the contract creates negative externalities—costs imposed on third parties who were not part of the negotiation. In such cases, private consent does not reliably reflect total surplus because affected parties had no voice in the agreement.
+
+#+INCORRECT_EXPLANATION:
+Not quite. Unequal profits or harsh terms are not by themselves reasons for intervention when sophisticated parties freely agree. The chapter identifies specific conditions where private ordering fails: externalities (costs on third parties), information problems, and distorted choice environments. Of these, externalities is the clearest case for intervention even with sophisticated parties.
+#+end_activationquestion
+
+*** Assumptions and Robustness
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: assumptions-limits-private-order
+:HTML_CONTAINER_CLASS: structural-section assumptions-section
+:END:
+
+#+ATTR_HTML: :data-title Verifiability
+#+begin_assumptionbox
+The analysis assumes that key aspects of performance are verifiable to
+courts at reasonable cost. When effort, quality, or precaution cannot
+be proven in court, parties cannot write enforceable contract terms
+that depend on these factors. This makes it difficult to create
+incentives for behavior that matters but cannot be documented. Lack of
+verifiability is a particular form of high transaction cost that
+limits what both private contracts and legal rules can achieve.
+#+end_assumptionbox
+
+#+ATTR_HTML: :data-title Enforcement
+#+begin_awarenessbox
+The analysis assumes that courts can enforce contracts and legal rules
+with reasonable accuracy, predictability, and cost. Even when relevant
+facts are verifiable in principle, weak court performance raises the
+transaction costs of contracting and litigation, reducing the value
+of contracts as commitment devices and limiting the effectiveness of
+both facilitative and corrective legal interventions. Improving
+enforcement quality can therefore be understood as one way of reducing
+transaction costs and strengthening private ordering.
+#+end_awarenessbox
+
+#+NAME: redistribution-contract-law
+#+ATTR_HTML: :data-title Redistribution through Contract Law? :id redistribution-contract-law
+#+begin_awarenessbox
+Should contract law be used to reduce inequality? Economists typically
+argue that redistribution should be carried out through general taxes
+and transfers, leaving contract law to facilitate value-creating
+agreements. This division of labor reflects the view that
+redistribution is best handled by instruments designed for that
+purpose.
+
+Redistribution through taxes and transfers, however, can itself be
+inefficient or difficult to implement. Whether contract law should be
+used as a redistributive tool therefore depends on whether
+redistribution through contract law is less costly, in efficiency
+terms, than redistribution through alternative instruments.
+
+In some settings, this may plausibly be the case. For example,
+interventions in labor law that limit freedom of contract can
+redistribute surplus from capital to labor. Although such rules may
+distort labor market outcomes, they may still be preferable to relying
+on taxes on corporate income that are costly to enforce, easy to
+avoid, or highly mobile across jurisdictions.
+
+Concerns about inequality arise primarily in contracts between
+unequals. In many business-to-business contracts—the main focus of
+this course—parties are typically repeat players with meaningful
+outside options, making distributional considerations less central
+than in consumer or labor contracts.
+#+end_awarenessbox
+
+*** Takeaways
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-limits-private-order
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- The *Coasean benchmark* provides a baseline for evaluating contract
+  law: voluntary agreement can be treated as evidence of efficiency
+  only when transaction costs are low, information is reliable, all
+  affected parties are represented, and consent is meaningful.
+- When the benchmark largely holds but transaction costs prevent
+  efficient contracts from forming, contract law should play a
+  *facilitative* role by reducing the costs of negotiation, drafting,
+  and enforcement.
+- When the benchmark fails—due to information and incentive problems,
+  missing affected parties, or distorted choice environments—private
+  consent is no longer a reliable guide to efficiency.
+- In such cases, legal intervention may improve welfare by reshaping
+  incentives or constraining contractual outcomes so as to restore the
+  link between private incentives and social costs and benefits.
+
+*** Exam Questions
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-limits
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+INCLUDE: "../questions/contracts/lease_extension_right.org"
+
+#+INCLUDE: "../questions/contracts/home_insurance_mandatory.org"
+
+#+INCLUDE: "../questions/cross_cutting/mobile_payment_fraud_regulation.org"
+
+#+INCLUDE: "../questions/cross_cutting/carbon_capture_subsidy_efficiency.org"
+
+#+INCLUDE: "../questions/cross_cutting/electricity_export_cables.org"
+
+#+INCLUDE: "../questions/cross_cutting/electricity_price_subsidies.org"
+

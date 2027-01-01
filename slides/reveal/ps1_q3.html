@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Set 1, Q3</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<!-- Problem Set 1, Question 3 (the McDonald's coffee case). In-class HINTS deck:
+     state the question, then give hints. Deliberately stops before the answer — the
+     full example solution is added after the Sep 23 submission. Modelled on ps1.html
+     (Q1). Q3 text tracks problem_sets/1tort.org; hint arc tracks the legacy
+     problem_sets/1tort_slides_Qs.org / 1tort_slides.org. "Socially inefficient" is
+     framed via cost-benefit analysis (no external efficiency labels — book alignment). -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Problem Set 1</div>
+      <h1>The McDonald's Coffee Case</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section>
+      <h2>Guidelines for answering the exam and assignments</h2>
+      <p>It is your task to demonstrate that you have understood the course material. Answer the questions in a way that demonstrates your understanding:</p>
+      <ul>
+        <li>Use concrete examples related to the question. (If your examples are connected to the specific case discussed in the question you show that you have not just memorized the course material, but that you have understood it.)</li>
+        <li>It is a good idea to use concrete numerical examples to make your points.</li>
+        <li>Explicitly use the theory discussed in the course in your answers. For example, if your answer relies on cost-benefit analysis, explicitly state that you use cost-benefit analysis and explain why it is relevant.</li>
+        <li>Explicitly state the assumptions behind your analysis. If possible, also state how your conclusions would change if your assumptions do not hold.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The Setting</h2>
+      <ul>
+        <li>Stella Liebeck, 79, suffered third-degree burns after spilling McDonald's coffee in her lap (1992) — eight days in hospital and two years of treatment</li>
+        <li>The coffee was served at 180–190&nbsp;°F (82–88&nbsp;°C), hotter than at other establishments</li>
+        <li>Her attorney sued McDonald's for gross negligence</li>
+      </ul>
+    </section>
+
+    <!-- ===== Question 3(a) ===== -->
+    <section class="center">
+      <div class="src" style="text-align:center">Problem Set 1 · Question 3(a)</div>
+      <p class="big">Assume "negligent" means <strong>socially inefficient</strong>. Which factors then determine whether McDonald's should be considered negligent? Use economic theory.</p>
+    </section>
+
+    <section class="center">
+      <h2>Hint</h2>
+      <p class="big">Socially inefficient → use cost-benefit analysis.</p>
+      <p>When could the costs of serving hot coffee outweigh the benefits?</p>
+    </section>
+
+    <section class="center">
+      <h2>Hint</h2>
+      <p class="big">But if customers keep buying the coffee, how can its costs exceed its benefits?</p>
+    </section>
+
+    <!-- ===== Question 3(b) ===== -->
+    <section class="center">
+      <div class="src" style="text-align:center">Problem Set 1 · Question 3(b)</div>
+      <p class="big">Assume McDonald's had <strong>strict liability</strong> for any harm caused by their coffee. Would that be a good rule? Why/why not? Use economic theory.</p>
+    </section>
+
+    <section class="center">
+      <h2>Hint</h2>
+      <p class="big">Who can take precautions to avoid a burn — only McDonald's, or the customer too?</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

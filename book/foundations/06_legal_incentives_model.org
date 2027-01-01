@@ -1,0 +1,534 @@
+** The Legal Incentives Model
+:PROPERTIES:
+:CUSTOM_ID: legal-incentives-model
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduces:*
+- Legal Incentives Model (B, p, S)
+- Risk aversion
+
+*Used in:*
+- [[#criminal-law][Criminal Law]]
+- [[#tort-law][Tort Law]]
+- [[#why-contracts][Why Contracts Exist]]
+- [[#corporate-governance][The Controlling Owner]]
+- [[#competition][Competition]]
+
+#+end_foundationorientationbox
+
+A central claim of law and economics is that legal rules matter because they influence behavior. Laws do not only determine who wins a case or who pays damages after the fact. They shape the incentives individuals face before they act. To understand the effects of law, we therefore need a framework for analyzing how people respond to legal rules when they make decisions.
+
+Across very different areas of law—tort law, contract law, criminal law, and corporate law—the same basic question keeps reappearing: how do legal rules change the incentives of private actors? An injurer deciding how much precaution to take, a firm deciding whether to breach a contract, a potential offender deciding whether to commit a crime, or a manager deciding whether to engage in self-dealing all face a similar trade-off. Each action brings private benefits, but also exposes the actor to possible legal consequences.
+
+The key insight of law and economics is that behavior is shaped not only by the size of legal sanctions, but also by the likelihood that those sanctions will be imposed. A severe penalty that is rarely applied may have little effect on behavior, while a modest penalty that is applied with high probability may strongly influence decisions. Legal institutions therefore matter because they determine both *what happens* if a rule is violated and *how likely it is* that this consequence actually occurs.
+
+This chapter introduces a simple and general framework---the *Legal Incentives Model*---for analyzing how legal rules affect behavior. The model is intentionally minimal. It abstracts from legal doctrine and institutional detail in order to focus on the core economic logic that is common across legal fields. Later chapters will apply the same model to different areas of law by changing what counts as an action, what counts as a sanction, and how sanctions are imposed.
+
+The purpose of the Legal Incentives Model is not to describe all aspects of human behavior or legal systems. Instead, it provides a benchmark: a simple way of thinking about how rational actors respond to incentives created by law. Understanding this benchmark is essential for analyzing when legal rules work well, when they fail, and how alternative legal designs might improve outcomes.
+
+*** The core decision problem
+
+At the heart of the Legal Incentives Model is a simple decision problem. An individual or organization must choose among different possible actions. These actions may involve effort, precaution, compliance, breach, or illegal behavior, depending on the legal context. What matters is that the choice is made before any legal authority intervenes.
+
+Each action generates a private payoff. This payoff reflects everything the decision-maker cares about directly: monetary gains, effort costs, time, convenience, and any other private advantages or disadvantages associated with the action. Importantly, this private payoff is evaluated ignoring the legal system for the moment.
+
+At the same time, actions may trigger legal consequences. Some actions expose the decision-maker to the risk of a legal sanction, such as paying damages, a fine, serving a prison sentence, losing a job, or suffering reputational harm. These consequences do not occur with certainty. Instead, they occur only if the legal system intervenes successfully—for example, if the actor is detected, sued, prosecuted, and found liable.
+
+The expected impact of the legal system on behavior therefore depends on two elements. The first is the **magnitude of the sanction** if it occurs. The second is the **probability that the sanction is imposed**. This probability reflects the entire enforcement process, including detection, evidence, litigation, and adjudication. From the perspective of the decision-maker, these details matter only insofar as they affect the likelihood of actually being sanctioned.
+
+The core idea of the Legal Incentives Model is that individuals choose actions by weighing private payoffs against expected legal consequences. An action that yields high private benefits may still be unattractive if it carries a high risk of severe sanctions. Conversely, an action that is legally prohibited may still be taken if sanctions are unlikely or mild. Legal rules influence behavior by changing either the size of sanctions, the probability that they are imposed, or both.
+
+In the next section, we translate this intuitive trade-off into a simple mathematical formulation. This formulation will serve as the foundation for all later applications of the Legal Incentives Model throughout the book.
+
+*** Principals and Agents
+:PROPERTIES:
+:CUSTOM_ID: principals-agents
+:END:
+
+In many legal and business settings, one party makes decisions that affect the
+payoffs of another. Throughout this book, we use the terms *principal* and
+*agent* to describe this relationship.
+
+A *principal* (/prinsipal/) is a party whose payoff depends on actions taken by another party.
+An *agent* (/agent/) is a party who takes actions that affect the principal's payoff.
+
+*** The basic model
+
+We now formalize this intuition in a simple and general model of legal
+incentives. An actor (an individual or a firm) faces a binary choice:
+
+- Engage in a harmful or unlawful action, or
+- Refrain from that action and comply with the law.
+
+This binary structure captures a wide range of legal and economic settings:
+committing fraud or not, taking due care or not, complying with regulation or
+not, expropriating minority shareholders or not.
+
+The key idea is that harmful behavior often persists not because actors
+misunderstand the law, but because it is privately beneficial once enforcement is
+taken into account.
+
+**** Payoffs and expected sanctions
+
+Let:
+
+- $B$ denote the private benefit from the harmful action.
+- $p$ denote the probability that the action is detected and sanctioned.
+- $S$ denote the sanction (/sanksjon/) imposed if the action is detected.
+
+If the actor refrains from the harmful action, her payoff is normalized to zero.
+
+If the actor engages in the harmful action, her expected payoff is:
+
+$$ B - pS $$
+
+The actor will choose the harmful action if and only if the private benefit
+exceeds the expected sanction:
+
+$$ B > pS $$
+
+This inequality is the core of the legal incentives model.
+
+**** The three enforcement levers
+:PROPERTIES:
+:CUSTOM_ID: three-levers
+:END:
+
+From an incentives perspective, legal rules and governance mechanisms influence
+behavior through three conceptually distinct channels:
+
+1. Reducing private benefits (B)  
+2. Increasing the probability of detection (p)  
+3. Increasing the sanction if detected (S)
+
+These levers provide a simple organizing framework. The following sections explain how legal rules operate through them in practice.
+
+*** Legal incentives versus other motivations
+
+The Legal Incentives Model simplifies behavior by abstracting from
+social norms, reputational concerns, and other non-legal motivations.
+This allows the model to focus on how legal rules shape incentives
+through three levers: the private benefit of an action, the probability that a legal sanction is imposed, and the magnitude of that sanction. Importantly, this
+incentive logic does not depend on the absence of social sanctions.
+Even when reputation or repeated interaction matters, legal sanctions
+operate on the same margins. For a discussion of social sanctions and
+self-enforcement, see Self-Enforcement.
+
+*** How law affects behavior
+
+The Legal Incentives Model highlights two main channels through which law influences behavior: the magnitude of sanctions and the probability that sanctions are imposed. Legal rules and institutions operate by shifting one or both of these components.
+
+One way the law can affect behavior is by changing the *size of the sanction* \(S\). Increasing damages, raising fines, or lengthening prison sentences makes sanctioned actions less attractive. All else equal, higher sanctions reduce the set of actions for which private benefit exceeds expected legal cost.
+
+A second way the law can affect behavior is by changing the *probability of a sanction* \(p\). Increased monitoring, more effective policing, improved evidence rules, or lower litigation costs can all raise the likelihood that a violation is detected and punished. Even if sanctions remain unchanged, higher probabilities can substantially alter behavior.
+
+An important implication of the model is that sanctions and probabilities can often substitute for each other. A higher probability of a sanction can compensate for a lower sanction, and vice versa. From the perspective of incentives, what matters is the expected sanction (/forventet sanksjon/) \(pS\). This insight plays a central role in debates about optimal enforcement, deterrence, and the design of legal institutions.
+
+At the same time, legal rules rarely affect incentives in isolation. Changes in sanctions or probabilities may interact with each other and with the private benefit. For example, increasing sanctions may deter some actions but encourage others, such as concealment or avoidance. Similarly, raising the probability of enforcement may be costly or imperfect, and may generate unintended behavioral responses.
+
+The model also clarifies why legal rules often operate indirectly. Law does not usually command individuals to choose a particular action. Instead, it reshapes the incentives associated with different actions. By altering expected legal consequences, the law changes the private calculus that guides behavior.
+
+From a welfare perspective, this mechanism is often described as internalizing external costs: legal rules can improve outcomes by making private actors bear costs they would otherwise impose on others. Whether this improves total surplus depends on how behavior responds and on the costs of enforcement.
+
+In later chapters, we will see how different areas of law emphasize different margins. Criminal law often focuses on sanctions and detection. Tort law emphasizes incentives for precaution. Contract law shapes incentives for performance and breach. Despite these differences, the underlying logic remains the same.
+
+*** Simple applications
+
+The strength of the Legal Incentives Model lies in its ability to apply across many legal settings with minimal modification. In this section, we illustrate the model using three simple examples. These examples are intentionally stylized. Their purpose is to show how very different legal problems share the same underlying incentive structure.
+
+**** Crime and deterrence
+
+Consider an individual who decides whether to commit a crime. Committing the crime generates a private benefit, such as stolen property or illicit profit. At the same time, it exposes the individual to the risk of a legal sanction, such as a fine or imprisonment.
+
+In this setting, the private benefit \(B\) captures the gains from the crime. The sanction \(S\) represents the punishment if the individual is caught and convicted. The probability \(p\) reflects the likelihood of detection and conviction.
+
+The individual commits the crime if the private benefit exceeds the expected sanction. Criminal law influences behavior by changing either the severity of punishment or the probability of being sanctioned. This application is often described as deterrence (/avskrekking/), but it is simply one instance of the Legal Incentives Model.
+
+**** Precaution and accident prevention
+
+Now consider an individual who chooses how much precaution to take in order to reduce the risk of an accident. Higher precaution is costly, but it lowers the probability or severity of harm.
+
+Here, the private benefit \(B\) is negative, reflecting the cost of precaution. If an accident occurs and liability is imposed, the individual must pay damages, represented by the sanction \(S\). The probability \(p\) captures the likelihood that an accident occurs and leads to legal liability.
+
+Under liability rules, individuals choose precaution by weighing the cost of precaution against the expected sanction from causing harm. Tort law shapes behavior by altering liability standards, damages, and the probability that injurers are held liable.
+
+**** Breach of contract
+
+Finally, consider a party to a contract who decides whether to perform or breach. Breach may generate a private gain, such as saving costs or pursuing a more profitable opportunity. At the same time, breach exposes the party to possible legal remedies.
+
+In this case, the private benefit \(B\) captures the gain from breach relative to performance. The sanction \(S\) represents contract damages or penalties imposed upon breach. The probability \(p\) reflects the likelihood that the breach leads to a successful legal claim.
+
+Contract law affects behavior by shaping remedies and enforcement. Well-designed remedies can induce efficient performance or breach by aligning private incentives with social outcomes.
+
+These three examples illustrate how the same basic model applies across criminal law, tort law, and contract law. What changes across settings are the form of the benefit, the form of the sanction, and the institutions that determine the probability of a sanction. The underlying incentive logic, however, remains the same.
+
+#+begin_export html
+<div class="legal-incentives-widget">
+  <div class="widget-header">
+    <h4>Interactive Legal Incentives Model</h4>
+    <p class="widget-subtitle">Adjust the parameters to see how legal rules affect behavior</p>
+  </div>
+
+  <div class="widget-scenarios">
+    <button class="scenario-btn active" data-scenario="crime">Crime (Theft)</button>
+    <button class="scenario-btn" data-scenario="product">Tort (Defective Product)</button>
+    <button class="scenario-btn" data-scenario="contract">Contract (Breach)</button>
+    <button class="scenario-btn" data-scenario="corporate">Corporate (Self-Dealing)</button>
+    <button class="scenario-btn" data-scenario="competition">Competition (Cartel)</button>
+  </div>
+
+  <div class="widget-controls">
+    <div class="control-group">
+      <label>
+        <span class="param-label">B (Private Benefit)</span>
+        <span class="param-value" id="lim-b-value">$500</span>
+      </label>
+      <input type="range" id="lim-b-slider" min="0" max="10000" step="100" value="500">
+      <div class="param-hint" id="lim-b-hint">Value of stolen goods</div>
+    </div>
+
+    <div class="control-group">
+      <label>
+        <span class="param-label">p (Probability of Sanction)</span>
+        <span class="param-value" id="lim-p-value">0.15</span>
+      </label>
+      <input type="range" id="lim-p-slider" min="0" max="100" step="1" value="15">
+      <div class="param-hint" id="lim-p-hint">Chance of being caught and convicted</div>
+    </div>
+
+    <div class="control-group">
+      <label>
+        <span class="param-label">S (Sanction if Caught)</span>
+        <span class="param-value" id="lim-s-value">$2,000</span>
+      </label>
+      <input type="range" id="lim-s-slider" min="0" max="20000" step="100" value="2000">
+      <div class="param-hint" id="lim-s-hint">Fine or imprisonment value</div>
+    </div>
+  </div>
+
+  <div class="widget-results">
+    <div class="result-row">
+      <span class="result-label">Expected Sanction (pS):</span>
+      <span class="result-value" id="lim-expected-sanction">$300</span>
+    </div>
+
+    <div class="decision-box" id="lim-decision-box">
+      <div class="decision-icon" id="lim-decision-icon">✅</div>
+      <div class="decision-text" id="lim-decision-text">ACTION TAKEN</div>
+      <div class="decision-detail" id="lim-decision-detail">
+        Benefit ($500) > Expected Sanction ($300)
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Scenario definitions with context-specific descriptions
+  const scenarios = {
+    crime: {
+      b: 500, p: 15, s: 2000,
+      name: 'Crime (Theft)',
+      action: 'Steal',
+      hints: {
+        b: 'Value of stolen goods',
+        p: 'Chance of being caught and convicted',
+        s: 'Fine or imprisonment value'
+      }
+    },
+    product: {
+      b: 2000, p: 10, s: 15000,
+      name: 'Tort (Defective Product)',
+      action: 'Use Unsafe Components',
+      hints: {
+        b: 'Cost savings from cheaper (unsafe) components',
+        p: 'Probability product causes injury and lawsuit',
+        s: 'Expected damages per injury'
+      }
+    },
+    contract: {
+      b: 8000, p: 80, s: 12000,
+      name: 'Contract (Breach)',
+      action: 'Breach Contract',
+      hints: {
+        b: 'Profit from breaching contract',
+        p: 'Probability of successful lawsuit',
+        s: 'Contract damages'
+      }
+    },
+    corporate: {
+      b: 5000, p: 20, s: 20000,
+      name: 'Corporate (Self-Dealing)',
+      action: 'Self-Deal',
+      hints: {
+        b: 'Personal gain from self-dealing transaction',
+        p: 'Probability of detection and shareholder suit',
+        s: 'Damages plus reputational harm'
+      }
+    },
+    competition: {
+      b: 10000, p: 25, s: 30000,
+      name: 'Competition (Cartel)',
+      action: 'Join Cartel',
+      hints: {
+        b: 'Extra profit from price-fixing agreement',
+        p: 'Probability of detection by competition authority',
+        s: 'Antitrust fine'
+      }
+    }
+  };
+
+  // Get DOM elements
+  const bSlider = document.getElementById('lim-b-slider');
+  const pSlider = document.getElementById('lim-p-slider');
+  const sSlider = document.getElementById('lim-s-slider');
+  const bValue = document.getElementById('lim-b-value');
+  const pValue = document.getElementById('lim-p-value');
+  const sValue = document.getElementById('lim-s-value');
+  const bHint = document.getElementById('lim-b-hint');
+  const pHint = document.getElementById('lim-p-hint');
+  const sHint = document.getElementById('lim-s-hint');
+  const expectedSanction = document.getElementById('lim-expected-sanction');
+  const decisionBox = document.getElementById('lim-decision-box');
+  const decisionIcon = document.getElementById('lim-decision-icon');
+  const decisionText = document.getElementById('lim-decision-text');
+  const decisionDetail = document.getElementById('lim-decision-detail');
+  const scenarioBtns = document.querySelectorAll('.scenario-btn');
+
+  let currentScenario = 'crime';
+
+  // Format currency
+  function formatCurrency(value) {
+    return '$' + value.toLocaleString();
+  }
+
+  // Format probability
+  function formatProbability(value) {
+    return (value / 100).toFixed(2);
+  }
+
+  // Update calculations and display
+  function updateWidget() {
+    const b = parseInt(bSlider.value);
+    const p = parseInt(pSlider.value) / 100;
+    const s = parseInt(sSlider.value);
+    const pS = p * s;
+
+    // Update display values
+    bValue.textContent = formatCurrency(b);
+    pValue.textContent = formatProbability(parseInt(pSlider.value));
+    sValue.textContent = formatCurrency(s);
+    expectedSanction.textContent = formatCurrency(Math.round(pS));
+
+    // Update decision with context-specific action
+    const actionTaken = b > pS;
+    const scenario = scenarios[currentScenario];
+    const actionText = actionTaken ? scenario.action : 'Not ' + scenario.action;
+
+    decisionBox.className = 'decision-box ' + (actionTaken ? 'action-taken' : 'action-not-taken');
+    decisionIcon.textContent = actionTaken ? '✅' : '❌';
+    decisionText.textContent = actionText.toUpperCase();
+    decisionDetail.textContent = 'Benefit (' + formatCurrency(b) + ') ' + (actionTaken ? '>' : '≤') + ' Expected Sanction (' + formatCurrency(Math.round(pS)) + ')';
+  }
+
+  // Update hints based on current scenario
+  function updateHints() {
+    const scenario = scenarios[currentScenario];
+    bHint.textContent = scenario.hints.b;
+    pHint.textContent = scenario.hints.p;
+    sHint.textContent = scenario.hints.s;
+  }
+
+  // Load scenario
+  function loadScenario(scenarioKey) {
+    currentScenario = scenarioKey;
+    const scenario = scenarios[scenarioKey];
+    bSlider.value = scenario.b;
+    pSlider.value = scenario.p;
+    sSlider.value = scenario.s;
+    updateHints();
+    updateWidget();
+
+    // Update active button
+    scenarioBtns.forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.scenario === scenarioKey);
+    });
+  }
+
+  // Event listeners for sliders - update values but keep current scenario active
+  bSlider.addEventListener('input', updateWidget);
+  pSlider.addEventListener('input', updateWidget);
+  sSlider.addEventListener('input', updateWidget);
+
+  // Event listeners for scenario buttons
+  scenarioBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      loadScenario(btn.dataset.scenario);
+    });
+  });
+
+  // Initialize with crime scenario
+  loadScenario('crime');
+});
+</script>
+#+end_export
+
+*** Enforcement and institutions
+
+In the Legal Incentives Model, the probability of a sanction \(p\) plays a central role. This probability summarizes the likelihood that a given action ultimately leads to legal consequences. While the model treats \(p\) as a single value, in practice it is determined by a complex set of legal institutions and procedural rules.
+
+The probability of a sanction depends first on detection. Some actions are easier to observe than others. Crimes committed in public may be easier to detect than concealed fraud. Accidents may be observable even when fault is difficult to establish. Legal rules that require disclosure, record-keeping, or transparency can increase the likelihood that harmful actions are detected.
+
+Detection alone is not sufficient for a sanction to occur. Once a potential violation is detected, legal action must be initiated. In some areas of law, enforcement is public: prosecutors or regulators decide whether to pursue a case. In other areas, enforcement is private: victims must decide whether to sue. Litigation costs, fee-shifting rules, access to evidence, and procedural complexity all affect whether legal claims are brought.
+
+Even when a case is brought, sanctions are not guaranteed. Courts may make errors, evidence may be insufficient, or legal standards may not be met. Appeals, delays, and settlement bargaining further affect whether and when sanctions are imposed. From the perspective of the actor, all of these factors reduce the probability that a sanction ultimately occurs.
+
+The Legal Incentives Model therefore highlights why procedural law and legal institutions matter for substantive outcomes. Rules governing standing, burdens of proof, discovery, appeals, and remedies do not merely allocate cases within the legal system. They shape behavior by affecting the expected legal consequences of different actions.
+
+This perspective also clarifies the role of non-judicial enforcement mechanisms. Auditing, monitoring by boards, reputational sanctions, and internal compliance systems all increase the probability that harmful or opportunistic behavior is sanctioned. These mechanisms operate outside the courtroom, but they influence incentives in the same way as formal legal enforcement.
+
+Later chapters will examine in detail how different institutional arrangements affect the probability of sanctions. For now, the key point is that legal rules influence behavior not only by specifying sanctions, but also by shaping the institutional environment that determines whether sanctions are actually imposed.
+
+*** Key Assumptions
+
+The Legal Incentives Model rests on several important assumptions that should be made explicit:
+
+1. **Rational, forward-looking agents:** Individuals understand the incentives they face and choose actions to maximize their expected payoff. They anticipate legal consequences when making decisions.
+
+2. **Risk neutrality:** Individuals evaluate uncertain outcomes based on expected values. A 10% chance of a €100 sanction is treated the same as a certain €10 sanction.
+
+3. **Exogenous probability of detection:** The probability $p$ that an action is detected and sanctioned is taken as given by the decision-maker. The model does not initially consider actions taken to reduce $p$ (such as concealment or evidence destruction).
+
+4. **Perfect enforcement of sanctions:** If an action is detected and adjudicated, the sanction $S$ is imposed with certainty and in full. The model abstracts from judgment-proof problems, enforcement failures, and collection difficulties.
+
+5. **Individual decision-making:** The model focuses on a single decision-maker. Strategic interaction among multiple parties—such as bargaining, coordination, or conflict—is not explicitly modeled here. Later chapters extend the analysis to such strategic settings using simple games and game trees.
+
+6. **Complete information about legal rules:** Individuals know the applicable legal rules, the magnitude of sanctions, and the probability of enforcement. The model abstracts from uncertainty or misunderstanding about the law.
+
+These assumptions are not meant to describe reality. Instead, they define a benchmark that isolates the core incentive effects of legal rules. By understanding how behavior would respond under these assumptions, we can better analyze what happens when assumptions are relaxed—for example, when individuals are risk-averse, when enforcement is imperfect, or when strategic interaction matters.
+
+*** Risk aversion
+:PROPERTIES:
+:CUSTOM_ID: risk-aversion
+:END:
+
+The baseline Legal Incentives Model assumes that actors are risk-neutral (/risikonøytrale/): they evaluate uncertain sanctions based on their expected value alone. A risk-neutral actor treats a 10% probability of a €100 sanction the same as a certain €10 sanction, because both have an expected cost of €10.
+
+In practice, many actors are risk-averse (/risikoaverse/). Risk-averse actors dislike uncertainty, not only expected losses. As a result, facing an uncertain sanction—a probability p of sanction S—may feel more costly than facing a certain payment equal to the expected sanction pS. This does not change the structure of the Legal Incentives Model, but it can amplify deterrence. For a given combination of detection probability and sanction magnitude, risk-averse actors may be deterred from actions that risk-neutral actors would undertake. Conversely, similar deterrence may be achieved with lower expected sanctions when actors are risk-averse.
+
+Risk aversion is relevant across several legal contexts. It helps explain why contracts allocate risk and use insurance or guarantees, why parties may prefer settlement over uncertain litigation outcomes, and why risk-shifting behavior can arise in corporate law and insolvency. Throughout this book, analytical calculations are based on expected-value reasoning under risk neutrality. Risk aversion may be discussed informally when it helps interpret behavior or institutional design.
+
+*** Limits of the model
+
+The Legal Incentives Model is deliberately simple. Its purpose is to clarify how legal rules affect behavior through incentives and expected sanctions. Like all models, it abstracts from many features of the real world. Understanding its limits is essential for using it appropriately.
+
+First, the model assumes that individuals are able to respond to incentives. In reality, individuals may face cognitive limitations, lack information about legal rules, or misunderstand the probability or magnitude of sanctions. Behavioral biases, such as overconfidence or present bias, may lead individuals to deviate from the predictions of the model. While these factors matter in practice, the Legal Incentives Model remains a useful benchmark for understanding how incentives would operate under rational decision-making.
+
+Second, the model assumes that sanctions can meaningfully affect behavior. In some cases, this assumption fails. Individuals may be judgment-proof, unable to pay damages or fines. Non-monetary sanctions, such as imprisonment or reputational harm, may be costly to impose or unevenly effective. These constraints limit the ability of legal sanctions to influence behavior, especially for severe offenses or insolvent actors.
+
+Third, the model treats the probability of a sanction as given from the perspective of the decision-maker. In reality, individuals may take actions to affect this probability, such as concealing wrongdoing, destroying evidence, or exploiting procedural complexity. Legal rules may therefore influence not only the primary action of interest, but also secondary actions aimed at avoiding enforcement.
+
+Fourth, the model focuses on individual decision-making and does not explicitly incorporate strategic interaction among multiple actors. In many legal contexts, outcomes depend on bargaining, coordination, or conflict between parties, such as settlement negotiations or repeated interactions within firms. Later chapters extend the analysis to such strategic settings using simple games and game trees.
+
+Despite these limitations, the Legal Incentives Model provides a powerful starting point for economic analysis of law. By isolating the core incentive effects of legal rules, it helps clarify which features of legal design are likely to matter most and where additional institutional or behavioral considerations must be taken into account.
+
+*** Why the Legal Incentives Model is reusable
+
+The Legal Incentives Model is designed to be reused across different areas of law. While legal doctrines and institutions vary widely, the economic logic underlying many legal problems is remarkably stable. What changes across legal fields is not the structure of the decision problem, but how that structure is instantiated.
+
+In each application of the model, three questions must be answered. First, what is the relevant action? Depending on the context, this may be a choice of precaution, performance, breach, criminal activity, effort, or self-dealing. Second, what is the private benefit associated with different actions? This captures all benefits and costs borne directly by the decision-maker. Third, what are the legal consequences of each action, and how likely are they to occur?
+
+Different areas of law answer these questions in different ways. In tort law, the benefit is avoiding precaution costs and the sanction is damages for harm. In criminal law, the benefit is from illegal conduct and the sanction is punishment imposed by the state. In contract law, the benefit is from breach and the sanction is contractual remedies. In corporate law, the benefit may be from self-dealing and the sanction may involve liability, dismissal, or reputational loss.
+
+Despite these differences, the same analytical steps apply. One identifies the relevant action, specifies the private benefit, determines the expected sanction, and analyzes how changes in legal rules affect incentives. This common structure allows insights from one area of law to be transferred to another. It also allows new or unfamiliar legal rules to be analyzed systematically, even when doctrinal details are complex.
+
+Throughout the rest of the book, the Legal Incentives Model will be used as a recurring analytical tool. Later chapters will build on this foundation by introducing additional elements, such as strategic interaction, institutional constraints, and distributional concerns. However, the core idea—that law shapes behavior by altering incentives and expected sanctions—will remain central.
+*** How to apply the Legal Incentives Model
+
+To apply the Legal Incentives Model to a concrete legal problem, it is useful to proceed systematically. In every application, the same three elements must be identified.
+
+**** Step 1: Identify the private benefit
+- What is the private benefit from the action, ignoring the legal system?
+- Include all relevant benefits and costs borne by the decision-maker:
+  - monetary gains
+  - effort costs
+  - opportunity costs
+  - convenience or delay
+- Examples of actions: level of precaution, whether to commit a crime, whether to perform or breach a contract, whether to sue or settle, managerial effort or self-dealing
+
+**** Step 2: Identify the sanction
+- What legal or institutional consequence occurs if the action is sanctioned?
+- Sanctions may be legal, social, or both:
+
+Legal sanctions:
+  - damages and liability payments
+  - fines and monetary penalties
+  - imprisonment and criminal punishment
+  - contractual penalties
+  - regulatory sanctions (license revocation, cease orders, etc.)
+
+Social sanctions:
+  - reputational harm and loss of trust
+  - career costs (dismissal, reduced promotion prospects)
+  - exclusion from business networks
+  - loss of professional standing
+  - social stigma
+
+Importantly, both legal and social sanctions matter for incentives. In many
+business and professional contexts, social sanctions—especially reputation
+loss—can be as powerful as formal legal sanctions. This is particularly true
+for:
+  - CEOs and senior managers (career concerns, board dismissal)
+  - Professionals (lawyers, accountants, auditors who rely on reputation)
+  - Repeat players in business relationships (suppliers, contractors, partners)
+
+**** Step 3: Identify the probability of a sanction
+- How likely is it that the sanction is imposed?
+- This probability reflects:
+  - detection
+  - enforcement decisions
+  - litigation and procedure
+  - adjudication and error
+
+Once these elements are identified, behavior can be analyzed using the Legal Incentives Model:
+\[
+B - pS
+\]
+
+Legal analysis then asks how changes in legal rules affect incentives by altering:
+- the private benefit,
+- the size of sanctions,
+- or the probability that sanctions are imposed.
+
+This step-by-step approach will be used repeatedly throughout the book and provides a general method for analyzing new legal problems.
+
+*** A note on continuous actions
+
+In many legal settings, behavior is not naturally described as a
+binary choice.  For example, individuals may choose how much care to
+take and agents may vary the extent of their compliance.
+
+The legal incentives model can be extended to such settings by allowing behavior
+to affect expected legal consequences. The underlying logic remains unchanged:
+behavior is shaped by the comparison between private costs and expected
+sanctions.
+
+This extension is developed in later chapters, most notably in the analysis of
+tort law, where behavior affects the probability that harm occurs.
+
+*** Summary
+
+- Legal rules influence behavior by shaping incentives, not only by determining outcomes after the fact.
+- The Legal Incentives Model captures this idea by focusing on private payoffs and expected legal sanctions.
+- Expected sanctions depend on both the probability that a sanction is imposed and its magnitude.
+- The same basic model applies across tort law, criminal law, contract law, and corporate law.
+- Differences across legal fields reflect institutional variation, not differences in underlying incentive logic.
+- The Legal Incentives Model serves as a benchmark for analyzing legal rules and institutions throughout the book.
+
+*** Sources
+
+- The economic model of enforcement — an actor offends when the private gain exceeds the expected sanction, which combines the probability and the magnitude of punishment — originates with Becker (1968).
+
+Full citations are in the [[#references][References]].

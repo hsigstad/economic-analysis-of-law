@@ -1,0 +1,67 @@
+#+ATTR_HTML: :data-question-id why-contracts-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Investment Adviser Trust
+#+PROPERTY: chapter 13
+#+PROPERTY: source Problem Set 2, Question 1
+#+PROPERTY: points 25
+
+An investment adviser in the United States offers to help investing your money. But you are worried that the investment adviser might steal your money instead of investing it. Assume the burden of proof is so high in criminal cases that it is very unlikely that the investor will suffer any criminal punishment for stealing the money. You can, however, sue the adviser in a US court for damages to get back your funds. Should you trust the investment adviser with your money? Which factors matter for your answer? Use economic theory and give concrete examples.
+
+*Note:* In Norway the loser of the lawsuit typically pays for the winner's legal costs. This is not the case in the United States. There, each party to a lawsuit bears its own costs, independent of the outcome of the lawsuit.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Self-enforcement. The core analysis identifies the adviser’s choice (steal vs. invest honestly) and the investor’s follow-on choice (sue vs. not sue), and explains how the U.S. “each side pays its own legal costs” rule changes the investor’s willingness to litigate and therefore the adviser’s expected sanction \(pS\). The relevant factors include the size of the funds at stake, the probability that theft is detected and can be proven, and the size of private and reputational sanctions relative to the private gain from stealing. Strong answers also recognize the credibility issue: if suing is not worth it for the investor, the threat of suit does not deter, even if the legal rule in principle allows recovery.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model, and we will also use Self-enforcement.
+
+*Object and counterfactual*
+The decision is whether to trust the adviser with your money (hand over funds) versus the counterfactual of not handing over the funds (or using a more protected arrangement). If the adviser steals, you lose the funds. Even with perfect detection, a civil suit in the United States does not make you whole if you must pay your own lawyers, because part of the recovery is dissipated in legal costs.
+
+*Actors and decision margin*
+- Adviser: choose to invest honestly or steal the funds.
+- Investor: if theft is detected, choose whether to sue for damages or walk away.
+The relevant margin is whether the threat of civil suit and/or reputation is enough to deter stealing.
+
+*Incentives and behavioral responses*
+Self-enforcement can deter theft if reputation is valuable and information about past fraud is available. If credible information about the adviser’s past behavior is public (impeccable record) and future business depends on it, stealing today risks losing future income. This logic is weaker if fraud is hard to observe or becomes public only after a long time (e.g., fraud can go undetected for years, as in the Bernie Madoff Ponzi scheme), because reputational punishment is delayed or absent.
+
+If reputation is not enough, deterrence must come from legal incentives, mainly the threat of a damages lawsuit (since criminal punishment is very unlikely given the high burden of proof). The interaction is naturally sequential: the adviser decides whether to steal, then—conditional on detection—you decide whether to sue. Your willingness to sue determines whether the adviser expects any meaningful sanction.
+
+Concrete numerical illustration (following backward induction logic):
+- Suppose you consider entrusting \$100{,}000.
+- Litigation costs are \$20{,}000 for each side.
+- If you detect theft and sue, you effectively end up at \(-20\) (you recover the funds but pay your own lawyers), instead of \(-100\) if you do not sue. So if theft is detected, you will sue. If theft is not detected (or cannot be proven), you will not sue.
+
+Then the adviser’s expected payoff from stealing depends on the probability of detection \(p\):
+- If detected and sued, the adviser’s payoff is \(-20\) (he must give back the \$100{,}000 and pay his own \$20{,}000 legal cost).
+- If not detected, the adviser keeps \$100{,}000.
+
+So stealing yields expected payoff \(p\cdot(-20)+(1-p)\cdot 100\). Not stealing yields \(0\) (normalized).
+
+If \(p=0.9\), stealing yields \(0.9(-20)+0.1(100)=-18+10=-8<0\). Then the adviser prefers not to steal, so you can trust him (in this simplified setup).
+If \(p=0.5\), stealing yields \(0.5(-20)+0.5(100)=-10+50=40>0\). Then the adviser prefers to steal, so you should not trust him.
+
+Reputational costs can be added as an additional sanction. For example, if stealing also creates reputational harm of \(-50\) for the adviser (loss of future business once fraud becomes public), that further reduces the attractiveness of stealing and can flip the conclusion toward trusting.
+
+This logic implies several factors push toward trusting the adviser (holding other things fixed):
+1. Smaller amount entrusted: less private gain from stealing, so less temptation.
+2. Higher lawsuit costs (for the adviser): if suit is credible, higher litigation cost makes the “punishment” from being sued larger, reducing the incentive to steal.
+3. Higher probability of detection (and proof): increases expected sanction \(pS\).
+4. Larger reputational costs from stealing: for instance, a credible public reporting mechanism that other investors will see, so the adviser loses future clients.
+
+However, points (1) and (2) rely on a crucial credibility condition: you must actually have incentives to sue after detecting theft. If suing is not privately worthwhile for you, the threat is not credible and does not deter.
+
+Example of non-credible suing due to the U.S. cost rule:
+- Suppose you entrusted \$30{,}000.
+- Suppose litigation costs are \$50{,}000 for each side.
+If you sue and win, you recover \$30{,}000 but pay \$50{,}000 in your own legal costs, so your net is \(-20\). If you do not sue, your net is \(-30\). Here it is better to accept the theft and move on (\(-30>-20\) is false. Rather \(-30\) is worse than \(-20\), but the key point is that with very high costs, suing can be worse than not suing). In settings where suing would leave you worse off than walking away, you will not sue, making the lawsuit threat non-credible. If the adviser anticipates that you will not sue, he has strong incentives to steal, and you should not trust him in the first place.
+
+*Verifiability and enforcement*
+The probability \(p\) is not just “whether you notice,” but whether theft can be detected and proven well enough to obtain damages. In financial fraud, detection can be delayed (complex strategies, falsified statements), and proof can be costly. Raising \(p\) typically requires real resources (audits, monitoring, documentation, third-party custody), and if \(p\) is low in practice, expected sanctions \(pS\) may be too small to deter even when damages are available.
+
+*Conditional conclusion*
+You should trust the adviser only if the adviser has strong incentives to be honest—either through self-enforcement (credible reputation information and meaningful future business at stake) or through a credible and effective threat of civil suit. In the Legal Incentives Model terms, trust is more justified when the expected sanction from being sued (high \(p\), and a meaningful \(S\) including the adviser’s expected litigation burden and any reputational loss) outweighs the private benefit from stealing. If the amount at stake is small relative to your expected litigation costs (so you would not sue), or if detection/proof is unlikely, then the lawsuit threat is not credible or not effective, and you should not trust the adviser absent strong reputational discipline.
+#+end_examplesolution
+#+end_examquestion

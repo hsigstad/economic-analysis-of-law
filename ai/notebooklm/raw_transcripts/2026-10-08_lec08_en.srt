@@ -1,0 +1,2134 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:52,417 --> 00:01:00,659
+All right, so we started last week talking about how to design efficient 
+contracts. So let me remind you of where we are.
+
+3
+00:01:04,020 --> 00:01:12,921
+We are talking about this specific contract of building the highway and 
+the railroad in this location.
+
+4
+00:01:16,487 --> 00:01:27,657
+we started talking about a potential clause in that contract, which is 
+defect liability. So the idea is that the construction company could be
+
+5
+00:01:27,797 --> 00:01:38,026
+held liable for repair costs even after finishing. And we were 
+discussing if that's a good idea or not, if that's something that the
+
+6
+00:01:38,066 --> 00:01:50,145
+construction company would want to take on or not. And we argued that 
+it's a good idea for the construction company to take on that liability.
+
+7
+00:01:51,325 --> 00:02:02,049
+The reason, because if they take on the liability, they have incentives 
+to build a good road. The state will understand that that provides them
+
+8
+00:02:02,109 --> 00:02:09,411
+good incentives, so the state is willing to pay more for the road. And we 
+have these very simple...
+
+9
+00:02:12,569 --> 00:02:22,297
+Example here, where the cost of constructing the road of high quality is 
+more expensive, but in total, if you take into account the repair cost,
+
+10
+00:02:22,437 --> 00:02:35,208
+it's cheaper. So it's better to have a good quality road, and making 
+Haare, the construction company, liable for the repairs gives them
+
+11
+00:02:35,248 --> 00:02:44,633
+incentives to actually provide that good quality road. And because 
+this lowers the total cost, they can sort of adjust the price so both
+
+12
+00:02:44,673 --> 00:02:53,600
+sides are made better off than without that clause. So even though this 
+sounds like a very costly clause for the construction company, they
+
+13
+00:02:53,640 --> 00:02:56,222
+should want it in the contract because
+
+14
+00:02:59,205 --> 00:03:03,008
+that means that they can probably bargain and get a better deal overall.
+
+15
+00:03:07,485 --> 00:03:16,288
+So this is sort of the very general results that I want you to be able to 
+apply to almost any clause to think about, well, is this clause
+
+16
+00:03:17,668 --> 00:03:25,831
+increasing the total surplus among the contracting parties? If yes, 
+it's a good idea. All sides of the contracts would want that clause
+
+17
+00:03:25,911 --> 00:03:34,554
+because it maximizes the pie and they can adjust the price to share to 
+make sure that both sides are better off than without the clause. So it's
+
+18
+00:03:34,594 --> 00:03:49,622
+a very general... and simple idea that I think after seeing it, you start 
+thinking differently about contracts and designing a contract can be
+
+19
+00:03:49,682 --> 00:04:01,272
+thought of more as a cooperative effort than an antagonistic thing. The 
+only thing where you will disagree is about the price, according to the
+
+20
+00:04:01,312 --> 00:04:01,953
+theory at least.
+
+21
+00:04:07,113 --> 00:04:14,275
+So you can apply sort of a cost-benefit analysis of a contract, take into 
+account the cost and the benefit of not only your side but both sides,
+
+22
+00:04:14,736 --> 00:04:25,899
+because if you can reduce the cost for the other side, you can adjust the 
+price so you also take part of that gain. So reducing the cost of the other
+
+23
+00:04:25,919 --> 00:04:28,900
+side is something that you also would want,
+
+24
+00:04:31,861 --> 00:04:34,782
+because it will allow a better deal for you as well.
+
+25
+00:04:39,661 --> 00:04:49,704
+And, well, there's also this least-cost-avoider principle where, in 
+general, it's a good idea to make the party who can control or limit a cost
+
+26
+00:04:50,184 --> 00:04:59,606
+liable for those costs. So those who are able to reduce the repair cost 
+should pay for it because that gives them the incentive to actually
+
+27
+00:04:59,666 --> 00:05:09,827
+reduce it. It's another general principle that follows from this even 
+more general principle.
+
+28
+00:05:14,489 --> 00:05:26,654
+We started discussing last week whether there are some kinds of repairs 
+that the state should pay for. The very good idea that you had was if there
+
+29
+00:05:26,714 --> 00:05:30,135
+are some kinds of repairs that are due to bad maintenance,
+
+30
+00:05:35,592 --> 00:05:45,174
+bad maintenance by the state after they take over the project, then it 
+makes sense that the state is liable for those repairs. Because if
+
+31
+00:05:45,194 --> 00:05:53,315
+they're not liable, they won't have incentives to do the maintenance 
+that they should, and the total cost of the project will increase, and
+
+32
+00:05:53,355 --> 00:06:02,296
+the construction company would demand a higher price. for the project 
+because they would foresee that they have to pay for these repair costs
+
+33
+00:06:02,336 --> 00:06:07,199
+that are actually not due to their bad construction but due to the 
+state's bad maintenance.
+
+34
+00:06:09,840 --> 00:06:20,347
+So this is also the same least cost avoider principle. Whoever can sort 
+of avoid a certain cost in the cheapest possible way should pay for it.
+
+35
+00:06:21,283 --> 00:06:29,207
+And in this case, the state should pay for the maintenance repairs due to 
+bad maintenance because they are in charge of the maintenance. Yep.
+
+36
+00:06:35,591 --> 00:06:42,875
+Excellent. We're going to get there, actually. So it's going to be one 
+question to you that you're going to discuss, like what if there are some
+
+37
+00:06:44,516 --> 00:06:48,338
+costs due to, say, bad weather. It's an interesting question.
+
+38
+00:06:53,294 --> 00:07:03,501
+Okay, so let me go through this numerical example again. I like 
+numerical example because it makes very clear what the argument is. So
+
+39
+00:07:03,561 --> 00:07:13,367
+assume that grinding the railways cost 20 million, and if you don't do 
+it, there's going to be some repairs later that are much more expensive
+
+40
+00:07:13,387 --> 00:07:21,652
+than that, 100 million. So it's a good idea to keep on grinding the 
+railways to not have these very expensive repairs.
+
+41
+00:07:24,433 --> 00:07:34,081
+if Haare is the one made responsible for these repairs, then the state 
+doesn't get any incentives to actually do it. They just pay this cost.
+
+42
+00:07:34,601 --> 00:07:47,128
+They don't save this because this repair cost is going to be the 
+construction company that pays for it. So... This sounds good for the
+
+43
+00:07:47,148 --> 00:07:56,351
+state, but actually when you think about the bargaining situation, 
+it's bad because the construction company will then want to be paid an
+
+44
+00:07:56,391 --> 00:08:10,835
+additional 100 million to actually take on those repair costs. So it's a 
+bad idea for the state to do it. Okay.
+
+45
+00:08:12,395 --> 00:08:30,930
+Okay. So the summary about repairs, whoever cost, whoever limit the, so 
+in a way, who should pay for repairs depends on who cost it. It's a very
+
+46
+00:08:30,950 --> 00:08:39,714
+simple principle, very intuitive. And the reason is not because 
+they're morally obliged or something, but because that gives them
+
+47
+00:08:39,814 --> 00:08:52,579
+incentives to reduce those repairs. And they are in charge. They are 
+best placed to reduce those costs, so they should bear the liability to
+
+48
+00:08:52,679 --> 00:08:54,340
+give them the incentive to actually do it.
+
+49
+00:08:57,942 --> 00:09:06,949
+But of course, morally, it also feels right that whoever caused a 
+problem should pay for it. But this is the economic explanation for that
+
+50
+00:09:07,169 --> 00:09:08,450
+moral intuition that we have.
+
+51
+00:09:14,074 --> 00:09:19,378
+Okay, so let's talk about another clause, sort of train you in this kind 
+of reasoning.
+
+52
+00:09:22,160 --> 00:09:32,809
+What about delays? So typically in these big construction projects, 
+there are delays. And the question is, who is going to pay for it? The main
+
+53
+00:09:32,889 --> 00:09:45,260
+cost in this case is traffic congestion. So if it takes long for this to 
+finish, the traffic is going to run less smoothly over time. And this is
+
+54
+00:09:45,320 --> 00:09:51,125
+bad for the state, because the state represents the population of 
+Norway, in a sense.
+
+55
+00:09:54,347 --> 00:10:00,133
+So this particular project was planned to be finished September 13th, 
+2016.
+
+56
+00:10:04,277 --> 00:10:15,027
+And the state wants to include a clause where hire is penalized if they 
+deliver late. Should they accept this clause? Yes or no? You can talk to
+
+57
+00:10:15,067 --> 00:10:15,428
+your neighbor.
+
+58
+00:10:38,223 --> 00:10:38,883
+Thank you.
+
+59
+00:11:07,165 --> 00:11:08,026
+Thank you.
+
+60
+00:11:48,118 --> 00:12:00,181
+OK. Does anyone want to? So there are so far two votes for no. Can anyone 
+try to explain why they think no? Or if anyone thinks yes, they can also
+
+61
+00:12:01,162 --> 00:12:08,544
+fight for yes. Firstly,
+
+62
+00:12:08,584 --> 00:12:10,904
+we thought of yes because
+
+63
+00:12:31,371 --> 00:12:38,274
+great okay excellent so there there could be a lot of things that they 
+can't control and
+
+64
+00:12:43,053 --> 00:12:51,939
+Even if they try to be on time, it could be that they're unlucky and 
+they're not able to and they have to pay that cost.
+
+65
+00:12:54,841 --> 00:13:06,108
+So this is an argument for no. And you can... I'm not going to explain 
+everything now, but that's an argument for no as long as the risk
+
+66
+00:13:06,188 --> 00:13:15,530
+aversion of HADA is higher than the risk aversion of the state. So the 
+ability to take on risk... It could matter for this question. So how
+
+67
+00:13:15,590 --> 00:13:24,235
+risk-averse the two parties are. And that's actually an argument for no 
+in this case. If the construction company is very risk-averse, they
+
+68
+00:13:24,255 --> 00:13:35,823
+don't want to take risks. In this case, I mean, it's a big project, but 
+this is also a company who does many such projects. So maybe you can argue
+
+69
+00:13:35,843 --> 00:13:42,327
+that in this case, the construction company is able to bear that risk 
+because it sort of evens out across the project. Yeah.
+
+70
+00:13:45,175 --> 00:13:55,605
+So typically, we think that firms are risk neutral because they can sort 
+of try to even out the risk across different projects. They can sort of
+
+71
+00:13:55,625 --> 00:14:03,973
+ensure maybe, or they can do things to reduce the risk across projects.
+
+72
+00:14:06,755 --> 00:14:08,517
+More thoughts?
+
+73
+00:14:19,363 --> 00:14:19,503
+Yes?
+
+74
+00:14:32,208 --> 00:14:40,471
+They might rely
+
+75
+00:14:40,491 --> 00:14:47,894
+about when they think they're going to be done with the project, just so 
+they have a . Great. So if they have later delivery, they can just say
+
+76
+00:14:47,934 --> 00:14:53,383
+that, Okay, we promise to deliver in 2018 or something.
+
+77
+00:14:57,148 --> 00:14:59,551
+So to make sure they don't have to pay those penalties.
+
+78
+00:15:03,253 --> 00:15:10,299
+That's a valid point, but we also have to think about that very clause of 
+when you should finish. It's also something that is negotiated with the
+
+79
+00:15:10,339 --> 00:15:20,546
+state. So if they say we're going to be very late, maybe the state is going 
+to be willing to pay less. So they can probably not just say, okay, we
+
+80
+00:15:20,566 --> 00:15:30,854
+promise to deliver very late and get away with that without having to 
+actually pay the cost, which is the actual cost of having late delivery
+
+81
+00:15:31,054 --> 00:15:31,775
+in the end. Yep.
+
+82
+00:15:50,713 --> 00:16:01,960
+Yeah, so if they don't pay these penalties, you can worry that, well, 
+actually they are going to be late. So we're going to be willing to pay
+
+83
+00:16:02,020 --> 00:16:11,744
+less for this because this is going to delay. So without this kind of 
+clause, they can have incentives to sort of like drag on and make it cheap
+
+84
+00:16:11,884 --> 00:16:20,167
+to finish, but not take into account the cost of being delayed, which is 
+an argument for yes. Yeah? Is it an argument that they can have a fixed
+
+85
+00:16:20,187 --> 00:16:30,290
+price, like they are going to pay 1.2 million for this?
+
+86
+00:16:41,089 --> 00:16:49,231
+Very good. So maybe that's actually an even better clause that you don't 
+just have a deadline, but if you can finish it even faster than that, you
+
+87
+00:16:49,251 --> 00:16:58,913
+get more paid. If you delay, I mean, so you can have a penalty for late 
+delivery, but you can also have a reward for early delivery. I'm not sure
+
+88
+00:16:58,953 --> 00:17:10,513
+if that's what you have in mind, but... What you said made me think about 
+that you get paid not only by what you deliver, but also the time that you
+
+89
+00:17:10,853 --> 00:17:19,879
+do it on. So basically, the penalty for late delivery only penalizes you 
+for delivering late, but you can also have a reward for being fast,
+
+90
+00:17:22,661 --> 00:17:32,462
+which is a good idea. I'm not sure why, maybe this is actually done, that 
+you have a reward if you're fast. I don't know in practice.
+
+91
+00:17:35,283 --> 00:17:44,626
+Any more thoughts, ideas?
+
+92
+00:17:44,666 --> 00:17:58,987
+I'm going to argue for yes because exactly for the reason that it gives 
+the construction company incentives to actually finish on time. If
+
+93
+00:17:59,027 --> 00:18:12,149
+they don't accept it, then the state might worry that it's going to drag 
+on forever, and they will pay a lower price for it. And the idea is that
+
+94
+00:18:12,309 --> 00:18:24,571
+this penalty, it's not only that the state is compensated if there is a 
+delay but it's also something that gives incentives for the
+
+95
+00:18:24,591 --> 00:18:33,937
+construction company to finish on time so it's a story the story I'm 
+going to talk about is a story about incentives in the same way as for the
+
+96
+00:18:33,997 --> 00:18:45,205
+repair clause we talked about the incentives of building a high quality 
+road in this case my story is going to be about the incentives to finish in
+
+97
+00:18:45,245 --> 00:18:45,885
+a reasonable time
+
+98
+00:18:54,853 --> 00:19:01,558
+Okay, so before I explain exactly how it works, so assume
+
+99
+00:19:07,682 --> 00:19:12,005
+that the congestion cost of delivering late is 2 million per day.
+
+100
+00:19:16,008 --> 00:19:19,611
+What do you think the daily penalty should be?
+
+101
+00:19:23,355 --> 00:19:33,157
+in this case. So I guess there should be more options there. I guess the 
+question is, should it be $2 million lower than that or higher than that?
+
+102
+00:19:33,698 --> 00:19:44,580
+Because that's the only number you have so far. So talk to your neighbors 
+and think about how high should this penalty be. Should it be as high as
+
+103
+00:19:44,660 --> 00:19:52,022
+possible? Should it be equal to this congestion cost? Or should it maybe 
+be lower than that? What do you think?
+
+104
+00:20:11,302 --> 00:20:11,484
+Thank you.
+
+105
+00:21:25,997 --> 00:21:37,663
+Okay, so so far there are two votes for $2 million. I think this is $2 
+million. And one for less. So can anyone share their reasoning or their
+
+106
+00:21:37,703 --> 00:21:44,606
+thinking about what should determine the size of this penalty? Yes? I 
+think the state should go in at zero so they can just have
+
+107
+00:21:50,289 --> 00:21:50,329
+it
+
+108
+00:22:14,765 --> 00:22:19,788
+Great. So they actually just make up for the cost, but not more than that. 
+Good.
+
+109
+00:22:23,469 --> 00:22:23,610
+So...
+
+110
+00:22:27,155 --> 00:22:31,077
+Well, I'm going to argue that this is actually the best idea in this case.
+
+111
+00:22:35,378 --> 00:22:37,799
+But any more thoughts before I explain that?
+
+112
+00:22:47,403 --> 00:22:49,404
+Okay. This is a long slide. Maybe...
+
+113
+00:22:54,597 --> 00:22:57,260
+Okay, let me go over this in detail.
+
+114
+00:23:00,683 --> 00:23:12,194
+So to explain to you why it should be exactly $2 million. So assume that, I 
+mean, we have to assume that it's more costly to finish earlier. That's a
+
+115
+00:23:12,234 --> 00:23:16,678
+natural assumption. So assume that finishing by the deadline is $1.5 
+billion.
+
+116
+00:23:20,121 --> 00:23:26,144
+Finishing 100 days later is cheaper. It's only 1.45 million.
+
+117
+00:23:29,145 --> 00:23:37,648
+So the total cost with the delay is 1.65 billion because 100 days of delay 
+costs 200 million in traffic congestion.
+
+118
+00:23:46,568 --> 00:23:55,373
+That's the real cost that the people who are driving pays, and the state 
+cares about everyone in the country, hopefully, so they should take
+
+119
+00:23:55,413 --> 00:23:56,473
+into account that cost.
+
+120
+00:23:59,555 --> 00:24:11,521
+So here you see that it's a good idea that HADA finishes on time because it 
+reduces the total cost compared to delaying 100 days, which is more
+
+121
+00:24:11,861 --> 00:24:12,662
+expensive overall.
+
+122
+00:24:16,511 --> 00:24:24,118
+If there's no penalty for doing that, they're going to deliver late, and 
+it's not a good idea. So that's the argument for a penalty, because
+
+123
+00:24:24,138 --> 00:24:35,109
+they're going to choose the inefficient delay because they don't take 
+into account the cost of it. Now, why should it be exactly 2 million per
+
+124
+00:24:35,149 --> 00:24:35,249
+day?
+
+125
+00:24:40,720 --> 00:24:51,205
+Okay, wait, that's the next slide. Here is just why it should be 
+penalized. So if it's penalized, you can show that
+
+126
+00:24:54,567 --> 00:25:04,390
+both sides basically can be made better off. Because the total cost is 
+decreasing, the total value of the contract is increasing, you can
+
+127
+00:25:04,450 --> 00:25:12,853
+adjust the price of the contract to make both the construction company 
+and the state better off. And you can look at the numbers here if you want.
+
+128
+00:25:15,114 --> 00:25:19,156
+So the construction company should accept. Okay,
+
+129
+00:25:23,778 --> 00:25:28,159
+I thought I had... Let me just check. OK,
+
+130
+00:25:34,324 --> 00:25:36,546
+so this question comes twice. There is something wrong here.
+
+131
+00:25:43,992 --> 00:25:44,692
+OK, let me see.
+
+132
+00:25:49,184 --> 00:26:01,795
+Okay, so here is that explanation. I'm going to go back to the other 
+question later. Okay, so why should it not be too low?
+
+133
+00:26:08,821 --> 00:26:12,585
+Because, of course, if it's very low, then it doesn't give incentives.
+
+134
+00:26:15,149 --> 00:26:23,500
+So say the penalty is in this case less than 500,000 per day, they're not 
+going to,
+
+135
+00:26:26,324 --> 00:26:38,212
+they're going to choose to delay because delaying will be costing them 
+the penalties 100 days times something less than 500,000, which is less
+
+136
+00:26:38,252 --> 00:26:38,413
+than 50
+
+137
+00:26:41,395 --> 00:26:50,662
+million, which is what they gain from delaying. So you see, if the 
+penalty is too little, then they have incentives to delay, obviously.
+
+138
+00:26:52,903 --> 00:26:55,305
+Well, what is the problem if the penalty is too high?
+
+139
+00:26:59,102 --> 00:27:11,373
+just to close this slide, here we show that the penalty should be at least 
+500,000 in this case. Why should it not be too high? Because
+
+140
+00:27:14,656 --> 00:27:24,651
+here is a very simple example. Assume that there is some kind of 
+unexpected bankruptcy of a subcontractor that will make it such that it
+
+141
+00:27:24,692 --> 00:27:38,492
+will cost had a one billion extra to finish on time in this case it's 
+actually efficient to let the construction company delay because the
+
+142
+00:27:38,532 --> 00:27:46,755
+cost of delay is the $200 million in traffic congestion, but the benefit 
+is that the construction company saves $1 million in construction
+
+143
+00:27:46,775 --> 00:28:00,040
+costs. So in total, the project is going to be cheaper by allowing the 
+construction company to delay. If the penalties are higher than $10
+
+144
+00:28:00,300 --> 00:28:10,356
+million per day, then HAD is going to finish on time, even though it's so 
+expensive. That means it's a bad idea to have such high penalties
+
+145
+00:28:11,076 --> 00:28:21,299
+because sometimes it's actually efficient to let the construction 
+company delay. We don't want to avoid delays at any cost. If it's very
+
+146
+00:28:21,339 --> 00:28:33,022
+costly to finish on time, it's probably optimal to let the contracting 
+party breach the contract and sort of delay. So the penalty shouldn't be
+
+147
+00:28:33,402 --> 00:28:45,165
+too high and Well, here we show that it should be at least 500,000. It 
+can't be too little. Here we show it can't be higher than 10 million. You
+
+148
+00:28:45,185 --> 00:28:48,028
+can show that the exact optimal
+
+149
+00:28:51,010 --> 00:28:59,777
+penalty is exactly 2 million. So the construction company exactly take 
+into account the traffic congestion cost when deciding whether to
+
+150
+00:29:00,257 --> 00:29:10,920
+delay or not. Because if the construction company takes into account 
+those costs, they're going to delay only if the benefit of allowing the
+
+151
+00:29:10,960 --> 00:29:20,763
+delay is higher than the cost. So they sort of internalized the cost of 
+the traffic congestion when making the decision to delay or not. So this
+
+152
+00:29:20,823 --> 00:29:32,503
+means that when deciding how high to put this penalty for delay, the 
+state need to think about, well, how costly is it actually to have this
+
+153
+00:29:32,543 --> 00:29:41,406
+congestion or how bad is the congestion going to be. If the congestion is 
+not going to be very bad, it's not going to lead to a lot of congestion,
+
+154
+00:29:41,426 --> 00:29:51,489
+then they should not have high penalties for delay. They should allow 
+delay and not penalize it high. But if it's a kind of project that leads to
+
+155
+00:29:52,590 --> 00:29:56,451
+very expensive traffic congestion, then it should have a very high 
+penalty.
+
+156
+00:30:00,312 --> 00:30:00,632
+Questions?
+
+157
+00:30:09,007 --> 00:30:09,867
+So this is the
+
+158
+00:30:12,829 --> 00:30:22,793
+second type of clause where we use this cost-benefit analysis idea, 
+trying to think about what are the clauses that increases the total pie.
+
+159
+00:30:23,553 --> 00:30:34,438
+And those clauses are better because it's going to make both sides 
+better off if you allow to adjust the price. So it's another example of a
+
+160
+00:30:34,478 --> 00:30:38,560
+kind of clause that you should be able to discuss on the exam.
+
+161
+00:30:44,742 --> 00:30:56,365
+Okay, so we have argued that HADA is going to have to pay penalties for 
+delay. But maybe, can you think of some instances where they should not
+
+162
+00:30:57,585 --> 00:31:07,568
+pay penalties? So some kinds of delays where they should actually not 
+have to pay. Should there be any exceptions to the rule? So talk to your
+
+163
+00:31:07,608 --> 00:31:11,709
+neighbors and send your answers to the screen.
+
+164
+00:31:53,492 --> 00:31:54,913
+Thank you.
+
+165
+00:32:04,125 --> 00:32:04,385
+Thank you.
+
+166
+00:33:05,660 --> 00:33:18,057
+Okay, so let me just comment on this. So this is... This answer is maybe 
+the legal answer. Like, if the contract says you shouldn't pay, you
+
+167
+00:33:18,077 --> 00:33:26,005
+shouldn't pay. The question is what to put in the contract. I mean, what 
+kind of clauses should you put in the contract? Should there be in the
+
+168
+00:33:26,045 --> 00:33:35,774
+contract an exception for this rule, or should the contract say any kind 
+of delay should lead to a penalty? To make it clear.
+
+169
+00:34:04,482 --> 00:34:07,205
+Thank you very much.
+
+170
+00:34:56,729 --> 00:35:02,505
+Okay, so we've finally gotten, okay. Two good ideas here.
+
+171
+00:35:06,128 --> 00:35:10,972
+When the delay is because of the state themselves. Very good.
+
+172
+00:35:12,794 --> 00:35:27,173
+And then external factors. Force majeure. Okay, very good. So we're 
+going to talk about those two factors. The first one is this. So it's a
+
+173
+00:35:27,213 --> 00:35:35,514
+very similar idea to why the state should be liable for repairs that they 
+cost themselves. They should also, the state should have to pay for
+
+174
+00:35:35,674 --> 00:35:45,636
+delays that are due to them. So for instance, in this particular 
+project, there was delay because the state sort of, they had to remove
+
+175
+00:35:45,716 --> 00:35:55,376
+some of this electricity grid before they constructed the road. And 
+there was delay, and the construction company argued that it was partly
+
+176
+00:35:55,396 --> 00:36:06,662
+because of that. And it seems natural that the construction company 
+should not be liable for delays that are caused by actions that they
+
+177
+00:36:06,702 --> 00:36:07,303
+can't control.
+
+178
+00:36:10,247 --> 00:36:20,790
+This is the exact same idea. You should pay for the costs that you cause 
+yourself because that gives you incentives to actually control those
+
+179
+00:36:20,830 --> 00:36:27,872
+costs. But you shouldn't pay for the costs that are caused by someone 
+else. So this is the least cost avoider principle again.
+
+180
+00:36:30,893 --> 00:36:38,755
+So to make it clear with the numbers again, assume that removing the 
+electric grid on time is costing the state $20 million.
+
+181
+00:36:43,784 --> 00:36:53,548
+If the removal is delayed, then the construction company can either 
+choose to delay or they can increase the cost by 100 million to finish on
+
+182
+00:36:53,568 --> 00:37:02,671
+time. So they can still finish on time, but it's very costly now that they 
+have this delay that was caused by the state. If HAD is liable for that
+
+183
+00:37:02,751 --> 00:37:12,634
+kind of delay, then the state might not have incentives to do this on 
+time, They can save money by doing it slower.
+
+184
+00:37:15,756 --> 00:37:27,444
+And that puts the construction company in a bad situation. I mean, 
+they're going to spend this extra 100 million to finish on time to avoid
+
+185
+00:37:28,084 --> 00:37:39,406
+the daily penalty of two million per day. Because delay gives them two 
+million in penalty, so they're going to pay this extra cost. Well, given
+
+186
+00:37:39,466 --> 00:37:48,509
+that there was a delay, that's efficient. But it's not efficient for the 
+state to actually delay. If you think about the total cost of the
+
+187
+00:37:48,549 --> 00:38:00,853
+project, you save 20 million by delaying this, but you cost a cost of 100 
+million in additional construction costs. So the total cost of the
+
+188
+00:38:00,893 --> 00:38:02,694
+project is increasing in this case.
+
+189
+00:38:10,233 --> 00:38:28,156
+It's not that we want the construction company to delay in this case, but 
+we want to give the state incentives to actually do this. In this case,
+
+190
+00:38:32,827 --> 00:38:48,302
+Maybe this is a bad example because even without the clause, the state 
+will understand. Well, no, no. I take it back. So the problem is that if
+
+191
+00:38:48,363 --> 00:38:57,627
+this is the contract and the state will have incentives to not do this, 
+then... the construction company will understand that they might be
+
+192
+00:38:57,667 --> 00:39:08,152
+put in a position like this and have to pay much more in construction 
+costs so they would want a higher price to take on the contract because of
+
+193
+00:39:08,192 --> 00:39:17,497
+this risk. So it's a bad idea for the state to have these penalties for 
+delays that are caused by themselves in this case.
+
+194
+00:39:24,062 --> 00:39:31,944
+So if the construction company is not liable in this case, it's better 
+because it's going to decrease the total cost of
+
+195
+00:39:34,764 --> 00:39:38,805
+the project. And you can change the price so that both sides are better 
+off.
+
+196
+00:39:43,226 --> 00:39:43,627
+Questions?
+
+197
+00:39:47,887 --> 00:39:58,786
+So again, this is very intuitively... feels correct that the state 
+should be liable in this case. On the exam, I mean, you should be guided by
+
+198
+00:39:58,826 --> 00:40:12,169
+that gut feeling, but you need to explain the economic reason behind it 
+as well. And I deal with some numbers like this. So very often our moral
+
+199
+00:40:12,229 --> 00:40:26,052
+intuitions are aligned with what economic theory tells us, like in this 
+case. But it's not always that easy to come with the right economic
+
+200
+00:40:26,112 --> 00:40:34,695
+argument for it. And sometimes our moral intuition might be wrong 
+compared to the economics.
+
+201
+00:40:38,296 --> 00:40:44,739
+Which means that sometimes economic reasoning is actually useful and 
+you can only trust your gut feeling.
+
+202
+00:40:50,881 --> 00:41:05,685
+Okay. So liability for delay, the state should cover delays that is 
+caused by its own actions, whatever kind of delay that they cause, like
+
+203
+00:41:05,805 --> 00:41:16,731
+late approvals or something, because they control those processes and 
+they have incentives to reduce the cost due to those delays. And the
+
+204
+00:41:16,771 --> 00:41:27,309
+construction company should... cover for the delays that are caused by 
+the inefficiencies in the construction execution, because they are in
+
+205
+00:41:27,349 --> 00:41:36,352
+control of those costs and those delays. They are the only one who can 
+actually reduce those delays, so by making them pay for those delays,
+
+206
+00:41:36,612 --> 00:41:44,894
+they have incentives to optimally manage those risks, taking into 
+account the congestion costs.
+
+207
+00:41:48,934 --> 00:41:49,694
+So we did this.
+
+208
+00:41:52,775 --> 00:42:05,019
+Okay. So we have already answered this question that the optimal 
+penalty is $2 million per day if the traffic congestion cost is $2
+
+209
+00:42:05,259 --> 00:42:05,899
+million per day.
+
+210
+00:42:09,000 --> 00:42:09,600
+This is
+
+211
+00:42:12,761 --> 00:42:23,113
+also the general principle for breach of contract. So if there's a 
+breach of contract, the typical remedy is what's called expectation
+
+212
+00:42:23,133 --> 00:42:30,096
+damages in English. In Norwegian, .
+
+213
+00:42:30,436 --> 00:42:34,859
+So if you breach a contract, this
+
+214
+00:42:37,540 --> 00:42:45,625
+rule tells you that you should compensate the victim and put them in the 
+position that they would have been in if the contract had been
+
+215
+00:42:45,705 --> 00:42:46,145
+fulfilled.
+
+216
+00:42:51,915 --> 00:43:02,559
+In our case, if had it breaches the contract by delivering late, two 
+million in the penalty per day is exactly what brings the state in the
+
+217
+00:43:02,599 --> 00:43:10,601
+position they would have been if the delay had not occurred. Because if 
+the delay had not occurred, they wouldn't have had those two million per
+
+218
+00:43:10,621 --> 00:43:25,789
+day congestion costs. So this kind of penalty exactly aligns with 
+expectation damages. So you can generalize this argument to a general
+
+219
+00:43:25,969 --> 00:43:35,950
+economic proof of why expectation damages is the correct for breach of 
+contract. So if you breach a contract, the consequence should be that
+
+220
+00:43:35,990 --> 00:43:48,415
+you should put the other party in the position they would have been if you 
+had not done the breach. So it's a very sort of general
+
+221
+00:43:52,076 --> 00:43:57,638
+economic idea that coincides with what the law is saying here.
+
+222
+00:44:02,788 --> 00:44:03,068
+So
+
+223
+00:44:09,153 --> 00:44:19,481
+if they didn't have a penalty in the contract, the judge should have 
+looked at it and said, well, there was a delay, there was a breach of
+
+224
+00:44:19,521 --> 00:44:28,782
+contract. What would... the damages be that will put the state in the 
+same position as if that breach had not occurred, and they would look at,
+
+225
+00:44:28,822 --> 00:44:41,045
+well, what was the cost of this breach? Well, it was one, two million in 
+congestion cost per day, so that's what they should pay. So if judges
+
+226
+00:44:41,145 --> 00:44:51,768
+apply this idea of expectation damages, that's what they should have 
+decided in this case. If they do or not in practice, I'm not sure.
+
+227
+00:44:57,782 --> 00:45:13,449
+Okay, so expectation damages are efficient because they give 
+incentives to breach when it's actually efficient to breach. So if the
+
+228
+00:45:13,589 --> 00:45:23,114
+benefit of breaching the contract is higher than the cost, then you're 
+going to breach. So in this case, if the benefit of delaying the project
+
+229
+00:45:23,314 --> 00:45:29,789
+is higher than the cost of delaying, the construction company has 
+incentives to delay.
+
+230
+00:45:33,253 --> 00:45:43,764
+But if it's not efficient to breach the contract, then expectation 
+damages gives you incentives to actually comply with the contract. So
+
+231
+00:45:44,384 --> 00:45:55,401
+this idea of expectation damages It accomplishes both to compensate 
+the victim and to ensure that breach happens only if it's efficient. So
+
+232
+00:45:55,421 --> 00:45:57,826
+let's talk more about that after the break.
+
+233
+01:02:15,584 --> 01:02:18,508
+So this is a very beautiful result.
+
+234
+01:02:20,130 --> 01:02:32,717
+What the law is sort of dictating under breach of contract is also what, 
+according to very simple economic theory, is efficient. So
+
+235
+01:02:33,057 --> 01:02:43,000
+expectation damages gives incentives to actually breach the contract 
+when that is efficient. So sometimes we don't want contracts to always
+
+236
+01:02:43,060 --> 01:02:50,902
+be followed. Some contracts might lead you in a situation where it's 
+very costly for you to comply with the contract and you should be allowed
+
+237
+01:02:50,982 --> 01:03:04,992
+to breach the contract and actually pay damages instead and compensate 
+the other side. And the most beautiful part is that you ensure two aims at
+
+238
+01:03:05,032 --> 01:03:15,074
+the same time. You compensate the victim of the breach, which seems just 
+and nice, and it also gives you incentives to breach if and only if it is
+
+239
+01:03:15,194 --> 01:03:25,616
+efficient to breach. So this is similar to what we saw in tort law, where 
+strict liability compensates the victims and also gives the
+
+240
+01:03:25,696 --> 01:03:33,149
+incentives for optimal precaution. if you remember. So it's a similar 
+kind of result.
+
+241
+01:03:36,211 --> 01:03:47,418
+In tort law, we discussed, well, what about the victim? Under strict 
+liability, the victim might not have incentives to be precautious and
+
+242
+01:03:47,478 --> 01:03:57,958
+avoid accidents. There's a similar story here that we're not going to 
+talk about, but you can think about the other side of the contract. Think
+
+243
+01:03:57,999 --> 01:04:07,913
+about the incentives of the other side, and you can have a similar 
+problem here because the other side of the contract can sort of engage in
+
+244
+01:04:07,953 --> 01:04:12,994
+behavior that sort of increases the cost of breaching for the other 
+side.
+
+245
+01:04:16,055 --> 01:04:24,917
+We're not going to cover it in this course, but just I'm mentioning that 
+there's a parallel problem here that also contract law is trying to
+
+246
+01:04:24,977 --> 01:04:25,257
+tackle.
+
+247
+01:04:28,128 --> 01:04:34,316
+because expectation damages doesn't give optimal incentives for the 
+other side of the contract necessarily. Okay,
+
+248
+01:04:41,666 --> 01:04:57,374
+so let's talk about more classes, but here we're going to introduce a new 
+framework. So the framework we've been talking about so far, the
+
+249
+01:04:57,394 --> 01:05:06,877
+cost-benefit analysis idea that you want a contract that maximizes the 
+total pie, the total value created by the contract, and then you can
+
+250
+01:05:06,917 --> 01:05:16,754
+split that pie, that's one perspective. But this tunnel construction 
+example is going to lead us into realizing that there is more to
+
+251
+01:05:16,794 --> 01:05:26,021
+contracting than that. There are certain clauses that cannot be 
+explained by increasing the total pie framework.
+
+252
+01:05:29,024 --> 01:05:32,247
+So part of this contract was to construct this tunnel.
+
+253
+01:05:35,645 --> 01:05:46,374
+Tunnel construction is quite uncertain because you don't know exactly 
+what is hidden inside, like what kind of ground is there. And depending
+
+254
+01:05:46,454 --> 01:05:52,179
+on what is inside the mountain, it's going to be more or less expensive to 
+build the tunnel.
+
+255
+01:05:56,543 --> 01:06:08,426
+In this case, the state conducted a survey of... the mountain or the area 
+where the tunnel was going to be, Haare
+
+256
+01:06:08,506 --> 01:06:16,950
+is proposing a clause requiring the state to cover additional cost of 
+construction if actually the ground conditions turns out to be
+
+257
+01:06:17,010 --> 01:06:31,576
+different than what the state, what sort of this geological survey 
+suggests. Question to you, should the state agree to this clause.
+
+258
+01:06:36,258 --> 01:06:44,863
+So talk together, and then I want to see some hands with your thoughts if 
+this is a good or a bad idea, and ideally why.
+
+259
+01:07:26,980 --> 01:07:28,175
+Thank you.
+
+260
+01:08:29,767 --> 01:08:43,956
+Any thoughts of whether this is a good clause or not? Yes?
+
+261
+01:08:44,637 --> 01:08:48,219
+Is this, I believe, the same principle as before?
+
+262
+01:08:51,721 --> 01:08:53,683
+Is this also expectation ?
+
+263
+01:09:08,072 --> 01:09:20,062
+Excellent. So the idea, this looks a bit similar to the penalty clause. 
+In the penalty clause, if there's a delay, you cost a delay, you
+
+264
+01:09:20,102 --> 01:09:33,458
+compensate the other side. Here, it's kind of similar to... the 
+conditions were different from what you stated, so you kind of cost this
+
+265
+01:09:34,759 --> 01:09:46,305
+cost. But in a way, it's not exactly like that because the state doesn't 
+really control the ground condition and can't really control those
+
+266
+01:09:46,365 --> 01:09:51,007
+costs. In the case of the delay penalty, the construction company 
+could...
+
+267
+01:09:55,483 --> 01:10:03,786
+could finish faster, could decide to sort of run it in a faster way. In 
+this case, the state cannot sort of change the ground condition. Of
+
+268
+01:10:03,826 --> 01:10:16,090
+course, they can change how they do the survey, which could be an 
+important part of the story, but it's not exactly the same. Anyone over
+
+269
+01:10:16,130 --> 01:10:16,470
+here? No? Yeah.
+
+270
+01:10:33,931 --> 01:10:50,594
+Excellent. So this is arguably a story about giving the state 
+incentives to do a good survey and to not lie about the state of the
+
+271
+01:10:51,054 --> 01:10:51,915
+mountain, of the ground.
+
+272
+01:10:56,340 --> 01:11:05,183
+So this story, I'm going to argue, is more a story about information than 
+actual behavior. It's about behavior as well, about actually doing the
+
+273
+01:11:05,223 --> 01:11:12,025
+good survey, but it's also about being able to provide reliable 
+information and
+
+274
+01:11:15,166 --> 01:11:23,089
+being sort of giving the state incentives to not misrepresent the 
+information that's there.
+
+275
+01:11:35,510 --> 01:11:40,372
+Let me hear if there are more thoughts on this, because there are more 
+issues.
+
+276
+01:11:43,272 --> 01:11:44,993
+There's one argument against the clause.
+
+277
+01:11:47,854 --> 01:11:49,294
+There's one problem with this clause.
+
+278
+01:12:01,370 --> 01:12:04,272
+I don't know, any more thoughts before I explain my...
+
+279
+01:12:09,356 --> 01:12:22,085
+So there's another incentive issue here, which is the additional cost 
+if the conditions differ. So here, the state, according to this clause,
+
+280
+01:12:22,125 --> 01:12:35,635
+the state is going to pay for these additional costs. And the problem is 
+that if... the ground conditions are actually different than how they
+
+281
+01:12:36,075 --> 01:12:46,785
+can sort of use very expensive equipment knowing that they are going to 
+be compensated for that. So this part of the clause is potentially
+
+282
+01:12:46,825 --> 01:12:56,536
+problematic because it doesn't give how the incentives to actually 
+limit the costs if the conditions actually deviate. So there are
+
+283
+01:12:56,596 --> 01:13:07,162
+basically two incentive problems here. One is the incentive of the 
+state to actually provide a good and accurate survey.
+
+284
+01:13:09,023 --> 01:13:19,911
+So the incentive problem here is that the state have an incentive to 
+provide a rosy picture of what is inside that mountain because If they
+
+285
+01:13:19,931 --> 01:13:31,276
+can convince the construction company that the conditions are very 
+good, they can get the project at a lower price. So they have incentive to
+
+286
+01:13:31,316 --> 01:13:41,481
+sort of maybe select a surveyor who will paint the picture in a good way or 
+they might sort of...
+
+287
+01:13:45,546 --> 01:13:55,759
+sort of present the evidence from the survey in a way that is misleading 
+or something like that. So think about this guy trying to sell you a used
+
+288
+01:13:55,819 --> 01:14:11,109
+car. He's telling you that the car is like new, but you don't know you 
+don't know the condition of that car, he knows, but you know that he has
+
+289
+01:14:11,169 --> 01:14:23,900
+incentives to tell you that the motor is like perfectly working and 
+everything. So the problem is you don't trust this guy on his word. The
+
+290
+01:14:23,920 --> 01:14:32,287
+same problem here, the construction company might not trust the state 
+telling them that the conditions are very good inside that mountain.
+
+291
+01:14:33,700 --> 01:14:45,323
+even though they maybe use some independent surveyors to do it. Maybe 
+they have suspicions that they are not giving them the accurate picture
+
+292
+01:14:45,503 --> 01:14:45,663
+here.
+
+293
+01:14:49,584 --> 01:15:00,606
+So this is kind of an information problem. In the book, we call it adverse 
+selection. You don't have to use that term, but that's the economic term
+
+294
+01:15:00,646 --> 01:15:03,881
+for this kind of problem where... The
+
+295
+01:15:06,762 --> 01:15:17,485
+adverse selection refers to the bad selection of the cars that you get 
+when you're buying or that the car is probably worse than what the guy
+
+296
+01:15:17,505 --> 01:15:27,348
+tells you. It's an information problem. It's a different kind of 
+problem than the incentive problem that we talked about in the repair
+
+297
+01:15:27,428 --> 01:15:37,198
+clause and the delay clause. This is about someone trying to sell you 
+something and hiding some of the defects. And it might lead you to not
+
+298
+01:15:37,298 --> 01:15:38,739
+trust the seller. Yes?
+
+299
+01:15:41,620 --> 01:15:51,505
+Yeah, basically. So this is asymmetric information. It should be 
+stated here. So, yeah. Adverse selection is one type of asymmetric
+
+300
+01:15:51,525 --> 01:15:54,486
+information, and it's maybe the main one. Yeah.
+
+301
+01:15:58,068 --> 01:15:58,168
+Um...
+
+302
+01:16:03,952 --> 01:16:15,022
+Great. So here, asymmetric information. We have talked about 
+transaction cost, and it's sort of the main reason for transaction
+
+303
+01:16:15,082 --> 01:16:15,442
+costs.
+
+304
+01:16:19,311 --> 01:16:30,014
+This is sort of what we call the quotient benchmark in the book. If 
+transaction costs are low, then we expect parties to enter into
+
+305
+01:16:30,074 --> 01:16:40,457
+contracts with each other and reach an efficient outcome. But 
+transaction costs are typically not zero. And one main reason for this
+
+306
+01:16:40,577 --> 01:16:48,400
+transaction cost is this kind of asymmetric information. The seller 
+knows much more about the good the seller is trying to sell than the
+
+307
+01:16:48,440 --> 01:16:57,730
+buyer. And that could mean that sometimes even though the car is really 
+good, no one would want to buy it because they don't trust the
+
+308
+01:16:57,750 --> 01:16:58,270
+information.
+
+309
+01:17:03,074 --> 01:17:18,884
+Okay. So what kind of clauses or solutions could we have for this kind of 
+asymmetric information problem? Can you think of any... tools that
+
+310
+01:17:18,904 --> 01:17:32,668
+this guy can reach to try to convince you that he's right, or to make this 
+problem of asymmetric information less severe. If you want, you can
+
+311
+01:17:32,688 --> 01:17:47,810
+think about the used car example to make it concrete. You can talk to each 
+other if you want, but raise your hand if you have some ideas.
+
+312
+01:18:11,495 --> 01:18:12,517
+Thank you.
+
+313
+01:18:41,225 --> 01:18:42,426
+Any thoughts?
+
+314
+01:18:46,089 --> 01:18:49,030
+Yes?
+
+315
+01:18:49,911 --> 01:19:04,080
+We thought about introducing a third party to the situation, like 
+someone to confirm, and that settler knows what they're talking about.
+
+316
+01:19:05,820 --> 01:19:17,708
+Excellent. So using a third party is a very good idea in this case. And in 
+the case of used cars in Norway, you can get like enough certification of
+
+317
+01:19:17,848 --> 01:19:27,954
+used cars. So you can get this independent party to check the car and sort 
+of certify that this car is in good shape. And the guy can show you that,
+
+318
+01:19:27,994 --> 01:19:34,779
+well, this was like certified by enough and this is the condition of the 
+car. And there was some third party who confirmed that the condition is
+
+319
+01:19:34,799 --> 01:19:44,504
+good. as good as I tell you and then you have much higher reason to trust 
+him because if you trust this independent party
+
+320
+01:19:47,266 --> 01:20:02,056
+he has stakes in the sale himself and he might not be have a reputation 
+like enough for making those kinds of statements more ideas on what he
+
+321
+01:20:02,096 --> 01:20:04,358
+can do to convince you
+
+322
+01:20:11,150 --> 01:20:11,310
+Yes.
+
+323
+01:20:18,593 --> 01:20:29,397
+Excellent. So you can provide some guarantees. If the car is not in the 
+shape that I told you it is, you can get your money back or something like
+
+324
+01:20:29,437 --> 01:20:33,878
+that. So those are
+
+325
+01:20:36,920 --> 01:20:37,580
+the two main...
+
+326
+01:20:40,438 --> 01:20:45,641
+tools that at least I can think of, but if you can think of more ways, let me 
+know.
+
+327
+01:20:57,930 --> 01:21:06,276
+So the two solutions, certification and warranties, are my two 
+solutions, but there might be more, but these are the ones that I have in
+
+328
+01:21:06,296 --> 01:21:20,324
+mind. For the state building the tunnel, instead of a trusted used car 
+certifier, they can use some trusted independent surveyor that people
+
+329
+01:21:21,065 --> 01:21:37,388
+in the industry trust to actually do a good survey. For warranties, 
+instead of in the used car case, the buyer can sue the seller if it If it
+
+330
+01:21:37,428 --> 01:21:45,353
+doesn't work, as promised, for the tunnel, the state can be liable if the 
+conditions differ. So that's sort of like exactly
+
+331
+01:21:47,974 --> 01:22:00,538
+this clause. This is a similar kind of clause of the used car dealer who He 
+says if there is something wrong with the car, if the car is not in the
+
+332
+01:22:00,578 --> 01:22:10,143
+shape that I told you, you'll get compensation. In this case, if the 
+ground conditions are not in the shape that we told you, then we're going
+
+333
+01:22:10,163 --> 01:22:21,130
+to pay for that. So it's the exact same kind of clause, and it's there to 
+reassure the buyer, or in this case, the construction company is doing
+
+334
+01:22:21,150 --> 01:22:32,003
+the construction. And the problem is asymmetric information. The one 
+side knows much more than the other side. In this case, the state is the
+
+335
+01:22:32,143 --> 01:22:40,831
+one who conducted the survey, so they know much more. They have 
+incentives to misrepresent, so they need to have a way of reassuring the
+
+336
+01:22:40,871 --> 01:22:49,777
+other side that this information is actually correct. If they cannot 
+reassure the other side, the other side is going to demand a very high
+
+337
+01:22:49,817 --> 01:22:57,205
+price to take on the project because they might fear that the conditions 
+are much worse than stated.
+
+338
+01:23:03,771 --> 01:23:19,020
+So many, or... This is a different set of clauses. It's not about giving 
+incentives inside the contract to increase the total pie. It's about
+
+339
+01:23:19,140 --> 01:23:31,589
+reassuring the other side that the information you sit on is correct or 
+that you tell is correct. And to me, this is a distinct type of clauses. So
+
+340
+01:23:31,629 --> 01:23:43,111
+when you get on the exam questions like, is this clause a good or a bad 
+idea? You have two tools. One is cost-benefit analysis. Do you see that
+
+341
+01:23:43,151 --> 01:23:55,315
+this is a clause that increases the total pie? Or is this kind of clause 
+that is meant to attack asymmetric information that the seller knows
+
+342
+01:23:55,395 --> 01:24:02,817
+more than the buyer, typically? Or there could be other kinds of 
+asymmetric information where one side knows more than the other, and
+
+343
+01:24:02,857 --> 01:24:14,360
+you include a clause to make sure that if the information you're coming 
+with is not correct, then you are going to be liable for that, for
+
+344
+01:24:14,420 --> 01:24:24,545
+instance. Or these kind of certifications, of course. But this is not a 
+clause in the contract. This is more something outside the contract.
+
+345
+01:24:29,307 --> 01:24:29,667
+Questions?
+
+346
+01:24:36,783 --> 01:24:52,168
+But there's also an incentive story here that's more back to the 
+cost-benefit analysis increasing the pie story. Which is, if... the
+
+347
+01:24:52,208 --> 01:25:02,677
+conditions differ from what the state promised, then the construction 
+company has incentives to sort of maybe overstate the cost or not invest
+
+348
+01:25:02,777 --> 01:25:14,866
+in the cheapest way of digging the tunnel, knowing that the state is 
+going to compensate them for those costs. So this clause might give the
+
+349
+01:25:14,906 --> 01:25:22,729
+construction company weak incentives of actually doing, finding 
+cost-effective solutions because they're going to be compensated
+
+350
+01:25:24,229 --> 01:25:32,172
+anyway. So they might choose some very expensive tools to dig the tunnel 
+and say, well, we have to do it because the ground conditions differ and
+
+351
+01:25:32,212 --> 01:25:45,244
+the state is going to have to pay for it. So this is the argument against 
+the clause, and you maybe need... to have some formulation in the clause
+
+352
+01:25:45,284 --> 01:25:56,788
+that they're only going to be compensated for reasonable costs that can 
+be reasonably attributed to the different ground conditions and not
+
+353
+01:25:57,108 --> 01:26:03,871
+any kind of cost that is not a reasonable cost to incur.
+
+354
+01:26:10,984 --> 01:26:18,629
+You can also think about solutions like using some independent agent to 
+verify that those costs are actually
+
+355
+01:26:21,731 --> 01:26:29,176
+reasonable costs or something like that.
+
+356
+01:26:29,336 --> 01:26:35,420
+Questions on that before we move on to the next topic?
+
+357
+01:26:41,256 --> 01:26:55,982
+Okay, so the next type of question that you could get on the exam is how 
+should the judge interpret a contract? I mean, this is if judges were to
+
+358
+01:26:56,022 --> 01:27:04,785
+apply economic theory. And I'm going to explain to you why at least I 
+think it's a good idea for judges to think about interpreting
+
+359
+01:27:04,825 --> 01:27:15,906
+contracts. with having in mind the economic consequences of those 
+interpretations. Why do you need to interpret contracts? Because
+
+360
+01:27:16,286 --> 01:27:25,849
+there could be contradictions in the contract, ambiguities, the 
+contract might be silent about some issues, and so on. So very often,
+
+361
+01:27:26,989 --> 01:27:33,531
+there could be disputes, and the question is, what is the right 
+interpretation of the contract?
+
+362
+01:27:36,688 --> 01:27:44,430
+And here is an example, and this was part of the dispute between Haida and 
+the state that went to the courts.
+
+363
+01:27:47,370 --> 01:27:58,933
+So according to the contract, Haida was paid to transport excavated 
+stones to a crushing site, which was all the way up here. No, all the way up
+
+364
+01:27:58,993 --> 01:28:09,189
+here. because they were paid actually for each trip or for the amount of 
+stones that they brought to this crushing site
+
+365
+01:28:12,391 --> 01:28:14,433
+for some reason.
+
+366
+01:28:16,394 --> 01:28:27,002
+But they also chose to produce crushed stones that they then fed back 
+into the road construction because they needed crushed stones to
+
+367
+01:28:27,062 --> 01:28:36,691
+actually build the road. The contract didn't specify if the state were 
+going to compensate them for those kinds of stones that they later used
+
+368
+01:28:36,771 --> 01:28:37,852
+again in the project.
+
+369
+01:28:40,975 --> 01:28:49,883
+So I want to make sure that you understand this problem, because if you 
+don't understand this dispute, then the next question is going to be
+
+370
+01:28:50,544 --> 01:28:51,205
+hard to understand.
+
+371
+01:28:55,733 --> 01:28:59,415
+So what the contract said was probably something like for each
+
+372
+01:29:03,416 --> 01:29:13,240
+trip they make or for certain amount of stones that they bring to the 
+crushing site, they're going to be compensated. But it didn't tell if
+
+373
+01:29:13,260 --> 01:29:22,424
+that also applied to the stones that they sort of voluntarily brought to 
+the crushing site because they later were going to use it in the
+
+374
+01:29:22,464 --> 01:29:22,884
+construction.
+
+375
+01:29:26,417 --> 01:29:39,069
+And the question before the judge is, what is the right interpretation 
+of this contract? Should it be interpreted narrowly that it was only for
+
+376
+01:29:39,769 --> 01:29:50,019
+the stones that they didn't use again, or should it also include those 
+trips? And this was a large amount of money.
+
+377
+01:29:53,310 --> 01:30:03,946
+Okay, so who should pay for this transportation? Talk to your neighbors 
+and think about what is the most sensible interpretation of this
+
+378
+01:30:04,647 --> 01:30:08,133
+contract. It didn't say anything about it.
+
+379
+01:30:26,006 --> 01:30:27,328
+Thank you.
+
+380
+01:30:57,095 --> 01:30:57,355
+Thank you.
+
+381
+01:32:07,641 --> 01:32:16,204
+Okay, so I mean, just one response so far, but can anyone, does anyone 
+have any arguments for either A or B?
+
+382
+01:32:37,188 --> 01:32:41,610
+Yes? What specifically
+
+383
+01:32:41,630 --> 01:32:44,132
+does the contract say? I don't know, but let's assume it says
+
+384
+01:32:47,533 --> 01:32:51,075
+that they're going to be paid
+
+385
+01:32:53,857 --> 01:32:54,177
+for... I
+
+386
+01:32:58,239 --> 01:33:04,682
+mean, the problem was that the contract didn't say something 
+specifically about that. It probably said something like...
+
+387
+01:33:08,365 --> 01:33:16,448
+They're going to be paid for the stones that they bring to the crushing 
+site or something. I didn't say like, well, what if they brought them
+
+388
+01:33:16,508 --> 01:33:20,069
+back into the project? Yeah.
+
+389
+01:33:47,668 --> 01:33:51,970
+Good, so...
+
+390
+01:33:52,470 --> 01:34:05,194
+I mean, the question is, would they have done it either way? If they would 
+have done it either way, maybe it doesn't matter in the end. I'm going to
+
+391
+01:34:05,334 --> 01:34:05,895
+explain later.
+
+392
+01:34:08,776 --> 01:34:17,437
+But yeah, I mean, I want you to think about the economic... incentives of 
+like these two different ways of interpreting it, like what kinds of
+
+393
+01:34:17,497 --> 01:34:31,525
+incentives does it give? Yeah.
+
+394
+01:34:34,446 --> 01:34:34,987
+Okay, so...
+
+395
+01:34:38,835 --> 01:34:47,277
+They were kind of interpreting the contract in a very favorable way, in a 
+sense, that maybe the state didn't intend.
+
+396
+01:34:49,937 --> 01:34:59,279
+So in that sense, they were maybe going behind the back of the state, and 
+they should have maybe asked if this is what you intend.
+
+397
+01:35:02,860 --> 01:35:03,220
+If it's...
+
+398
+01:35:06,620 --> 01:35:17,367
+I'm not sure if the term moral hazard in the way we use it in the book is 
+correct, because that's about unobserved actions, and maybe the state
+
+399
+01:35:17,387 --> 01:35:19,708
+could have observed them doing those trips.
+
+400
+01:35:25,952 --> 01:35:35,669
+But yeah, maybe they're exploiting a loophole in the contract, or they 
+were doing something wrong. not so nice because that was not what the
+
+401
+01:35:35,689 --> 01:35:36,450
+state had intended.
+
+402
+01:35:39,952 --> 01:35:48,357
+Of course, there's a lot of money involved here, so the state has 
+incentive to argue that, well, this was not what we intend in the end.
+
+403
+01:35:50,238 --> 01:35:57,682
+It's clear that both sides have economic incentives to argue for their 
+interpretation of the law because of the money at stake. The question
+
+404
+01:35:57,742 --> 01:36:00,384
+is, like, what is the correct interpretation?
+
+405
+01:36:05,258 --> 01:36:07,359
+Any more thoughts?
+
+406
+01:36:10,500 --> 01:36:20,744
+Yep. I think it depends on whether the road construction was necessary 
+for maybe the efficiency of the transport.
+
+407
+01:36:22,965 --> 01:36:35,617
+If the road didn't function as well, they would be delayed, I don't know. 
+So the question is, was it... If they were not allowed to bring it there.
+
+408
+01:36:37,738 --> 01:36:37,918
+Yeah.
+
+409
+01:36:40,801 --> 01:36:40,981
+Yeah.
+
+410
+01:36:48,967 --> 01:36:58,494
+Yeah, so they had to get those crushed stones from somewhere, and it made 
+sense to... Instead of buying crushed stones, they just sort of...
+
+411
+01:37:01,491 --> 01:37:10,934
+used the stones that they got from the project, they crushed it, and they 
+put it back in, so they sort of both maybe saved getting rid of the stone,
+
+412
+01:37:11,034 --> 01:37:22,659
+and they also got the crushed stone for free, or maybe they have to pay 
+something to get it crushed, but it sort of made probably economically
+
+413
+01:37:22,759 --> 01:37:23,739
+sense for them to do it.
+
+414
+01:37:37,778 --> 01:37:51,163
+But you can still argue that, well, the state can still pay. There's no 
+problem that the state pays for it. Yep. Can
+
+415
+01:37:51,703 --> 01:37:59,186
+you
+
+416
+01:37:59,806 --> 01:38:05,868
+add the state pays anyway? Because the state...
+
+417
+01:38:13,408 --> 01:38:23,332
+Yeah, yeah. So, I mean, depending on if that clause, if the state, if that 
+clause wasn't, so I assume that even without the clause, the
+
+418
+01:38:24,092 --> 01:38:37,496
+construction company would have done it. If the clause hadn't been 
+there, then they would just demand a higher price for it. So that, kind of
+
+419
+01:38:37,556 --> 01:38:44,518
+reasoning feels like, well, it doesn't really matter if they pay for 
+that trip or not because it's just going to be baked into the price of the
+
+420
+01:38:44,558 --> 01:38:44,919
+contract.
+
+421
+01:38:50,600 --> 01:39:02,644
+But my answer is not going to be that it doesn't matter. It's going to 
+matter. But maybe not always. But
+
+422
+01:39:02,664 --> 01:39:12,625
+you can make a case for why it actually could matter and why... having one 
+way of interpreting the clause is going to increase the size of the pie.
+
+423
+01:39:13,345 --> 01:39:19,587
+And it's not only a payment from one side to the other. Yeah? From the 
+text, it says that the hada was paid to turn the stones to the crushing
+
+424
+01:39:19,607 --> 01:39:31,571
+knights. It did not specify anything about
+
+425
+01:39:32,571 --> 01:39:33,552
+taking
+
+426
+01:39:36,613 --> 01:39:37,173
+the stones back.
+
+427
+01:39:42,632 --> 01:39:52,917
+And there's where I would argue that there's no cause for taking it back. 
+They should not get paid for it. Very good, yeah. So in the dispute, they
+
+428
+01:39:52,957 --> 01:40:01,501
+were not covering the state for taking those back, but they were 
+covering for the trip to the crushing site with the stones that were
+
+429
+01:40:01,521 --> 01:40:10,042
+going to be crushed. They didn't cover the state for taking back the 
+crushed stones. But yeah, that would certainly not have been inside the
+
+430
+01:40:10,402 --> 01:40:12,122
+possible readings of the contract.
+
+431
+01:40:16,364 --> 01:40:21,086
+More ideas. I'm still waiting for the key insights here.
+
+432
+01:40:24,567 --> 01:40:30,470
+There's an economic reason why one of the readings of the contract is 
+better than the other.
+
+433
+01:40:37,337 --> 01:40:40,758
+And well, it's going to be about incentives.
+
+434
+01:40:56,683 --> 01:41:04,245
+Okay, we are running out of time, so I'm going to give you my explanation. 
+And I'm going to argue that
+
+435
+01:41:07,399 --> 01:41:15,671
+the correct interpretation, the one that gives better incentives, is 
+that HADA is not going to be paid for those scripts.
+
+436
+01:41:21,159 --> 01:41:21,440
+Let me...
+
+437
+01:41:24,800 --> 01:41:34,423
+give you a numerical example where that is clear. So assume that they 
+could have chosen to crush the stones in a different site, site B, much
+
+438
+01:41:34,463 --> 01:41:43,946
+closer to where the road was constructed, but they chose to crush it at 
+site A because then they can get the money from the state.
+
+439
+01:41:47,207 --> 01:41:59,498
+Now you see the problem of them getting paid for those trips when they 
+could have done it much cheaper So if it was so that the state was paying
+
+440
+01:41:59,538 --> 01:42:11,173
+for any trips all the way up here with stones, They give incentives for 
+how to do it in that way, which might not be the most efficient way of
+
+441
+01:42:11,213 --> 01:42:19,975
+constructing the road. It might not be the cheapest way of doing it. It 
+could be that using a different site or a different way of constructing
+
+442
+01:42:20,015 --> 01:42:24,056
+the road that doesn't involve these long trips is cheaper.
+
+443
+01:42:28,422 --> 01:42:38,748
+So it doesn't make sense that the contract should incentivize Hadda to 
+construct the road in this particular way. I'm bringing the stones all
+
+444
+01:42:38,768 --> 01:42:39,288
+the way up there.
+
+445
+01:42:43,310 --> 01:42:50,034
+So if there was some alternatives like that, I'm not sure. But you could 
+imagine that there was some cheaper way of doing it.
+
+446
+01:42:53,556 --> 01:43:11,885
+So assume that crushing at site... A costs 100, but the transportation 
+is 20. Crushing at B costs 105, so the total cost is cheaper. Site A is the
+
+447
+01:43:12,105 --> 01:43:20,451
+worst option. But if the state is going to subsidize, if we're crushing 
+at Site A, they're going to do it.
+
+448
+01:43:24,157 --> 01:43:30,459
+So in order to give Hada the right incentives to choose the cheapest way, 
+they shouldn't be paid for those trips.
+
+449
+01:43:34,800 --> 01:43:41,242
+How they sort of choose to construct the road is sort of
+
+450
+01:43:42,822 --> 01:43:53,666
+in the hands of the construction company, and they should... sort of 
+bear the full cost of that. And it doesn't make sense for the state to pay
+
+451
+01:43:53,726 --> 01:43:58,630
+part of that cost to incentivize them to do it in a potentially 
+inefficient way.
+
+452
+01:44:03,175 --> 01:44:13,781
+All right. So I'm going to finish this part on the economic 
+interpretation of contracts and why it makes sense for the judge or I'm
+
+453
+01:44:13,801 --> 01:44:19,729
+going to argue it makes sense for the judge to take that perspective and 
+think about, well, what is the interpretation of the clause that makes
+
+454
+01:44:19,769 --> 01:44:26,597
+sense in terms of economic incentives that they produce? So let's talk 
+about that next week.
+

@@ -1,0 +1,16 @@
+#+TITLE: Canonical Framework Labels
+
+This is the complete, closed set of analytical frameworks used in the course. Solutions and good-answer boxes must reference only frameworks from this list. No other frameworks, theories, or models may be invoked.
+
+See =foundations_toolkit.org= for definitions.
+
+* Labels
+
+- Cost–Benefit Analysis
+- Legal Incentives Model
+- Market power
+- Adverse selection
+- Moral hazard
+- Self-enforcement
+- Transaction costs
+- the Coasean benchmark

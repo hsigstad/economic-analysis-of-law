@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Set 3 — Solutions</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* Deck-local cover tuning (PS3): the hero is a shareholders' meeting with
+     raised voting cards; the lower-left foreground is the quiet, out-of-focus
+     corner, so pin the title there with a soft scrim for legibility. Mirrors
+     ps2_solution.html. */
+  .reveal .slides > section.cover{ height:100%; top:0; padding:0; }
+  .reveal .cover .titlecard{ left:4.5%; right:auto; bottom:7%; top:auto;
+    max-width:46%;
+    background:rgba(8,16,28,.50); padding:.55em .95em .72em; border-radius:12px;
+    backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px); }
+  .reveal .cover .titlecard h1{ font-size:1.45em; line-height:1.1; }
+  /* Benefits | Costs comparison table (the "Real costs & benefits" slides). */
+  .reveal table.cb{ width:92%; font-size:1em; }
+  .reveal table.cb th{ text-align:center; width:50%; }
+  .reveal table.cb td{ vertical-align:top; }
+  .reveal table.cb ul{ margin:0; padding-left:1.1em; }
+</style>
+</head>
+<body>
+<!-- ============================================================================
+     Problem Set 3 — SOLUTION walkthrough (Corporate Governance: Sofies Kaffe,
+     the directed issue, and the distressed airline — all five questions
+     Q1, Q2a, Q2b, Q3a, Q3b).
+
+     RELEASED after the PS3 deadline (2026-11-11): lives in slides/reveal/ so the
+     site build publishes it; presented in the corp-gov block. Wire into
+     docs/course.json: the discussing session's PS3 slides_extra/deck_order →
+     decks/ps3_solution.html, and the prior session's `solution` field carries it
+     (gate until the discussion session, mirroring ps2_solution.html).
+
+     Content tracks problem_sets/3corpgov_solution.org (the authoritative, FROZEN
+     solution handout). Framework language follows the Foundations Toolkit:
+     Cost–Benefit Analysis, Transaction costs, the Legal Incentives Model,
+     asset partitioning, risk-shifting / limited liability. Dilution, valuation
+     changes and transfer-pricing diversions are TRANSFERS, not real costs.
+     English-term-first with the Norwegian legal term in parentheses on first
+     use, matching ps3.html (rettet emisjon, fortrinnsrett, reparasjonsemisjon,
+     rekonstruksjon, aksjonæravtale, vedtekter).
+
+     SLIDES ARE DELIBERATELY TERSE — cue-card bullets only; Henrik narrates.
+     The full argument lives in 3corpgov_solution.org. No polls/widgets (a
+     solution deck is a static walkthrough). Common-mistakes slides: add after
+     grading, as on ps1_solution.html.
+     ============================================================================ -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/corp-gov-opener.png"
+             data-background-size="cover" data-background-position="center"
+             aria-label="Shareholders at a company's annual general meeting, seen from behind, raising white voting cards toward a panel at the front of a bright conference hall.">
+      <div class="titlecard">
+        <div class="course">Problem Set 3 · Solutions</div>
+        <h1>Corporations</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 1 — Sofies Kaffe: a separate company?
+         Frameworks: Transaction costs + Cost–Benefit Analysis.
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 1: A Separate Company?</h1>
+      <p class="big">Sofie owns 80 % of Sofies Kaffe AS (24 cafés). She will build a NOK 40m central kitchen, financed the same way whichever path she takes. Build it <strong>inside</strong> Sofies Kaffe, or as a <strong>separate company</strong> (Sentralkjøkken AS) she controls (~60 %) that sells food to the chain at a wholesale price she sets? What determines the answer?</p>
+    </section>
+
+    <section>
+      <h2>A separate company — benefits vs costs</h2>
+      <table class="cb">
+        <thead><tr><th>Benefits</th><th>Costs</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Cheaper financing — a kitchen financier need not assess the cafés</li>
+              <li>No contagion of distress</li>
+              <li>Efficient risk allocation</li>
+            </ul></td>
+            <td><ul>
+              <li>Policing the transfer-pricing conflict</li>
+              <li>Duplicated administration</li>
+              <li>A cap on the kitchen's outside financing</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Frameworks: Transaction costs + Cost–Benefit Analysis.</p>
+    </section>
+
+    <section>
+      <h2>No contagion of distress</h2>
+      <p><strong>Assume:</strong> the kitchen has <strong>NOK 30m</strong> in debt; a <strong>10 %</strong> chance a catastrophe leaves it worthless and unable to pay.</p>
+      <table class="cb">
+        <thead><tr><th>One company</th><th>Separate company</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>The whole company, including the cafés, goes bankrupt</li>
+              <li>Cafés (worth NOK 50m) sold off in pieces for NOK 10m</li>
+              <li>→ <strong>NOK 40m destroyed</strong></li>
+            </ul></td>
+            <td><ul>
+              <li>Only the kitchen goes bankrupt</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Efficient risk allocation</h2>
+      <p><strong>Assume:</strong> the kitchen has <strong>NOK 30m</strong> in debt; a <strong>10 %</strong> chance a catastrophe leaves it worthless and unable to pay.</p>
+      <table class="cb">
+        <thead><tr><th>One company</th><th>Separate company</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Sofie loses her whole business</li>
+            </ul></td>
+            <td><ul>
+              <li>Sofie keeps the cafés</li>
+              <li>The bank bears the loss</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The bank is diversified; Sofie is risk-averse and undiversified → moving the risk to the bank is a real gain.</p>
+    </section>
+
+    <section>
+      <h2>Policing the transfer-pricing conflict</h2>
+      <ul>
+        <li>She has an incentive to set the price of the kitchen's products <strong>too low</strong>: lowering it by NOK 1 costs her <strong>60 øre</strong> as a kitchen owner (she owns 60 %) but gains her <strong>80 øre</strong> as a café owner (she owns 80 %)</li>
+      </ul>
+      <p><strong>Managing that conflict is costly:</strong></p>
+      <ul>
+        <li>Monitoring</li>
+        <li>Auditing prices</li>
+        <li>Reassuring investors</li>
+        <li>…</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>A cap on the kitchen's outside financing</h2>
+      <ul>
+        <li>If investors expect a 15 % siphon, they require a <strong>47 %</strong> stake for putting in <strong>40 %</strong> of the capital</li>
+        <li>This ultimately caps how much she can raise — she cannot give away more than <strong>100 %</strong></li>
+      </ul>
+      <p class="src">In our example, that cap is 136m: 100 % × 0.85 × (24 + X) = X → <strong>X = NOK 136m</strong>. (0.85 = after the 15 % siphon; 24 = her own NOK 24m.)</p>
+    </section>
+
+    <section>
+      <h2>Asymmetric information / adverse selection</h2>
+      <ul>
+        <li>The diversion option is worth more to a controller who means to use it</li>
+        <li>So pushing for the separate structure — where she sets the price — signals Sofie values that option</li>
+        <li>→ a further argument for keeping everything in one company</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 2(a) — A directed share issue. Framework: Cost–Benefit Analysis.
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 2(a): A Directed Share Issue</h1>
+      <p class="big">A listed company needs NOK 225m (shares at NOK 4.00). The dominant owner holds 45 % and controls the board; 55 % is dispersed. The board runs a directed issue (<em>rettet emisjon</em>) — setting aside the pre-emption rights (<em>fortrinnsrett</em>) and selling 70m new shares at NOK 3.20, a 20 % discount, to a chosen few. His stake rises to 53 %; the minority falls 55 % → 40 %. Should the board have been allowed? Why a pre-emption right?</p>
+    </section>
+
+    <section>
+      <h2>The incentive to dilute — taken to the extreme</h2>
+      <ul>
+        <li>Nothing stops the controller running a directed issue <strong>to himself</strong> at <strong>NOK 0.001</strong> a share</li>
+        <li>Issue enough new shares that cheaply → he owns ~<strong>100 %</strong>, the old minority ~<strong>0 %</strong></li>
+        <li>The company is worth the same — only the ownership has moved to him</li>
+        <li>→ the minority is expropriated <strong>entirely</strong></li>
+      </ul>
+      <p class="src">This is the raw incentive the pre-emption right (<em>fortrinnsrett</em>) exists to block.</p>
+    </section>
+
+    <section>
+      <h2>The pre-emption rule — benefit vs cost</h2>
+      <table class="cb">
+        <thead><tr><th>Benefit — the harm it prevents</th><th>Cost — the harm it creates</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Incentive to dilute — cheap shares to himself<br>→ investors foresee it, fund less<br>→ value-creating investment unfunded</li>
+              <li>The rule removes it → investors fund again</li>
+            </ul></td>
+            <td><ul>
+              <li>Blocks value-creating directed issues — a fast rescue, a strategic investor</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Why public law, not a private deal?</h2>
+      <ul>
+        <li>Few owners → fix it in a shareholder agreement (<em>aksjonæravtale</em>)</li>
+        <li>A public market: too many, too-fluid owners → transaction costs rule that out</li>
+        <li>Articles (<em>vedtekter</em>) bind all — but a ⅔ vote can amend them</li>
+        <li>Public law: a floor the majority <strong>can't vote away</strong></li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 2(b) — Mandatory repair offering?
+         Frameworks: Cost–Benefit Analysis + Transaction costs.
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 2(b): Mandatory Repair Offering?</h1>
+      <p class="big">Directed issues are about 90 % of all capital raised on the Oslo Stock Exchange. Those left out are protected only by a <em>voluntary</em> repair offering (<em>reparasjonsemisjon</em>) plus the legitimate-reason requirement. Should the law make a repair offering <strong>mandatory</strong> after every directed issue, or keep the current regime?</p>
+    </section>
+
+    <section>
+      <h2>A mandatory repair offering — benefit vs cost</h2>
+      <table class="cb">
+        <thead><tr><th>Benefit</th><th>Cost</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>The minority can always buy in on the same terms<br>→ less fear of expropriation<br>→ cheaper equity, more investment funded</li>
+            </ul></td>
+            <td><ul>
+              <li>A repair after <em>every</em> directed issue — a transaction cost</li>
+              <li>Deters value-creating directed issues (the fast rescue)</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">The reversed dilution is a transfer; the real gain is the funded investment.</p>
+    </section>
+
+    <section>
+      <h2>Why voluntary isn't enough</h2>
+      <ul>
+        <li>A repair undoes the Q2(a) transfer — those left out recover the discount</li>
+        <li>Controller skips it when the discount is <strong>largest</strong> (costs him most)<br>→ under-supplied exactly when most needed</li>
+        <li>A mandate fixes that — but binds every legitimate issue too</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusion — Question 2(b)</h2>
+      <p><strong>Depends on the balance of:</strong></p>
+      <ul>
+        <li>how often controllers <strong>abuse</strong> the voluntary regime</li>
+        <li>the cost of a repair after <em>every</em> issue</li>
+        <li>legitimate directed issues the mandate deters</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 3(a) — A distressed airline: accept or liquidate?
+         Framework: Transaction costs.
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 3(a): A Distressed Airline</h1>
+      <p class="big">A listed airline suffers a sudden demand collapse and now owes far more than its assets are worth. Its creditors are a bank and several aircraft-leasing companies. It proposes a restructuring (<em>rekonstruksjon</em>): convert most debt into equity — the creditors become the owners — and keep flying. The alternative: the creditors refuse, enforce, and the airline is liquidated. Which factors determine whether the <strong>bank</strong> should agree, rather than push to liquidate?</p>
+    </section>
+
+    <section>
+      <h2>Accept or liquidate? — the bank's recovery</h2>
+      <table class="cb">
+        <thead><tr><th>Accept — debt-for-equity</th><th>Liquidate — sell the assets</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Keeps the airline flying → preserves <strong>going-concern value</strong></li>
+              <li>But creditor-owners may <strong>lack airline expertise</strong>, and are <strong>many to coordinate</strong></li>
+            </ul></td>
+            <td><ul>
+              <li>Specialised assets into a demand collapse → a <strong>fire-sale discount</strong></li>
+              <li>Plus the direct costs of the sale</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Framework: Transaction costs. The bank compares its own recovery under each.</p>
+    </section>
+
+    <section>
+      <h2>Conclusion — Question 3(a)</h2>
+      <ul>
+        <li><strong>Accept</strong> when the fire-sale discount is large and creditors can run it cheaply</li>
+        <li><strong>Liquidate</strong> when assets sell well, or creditors can't run it</li>
+      </ul>
+    </section>
+
+    <!-- =======================================================================
+         QUESTION 3(b) — The automatic-conversion trigger.
+         Frameworks: Cost–Benefit Analysis + the Legal Incentives Model.
+         ======================================================================= -->
+    <section class="center">
+      <h1>Question 3(b): The Conversion Trigger</h1>
+      <p class="big">For future loans the bank wants an <strong>automatic conversion clause</strong> — the loan converts into equity if the firm runs into trouble, recapitalising it <em>before</em> the crunch in (a). It weighs three triggers: (i) the firm misses a payment; (ii) its assets fall below its debts; (iii) its assets fall below 110 % of its debts (a thin cushion remains). Which trigger should the bank choose, and what determines the answer?</p>
+    </section>
+
+    <section>
+      <h2>Converting early — benefit vs cost</h2>
+      <table class="cb">
+        <thead><tr><th>Benefit — convert sooner</th><th>Cost — convert sooner</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Stops the shareholders <strong>gambling for resurrection</strong> with the creditors' money</li>
+            </ul></td>
+            <td><ul>
+              <li>Hands control to creditors who may <strong>lack airline expertise</strong> and are <strong>many to coordinate</strong></li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="src">Designed together → pick the trigger that maximises joint surplus; control should pass once the gambling cost exceeds the creditor-run cost.</p>
+    </section>
+
+    <section>
+      <h2>Why shareholders gamble — risk-shifting</h2>
+      <ul>
+        <li>Near insolvency, equity is nearly worthless<br>→ owners keep the <strong>upside</strong>, creditors bear the <strong>downside</strong><br>→ <strong>gamble for resurrection</strong> with the creditors' money</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>When do they gamble?</h2>
+      <p>Shareholders keep only the upside above the debt — the downside falls on creditors. A gamble: <strong>140 or 20</strong> (50/50) → expected <strong>80</strong>, so it <strong>destroys 20</strong> (safe = 100).</p>
+      <table class="cb">
+        <thead><tr><th>Owe 30 — healthy</th><th>Owe 90 — near insolvency</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Safe keeps <strong>70</strong></li>
+              <li>Gamble: 0.5 · (140 − 30) + 0.5 · 0 = <strong>55</strong></li>
+              <li>→ <strong>play safe</strong> — they'd eat the downside</li>
+            </ul></td>
+            <td><ul>
+              <li>Safe keeps <strong>10</strong></li>
+              <li>Gamble: 0.5 · (140 − 90) + 0.5 · 0 = <strong>25</strong></li>
+              <li>→ <strong>gamble</strong> — the downside hits creditors</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>They gamble once little equity is left to protect.</p>
+    </section>
+
+    <section>
+      <h2>When is it most destructive?</h2>
+      <p>Firm underwater (owe <strong>100</strong>). Both gambles tempt — the upside is theirs, the downside isn't:</p>
+      <table class="cb">
+        <thead><tr><th>Mild — 150 or 50</th><th>Wild — 170 or 0</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>Expected value <strong>100</strong> → destroys <strong>0</strong></li>
+              <li>Shareholders pocket <strong>25</strong></li>
+            </ul></td>
+            <td><ul>
+              <li>Expected value <strong>85</strong> → destroys <strong>15</strong></li>
+              <li>Shareholders pocket <strong>35</strong></li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Shareholders see only the upside above the debt, so they chase the bigger <strong>upside</strong> (170 → they pocket <strong>35</strong>) and ignore the downside — it falls on creditors. But that downside is the value destroyed. So the dangerous gambles pair a <strong>big upside</strong> (tempting) with a <strong>big downside</strong> (big destruction).</p>
+    </section>
+
+    <section>
+      <h2>Conclusion — choosing the trigger</h2>
+      <ul>
+        <li><strong>Missed payment</strong> fires too late — after the gambling → choose between the two balance-sheet triggers</li>
+        <li><strong>110 % cushion</strong> — better the worse the gambling, the more reliable the asset values</li>
+        <li><strong>At insolvency</strong> — better when early conversion is costly, or values are manipulable</li>
+        <li>Use the <strong>hardest-to-manipulate</strong> measure</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+</script>
+</body>
+</html>

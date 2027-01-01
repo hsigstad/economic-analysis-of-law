@@ -1,0 +1,140 @@
+#+TITLE: Course Core Aim
+#+AUTHOR: Henrik Sigstad
+#+LANGUAGE: en
+
+* Mission Statement
+
+This course teaches business students the *transferable skill* of applying economic
+reasoning to legal and business problems. Students learn a small set of foundational
+models (the "Foundations Toolkit") and practice instantiating these models across
+diverse legal domains. The exam tests this skill by presenting unseen cases—students
+must recognize which model applies, instantiate it for the specific scenario, derive
+conclusions with explicit assumptions, and explain how conclusions change if
+assumptions are violated.
+
+The core aim is *not* to teach legal doctrine, case law, or domain-specific knowledge.
+It is to build a generalizable analytical capability that transfers across contexts.
+
+* North Star Questions
+
+When evaluating any course material, ask:
+
+1. *Does this teach the toolkit or describe a domain?*
+   A chapter should teach students HOW to apply economic models, not just describe
+   what happens in a legal domain.
+
+2. *Could a student use this to analyze an unseen case?*
+   Good content provides reusable decision rules and reasoning templates.
+   Bad content provides facts or examples that only help with cases they've already seen.
+
+3. *Is the economic reasoning explicit and transferable?*
+   Conclusions should derive from model logic, not domain knowledge.
+   A student who understands the model should be able to apply it to a new domain.
+
+* Litmus Tests for Content Quality
+
+** Test 1: Toolkit Connection
+Does the content explicitly connect to Foundations Toolkit models?
+
+- PASS: "Apply the Legal Incentives Model: identify the actor, action, private benefit B,
+  detection probability p, and sanction S. The actor takes the action if B > p×S."
+- FAIL: Discussion of liability rules without connecting to the deterrence logic.
+
+** Test 2: Instantiation Template
+Does the content show HOW to instantiate abstract models for specific cases?
+
+- PASS: "To analyze this tort case, identify: Who is the potential injurer (actor)?
+  What is the precaution decision (action)? What is the cost of precaution (B)?
+  What is the probability of liability (p)? What are the expected damages (S)?"
+- FAIL: "Consider the costs and benefits of the rule" without showing what to identify.
+
+** Test 3: Assumption Transparency
+Does the content make assumptions explicit and show how conclusions depend on them?
+
+- PASS: "This analysis assumes risk-neutral actors. If actors are risk-averse,
+  the expected sanction needed for deterrence would be lower."
+- FAIL: Conclusions stated without identifying key assumptions.
+
+** Test 4: Transfer Readiness
+Could a student apply the same reasoning to a different legal domain?
+
+- PASS: Content that emphasizes the PATTERN of analysis, not domain-specific details.
+- FAIL: Content so tied to a specific legal context that the method doesn't transfer.
+
+** Test 5: Exam Alignment
+Does this content prepare students for unseen exam cases?
+
+- PASS: Decision rules and reasoning templates they can apply to new scenarios.
+- FAIL: Domain knowledge that only helps if the exam asks about that specific topic.
+
+* Red Flags for QC System
+
+The quality control system should flag content with these patterns:
+
+** Domain Description Without Economic Reasoning
+- Historical development of legal doctrines
+- Descriptive accounts of "how X law works" without analyzing incentives
+- Legal terminology without economic interpretation
+
+** Missing Toolkit Connection
+- Analysis that doesn't invoke any Foundations Toolkit model
+- Implicit economic reasoning that should be made explicit
+- Conclusions that don't derive from model logic
+
+** Memorization-Dependent Content
+- Lists of factors without guidance on how to weigh them
+- Case-specific details that don't generalize
+- Content that rewards recognition rather than application
+
+** Silent Theory Imports
+- Concepts used that aren't defined in the Foundations Toolkit
+- Reasoning that requires knowledge beyond the course scope
+- Assumptions that aren't part of the standard toolkit
+
+** Exam Misalignment
+- Content that would help on a law school exam but not our economics-based exam
+- Material that tests knowledge rather than skill application
+- Questions that can be answered by memorization
+
+* Connection to QC Pipeline
+
+The =ai/qc/= quality control system should check for:
+
+| Aspect | What to Check |
+|--------|---------------|
+| =structure= | Chapter has orientation box declaring foundations used |
+| =learning= | Learning objectives state transferable skills, not domain knowledge |
+| =exam= | Exam questions test model application to new cases |
+| =foundations= | No silent theory imports; all models from toolkit |
+
+** Future Aspects to Add
+- =transfer=: Does content emphasize reusable patterns over domain facts?
+- =instantiation=: Are there worked examples showing model instantiation?
+- =assumptions=: Are assumptions explicit and sensitivity discussed?
+
+* Threats to Pedagogical Approach
+
+** Primary Threat: Domain Drift
+Chapters may drift toward describing legal domains rather than teaching toolkit
+application. This happens when authors (human or AI) default to "what is X law"
+rather than "how do we analyze X using economic reasoning."
+
+** Secondary Threat: Implicit Reasoning
+Economic reasoning may become implicit or assumed rather than explicitly demonstrated.
+Students need to see the reasoning spelled out to learn the pattern.
+
+** Tertiary Threat: Exam Disconnection
+Content may be interesting but not exam-relevant. Every piece of analytical content
+should connect to the type of reasoning tested on the exam.
+
+* Summary
+
+The course succeeds when students can:
+1. Take an unseen legal/business case
+2. Recognize which toolkit model applies
+3. Instantiate the model (identify actors, actions, costs, benefits, probabilities)
+4. Derive conclusions with explicit assumptions
+5. Explain robustness (how conclusions change if assumptions change)
+
+All course materials—chapters, problem sets, exams, QC systems—should support this
+single goal: building transferable economic reasoning skills.

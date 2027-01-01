@@ -1,0 +1,44 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq10
+#+begin_examquestion
+#+EXAM_TITLE: Electricity Pricing Structure
+#+PROPERTY: chapter 15
+#+PROPERTY: source Norwegian course materials, strom.org Q1
+#+PROPERTY: points 25
+
+NordEnergi AS is a medium-sized electricity supplier selling power to both households and businesses. In 2024, the company experienced large fluctuations in electricity prices due to increased exports, varying inflows to hydropower reservoirs, and unpredictable weather conditions. Several customers and industrial companies believe prices have been unreasonably high, and a debate has arisen about whether the current market model for electricity is working as intended.
+
+A large industrial group, NordMetall, wants to negotiate a separate electricity agreement with NordEnergi. The customer demands predictable prices but also wants to benefit from low spot prices when the market falls. You represent NordEnergi and are asked to propose a pricing structure for the agreement—for example, a fixed-price contract, a spot-price contract, or a combination. Which pricing structure would you propose, and why? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The strongest answers identify NordMetall’s key decision margin (how much electricity-intensive production to run when prices are high versus low) and explain how different price structures change that margin. They also recognize the core trade-off between allocative efficiency (using more power when it is cheap and less when it is scarce) and risk-bearing/predictability for a customer that dislikes large price swings. Finally, they connect the recommendation to the supplier’s perspective by noting that “insurance” against spot volatility must be priced, and that any hybrid structure must balance the customer’s desire for upside participation with the supplier’s need to control exposure.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, and Moral hazard.
+
+*Object and counterfactual*
+NordEnergi must propose a pricing structure for a bilateral electricity contract with NordMetall. The relevant counterfactuals are (i) a pure spot-price contract (NordMetall pays the market price each hour/day), and (ii) a pure fixed-price contract (NordMetall pays a constant price per kWh, regardless of spot movements). A natural candidate structure is a hybrid: a fixed price for a contracted “base” quantity (to create predictability) combined with spot pricing (or spot with a cap) for incremental consumption (to preserve incentives and allow participation in low spot prices).
+
+*Incentives and behavioral responses*
+The key behavioral response is NordMetall’s production/consumption choice on “cheap” versus “expensive” days. Use the instructor’s numbers: spot is \(0.40\) kr/kWh on cheap days and \(1.20\) kr/kWh on expensive days. NordMetall can choose to use \(50{,}000\) kWh or \(100{,}000\) kWh per day. The first \(50{,}000\) kWh generates \(1.50\) kr/kWh in revenue for the firm. The next \(50{,}000\) kWh generates only \(0.60\) kr/kWh in revenue.
+
+- Under *spot pricing*, NordMetall internalizes the real scarcity of electricity. On cheap days, the incremental margin for the second block is \(0.60 - 0.40 = 0.20\) kr/kWh, so using \(100{,}000\) kWh is efficient for the firm. On expensive days, the incremental margin for the second block is \(0.60 - 1.20 = -0.60\) kr/kWh, so it will reduce to \(50{,}000\) kWh. Thus spot pricing gives an incentive to shift consumption away from high-price periods and toward low-price periods, which is exactly the desired demand response when the system is tight.
+
+- Under a *fixed price*, the firm faces the same marginal price on cheap and expensive days. If the fixed price is set around an average level, NordMetall will tend to choose the same consumption every day. In the example, a fixed price above \(0.60\) kr/kWh would lead NordMetall to use only \(50{,}000\) kWh even on cheap days (foregoing valuable production when power is abundant). A fixed price below \(0.60\) could lead to \(100{,}000\) kWh even on expensive days (running electricity-intensive production when power is socially scarce). Either way, compared to spot pricing, fixed pricing blunts the incentive to adjust output across states of the world.
+
+This is a moral-hazard-type problem in the sense that NordMetall’s post-contract usage choice is the key action the contract should motivate. A contract that fully insures NordMetall against high prices also insures it against the need to economize on electricity when it is expensive.
+
+A *hybrid* structure targets both concerns. A fixed-price block for a baseline quantity provides predictability for operations that cannot easily be adjusted, while spot pricing (or spot with a cap) on incremental usage preserves incentives at the margin and lets NordMetall benefit when spot prices are low.
+
+*Real costs and benefits*
+- *Misallocation of electricity across time (inefficient production/consumption patterns):* Pure fixed price tends to increase misallocation (too much use in expensive periods and/or too little use in cheap periods). Pure spot reduces misallocation by inducing load shifting. A hybrid reduces misallocation relative to pure fixed price because at least marginal units face scarcity pricing.
+- *Costly production distortions from price risk (risk-bearing costs):* Pure spot exposes NordMetall to large and unpredictable input cost swings, which can lead to conservative production planning, inefficient shutdowns, or expensive internal hedging. A fixed-price component reduces these real distortions by stabilizing the cost of baseline operations.
+- *Hedging and contract-administration costs:* Any fixed-price promise requires NordEnergi to manage its own exposure (through procurement/hedging, reserves, and risk management). These are real resource costs that rise as more volume is put on fixed terms. A hybrid limits these costs by keeping only a base quantity fixed.
+- *System reliability and scarcity management (as a real benefit):* When prices reflect scarcity, demand reductions on expensive days can reduce strain on the system and the need for costly adjustments elsewhere. Hybrid and spot pricing support this more than pure fixed pricing.
+
+Note: the price paid (fixed vs spot) is mainly a transfer between NordMetall and NordEnergi. It is not itself a real resource cost. But the transfer matters for incentives and for how much risk each party bears.
+
+*Conditional conclusion*
+A sensible proposal for NordEnergi is a hybrid contract: a fixed price for a contracted baseline quantity (to provide the predictability NordMetall demands) and spot pricing for additional consumption (optionally with a pre-agreed cap if NordMetall’s risk concerns are strong and NordEnergi charges for that insurance). This is preferred when (i) NordMetall can adjust at least some production margin in response to prices (so marginal spot exposure creates real efficiency gains), and (ii) full spot exposure would impose meaningful risk-bearing costs on the firm. If instead NordMetall cannot adjust production at all in the short run, the incentive benefit from spot exposure is smaller, and a larger fixed-price share (with an explicit risk premium) becomes more attractive.
+#+end_examplesolution
+#+end_examquestion

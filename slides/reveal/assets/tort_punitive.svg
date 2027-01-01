@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="172.11031mm"
+   height="146.66391mm"
+   viewBox="0 0 172.11029 146.66391"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (1:1.2.2+202212051552+b0a8486541)"
+   sodipodi:docname="tort_punitive.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="1.1993833"
+     inkscape:cx="238.45588"
+     inkscape:cy="251.79607"
+     inkscape:window-width="1920"
+     inkscape:window-height="995"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     showguides="false" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="background"
+     style="display:inline">
+    <path
+       style="fill:none;stroke:#008000;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 54.206124,94.617841 108.1926,72.204584"
+       id="path454-56"
+       sodipodi:nodetypes="cc"
+       transform="translate(-47.878561,-41.017214)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;fill:#008000;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="49.111763"
+       y="87.085098"
+       id="text290"
+       transform="matrix(0.96921566,0,0,1.0317621,-47.878561,-41.017214)"><tspan
+         sodipodi:role="line"
+         id="tspan288"
+         style="fill:#008000;stroke-width:0.12801"
+         x="49.111763"
+         y="87.085098">CEO</tspan></text>
+    <path
+       style="fill:none;stroke:#008000;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 53.799808,94.480223 111.72777,167.97691"
+       id="path454"
+       sodipodi:nodetypes="cc"
+       transform="translate(-47.878561,-41.017214)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;fill:#008000;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="-5.0866408"
+       y="47.740936"
+       id="text458"
+       transform="matrix(0.89952423,-0.36088115,0.3841699,0.95757324,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan456"
+         style="fill:#008000;stroke-width:0.12801"
+         x="-5.0866408"
+         y="47.740936">steal</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.87238px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0718093"
+       x="67.291084"
+       y="-2.2206497"
+       id="text458-7"
+       transform="matrix(0.63813321,0.72949644,-0.77657304,0.67931386,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan456-3"
+         style="stroke-width:0.0718093"
+         x="67.291084"
+         y="-2.2206497">undetected with</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;fill:#008000;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="80.772682"
+       y="31.930113"
+       id="text462"
+       transform="matrix(0.58165734,0.77527657,-0.82530751,0.61919346,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan460"
+         style="fill:#008000;stroke-width:0.12801"
+         x="80.772682"
+         y="31.930113">not steal</tspan></text>
+    <circle
+       style="fill:#008000;stroke:#008000;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234"
+       cx="53.580727"
+       cy="95.020569"
+       r="2.9447386"
+       transform="translate(-47.878561,-41.017214)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:3.52233px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0880584"
+       x="157.93713"
+       y="43.693359"
+       id="text1449"
+       transform="translate(-47.878561,-41.017214)"><tspan
+         sodipodi:role="line"
+         id="tspan1447"
+         style="stroke-width:0.0880584"
+         x="157.93713"
+         y="43.693359">(<tspan
+   style="fill:#008000"
+   id="tspan2079">CEO payoff</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan2081">investor payoff</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.57354px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0643386"
+       x="18.968067"
+       y="49.758556"
+       id="text2036"
+       transform="rotate(-22.940733)"><tspan
+         sodipodi:role="line"
+         id="tspan2034"
+         style="stroke-width:0.0643386"
+         x="18.968067"
+         y="49.758556">20% probability</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="chance"
+     style="display:inline">
+    <path
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 33.320801,42.393999 60.314039,31.18737"
+       id="path454-56-29"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 32.41054,43.715986 62.088949,76.928521"
+       id="path454-56-2"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:3.2731px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0818276"
+       x="19.092276"
+       y="44.468853"
+       id="text458-8"
+       transform="matrix(0.89744883,-0.3660118,0.38963166,0.9553639,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan456-9"
+         style="stroke-width:0.0818276"
+         x="19.092276"
+         y="44.468853">detected with</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.66561px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0666403"
+       x="66.043167"
+       y="1.43204"
+       id="text2036-6"
+       transform="rotate(48.793981)"><tspan
+         sodipodi:role="line"
+         id="tspan2034-1"
+         style="stroke-width:0.0666403"
+         x="66.043167"
+         y="1.43204">80% probability</tspan></text>
+    <circle
+       style="display:inline;fill:#000000;stroke:#000000;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-3-2"
+       cx="31.32361"
+       cy="43.135998"
+       r="2.9447386" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="cost"
+     style="display:inline">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="14.370852"
+       id="text1449-3"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="14.370852">(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#008000"
+   id="tspan2071">-1020</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan5276">1000</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="49.444706"
+       id="text1449-3-0"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6-6"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="49.444706">(<tspan
+   style="fill:#008000"
+   id="tspan2073">100</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan2085">-100</tspan>)</tspan></text>
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.928739,29.898009 54.521461,16.8294"
+       id="path454-9-0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.967989,29.007049 54.521461,-16.8294"
+       id="path454-9-7-9"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="57.030262"
+       y="23.523127"
+       id="text600"
+       transform="scale(0.96921567,1.0317621)"><tspan
+         sodipodi:role="line"
+         id="tspan598"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="57.030262"
+         y="23.523127">Investor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="81.648102"
+       y="42.808941"
+       id="text604"
+       transform="matrix(0.92594188,-0.286375,0.30485567,0.98569573,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan602"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="81.648102"
+         y="42.808941">sue</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="98.302628"
+       y="12.112597"
+       id="text608"
+       transform="matrix(0.94008511,0.23583687,-0.25105614,1.0007516,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan606"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="98.302628"
+         y="12.112597">not sue</tspan></text>
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-3"
+       cx="62.903301"
+       cy="30.310446"
+       r="2.9447386" />
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-6-3-1"
+       cx="62.903301"
+       cy="30.310446"
+       r="2.9447386" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="111.28838"
+       id="text1449-3-2"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6-61"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="111.28838">(<tspan
+   style="fill:#008000"
+   id="tspan2075">0</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan2087">-20</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="145.73999"
+       id="text1449-3-8"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6-7"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="145.73999">(<tspan
+   style="fill:#008000"
+   id="tspan2077">0</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan2089">0</tspan>)</tspan></text>
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 66.353253,126.61258 54.521457,16.82941"
+       id="path454-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 66.392503,125.72162 120.91396,108.89221"
+       id="path454-9-7"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="57.030262"
+       y="130.78239"
+       id="text596"
+       transform="scale(0.96921567,1.0317621)"><tspan
+         sodipodi:role="line"
+         id="tspan594"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="57.030262"
+         y="130.78239">Investor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="58.410114"
+       y="130.17201"
+       id="text612"
+       transform="matrix(0.93744005,-0.24614056,0.26202476,0.99793589,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan610"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="58.410114"
+         y="130.17201">sue</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="125.70182"
+       y="103.08311"
+       id="text616"
+       transform="matrix(0.92466652,0.29046657,-0.30921127,0.98433808,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan614"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="125.70182"
+         y="103.08311">not sue</tspan></text>
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-6"
+       cx="64.062889"
+       cy="126.55988"
+       r="2.9447386" />
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-6-3"
+       cx="64.062889"
+       cy="126.55988"
+       r="2.9447386" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="63.140755"
+       id="text1449-3-2-9"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6-61-4"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="63.140755">(<tspan
+   style="fill:#008000"
+   id="tspan3132">100</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan2087-8">-120</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.0081px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.175203"
+       x="122.54032"
+       y="97.592339"
+       id="text1449-3-8-4"><tspan
+         sodipodi:role="line"
+         id="tspan1447-6-7-5"
+         style="stroke-width:0.175203"
+         x="122.54032"
+         y="97.592339">(<tspan
+   style="fill:#008000"
+   id="tspan3128">100</tspan>, <tspan
+   style="fill:#0000ff"
+   id="tspan3130">-100</tspan>)</tspan></text>
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 66.353263,78.464922 120.87475,95.294323"
+       id="path454-9-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#0000ff;stroke-width:0.599722;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 66.392513,77.573962 120.914,60.744561"
+       id="path454-9-7-1"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="57.030262"
+       y="84.11692"
+       id="text596-0"
+       transform="scale(0.96921567,1.0317621)"><tspan
+         sodipodi:role="line"
+         id="tspan594-6"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="57.030262"
+         y="84.11692">Investor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="71.026016"
+       y="85.036469"
+       id="text612-3"
+       transform="matrix(0.93744005,-0.24614056,0.26202476,0.99793589,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan610-2"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="71.026016"
+         y="85.036469">sue</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.1204px;line-height:1.25;font-family:sans-serif;display:inline;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.12801"
+       x="110.81396"
+       y="58.562527"
+       id="text616-0"
+       transform="matrix(0.92466652,0.29046657,-0.30921127,0.98433808,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan614-6"
+         style="fill:#0000ff;stroke-width:0.12801"
+         x="110.81396"
+         y="58.562527">not sue</tspan></text>
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-6-1"
+       cx="64.062889"
+       cy="78.412247"
+       r="2.9447386" />
+    <circle
+       style="display:inline;fill:#0000ff;stroke:#0000ff;stroke-width:0.599722;stroke-dasharray:none"
+       id="path234-6-3-5"
+       cx="64.062889"
+       cy="78.412247"
+       r="2.9447386" />
+  </g>
+</svg>

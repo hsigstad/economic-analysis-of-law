@@ -1,0 +1,54 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq5
+#+begin_examquestion
+#+EXAM_TITLE: Bareboat Charter Maintenance Responsibility
+#+PROPERTY: chapter 15
+#+PROPERTY: source Eksamensøving 4, Question 1
+#+PROPERTY: points 25
+
+You are an advisor at an international shipping company that is considering entering into a long-term bareboat charter (lease) of a tanker from a shipowner. A "bareboat" charter means the vessel is leased without crew or equipment, so the charterer is responsible for operations, including manning, fuel, and all operating costs.
+
+Your manager believes it may be beneficial to include a clause making the shipowner responsible for maintaining the tanker throughout the contract period. Conduct an economic analysis of this proposal. What would you advise your manager?
+
+#+begin_goodanswer
+A good answer should use Moral hazard. Good answers could also draw on the Coasean benchmark. The core analysis identifies how shifting maintenance responsibility from the bareboat charterer to the shipowner changes the charterer’s incentives to treat the vessel carefully and to report problems early, given that the charterer controls day-to-day operations. It also identifies coordination and monitoring frictions when the party who must maintain the asset is not the party observing wear and tear in real time. Finally, it recognizes that the economic question is not “who pays” in isolation: the parties can (within limits) reprice the charter hire to reflect any risk and cost allocation, so the key issue is which allocation minimizes real resource costs given verifiability and enforcement constraints.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Moral hazard, and the Coasean benchmark.
+
+*Object and counterfactual*
+The object is a proposed clause in a long-term bareboat charter making the shipowner responsible for maintenance throughout the contract period. The counterfactual is the typical bareboat allocation where the charterer (who operates the vessel) is responsible for maintenance and bears the operational consequences of poor upkeep.
+
+*Actors and decision margin*
+Key actors are the shipowner (lessor) and the bareboat charterer (lessee/operator). The relevant margins are (i) the charterer’s intensity of use and day-to-day care (how hard the vessel is run), and (ii) maintenance effort and timing (preventive upkeep vs deferral), including how quickly emerging problems are addressed.
+
+*Incentives and behavioral responses*
+With charterer-responsible maintenance, the charterer internalizes more of the consequences of rough use and delayed upkeep, which tends to create strong incentives to maintain the vessel in a cost-effective way because the charterer directly sees problems and can fix them quickly.
+
+If the owner is responsible for maintenance while the charterer controls operations, a Moral hazard problem can arise. The charterer can gain private operating benefits from “running the ship harder” (higher revenue, lower operational slack) while shifting part of the resulting wear-and-tear costs to the owner. For example, suppose the charterer can earn an extra \(B=0.5\) (in arbitrary units) from more intensive use, but this increases expected maintenance/repair needs by \(0.8\). If the owner pays for maintenance, the charterer will tend to choose the intensive use (since it captures \(0.5\) while not bearing the \(0.8\)), even though it is socially inefficient.
+
+There can also be a misalignment in maintenance timing and quality. The owner, paying the bill, may prefer cheaper or deferred maintenance if the immediate cost savings are large, while the charterer bears operational disruption (downtime) and safety/reliability risk during the charter period. Even if the owner cares about the vessel’s long-run condition and residual value, the owner’s incentives need not match the charterer’s preference for high uptime and reliability during the contract period.
+
+Finally, making the owner responsible typically requires more back-and-forth: the charterer observes issues and must coordinate approvals, shipyard scheduling, and scope of work with the owner. This can slow responses and increase the likelihood of inefficient delays.
+
+*Real costs and benefits*
+- *Maintenance and repair resource costs:* Owner-responsible maintenance can increase real maintenance costs if the charterer overuses the vessel or takes less care (more breakdowns and heavier wear), compared to charterer-responsible maintenance.
+- *Operating/precaution costs (care in use):* Shifting maintenance away from the charterer weakens incentives for careful operation, increasing real expected wear and accident risk relative to the baseline.
+- *Downtime and disruption costs:* More coordination and slower decisions can increase time out of service and operational disruption costs during the charter period.
+- *Monitoring and coordination costs:* Owner responsibility increases the need to monitor charterer behavior and to coordinate maintenance decisions, creating additional real administrative and organizational costs.
+- *Expected harm from failures/accidents:* If weaker care incentives and delayed maintenance raise the probability of serious incidents, expected harm increases (even if liability transfers do not count as resource costs, the underlying harm does).
+
+Overall, the main efficiency intuition is that the charterer is usually the lower-cost monitor and implementer of day-to-day maintenance because it operates the ship and observes condition continuously. Moving maintenance to the owner tends to raise real costs through (i) weaker care incentives and (ii) higher coordination/monitoring burdens, unless there are specific offsetting advantages (e.g., owner has uniquely low-cost access to maintenance capacity or expertise).
+
+(Any changes in charter hire, reimbursements, or indemnities are largely transfers between the parties. They matter for incentives but are not counted as real costs or benefits.)
+
+*Verifiability and enforcement*
+A central practical problem is that “proper use” and “adequate maintenance” are often hard to verify to a court. The charterer’s operational choices (how intensely the vessel is run) may be observable to the parties but difficult to prove and attribute causally to later maintenance needs. This limits how well the owner can contractually prevent overuse or enforce “care” standards when the owner is on the hook for maintenance. Similarly, if the owner controls maintenance decisions, the charterer may struggle to enforce timely, high-quality maintenance if the contract terms are not tied to verifiable benchmarks. These verifiability limits make the moral-hazard/coordination concerns more severe.
+
+*Transaction costs and private ordering*
+Under the Coasean benchmark, a voluntary clause allocating maintenance to the owner could be efficient if it reflects joint gains (e.g., the owner truly can maintain more cheaply or reliably). In that case, the parties can adjust the charter hire so that the owner is compensated for expected maintenance costs and the charterer pays for the improved service. But this benchmark is less reliable when transaction costs and information problems are large—here, especially the difficulty of specifying and enforcing verifiable standards for use and maintenance, and the ongoing coordination costs over a long contract period.
+
+*Conditional conclusion*
+The default economic presumption favors the standard bareboat allocation where the charterer bears maintenance responsibility, because it aligns control (operation and day-to-day observation) with responsibility and reduces moral hazard and coordination costs. The proposed owner-maintenance clause is more attractive only if specific conditions hold—most importantly, that (i) the owner can perform maintenance substantially more cost-effectively than the charterer, and (ii) the contract can credibly limit overuse and ensure timely maintenance using verifiable triggers (or otherwise keep monitoring/coordination costs low). If those conditions do not hold, I would advise against the clause, even though the parties can partially reprice the charter to reflect the allocation, because repricing does not eliminate the underlying incentive and enforcement problems.
+#+end_examplesolution
+#+end_examquestion

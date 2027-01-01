@@ -1,0 +1,40 @@
+#+ATTR_HTML: :data-question-id debt-distress-eq3
+#+begin_examquestion
+#+EXAM_TITLE: A Controller-Funded Rescue
+#+PROPERTY: chapter 18
+#+PROPERTY: source (new; offshore-drilling distress case)
+#+PROPERTY: points 25
+
+*Nordrigg AS* owns a fleet of offshore drilling rigs and is controlled by a single wealthy investor. After a long slump in rig prices, it owes far more than its rigs are now worth. If it is closed and the rigs sold today, there is far too little to go round: the lenders secured on specific rigs (with a mortgage, /pant/) would recover most of what they are owed, the bondholders (with no such security) very little, and the owner — who has limited liability (/begrenset ansvar/) — nothing.
+
+The alternative is to keep operating, which needs an injection of new cash. Under a proposed rescue, the owner's own company supplies the new cash and in return takes the largest block of ownership, emerging as the largest owner. The bondholders give up their loans for a small ownership stake worth far less than they were owed. Several creditors object.
+
+Should the rescue go ahead — and if so, on what conditions? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis, and may draw on the Legal Incentives Model. The key is to judge the rescue not by how it divides today's surplus but by the incentives it creates before any firm reaches distress: letting a controller expropriate the other creditors in a rescue raises the cost of capital for firms generally, yet refusing to reward new money lets viable firms fail for want of it. The resolution is that the owner should be rewarded only at the market rate for the new money and its risk — enough to make funding the rescue worthwhile, no more — since any gain beyond that is simply expropriated from the creditors.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the decision whether to approve a rescue in which Nordrigg's controlling owner supplies new cash and, in return, takes most of the ownership while objecting bondholders are left with far less than they are owed. The counterfactual is closing the firm and selling the rigs, under which the secured lenders recover most, the bondholders little, and the owner nothing. The resolution should be judged by its effect on efficiency — above all by the incentives it creates before any firm reaches distress.
+
+*Incentives and behavioral responses*
+How such plans are resolved is anticipated when creditors lend. If a controller can use a rescue to dilute or expropriate the other creditors — paying themselves ahead of those claims — lenders foresee this and respond before the fact by charging more, lending less, or demanding tighter terms. Expropriation in distress therefore raises the cost of capital and reduces investment across firms generally, not only here. Working the other way, a viable firm often cannot be saved without new cash, and no one will supply it if the funder can then be expropriated by the others, so letting whoever puts in new money earn a good return is what keeps rescue financing available. The controller's own incentive, however, is to take the largest share they can, because — in the terms of the Legal Incentives Model — they bear little of the loss their terms impose on the creditors, the same limited-liability logic that drives risk-taking near insolvency. For example, if providing the new cash would earn a stake worth about 25 on competitive terms but the owner uses their control to take one worth 50, the extra 25 is moved from the objecting creditors to the owner. Anticipated, that is exactly what raises other firms' borrowing costs.
+
+*Transaction costs and private ordering*
+The plan is a private arrangement, and ordinarily voluntary agreement by the parties would be evidence that it is efficient — the Coasean benchmark. But that inference needs genuine consent, and here the creditors whose claims are impaired object rather than agree. Nor can the owner's approval stand in for theirs: the owner supplies the new cash, sets the terms, and controls the firm issuing the equity, so stands on both sides of the financing and has every reason to set the terms in their own favour. So the plan cannot be read as the outcome of arm's-length bargaining and does not signal efficiency. The right question is whether the owner is rewarded only at the competitive market price of the new money and its risk, or is using control to take more — and any surplus taken beyond that price comes straight out of the objecting creditors.
+
+*Real costs and benefits*
+- Going-concern value saved or lost: if the firm is worth more operating than sold, continuing preserves real value. If not, continuing wastes it. An owner who gains from keeping the firm alive may push to continue even when liquidation is more valuable.
+- Cost of capital ex ante: if the resolution lets controllers expropriate creditors, the anticipated loss raises borrowing costs and deters lending and investment for firms generally.
+- Resources spent in conflict: self-dealing plans invite objection, delay, and litigation, during which the business deteriorates.
+
+How the surplus is divided between owner and creditors is, in itself, a transfer and not a real cost. It matters only through these incentive effects — on the cost of capital, on the supply of rescue finance, and on the owner's own choice of whether and how to continue.
+
+*Conditional conclusion*
+Approve the plan if continuing is worth more than closing and the owner's reward is no more than the competitive price of the new money and risk — tested by independent valuation, an outside offer, and disinterested approval. Refuse or modify it if the firm is worth more sold, or if the owner is using their control to take more than arm's-length terms would give, because allowing that would raise the cost of capital and distort rescues for firms generally.
+#+end_examplesolution
+#+end_examquestion

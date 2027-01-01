@@ -1,0 +1,214 @@
+#+TITLE: Practice Exam
+#+DATE: 
+#+AUTHOR: Henrik Sigstad
+#+LATEX_header: \usepackage[margin=1.25in]{geometry}
+#+LATEX_header: \setcounter{secnumdepth}{0}
+#+OPTIONS: H:3
+
+* Guidelines
+
+*The questions will not be weighted equally during the grading.* The
+maximum number of points that can be awarded to each question is
+indicated at the beginning of the question in bold. Spend the most
+time on the questions with the most points. You should provide a more
+in-depth answer to the questions with 30 points than to the questions
+with 20 points.
+
+It is your task to demonstrate that you have understood the course
+material. Answer the questions in a way that demonstrates your
+understanding:
+
+1. Use concrete examples related to the question. (If your examples
+   are connected to the specific case discussed in the question, you
+   show that you are not just rephrasing material from the slides or
+   from the book, but that you have \emph{understood} it).
+2. It is a good idea to use concrete numerical examples to make your
+     points
+3. Explicitly use the theory discussed in the course in your
+     answers. For example, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+4. Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+5. Do not quote directly from the book or from the slides, but use
+   your own words. If you need to cite from the book or the slides
+   make sure this is properly cited. For example, "The criminal
+   maximizes the net benefits of the crime" (course book, Chapter 11).
+
+* Questions
+
+A waste management company based in a Norwegian municipality is
+accused of illegally dumping hazardous waste in the environment,
+potentially negatively affecting the health of the local
+population. The municipality considers suing the company to obtain
+compensation for the damages.
+
+1. (10 points.) Which factors determine the socially optimal amount that the waste
+   management company should spend on seeking to avoid environmental
+   damage? Use economic theory and give concrete examples.
+2. (25 points.) Discuss the extent to which tort law gives the company incentives
+   to spend the optimal amount on avoiding environmental damage. In
+   particular, which liability rule---strict liability or a negligence
+   rule---might be preferable in this case? Discuss using economic
+   theory and give concrete examples. Feel free to ignore
+   complications that arise from the legal process (legal fees,
+   settlement bargaining, etc) in this question.
+   # - when? how to deal with the problem? One solution is negligence is better?
+3. (40 points.) Which factors influence whether the firm has incentives to seek to
+   avoid environmental damage? List as many factors as possible,
+   including those you have already mentioned in the previous
+   questions. Briefly explain how each factor influence the incentives
+   and why. Use economic theory and give concrete examples.
+4. (25 points.) Assume the company can file for bankruptcy. How does this influence
+   the company's incentives to avoid environmental damage? Explain
+   using economic theory.
+
+* Practical information
+
+- The exam will consist of four questions like those above
+- Note that the questions do not count equally. Make sure you spend
+  more time on the questions that can give you more points.
+
+* More practice questions related to the same case
+
+The exam will consist of four questions like those above. To give you
+more questions to practice on, here are two more example exam
+questions related to the same case:
+
+1. Assume there is strict liability and perfect compensation---the
+   judge orders the company to fully compensate the victims of the
+   environmental damage, irrespective of whether the company was
+   negligent or not. How does the cost of a lawsuit influence the
+   company's incentives to seek to avoid environmental damage?
+
+2. In addition to facing civil lawsuits, owners or directors of the
+   company might face criminal charges. What might be the economic
+   explanation for why environmental damage is considered a crime? In
+   other words, why might civil liability (tort law) not give the
+   company sufficient incentives to avoid environmental damage?
+
+** COMMENT From book
+
+Consider the example of a disposal company for hazardous waste. If such a com-
+pany planned to remain in business indefinitely, it might use extreme care in dumping
+hazardous waste in order to avoid future liability. Alternatively, it might follow the
+strategy of dumping recklessly and accumulating potential tort liabilities that exceed
+its assets. Anticipating future liability and bankruptcy, the firm continually distributes
+profits and remains undercapitalized. When harm materializes and suits begin, the
+firm declares bankruptcy, and its tort victims take their place with other unsatisfied
+creditors.
+
+This scenario suggests that firms in risky industries may have too many accidents
+and too little capital, thus lowering production and distorting the capital labor ratio. In
+addition, if tort liability causes bankruptcy and liquidation, the firm’s nontransferable
+assets are destroyed, such as its reputation (“goodwill”), organization, and its employ-
+ees’ knowledge of how the company conducts business (“firm-specific human capi-
+tal”). Thus, avoiding liability through insolvency causes significant inefficiencies.
+
+a corporation can place risky activities in a subsidiary, which is a
+separate company owned by the parent corporation. Courts seldom reach
+past a bankrupt subsidiary to the parent’s assets. Some evidence
+exists that liability causes U.S. firms to divest and locate haz-
+ardous activities in smaller firms.14 Some scholars urge U.S. courts
+to “pierce the cor- porate veil” and extend tort liability to the
+parent of a subsidiary, or even to people who own shares in bankrupt
+corporations. Research by Richard Brooks on the Exxon Valdez, which
+was an Exxon oil tanker whose wreck contaminated the Alaskan coast in
+spring 1989, demonstrates that the oil companies apparently believe
+that courts will pierce the corporate veil.
+
+Second, in bankruptcy the secured creditors get priority over other,
+unsecured creditors, including tort victims. By lending a greater
+proportion of the corporation’s debt to secure creditors, a firm can
+shield a larger portion of its assets from the claims of tort victims.
+
+Third, firms often have expected income, such as future payments from
+buyers of the firm’s products (“accounts receivable”). In a process
+called “securitization,” firms convert expected income into securities
+and sell them to investors.16 After securitizing, the future income
+belongs to the owners of the securities, so tort victims cannot tap
+this income as a source of compensation.
+
+The distortion of incentives for precaution caused by insolvency has
+no perfect so- lution. Imperfect solutions include compulsory
+insurance, posting bond, or replacing ex post liability with ex ante
+regulations. In addition, replacing rules of strict liability with
+negligence rules ameliorates the problem. A negligence rule allows a
+firm to es- cape liability by conforming to the legal standard of
+care. Having escaped liability, the firm has no need to shield assets
+from tort suits.
+
+Consider, first, the impact of costly litigation on potential
+victims. If victims must incur a cost to assert their claims for
+compensation, then they may assert fewer claims.  Consider an extreme
+case in which litigation costs exceed the expected compensatory
+damages. Victims will not bring suit, and so the potential injurers
+will not receive the signal from the tort liability system that what
+they are doing is unacceptable. They may, as a result, take less
+precaution than they should, with the consequence that there may be
+more accidents (and more severe accidents) than there should be.
+
+However, costly litigation may have a contrary effect on the decisions
+of potential injurers. If it is expensive for an injurer to litigate,
+then it may make sense to take more precaution than would be the case
+if litigation were costless. By taking more precau- tion, the
+potential injurer makes an accident less likely or less severe. If the
+cost of this additional precaution is less than the cost of
+litigation, then we should expect potential injurers to take
+additional precaution when litigation is costly. Similarly, high
+litigation costs may cause investors to withdraw funds and reduce
+activities that risk lawsuits. As a result, there should be fewer and
+less severe accidents
+
+
+
+* COMMENT Old
+** Ruter billettkontroll
+
+https://www.aftenposten.no/oslo/i/nQvxOB/brukte-124-mill-paa-billettkontroller-i-fjor-fikk-inn-58-mill-i-gebyrer
+
+Is this effective use of resources? Discuss using economic theory.
+
+** [#C] (OLD) Financing a start-up in Silicon Valley
+
+Modern business activity provides countless examples of the agency game. Thus,
+an innovator in Silicon Valley asks a venture capitalist to invest $1 million in a start-up
+company to develop a new computer chip. By developing the chip, the innovator can
+turn $1 million into $2 million. The innovator promises to develop the chip and share
+the profits of $1 million equally with the investor. Instead of developing the chip, how-
+ever, the innovator might try to appropriate the investor’s $1 million. An enforceable
+promise to develop the chip will prevent the innovator from appropriating the money.
+So, the investor will trust the innovator and invest the money.
+
+Modern business activity provides countless examples where the promisor prefers
+to breach and pay damages, rather than to perform at a loss. Thus, a venture capitalist in
+Silicon Valley pays $1 million for preferred stock in a start-up company that promises to
+develop a new computer chip. According to the contract, the startup company must de-
+velop and market the chip within three years. If the startup fails to do so, it must pay
+damages of $1.5 million. The innovator subsequently discovers a technical problem that
+vastly increases the cost of developing the chip. Instead of continuing to develop it, the
+innovator abandons the project and pays $1.5 million to the venture capitalist.
+
+You are advising a start-up company in Silicon Valley.
+
+- 
+
+- For contracts: Financing a start-up in silicon valley
+- American rule
+- Silicon Valley Bank collapse
+- Why criminal necessary
+- Breach of contract
+
+Nearly half of U.S. venture capital-backed healthcare and technology companies were financed by SVB.
+
+SVB was well known as a source of private banking, personal credit lines, and mortgages to tech entrepreneurs,[21] and specialized lending money to higher-risk new companies.
+
+Elizabeth Holmes?
+
+Take what happened in the past two weeks: Charlie Javice, the founder of the financial aid start-up Frank, was arrested, accused of falsifying customer data. A jury found Rishi Shah, a co-founder of the advertising software start-up Outcome Health, guilty of defrauding customers and investors. And a judge ordered Elizabeth Holmes, the founder who defrauded investors at her blood testing start-up Theranos, to begin an 11-year prison sentence on April 27.
+
+Those developments follow the February arrests of Carlos Watson, the founder of Ozy Media, and Christopher Kirchner, the founder of software company Slync, both accused of defrauding investors. Still to come is the fraud trial of Manish Lachwani, a co-founder of the software start-up HeadSpin, set to begin in May, and that of Sam Bankman-Fried, the founder of the cryptocurrency exchange FTX, who faces 13 fraud charges later this year.
+
+
+Limits to pay of CEO.

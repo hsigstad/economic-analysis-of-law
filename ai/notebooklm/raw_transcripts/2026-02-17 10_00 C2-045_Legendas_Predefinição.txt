@@ -1,0 +1,1800 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:56,230 --> 00:01:07,013
+Just to recap a little bit what we talked about last week, we were talking 
+about negligence rules
+
+3
+00:01:10,334 --> 00:01:21,097
+and we sort of came to this conclusion that if there's a rule that you're 
+liable, if you're negligent and then you have to perfectly compensate
+
+4
+00:01:21,117 --> 00:01:28,071
+the victim, And what is considered negligent is equal to the efficient 
+level
+
+5
+00:01:31,673 --> 00:01:42,197
+So if you're doing what is economically efficient, you're minimizing 
+the cost of precaution and accidents. If that behavior would be
+
+6
+00:01:42,257 --> 00:01:51,281
+considered negligent and anything that is more reckless than that is 
+going to, that behavior is going to be considered due care and anything
+
+7
+00:01:51,922 --> 00:02:01,601
+that is more reckless than that is going to be considered negligent. 
+then this rule is going to give both the injurer and the victim
+
+8
+00:02:01,721 --> 00:02:04,722
+incentives to take efficient precautions.
+
+9
+00:02:08,523 --> 00:02:19,570
+So it's going to give the injurer incentives for precaution because the 
+injurer does not want to be considered negligent and does have to pay the
+
+10
+00:02:19,610 --> 00:02:28,675
+damages. And it's going to give the victim incentives
+
+11
+00:02:28,695 --> 00:02:40,757
+to engage in precaution because the victim is going to have to pay the 
+cost of the accidents because the injurer is going to be taking due care
+
+12
+00:02:41,117 --> 00:02:51,186
+and will not compensate the victim. So the victim will have to take into 
+account the cause of the accident and take any precautions that the
+
+13
+00:02:51,226 --> 00:03:02,236
+victim can take to avoid accidents. So typically, both the victim and 
+the injured could be contributing to an accident. And we want both of
+
+14
+00:03:02,296 --> 00:03:06,119
+them to have incentives to be careful.
+
+15
+00:03:09,266 --> 00:03:22,375
+Our conclusion last time was that a negligence rule, if it's designed in 
+a good way, is going to give us that. And strict liability will not give it
+
+16
+00:03:22,435 --> 00:03:26,177
+because it doesn't give the victim incentives to be careful.
+
+17
+00:03:29,499 --> 00:03:31,160
+So that was the conclusion from last time.
+
+18
+00:03:34,943 --> 00:03:42,943
+And then we talked about how this reasoning at least sometimes is 
+adopted by judges,
+
+19
+00:03:46,964 --> 00:03:56,888
+that what is considered negligent is at least related to what 
+economists would think is not efficient.
+
+20
+00:04:03,510 --> 00:04:14,795
+So what we were talking about last week was that Actually, negligence 
+rule is the most common rule, but strict liability is, in a sense, on its
+
+21
+00:04:14,855 --> 00:04:26,452
+way back for certain types of accidents, like, for instance, product 
+liability. So is there any reason to prefer a strict liability rule over
+
+22
+00:04:26,472 --> 00:04:38,816
+a negligence rule? I don't think we finished talking about this yet. 
+There was one good suggestion that we haven't gotten. I think there are
+
+23
+00:04:38,856 --> 00:04:49,780
+more reasons than what we discussed last week to sometimes actually 
+prefer strict liability. So any more ideas?
+
+24
+00:05:05,377 --> 00:05:05,517
+Yes.
+
+25
+00:05:11,899 --> 00:05:23,784
+Excellent. So let me repeat it for the recording. It might be hard to 
+define what is considered negligent. This is something that each judge
+
+26
+00:05:23,824 --> 00:05:38,023
+will have to consider in each case if this was negligent or not. It might 
+be hard to define. which can cause problems like people don't know what
+
+27
+00:05:38,063 --> 00:05:47,105
+the law is, they don't know what is this magical level of due care that 
+they have to take, and maybe different judges will have different
+
+28
+00:05:47,165 --> 00:05:49,545
+opinion, so you create a lot of uncertainty.
+
+29
+00:05:53,344 --> 00:06:05,010
+maybe you thought you were taking precautions, but then the judge will 
+say that you were negligent and so on. So negligence rules are in a way
+
+30
+00:06:05,290 --> 00:06:13,734
+more difficult to implement than strict liability. Strict liability 
+is very easy because you only have to prove causation, you cause the
+
+31
+00:06:13,774 --> 00:06:23,924
+harm. If you cause the harm, then you have to pay compensation. For 
+negligence rules, the judge also need to consider whether you were
+
+32
+00:06:24,084 --> 00:06:32,748
+negligent or not, whether you were taking due care or not. So strict 
+liability is in a way much easier to implement in reality.
+
+33
+00:06:36,910 --> 00:06:43,433
+So that might be the main reason to like strict liability in some cases.
+
+34
+00:06:53,588 --> 00:06:57,050
+Here is my list. Basically,
+
+35
+00:06:59,752 --> 00:07:01,393
+that the negligence standards are vague
+
+36
+00:07:06,095 --> 00:07:13,439
+could cause excessive precaution. For instance, if you're not sure 
+what is going to be considered due care, you might take too much
+
+37
+00:07:14,440 --> 00:07:22,204
+precaution. because you're afraid of being held liable, that could be 
+costly for society.
+
+38
+00:07:25,425 --> 00:07:31,626
+Well, we can discuss this, but it could be possible that these kind of 
+vague rules is creating more litigation.
+
+39
+00:07:37,319 --> 00:07:46,110
+because there are more reasons for parties to disagree about the case 
+when you also have to disagree about negligence, which is kind of a vague
+
+40
+00:07:46,130 --> 00:07:54,161
+concept, so it's more likely that you get disputes that are taken to 
+courts, and with strict liability, everyone will understand that,
+
+41
+00:07:54,201 --> 00:08:08,159
+well, There was some damage here. You have to pay this so you are more 
+likely to settle and not take the case to the court. So possibly
+
+42
+00:08:09,279 --> 00:08:15,083
+negligence rules create more litigations and more calls for lawyers 
+and so
+
+43
+00:08:18,926 --> 00:08:23,169
+on. Any more reasons to prefer strict liability that I don't mention 
+here?
+
+44
+00:08:30,603 --> 00:08:35,257
+I can't think of more, of course, because this is my list, but maybe you 
+have more ideas, so let me know.
+
+45
+00:08:42,075 --> 00:08:50,078
+Okay, so here is an example of excessive precaution. This auditor has no 
+idea about what the judge will consider to be negligent or not, so let me
+
+46
+00:08:50,118 --> 00:09:02,023
+just like verify all the 1,000 accounts. Like an extremely costly 
+audit. If auditors are risk averse, maybe they will engage in this kind
+
+47
+00:09:02,043 --> 00:09:13,378
+of behavior. Of course, we argued that big auditing firms, they are not 
+risk-averse, so maybe that's not a big problem in the end, but it could
+
+48
+00:09:13,418 --> 00:09:26,043
+be. Okay.
+
+49
+00:09:28,521 --> 00:09:33,507
+This question is kind of related to the debate between rules versus 
+standards.
+
+50
+00:09:38,412 --> 00:09:49,739
+So for auditing, we could have sort of these auditing rules that says, 
+like, this is what you're supposed to do, this is how we define a good
+
+51
+00:09:49,879 --> 00:10:00,304
+audit, you could imagine that it's going to be, you could specify it very 
+specifically what is considered a good audit or not. Like, for
+
+52
+00:10:00,344 --> 00:10:04,706
+instance, all bank accounts should be externally verified. If you 
+didn't do that, it's not a good audit.
+
+53
+00:10:11,488 --> 00:10:21,677
+And there are books describing what is considered good auditing. But 
+interestingly, it doesn't contain very clear rules like that.
+
+54
+00:10:25,260 --> 00:10:26,901
+Well, let me not read this.
+
+55
+00:10:31,585 --> 00:10:41,100
+These books is more like... saying more or less what a good audit is 
+without being very specific.
+
+56
+00:10:43,961 --> 00:10:53,806
+So, for instance, if the auditor has determined that an assessed risk of 
+misstatement is a significant risk, the auditor shall perform
+
+57
+00:10:53,846 --> 00:11:04,547
+substantive procedures that are specifically responsive to that 
+risk. Here, it's not clear what significant risk is. what are
+
+58
+00:11:05,367 --> 00:11:14,389
+procedures that are specifically responsive to that risk. So it's kind 
+of vague still, even if you read these standards.
+
+59
+00:11:20,950 --> 00:11:30,552
+So it doesn't say you should verify all the bank account, but just say if 
+there's a significant risk, then you might want to engage in some
+
+60
+00:11:30,592 --> 00:11:44,054
+measures, and then... External confirmation may assist the auditor in 
+obtaining that kind of evidence. But it doesn't say you should do it and
+
+61
+00:11:44,094 --> 00:11:53,659
+you should do it always. It depends on the risk and whether this is the 
+best procedure at hand for assessing that risk.
+
+62
+00:12:01,062 --> 00:12:08,364
+So why do you think there's no such very clear rule, for instance, 
+requiring that all bank accounts should be verified? Yep. It's not
+
+63
+00:12:08,384 --> 00:12:17,626
+feasible for the big firms because the accounts which are always way
+
+64
+00:12:19,207 --> 00:12:20,827
+larger.
+
+65
+00:12:23,042 --> 00:12:36,170
+Excellent. So the cost of checking all bank accounts is, as we showed, 
+it's too much. It's not reasonable to do it. So you shouldn't do it. That
+
+66
+00:12:36,190 --> 00:12:47,197
+would be sort of a very costly audit to do. So these manuals, they don't 
+specify things like that, that you should do this always because it
+
+67
+00:12:47,257 --> 00:13:00,858
+might not be optimal to do that always. only when there is specific, very 
+high risk, maybe. But even then, maybe it's too much to check all the
+
+68
+00:13:00,898 --> 00:13:01,198
+accounts.
+
+69
+00:13:07,680 --> 00:13:15,581
+So the benefit of a rule like that, it would be easy to follow, it would be 
+easy for judges to know if the auditor did a good job or not, because they
+
+70
+00:13:15,601 --> 00:13:24,825
+can say, okay, they didn't check all the bank accounts, so it's a bad 
+audit. The benefit of the way these standards are written is that it's
+
+71
+00:13:24,865 --> 00:13:34,778
+more flexible and it's more likely that the audit will be closer to 
+optimal in terms of cost efficiency.
+
+72
+00:13:37,395 --> 00:13:44,597
+But it's very hard to specify that very clearly what you should do 
+because it depends on all these factors. If there is a very high risk or
+
+73
+00:13:44,617 --> 00:13:55,721
+not, then you should check more. It's hard to specify what is a high risk 
+that is sufficient for you to have to check this many accounts. So it's
+
+74
+00:13:55,761 --> 00:14:05,186
+very hard to specify very clearly in these manuals what is a good audit. 
+So in the end, we're back to judges having to interpret these kind of
+
+75
+00:14:05,267 --> 00:14:09,312
+vague standards and see if this was a good audit or not.
+
+76
+00:14:14,878 --> 00:14:18,122
+And this is why you get these big lawsuits.
+
+77
+00:14:21,988 --> 00:14:34,319
+So as I said, in the Wirecard case, the investors are suing Ernst & Young, 
+and here are some possible arguments that you can imagine happen in this
+
+78
+00:14:34,359 --> 00:14:34,580
+case.
+
+79
+00:14:37,802 --> 00:14:40,445
+So here is the lawsuit. I think it's still going on.
+
+80
+00:14:50,135 --> 00:15:00,720
+Okay, so assume the lawyer of an angry investor makes the following 
+claim. Ernst & Young is obviously liable for negligence because
+
+81
+00:15:00,780 --> 00:15:09,603
+sending an external confirmation letter would have costed them only 
+500 euros, and the failure of sending that letter costed the investor
+
+82
+00:15:10,524 --> 00:15:20,252
+1.5 billion because they did not verify those claims. those 1.5 billion 
+that
+
+83
+00:15:23,115 --> 00:15:25,118
+Wirecard claimed they had in this bank in Singapore.
+
+84
+00:15:27,721 --> 00:15:30,705
+So let's assume the lawyer makes this statement.
+
+85
+00:15:34,778 --> 00:15:42,705
+and you are now the lawyer of Ernst & Young, how would you respond to this 
+claim? And if you can connect that to the economic theory that we
+
+86
+00:15:43,125 --> 00:15:53,915
+discussed, that's also great. Of course, as a lawyer, you probably 
+shouldn't bring up economic theory, but I also want you to sort of If
+
+87
+00:15:53,935 --> 00:16:01,243
+you're able to link your counter-argument to the theory that we've been 
+discussing, that's very great. So take some time to discuss with your
+
+88
+00:16:01,283 --> 00:16:05,728
+neighbor how you would respond to this claim.
+
+89
+00:16:08,731 --> 00:16:09,532
+So here is the claim.
+
+90
+00:17:03,739 --> 00:17:04,320
+Thank you.
+
+91
+00:18:13,351 --> 00:18:13,691
+Thank you.
+
+92
+00:18:54,996 --> 00:19:06,763
+Okay, so this seemed like a very tough argument to rebut, in a sense, 
+because the lawyer is making it very clear to the judge here that this
+
+93
+00:19:06,803 --> 00:19:15,928
+would have been very cheap for Ernst & Young to do, and they could have 
+avoided a really big loss. But can you think of a counter-argument you
+
+94
+00:19:15,968 --> 00:19:20,993
+can... make to try to convince the judge, well, that Ernst & Young should 
+not be liable.
+
+95
+00:19:24,857 --> 00:19:24,977
+Yes.
+
+96
+00:19:45,982 --> 00:19:46,743
+Great. So...
+
+97
+00:19:52,626 --> 00:20:03,594
+You should take into account the full cost of the audit, not just these 
+500 euros to check this account, but the rest of the audit didn't find
+
+98
+00:20:03,834 --> 00:20:08,897
+anything, so they already spent a lot of money on the audit, hopefully. 
+And...
+
+99
+00:20:14,878 --> 00:20:24,720
+According to the theory that we've seen, they should check this 
+additional account only if the benefit of checking that account in
+
+100
+00:20:24,760 --> 00:20:39,003
+terms of the reduced probability of undetected fraud goes down by more 
+than 500 euros. And well, after the fact, it's very easy to see that they
+
+101
+00:20:39,023 --> 00:20:48,209
+should have done it, but when they did the audit, they didn't. could 
+argue that, well, they had no idea that this money would be missing. They
+
+102
+00:20:48,249 --> 00:20:53,913
+had checked so many accounts, didn't find any missing money. It was
+
+103
+00:20:56,856 --> 00:21:03,841
+very unlikely that there was a fraud, and checking more accounts was not 
+really
+
+104
+00:21:07,083 --> 00:21:14,960
+that likely to detect fraud. After the fact, it's very easy to say, well, 
+you would have detected it if you have checked it, but you didn't know at
+
+105
+00:21:14,980 --> 00:21:30,183
+that time that this particular bank account was fake. So it's easy to see 
+after you know exactly which bank accounts are fake, you should have
+
+106
+00:21:30,223 --> 00:21:45,492
+checked this one, this one, and that one. But once you start... During 
+the audit, you have no idea which bank accounts are fake. That would be
+
+107
+00:21:45,512 --> 00:21:48,573
+the counter-argument that you can make.
+
+108
+00:21:56,675 --> 00:22:00,036
+This is what I said and what was said, just with different words.
+
+109
+00:22:07,494 --> 00:22:18,440
+And they can also say, like, well, this particular account was very 
+expensive to audit because the bank was kind of resisting this. They
+
+110
+00:22:18,480 --> 00:22:28,306
+said because of confidentiality rules, they couldn't confirm it. So it 
+was a particularly expensive account to audit.
+
+111
+00:22:40,630 --> 00:22:49,914
+Okay, so let's say you make this, this is part of your argument that, 
+well, this, the bank did not want to confirm because there was
+
+112
+00:22:49,994 --> 00:22:53,016
+confidentiality rules.
+
+113
+00:22:56,177 --> 00:23:06,342
+So that's why we didn't do it. It was very hard to confirm this. Then 
+assume now that you are the lawyer of the angry investor and how would you
+
+114
+00:23:06,462 --> 00:23:16,378
+respond to this claim? You can talk to your neighbor a bit. I think this 
+one is easier.
+
+115
+00:24:04,816 --> 00:24:10,138
+All
+
+116
+00:24:10,158 --> 00:24:11,239
+right. Any thoughts?
+
+117
+00:24:18,442 --> 00:24:21,703
+You don't have to connect it to the theory. It's not
+
+118
+00:24:25,045 --> 00:24:34,869
+that straightforward to connect to the theory because we didn't have 
+this in the theory that it was more difficult to check some accounts.
+
+119
+00:24:43,873 --> 00:24:44,033
+Yes.
+
+120
+00:24:51,622 --> 00:25:01,410
+Yeah, excellent. We didn't put this into the model, but if
+
+121
+00:25:02,090 --> 00:25:10,037
+Wirecard would think strategically about where to put the money, where 
+to have the fake accounts, they would put those fake accounts in places
+
+122
+00:25:10,157 --> 00:25:22,064
+that's hard to verify. That's kind of optimal in order to make it hard for 
+the auditor to check. So the fact that this particular bank account was
+
+123
+00:25:22,104 --> 00:25:34,593
+very hard to verify should have raised suspicions that, well, maybe. If 
+it was as likely as all other bank accounts to be fake, then it would be
+
+124
+00:25:34,653 --> 00:25:43,583
+rational to not check it because this one was more costly. But when you 
+think about the strategic incentives of Wirecard, they would ideally
+
+125
+00:25:43,643 --> 00:25:54,247
+want to put their money somewhere that is where it's a bit harder to 
+verify. So the suspicion of this being fake should have been raised when
+
+126
+00:25:54,267 --> 00:25:55,588
+you get this resistance.
+
+127
+00:26:03,510 --> 00:26:14,332
+Yeah, so, well, in the theory we saw that, well, if the probability of 
+fraud is higher, then you should check more. And this fact should have
+
+128
+00:26:14,372 --> 00:26:19,400
+raised the probability of fraud in the eyes of Ernst & Young.
+
+129
+00:26:28,108 --> 00:26:37,338
+Okay, so I think this is the last one. So a journalist claims that 
+Wirecard scandal clearly proves that auditors are not doing their job
+
+130
+00:26:37,818 --> 00:26:49,610
+because there was this big scandal, this big fraud and the auditors did 
+not detect it. So it's like very clear evidence that auditors are not
+
+131
+00:26:49,670 --> 00:27:00,937
+doing their job here. And you are representing Ernst & Young. How are you 
+going to respond to the journalist? Take some time talking to your
+
+132
+00:27:00,977 --> 00:27:06,360
+neighbor. Just one minute. And then I'm going to hear what you have to 
+say.
+
+133
+00:27:49,579 --> 00:27:50,660
+All
+
+134
+00:28:10,109 --> 00:28:14,831
+right. So any thoughts on how to respond?
+
+135
+00:28:34,800 --> 00:28:35,000
+Yes.
+
+136
+00:28:47,704 --> 00:28:59,588
+Great. So theoretically, we should show that it's going to be, at least 
+in our example, it was relatively easy to reduce the likelihood of fraud
+
+137
+00:28:59,608 --> 00:29:04,149
+to a very, very small number. But
+
+138
+00:29:08,515 --> 00:29:19,297
+even without assuming any errors, it could be optimal to stop after 
+these 21 accounts that we saw, because then the probability is so small
+
+139
+00:29:20,698 --> 00:29:30,500
+that it's not worth it to do a more careful audit, but there's still a 
+small probability of fraud. And you can argue that, well, we're not And
+
+140
+00:29:30,540 --> 00:29:39,486
+that's probably what they're arguing is that, well, we are not going to 
+reduce the probability of fraud to zero because that's so costly. We're
+
+141
+00:29:39,526 --> 00:29:43,008
+just going to be reasonably sure that it's not a fraud.
+
+142
+00:29:46,030 --> 00:29:52,494
+Of course, they can also have been making a mistake. They didn't do a good 
+enough audit by mistake.
+
+143
+00:29:55,490 --> 00:30:07,400
+That is probably not a defense here because this is a tort. Even if you did 
+by accident do a bad audit, you will be liable.
+
+144
+00:30:11,623 --> 00:30:15,406
+But you can argue that we are not going to
+
+145
+00:30:18,409 --> 00:30:25,074
+make the probability of road zero, but just a very small number, and 
+sometimes this could happen.
+
+146
+00:30:36,008 --> 00:30:40,151
+And here is one possible response with some numbers.
+
+147
+00:30:44,214 --> 00:30:45,534
+They could make this number up.
+
+148
+00:30:53,780 --> 00:31:03,206
+It would have cost 200,000 euros to increase the audit quality to make 
+sure that future wire cards are caught. So you need to do a much more
+
+149
+00:31:03,246 --> 00:31:13,058
+careful audit of all companies to make sure that this doesn't happen 
+again. Wirecard is one out of 13,000 publicly listed companies in
+
+150
+00:31:13,078 --> 00:31:28,251
+Germany. paying 200,000 more for the audit of these 13,000 companies is 
+going to cost 2.6 billion, which is much more than what the investors
+
+151
+00:31:28,351 --> 00:31:41,559
+lost in this Wirecard case. So the argument here is that Well, we could 
+make sure that future value cards are caught by doing a much more careful
+
+152
+00:31:41,660 --> 00:31:51,645
+audit of all companies, but that is going to be so costly that it's not 
+worth it. So we were doing a good job. This is just something that you have
+
+153
+00:31:51,665 --> 00:31:54,507
+to accept that this is happening once in a while.
+
+154
+00:31:58,129 --> 00:32:07,209
+Okay, so now you are the journalist. How would you respond to this clever 
+argument, and specifically about these numbers here?
+
+155
+00:32:10,492 --> 00:32:11,673
+Take some time to discuss.
+
+156
+00:33:44,968 --> 00:33:55,000
+Okay, so can anyone see the, I mean, one or more problems with this 
+argument? It sounds like a good argument, but there are some flaws with
+
+157
+00:33:55,020 --> 00:33:55,641
+this argument
+
+158
+00:34:01,451 --> 00:34:04,636
+that a clever journalist can use to counter attack.
+
+159
+00:36:16,513 --> 00:36:25,897
+So assume that these numbers are correct. So if you increase the audit 
+quality, you audit each firm with 200,000 euros more, you're going to
+
+160
+00:36:26,117 --> 00:36:29,218
+make sure that you're catching the next wire card.
+
+161
+00:36:32,019 --> 00:36:33,740
+So let's assume that that is true.
+
+162
+00:36:37,837 --> 00:36:40,850
+But still there is something wrong with this argument.
+
+163
+00:37:24,422 --> 00:37:29,225
+So a hint is that not all of these 13,000 firms are equal.
+
+164
+00:37:41,913 --> 00:37:56,783
+So many of these firms might be much smaller. Okay, sorry. Okay, so there 
+could be smaller firms. Wirecard was one of the biggest firms. And what
+
+165
+00:37:56,943 --> 00:38:06,610
+investors had to lose, I mean, investors weren't going to lose 1.4 
+billion in each of these 13,000. I mean, many of these firms might be
+
+166
+00:38:06,830 --> 00:38:08,411
+smaller than that number even.
+
+167
+00:38:12,174 --> 00:38:25,220
+And second, many of these firms might have not much suspicion of... of 
+being a fraud, but Wirecard, there was a lot of reporting by the
+
+168
+00:38:25,241 --> 00:38:37,730
+Financial Times about Wirecard potentially being a fraud. So you could 
+have increased the audit quality for maybe for the big firms or for those
+
+169
+00:38:37,790 --> 00:38:51,578
+firms that where there is some suspicion, you don't have to increase 
+that for all 13,000 firms. So if this is sufficient to catch a future
+
+170
+00:38:51,618 --> 00:39:00,042
+Wirecard, you can probably also catch a future Wirecard by just 
+increasing 200,000 in the audit quality for the firms that are
+
+171
+00:39:00,222 --> 00:39:07,825
+particularly suspicious or particularly large. And you can still do 
+that at a much lower cost than this.
+
+172
+00:39:16,949 --> 00:39:17,049
+So...
+
+173
+00:39:20,039 --> 00:39:26,365
+It might be sufficient to catch future wild cards. It might be 
+sufficient to raise the auditing quality, particularly for these
+
+174
+00:39:26,446 --> 00:39:34,955
+firms where there is suspicion of fraud. You don't have to do it for all 
+public companies in Germany.
+
+175
+00:39:54,522 --> 00:39:54,742
+um
+
+176
+00:39:57,523 --> 00:40:00,804
+okay so just like what is reasonably sure um
+
+177
+00:40:04,164 --> 00:40:18,068
+of course depends on the numbers but in this number where investors are 
+investing 1 million i think no no 1 billion
+
+178
+00:40:21,110 --> 00:40:32,259
+for this very high stakes setting, reasonably sure is extremely sure. 
+So you see here, you're checking for the two bank accounts. That's the
+
+179
+00:40:32,799 --> 00:40:38,084
+optimal number to check. Then the probability of being a fraud is 
+0.0004%. So reasonably sure in this case is 99.99996%. Sure.
+
+180
+00:40:48,908 --> 00:41:00,531
+So you need to be extremely sure that a firm is not a one billion fraud like 
+Wirecard. So you need, it doesn't mean that you have to do an extremely
+
+181
+00:41:00,611 --> 00:41:02,592
+careful audit because checking
+
+182
+00:41:05,553 --> 00:41:19,772
+a small subset, random set of bank accounts could make this probability 
+very, very high. But you should be extremely sure that this is not going
+
+183
+00:41:19,812 --> 00:41:31,521
+to happen. So the fact that this happened is probably evidence that 
+Ernst & Young did a bad audit. I mean, you can almost say that, well, it's
+
+184
+00:41:31,641 --> 00:41:36,424
+very unlikely that it's like this very unlikely event happened.
+
+185
+00:41:43,767 --> 00:41:49,348
+But we'll see what the German judges say in the end about the liability of 
+Ernst & Young in this case.
+
+186
+00:41:55,029 --> 00:42:06,511
+For a $1 million fraud, you only need to be 99.5% sure it's not a fraud. In 
+our example, of course, with different numbers...
+
+187
+00:42:10,310 --> 00:42:14,252
+different cost of verifying accounts. It could be different, of 
+course.
+
+188
+00:42:20,317 --> 00:42:35,347
+For a 100,000 euro fraud, you only need to be 96% sure. So you see, you only 
+need to be extremely sure that it's not a very big fraud. Smaller amounts
+
+189
+00:42:35,387 --> 00:42:45,325
+of fraud, you can it's optimal to let happen. But big frauds like 
+Wirecard should ideally never happen.
+
+190
+00:42:50,764 --> 00:43:02,493
+Okay, so one question we can ask is whether there should be strict 
+liability for auditors. So now the auditor, Ernst & Young in this case,
+
+191
+00:43:02,713 --> 00:43:15,483
+are only liable if they didn't do a sufficiently good audit. And it's up 
+to the judge to decide if it was good enough or not. But you could imagine
+
+192
+00:43:15,503 --> 00:43:15,583
+that...
+
+193
+00:43:20,904 --> 00:43:31,967
+Auditors, we could change the rules so auditors have strict liability. 
+They have to pay the investors no matter whether they did a good audit or
+
+194
+00:43:32,007 --> 00:43:42,263
+not. So we saw that the problem with strict liability is that it doesn't 
+give the investor correct incentives. But negligence is also
+
+195
+00:43:42,623 --> 00:43:51,386
+problematic because it's a vague criterion. It's not up to the judges in 
+Germany to decide if the audit was good or not. And probably the cost of
+
+196
+00:43:51,426 --> 00:44:02,030
+this lawsuit is really, really high. So it's very costly to have these 
+lawsuits. Under strict liability, Ernst & Young would probably just
+
+197
+00:44:02,070 --> 00:44:06,232
+have to admit that they have to pay the investors.
+
+198
+00:44:11,042 --> 00:44:22,016
+So during the break, you can think about this question. Should we change 
+the rule to make auditors strictly liable or not? So think about this,
+
+199
+00:44:22,076 --> 00:44:25,540
+and after the break, I want to see the responses here, and we're going to 
+discuss it.
+
+200
+01:00:59,327 --> 01:01:02,571
+All right, so last chance.
+
+201
+01:01:08,758 --> 01:01:21,856
+Do you want strict liability for auditors or not? No. Okay, so you're 
+perfectly happy with the law as it is. I mean, given that we don't have
+
+202
+01:01:21,876 --> 01:01:35,863
+strict liability for auditors, so maybe that's the right answer. I'm 
+not going to say what is the right answer here because it might depend.
+
+203
+01:01:43,607 --> 01:01:52,529
+I'm not so convinced that the answer is necessarily no, but of course, We 
+don't have that rule, strict liability, so
+
+204
+01:01:54,453 --> 01:02:02,676
+there's probably a good reason, but there... could be some reason to 
+have strict liability. So the problem with strict liability, as we
+
+205
+01:02:02,736 --> 01:02:13,399
+remember it in economic theory, is that it doesn't give the victim 
+incentives for precaution. So in our case, it didn't give the investors
+
+206
+01:02:13,479 --> 01:02:25,743
+incentives to do research about Wirecard before they're investing and 
+so on. Because if they're going to get compensated no matter they would
+
+207
+01:02:25,783 --> 01:02:36,210
+just invest their money and they would think, well, if it's a fraud, 
+we're going to get compensated. But the key question is if we think that
+
+208
+01:02:36,290 --> 01:02:46,877
+is very bad or if we're happy with a setting where investors, they 
+basically trust auditors and they invest. So if the auditor invests,
+
+209
+01:02:47,353 --> 01:02:58,939
+says it's likely not a fraud, investors will just trust that 
+information and don't do any kind of research on their own. And it might
+
+210
+01:02:58,979 --> 01:03:14,303
+be that actually there's, given that auditors are doing a careful check 
+of the companies and they are specialized in doing this, and they do it
+
+211
+01:03:14,363 --> 01:03:24,505
+for all the investors, it's kind of pretty efficient. Maybe there isn't 
+much room for individual investors to do their own investigations.
+
+212
+01:03:25,545 --> 01:03:36,687
+Even with a negligence rule, they might not engage in that much 
+investigation on their own. So in this setting, one can argue that there
+
+213
+01:03:36,747 --> 01:03:50,366
+isn't that much of a concern about the victim having to engage in 
+precaution. But maybe you disagree. But that is my thinking. So the
+
+214
+01:03:50,406 --> 01:04:01,154
+downsides of strict liability doesn't seem that high in this case. And 
+the positive thing about strict liability is that you don't get these
+
+215
+01:04:01,494 --> 01:04:13,950
+lawsuits. It's going to be very clear when you have to pay damages or not. 
+As an auditor, you don't get these big disputes and the uncertainty. of
+
+216
+01:04:14,110 --> 01:04:25,383
+what the judge will say is negligent or not. So those are my argument in 
+favor of changing the law to strict liability for auditors. I'm not
+
+217
+01:04:25,424 --> 01:04:39,296
+going to push that very much because there's probably things that I 
+don't see. But this is just to connect with what we've been discussing.
+
+218
+01:04:39,516 --> 01:04:43,700
+So anyone who wants to counter argue against my argument,
+
+219
+01:04:57,997 --> 01:05:10,881
+I don't think there is a serious debate about making auditors strictly 
+liable. So this is more of a theoretical debate so far. And I'm not going
+
+220
+01:05:10,901 --> 01:05:19,703
+to push that in the public sphere. But just based on economic theory, it 
+doesn't seem like a very bad idea to me.
+
+221
+01:05:33,332 --> 01:05:38,775
+But there might be good reasons that I don't see. So I'm not very 
+confident about this.
+
+222
+01:05:42,577 --> 01:05:47,319
+Let's briefly talk about criminal liability of auditors to round off.
+
+223
+01:05:50,220 --> 01:06:04,822
+Why do you think auditors also face criminal liability? So auditors 
+can, in the worst case, be sent to prison for doing a bad audit. Why is that
+
+224
+01:06:04,862 --> 01:06:19,765
+the case when they already are liable in tort cases? So talk to your 
+neighbor and try to remember when we had this discussion about why fraud
+
+225
+01:06:19,845 --> 01:06:30,509
+is a crime. and you can probably apply the same idea. So this is to test you 
+if you remember that discussion, and you can see how to apply that
+
+226
+01:06:30,589 --> 01:06:32,171
+thinking to this case. Okay.
+
+227
+01:07:43,083 --> 01:07:44,645
+Thank you.
+
+228
+01:08:31,489 --> 01:08:37,735
+When anyone has something, you can raise your hand. But you can keep 
+discussing unless you have something.
+
+229
+01:09:18,415 --> 01:09:26,277
+So if you remember, there was one reason, one main reason why fraud is a 
+crime that we identified.
+
+230
+01:09:29,157 --> 01:09:40,340
+You can apply the exact same reasoning to argue why doing a bad audit 
+should also potentially lead to imprisonment or fines, not only
+
+231
+01:09:44,141 --> 01:09:45,701
+liability in tort cases.
+
+232
+01:10:07,082 --> 01:10:18,228
+Yes.
+
+233
+01:10:19,068 --> 01:10:28,093
+I mean, if they don't follow, I mean, if they follow it, they wouldn't be 
+sent to prison. So we are assuming that, I mean, if they follow it always,
+
+234
+01:10:28,133 --> 01:10:31,435
+then there's no reason to have a criminal liability. Right.
+
+235
+01:10:35,849 --> 01:10:37,791
+I mean, we assume that there is
+
+236
+01:10:41,114 --> 01:10:51,903
+civil liability that you have to pay compensation to investors if 
+you're negligent, if you're doing a bad audit. But you can also, on top of
+
+237
+01:10:51,943 --> 01:10:55,446
+that, be sent to prison or pay a fine on top of that.
+
+238
+01:11:01,311 --> 01:11:01,932
+Yeah, can you explain?
+
+239
+01:11:16,827 --> 01:11:18,928
+Okay, excellent. So malicious incentives.
+
+240
+01:11:21,888 --> 01:11:31,571
+In the Wirecard case, you can think that maybe Ernst & Young was taking 
+part, sharing the profits that Wirecard was embezzling. So they were
+
+241
+01:11:31,611 --> 01:11:43,693
+part of a conspiracy, in a sense. And that sounds like a criminal 
+behavior, in a sense. But...
+
+242
+01:11:48,015 --> 01:11:59,185
+That doesn't necessarily mean that there has to be criminal liability 
+because you can say, well, because investors can sue them, they will
+
+243
+01:11:59,245 --> 01:12:04,009
+have to pay back. If they engage in this kind of conspiracy with Wirecard
+
+244
+01:12:06,892 --> 01:12:21,437
+and earn a lot of money on it, they would have... the investors can just 
+sue them and get back their money so they're not able to steal anything in
+
+245
+01:12:21,457 --> 01:12:33,981
+the end. So that conspiracy is not going to work because investors are 
+just going to sue and get back whatever they lost. In which case, you
+
+246
+01:12:34,001 --> 01:12:41,331
+don't need criminal liability, you don't need to put people in prison. 
+because you will not have incentives to engage in this kind of
+
+247
+01:12:43,933 --> 01:12:44,593
+conspiracy.
+
+248
+01:12:54,138 --> 01:12:54,338
+Yes?
+
+249
+01:13:03,722 --> 01:13:18,845
+Great. That's exactly what we said. So why does not just having to pay 
+back what you stole give the thief incentives to not commit crime?
+
+250
+01:13:19,645 --> 01:13:29,436
+There's one key reason, which is that the probability of detection is 
+not 100%. So if you, as a thief, you are always detected and you always
+
+251
+01:13:29,456 --> 01:13:38,399
+have to pay back what you stole, there's no reason to engage in stealing. 
+But if there's a chance that you're not caught and you can keep whatever
+
+252
+01:13:38,439 --> 01:13:50,102
+the car, then you have incentives to engage in the stealing. Same here. 
+If there is some kind of conspiracy between the auditor and Wirecard,
+
+253
+01:13:50,122 --> 01:14:02,963
+they know with... say 50% chance they can keep whatever they steal from 
+investors, with 50% chance the fraud is detected and the investor sue
+
+254
+01:14:03,023 --> 01:14:15,626
+and they get back that money, but there's a 50% chance they can actually 
+keep it. So if fraud is not detected with a 100% probability, then civil
+
+255
+01:14:15,646 --> 01:14:21,731
+liability, just having to compensate the loss for the investor, is not 
+going to give sufficient incentives.
+
+256
+01:14:25,254 --> 01:14:33,681
+Of course, there are other incentives here as well, like reputation for 
+the auditor. There's also some other costs, so it doesn't have to be the
+
+257
+01:14:33,721 --> 01:14:44,106
+case that you always need criminal liability. So for Ernst & Young, for 
+instance, they have a lot of reputation at stake, So they wouldn't just
+
+258
+01:14:44,326 --> 01:14:54,013
+have to pay the compensation. They would also lose in their reputation 
+and that they're losing a lot in Germany because of Wirecard. But for
+
+259
+01:14:54,213 --> 01:15:07,302
+maybe some smaller auditing firms that they don't have that reputation 
+to lose, just having to pay back if there is a fraud doesn't prevent...
+
+260
+01:15:11,403 --> 01:15:21,349
+these very bad auditing firms that maybe collude with the firm that 
+they're auditing and so on. So there needs to be some extra punishment.
+
+261
+01:15:23,430 --> 01:15:34,116
+That's the idea. And the key reason is that the probability of detection 
+is not 100%. If the probability of detection is 100%, you don't need
+
+262
+01:15:34,176 --> 01:15:40,000
+criminal law. But in the settings where detection is not certain,
+
+263
+01:15:42,878 --> 01:15:53,843
+just having to compensate the victim if you're caught is not going to be 
+enough. Any more questions or comments?
+
+264
+01:16:05,349 --> 01:16:07,530
+Yeah, so this is this quote about the thieves.
+
+265
+01:16:13,857 --> 01:16:24,946
+All right, so we are now done with tort law, the lectures. We're going to 
+cover the assignment after finishing this lecture, but let's first
+
+266
+01:16:25,226 --> 01:16:28,969
+review what we have learned about tort law and the economics of tort law.
+
+267
+01:16:32,151 --> 01:16:36,795
+This is the basic model.
+
+268
+01:16:37,095 --> 01:16:46,810
+The injurer is going to engage in some precaution acts. There's some 
+cost of this precaution. There's some accident that happens with the
+
+269
+01:16:46,850 --> 01:16:57,313
+probability P of X. And the more precaution you engage in, the lower is 
+this probability. And the optimal level of precaution is the level of
+
+270
+01:16:57,393 --> 01:17:08,317
+precaution that minimizes the cost of precaution plus the cost of the 
+accidents. That is the economics. And if we want to minimize the costs of
+
+271
+01:17:08,377 --> 01:17:13,176
+society, this is... a good way of doing it.
+
+272
+01:17:16,558 --> 01:17:23,142
+And we hope that tort law is providing incentives to actually minimize 
+this sum.
+
+273
+01:17:27,885 --> 01:17:37,591
+We've seen these graphs. There's some optimal level of precaution 
+where the sum of the two costs is the lowest. You don't want to be too
+
+274
+01:17:37,691 --> 01:17:39,792
+precautious, but not too little either.
+
+275
+01:17:45,072 --> 01:17:54,114
+And we use this example of auditors as an illustration. On the exam, of 
+course, you're going to see a totally different setting. You're going
+
+276
+01:17:54,154 --> 01:18:02,436
+to have to apply this to a different setting than auditing, where 
+whatever x is not number of accounts to verify, but some other behavior.
+
+277
+01:18:03,496 --> 01:18:12,578
+So you have to be able to apply this framework to any setting where tort 
+law is applied.
+
+278
+01:18:17,281 --> 01:18:28,707
+And then we discussed strict liability versus negligence, where 
+strict liability gives the injurer optimal incentives, but not the
+
+279
+01:18:29,027 --> 01:18:35,430
+victim. But negligence rules will give the victim also incentives to 
+engage in precaution.
+
+280
+01:18:43,535 --> 01:18:52,560
+Great. So let's move on to discuss a little bit the assignment before we 
+move on to the next topic, which is contracts.
+
+281
+01:18:55,322 --> 01:18:57,163
+Any questions on tort?
+
+282
+01:19:26,893 --> 01:19:27,693
+OK, so
+
+283
+01:19:35,617 --> 01:19:49,244
+I think we're going to do this a bit quicker than last time. But I want you 
+to get some time to discuss each of these questions with your neighbors.
+
+284
+01:19:49,444 --> 01:20:01,751
+And then I'm going to walk around and hear what you're thinking. then I'm 
+going to give you a couple of hints so you know a little bit more how to
+
+285
+01:20:01,811 --> 01:20:05,835
+attack these questions. If you already have answered the question, 
+that's good.
+
+286
+01:20:09,799 --> 01:20:18,726
+It's great if you have already attempted, at least. So this first 
+question was inspired by Bernie Madoff, which was this very famous
+
+287
+01:20:19,246 --> 01:20:31,592
+investment advisor who stole the money of his clients. He claimed that 
+he invested the money in the stock market, but basically he just used the
+
+288
+01:20:31,632 --> 01:20:46,436
+money to pay back his earlier clients, and it was like a pyramid scheme. 
+that eventually collapsed, and investors lost billions of dollars on
+
+289
+01:20:46,476 --> 01:20:58,542
+this scheme. So we're assuming that there is some investment advisor, 
+and it's in the U.S., who is offering you to invest your money at very high
+
+290
+01:20:58,582 --> 01:21:01,784
+returns, but you're worried that it might be a scam.
+
+291
+01:21:04,825 --> 01:21:13,426
+Assume that... Burn of proof is so high in criminal cases that it's 
+unlikely that there will be any criminal punishment, but you have the
+
+292
+01:21:13,466 --> 01:21:19,550
+possibility to sue the advisor if
+
+293
+01:21:21,331 --> 01:21:29,116
+there's a fraud. And the question is, does this give you enough evidence
+
+294
+01:21:32,916 --> 01:21:36,258
+should this possibility of suing the advisor
+
+295
+01:21:38,980 --> 01:21:44,624
+give you enough confidence that you can trust this guy, basically?
+
+296
+01:21:47,807 --> 01:21:51,709
+And which factors matter for your answer? Use economic theory.
+
+297
+01:21:54,492 --> 01:22:08,644
+Just one thing to know is I think I wrote it in the question, is that in the 
+U.S., the rules are a little bit different for lawsuits than in Norway.
+
+298
+01:22:09,424 --> 01:22:22,250
+The rules are that each side is paying for their costs, no matter if you 
+win or lose. So that's a factor that is relevant here. If you're going to
+
+299
+01:22:22,330 --> 01:22:36,112
+sue this advisor, you have to pay the lawyer cost yourself, even if you 
+win. So that's one institutional fact that you have to think about. So
+
+300
+01:22:37,212 --> 01:22:44,715
+talk a little bit about this question. I'm going to walk around and hear 
+what you're thinking, and then I'm going to give you a couple of hints.
+
+301
+01:23:04,107 --> 01:23:05,467
+Thank you.
+
+302
+01:23:32,909 --> 01:23:34,510
+Thank you.
+
+303
+01:24:02,554 --> 01:24:02,854
+Thank you.
+
+304
+01:24:37,337 --> 01:24:39,680
+Yeah, yeah.
+
+305
+01:25:07,117 --> 01:25:07,258
+um
+
+306
+01:25:26,453 --> 01:25:29,114
+Thank you very much.
+
+307
+01:25:53,015 --> 01:25:57,417
+Yeah, so you can think of that
+
+308
+01:26:22,365 --> 01:26:30,832
+So that is why you are necessarily irrational. That's why you're 
+thinking about your reputation.
+
+309
+01:26:56,215 --> 01:26:57,296
+Thank you.
+
+310
+01:27:36,535 --> 01:27:42,297
+All right. So I didn't get the chance to talk to all of you,
+
+311
+01:27:45,798 --> 01:27:53,320
+but you had some nice ideas. This is a pretty rich question. There's many 
+things you can think about here.
+
+312
+01:27:59,264 --> 01:28:04,148
+Let me see what my hints are. Well, here are my hints.
+
+313
+01:28:08,671 --> 01:28:13,974
+You have to think about, well, are you going to sue if you lose your money?
+
+314
+01:28:17,757 --> 01:28:32,078
+So this possibility to sue this advisor... depends on, I mean, it's not 
+very helpful if after losing your money, you're not going to sue. So you
+
+315
+01:28:32,098 --> 01:28:43,386
+have to think about, am I going to be willing to actually pay for a lawyer 
+and go to a U.S. court and sue this advisor? So you have to think about your
+
+316
+01:28:43,446 --> 01:28:52,626
+own future incentives to do that. And it might depend on things like the 
+probability of winning the court, the cost of this lawyer, the amount
+
+317
+01:28:52,666 --> 01:28:58,447
+that you lose, that you have lost, and so on. So that's one thing that you 
+have to think about.
+
+318
+01:29:04,389 --> 01:29:15,389
+So that's the second bullet point there. And then the second thing to 
+think about is, well, is this going to give the advisor incentives to not
+
+319
+01:29:18,234 --> 01:29:20,217
+engage in this scam against you?
+
+320
+01:29:23,928 --> 01:29:29,352
+So here it's a good idea to use a game tree like we did when
+
+321
+01:29:30,053 --> 01:29:42,903
+we were talking about why we need criminal law. We use game trees. This is 
+a good idea to use here. Also, we talked about non-legal punishments
+
+322
+01:29:42,943 --> 01:29:54,053
+like reputation, also something that you should be thinking of here. 
+And then last, remember that in the U.S., You don't have to remember this
+
+323
+01:29:54,093 --> 01:30:04,841
+for the exam. If on the exam there will be a rule that you have to pay for 
+your own lawyer cost and it's not the rule that we have in Norway where the
+
+324
+01:30:04,862 --> 01:30:14,209
+loser pays, I'm going to state that in the question. So you don't have to 
+go and remember which countries have this rule versus the other rule.
+
+325
+01:30:17,745 --> 01:30:28,350
+It's mostly U.S. and, I think, U.K., where you pay for your own lawyer 
+costs. Otherwise, the loser pay rule is dominant.
+
+326
+01:30:31,811 --> 01:30:36,093
+All right, any questions about this?
+
+327
+01:30:39,535 --> 01:30:47,118
+Or any maybe approaches that you're thinking of and you're not sure if 
+it's the right way of thinking? Maybe something I didn't mention.
+
+328
+01:31:01,050 --> 01:31:05,952
+Okay, so I'm going to give you some chance to talk about question two as 
+well.
+
+329
+01:31:10,873 --> 01:31:15,355
+This is sort of connected to auditing, but
+
+330
+01:31:16,915 --> 01:31:21,257
+it's really about tort law once you think about
+
+331
+01:31:24,299 --> 01:31:33,462
+If you understand this question, it's kind of a trick question. And I'm 
+going to give you some hints, but first I want you to, before you see the
+
+332
+01:31:33,502 --> 01:31:45,426
+hint, make sure that you have tried this on your own. So you have two audit 
+firms. Assume they are equally competent. They charge the exact same
+
+333
+01:31:45,466 --> 01:31:52,648
+price. The only difference is that audit firm A is wealthier. They have 
+much more money.
+
+334
+01:31:55,860 --> 01:32:09,773
+More assets, less debt than firm B. Should this fact matter for which 
+auditor you choose? And if yes, why? And if no, why? Explain using
+
+335
+01:32:09,813 --> 01:32:18,542
+economic theory. So assume here that the reputation is the same. 
+They're really equally competent in doing the audit.
+
+336
+01:32:21,597 --> 01:32:32,700
+The only difference is the wealth of the firm and should that matter and 
+why. So I'm going to walk a little bit around and hear what you're
+
+337
+01:32:32,720 --> 01:32:32,980
+thinking.
+
+338
+01:32:36,080 --> 01:32:47,943
+You can also talk about question two. The second part of the question, if 
+you get the first question, the second question is easy. So really, this
+
+339
+01:32:47,983 --> 01:32:49,103
+is about the first question.
+
+340
+01:33:37,757 --> 01:33:41,237
+Thank
+
+341
+01:33:41,277 --> 01:33:41,438
+you.
+
+342
+01:34:02,782 --> 01:34:04,464
+Thank you. Thank you.
+
+343
+01:34:41,649 --> 01:34:42,069
+Thank you.
+
+344
+01:35:32,398 --> 01:35:32,658
+All right.
+
+345
+01:35:39,082 --> 01:35:47,185
+I'm going to just give you one hint. So like someone here that I talked to 
+are on the right track. I'm not sure. This is kind of like a trick
+
+346
+01:35:47,205 --> 01:35:56,609
+question. Either you see it or you don't see it. So I'm going to give you 
+just this one hint. Think about the situation where the investor is
+
+347
+01:35:56,629 --> 01:36:10,780
+going to sue the auditor. So, I mean, this difference between the wealth 
+of the auditing firm is going to matter when you're thinking about the
+
+348
+01:36:10,820 --> 01:36:13,022
+investors potentially suing the auditor.
+
+349
+01:36:17,785 --> 01:36:28,092
+Well, you are not the investor, so maybe why should you care about the 
+investors potentially suing the auditor? You need to have a story for
+
+350
+01:36:28,112 --> 01:36:37,519
+that. You, as the owner of the firm, or the manager of this firm, why would 
+you select firm A over firm B?
+
+351
+01:36:41,004 --> 01:36:45,686
+You need to have a tight story of that, and of course, using economic 
+theory.
+
+352
+01:36:48,467 --> 01:36:49,787
+Any questions on this?
+
+353
+01:36:58,751 --> 01:36:59,231
+Okay, so...
+
+354
+01:37:02,121 --> 01:37:13,030
+I'm going to give you a chance to discuss question three a little bit. I'm 
+going to walk around as well, and then I'm going to give you one hint. So
+
+355
+01:37:13,050 --> 01:37:25,040
+this is sort of a very famous U.S. case where this woman spilled coffee 
+from McDonald's and got injured and sued McDonald's
+
+356
+01:37:27,862 --> 01:37:28,903
+for negligence.
+
+357
+01:37:36,147 --> 01:37:51,278
+And, well, she won the case, and her case is the reason why it always says 
+in coffee cups in the U.S., caution contents hot. They had to put that
+
+358
+01:37:51,438 --> 01:37:57,962
+warning in order to not be sued in the future. This is the U.S.,
+
+359
+01:38:01,081 --> 01:38:13,124
+it's not entirely clear if this is the right decision by the judge or not I 
+mean should they have declared McDonald's negligent or not it's not
+
+360
+01:38:13,784 --> 01:38:24,786
+entirely clear and it doesn't feel maybe in Norway this doesn't feel 
+like the right decision or so it's an interesting case and and and
+
+361
+01:38:29,969 --> 01:38:40,419
+And this question is about thinking about that using the economic 
+theory. So assume that negligent means socially inefficient. So let's
+
+362
+01:38:40,459 --> 01:38:53,711
+assume that we want this economic interpretation of what negligent is. 
+So it's negligent if the cost of accident and the cost of precaution is
+
+363
+01:38:54,952 --> 01:38:55,773
+higher than it should be.
+
+364
+01:38:59,111 --> 01:39:07,513
+and then which factors determine whether McDonald's should be 
+considered negligent. And the second question is about strict
+
+365
+01:39:07,553 --> 01:39:12,814
+liability. You can focus on the first one. I'm going to walk around a 
+little bit.
+
+366
+01:39:36,352 --> 01:39:36,552
+Thank you.
+
+367
+01:40:08,205 --> 01:40:13,566
+Thank
+
+368
+01:40:13,647 --> 01:40:13,767
+you.
+
+369
+01:40:34,152 --> 01:40:36,394
+Thank you.
+
+370
+01:41:05,112 --> 01:41:05,772
+Thank you.
+
+371
+01:41:32,075 --> 01:41:33,616
+Thank you.
+
+372
+01:42:01,021 --> 01:42:02,664
+Thank you.
+
+373
+01:42:31,582 --> 01:42:34,044
+All right. So
+
+374
+01:42:36,326 --> 01:42:39,709
+I'm going to give you these hints.
+
+375
+01:42:42,831 --> 01:42:52,259
+Well, socially inefficient should be calorifics efficient. So think 
+about minimizing the total cost in society and use cost-benefit
+
+376
+01:42:52,279 --> 01:43:04,954
+analysis and see if... really having this, I mean, what determines 
+whether having this hot coffee is causing more harms in terms of
+
+377
+01:43:06,175 --> 01:43:16,903
+accidents compared to the benefit of having warm coffee. I mean, maybe 
+there are some benefits of having warm coffee. In the end, McDonald's
+
+378
+01:43:16,963 --> 01:43:29,254
+did this, like, they did check, like, what consumers preferred, and 
+they realized that the taste of the coffee was better if it was hotter and
+
+379
+01:43:29,274 --> 01:43:31,735
+that consumers wanted this in a sense.
+
+380
+01:43:35,236 --> 01:43:40,077
+And a question that I want you to think about is,
+
+381
+01:43:43,298 --> 01:43:55,668
+well, if the cost in terms of accidents is really higher than the 
+benefits in terms of what consumers like, if you conclude that, then why
+
+382
+01:43:55,688 --> 01:44:07,097
+did the customers really buy the coffee? So it's kind of like you have to 
+think about consumers at McDonald's being rational. They wouldn't buy
+
+383
+01:44:07,137 --> 01:44:19,066
+this coffee if the cost of these accidents is so high and they don't like 
+the hot coffee, in a sense. So to have a full story, I want you to think
+
+384
+01:44:19,126 --> 01:44:20,307
+about also this question.
+
+385
+01:44:23,821 --> 01:44:26,583
+All right, any final questions before we round off?
+
+386
+01:44:33,347 --> 01:44:46,336
+So I think this is perfect, because then next week I'm going to briefly go 
+over your answers to this, and then we can start contracts next lecture.
+
+387
+01:44:46,876 --> 01:44:47,857
+So see you next week.
+

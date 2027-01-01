@@ -1,0 +1,40 @@
+#+ATTR_HTML: :data-question-id debt-distress-eq4
+#+begin_examquestion
+#+EXAM_TITLE: Asset Transfers Before Bankruptcy
+#+PROPERTY: chapter 18
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+Nordlys Hotell AS operates a small chain of hotels in northern Norway. After two weak seasons the company is close to insolvency (/insolvens/), and there is a real risk it will be unable to pay its creditors (/kreditorer/). The owners have invested substantial private funds in the company.
+
+To avoid losing what they have invested, the owners are considering transferring the company's most valuable asset — the property housing its flagship hotel — to another company they control, so that the property would not form part of the bankruptcy estate (/konkursbo/) if Nordlys Hotell were to go bankrupt (/konkurs/). This is prohibited under Norwegian law.
+
+What might be the reason for this prohibition, and what factors determine whether it is a good rule? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis and the Legal Incentives Model. The central benefit is preserved access to capital: legalizing such transfers would create a borrow–strip–default strategy that lenders price in ex ante, while the amount stripped and the creditors' shortfall are offsetting transfers that drop out. The real costs are enforcement and evasion. A strong answer links enforcement to the condition \(B > pS\) — a credible sanction deters attempts, so little enforcement is actually needed. A brief distributional point (creditors are typically wealthier than a failing firm's owners) earns credit but is not required.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is the legal prohibition on moving assets out of a firm that is heading toward bankruptcy. The counterfactual is a world where such transfers are permitted: the owners of a limited-liability firm could borrow, move the valuable assets to a company they control, and let the original company fail.
+
+*Incentives and behavioral responses*
+Under limited liability the owners keep the upside while creditors bear the downside. If asset-stripping were lawful, the privately optimal strategy near insolvency would be to borrow as much as possible, shift the assets beyond the creditors' reach, and default. Lenders anticipate this. Because they cannot tell in advance which borrowers will strip assets, they would raise the interest rate or lend less to limited-liability firms generally. The prohibition's main role is to remove this incentive so that credit remains available ex ante.
+
+*Real costs and benefits*
+- Access to capital (benefit): by making stripping unlawful, the rule lets lenders extend credit to limited-liability firms without pricing in the risk of being emptied, so productive firms can finance investment that would otherwise go unfunded or be funded only at punitive rates.
+- Enforcement (cost): investigating and prosecuting concealment consumes real resources — courts, administrators, forensic work.
+- Evasion (cost): owners who still attempt to hide assets spend real resources making concealment harder to detect.
+
+The amount moved to the controlled company is matched one-for-one by the shortfall to the creditors, so it is a transfer, not a real resource cost, and is not counted. Whether the rule is worthwhile turns on comparing the gain in access to capital against the enforcement and evasion costs — and, as the next section notes, the better the rule deters, the smaller those costs tend to be.
+
+*Verifiability and enforcement*
+The prohibition bites only if concealment is detected and sanctioned often enough. In the Legal Incentives Model the owners strip assets only when the private gain exceeds the expected sanction (\(B > pS\)). A credible expected sanction means the attempt does not pay. When deterrence is strong, few resources are actually spent on prosecution because few owners try — so the enforcement cost depends on how cheaply a deterrent detection probability \(p\) and sanction \(S\) can be sustained.
+
+*Conditional conclusion*
+The prohibition is more likely to be a good rule the more it improves access to capital and the lower the enforcement and evasion costs needed to make it credible. It is more likely to fail the test where the credit-access gain is small, or where detection is so costly that sustaining a deterrent expected sanction consumes more than the rule is worth. A distributional caveat: because creditors are often wealthier than the owners of a failing firm, one might tolerate some weakening of the rule on distributional grounds — though other instruments usually redistribute at lower efficiency cost.
+#+end_examplesolution
+#+end_examquestion

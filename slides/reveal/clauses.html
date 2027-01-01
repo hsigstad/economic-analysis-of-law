@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Contracts</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/contracts-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tc">
+        <div class="course">Lecture 8</div>
+        <h1>Efficient Contracts</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#designing-contracts">Chapter 15: Designing Good Contracts</a></h2></section>
+
+    <!-- * How To Design Good Contracts? -->
+    <section>
+      <h2>How to Design a Good Contract for Hæhre and the State?</h2>
+      <div class="imgrow imgrow-fill" style="margin-top:.3em">
+        <img src="assets/haehre2.jpg" alt="Hæhre highway construction" style="max-height:330px">
+        <img src="assets/minnesund_kleverud_map.svg" alt="Minnesund–Kleverud map" style="max-height:330px">
+      </div>
+      <p class="caption" style="margin-top:.4em">Hæhre Entreprenør AS won a NOK 1.8 billion contract with Statens
+      Vegvesen and Bane NOR for the construction of a four-lane highway and a
+      double-track railway during 2012–2016</p>
+      <div class="src">Sources:
+        <a href="https://lovdata.no/pro/#document/TRSIV/avgjorelse/thedm-2017-138013">1</a>
+        <a href="https://lovdata.no/pro/#document/LESIV/avgjorelse/le-2019-150626">2</a></div>
+    </section>
+
+    <section>
+      <h2>Simplification</h2>
+      <ul>
+        <li>In these slides I assume Hæhre and the state <em>negotiate</em> the contract</li>
+        <li>In reality, the state first designed the contract followed by a competitive bidding process</li>
+        <li>We will not discuss complexities arising from such a bidding process here</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Defect Liability</h2>
+      <img src="assets/repair.jpg" alt="Railway rail repair (thermite welding)" style="max-height:330px">
+      <p style="max-width:26em;margin:.5em auto 0">The state wants to include a contract clause making Hæhre responsible for repairing construction defects at no cost for up to five years post-completion. Hæhre fears the financial burden of long-term repair obligations.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="cl_defect_liability"></div></section>
+
+    <section class="dense">
+      <h2>Simple Model</h2>
+      <p>Assume Hæhre can construct railways of different quality:</p>
+      <ul>
+        <li><strong>Good quality</strong>: 100 in construction costs, and 10 in repair costs</li>
+        <li><strong>Bad quality</strong>: 90 in construction costs, and 30 in repair costs</li>
+      </ul>
+      <p>Good quality is overall cheapest!</p>
+      <p>But Hæhre will select bad quality without the clause — <a class="bookref" href="../book.html#adverse-selection-moral-hazard">moral hazard</a></p>
+      <p><strong>Both parties can be made better off with the clause:</strong></p>
+      <ul>
+        <li>Assume the state promises to pay 110 without the clause</li>
+        <li>Including the clause and increasing the payment to 135 gives:
+          <ul>
+            <li>Hæhre earnings at 135-100-10=25 instead of 110-90=20</li>
+            <li>State costs at 135 instead of 110+30=140</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>⇒ Hæhre should accept</strong> (in exchange for a higher payment)</p>
+    </section>
+
+    <section>
+      <h2>Efficient Contracts: General Result</h2>
+      <p>Both parties want a contract that maximizes total surplus!</p>
+      <p>A clause should be included in the contract if it increases the total benefits for both parties</p>
+      <p><strong>Reason:</strong> Then both parties can be made better off</p>
+      <p>⇒ The parties can <em>cooperate</em> to draft an efficient contract. They will only disagree over the price.</p>
+    </section>
+
+    <section class="dense">
+      <h2>Cost-Benefit Analysis of Contracts</h2>
+      <p>How to determine if a clause should be included in a contract:</p>
+      <ol>
+        <li>Conduct a Cost-Benefit Analysis of the clause
+          <ul><li>Include costs and benefits for both parties to the contract</li></ul></li>
+        <li>Include the clause if the benefits are higher than the costs</li>
+      </ol>
+      <p><strong>Example:</strong></p>
+      <table>
+        <thead><tr><th>Cost of deficit liability clause</th><th>Benefit of clause</th></tr></thead>
+        <tbody>
+          <tr><td>Hæhre spends 10M more on construction</td><td>The state pays 30M</td></tr>
+          <tr><td>Hæhre spends 10M on repairs</td><td>less on repairs</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Benefits</strong> = 30 &gt; 10 + 10 = <strong>costs</strong> ⇒ The clause should be included!</p>
+      <p class="src" style="text-align:left"><strong>PS:</strong> We don't need to include as costs that the state has to pay more for the contract and as benefit that Hæhre receives more in payment.</p>
+    </section>
+
+    <section>
+      <h2>The Least-Cost Avoider Principle</h2>
+      <p>Our example suggests the following general result:</p>
+      <blockquote>Liability should fall on the party that can prevent or reduce the risk at the lowest cost — the least-cost avoider.</blockquote>
+      <p><em>In our example</em>:</p>
+      <ul>
+        <li>Hæhre can reduce the risk of costly repairs at the lowest cost</li>
+        <li>They should thus be liable for repairs</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="cl_repairs_state"></div></section>
+
+    <section class="center">
+      <h2>Example</h2>
+      <img src="assets/grinding.jpg" alt="Grinding of railways" style="max-height:300px">
+      <p style="max-width:28em;margin:.5em auto 0">Regular grinding of railways can prevent costly repairs. Since the state is in charge of maintenance they are "the least-cost avoider" for such repairs. Hæhre can not do much to prevent repairs caused by bad maintenance and should thus not be liable for such repairs</p>
+    </section>
+
+    <section class="dense">
+      <h2>Numerical Example</h2>
+      <p>Assume that:</p>
+      <ul>
+        <li>Grinding railways cost 20 million</li>
+        <li>Not grinding causes repairs costing 100 million</li>
+      </ul>
+      <p>If Hæhre is made responsible also for such repairs then:</p>
+      <ol>
+        <li>The state get incentives to skip grinding (saving 20) and rather get Hæhre to pay for replacing the rails for free</li>
+        <li>Hæhre need to be payed an additional 100 million to take on this responsibility without losing profits</li>
+        <li>The contract ends up being more expensive for the state</li>
+      </ol>
+      <p>Both parties would thus benefit by including a clause saying that the state is liable for repairs caused by bad maintenance</p>
+    </section>
+
+    <section>
+      <h2>Summary: Repairs</h2>
+      <ul>
+        <li>The state should cover repairs from poor maintenance (e.g., neglected grinding, drainage failures) since it controls maintenance and is the <em>least-cost avoider</em> for such costs.</li>
+        <li>Hæhre should cover repairs from construction defects (e.g., faulty materials, improper installation) since it controls build quality and is the <em>least-cost avoider</em> for such costs.</li>
+      </ul>
+    </section>
+
+    <!-- * Delays -->
+    <section class="center">
+      <h2>Delays in Large Infrastructure Projects Are Costly</h2>
+      <img src="assets/delay.jpg" alt="Traffic delay" style="max-height:320px">
+      <p style="margin-top:.4em"><strong>Main cost:</strong> Traffic congestion</p>
+      <p>The project was planned to be finished by September 30, 2016</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="cl_delay_penalty"></div></section>
+
+    <section class="dense">
+      <h2>Why Hæhre Should Be Penalized for Delays</h2>
+      <p><strong>Assume:</strong></p>
+      <ol>
+        <li>Traffic congestion caused by delay costs 2 million per day</li>
+        <li>Hæhre's cost of finishing by the deadline is 1,500 million</li>
+        <li>If they finish 100 days later the cost is only 1,450 million</li>
+      </ol>
+      <p>The total cost with delay: 1,450 + 200 = 1,650 million</p>
+      <p>Finishing by the deadline increases total surplus</p>
+      <p>But without a penalty Hæhre will choose to deliver late</p>
+      <p><strong>Both parties can be made better off with the penalty clause:</strong></p>
+      <ul>
+        <li>Assume the state promises to pay 1,800 without the clause</li>
+        <li>Adding the clause and increasing payment to 1,900 gives:
+          <ul>
+            <li>Hæhre earning 1,900-1,500=400 &gt; 1,800-1,450=350</li>
+            <li>State costs at 1,900 instead of 1,800+200=2,000 <span class="src">(The "+200" is the cost of traffic congestion)</span></li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>⇒ Hæhre should accept</strong> (in exchange for a higher payment)</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="cl_no_penalty"></div></section>
+
+    <section class="center">
+      <h2>Example</h2>
+      <img src="assets/kraft.jpeg" alt="Power grid" style="max-height:300px">
+      <p style="max-width:28em;margin:.5em auto 0">Hæhre argued that delays were caused by the state not having relocated the electric grid to make way for the new highway in time. Hæhre should not be liable for delays caused by the state</p>
+    </section>
+
+    <section class="dense">
+      <h2>Numerical Example</h2>
+      <p><strong>Assume:</strong></p>
+      <ul>
+        <li>Removing the electric grid on time costs the state 20 million.</li>
+        <li>If the removal is delayed, Hæhre faces two choices:
+          <ol><li>100-day delay</li><li>Increase costs by 100 million to finish on time.</li></ol></li>
+      </ul>
+      <p><strong>If Hæhre is liable for such delay:</strong></p>
+      <ul>
+        <li>The state has no incentive to remove the grid on time.</li>
+        <li>Hæhre spends 100 million to avoid penalties.</li>
+      </ul>
+      <p><strong>If Hæhre is not liable:</strong></p>
+      <ul>
+        <li>Hæhre delays the project if the grid is not removed on time.</li>
+        <li>Knowing this, the state removes the grid on time to avoid 200 million in congestion costs.</li>
+      </ul>
+      <p><em>Lowest cost:</em> Hæhre is not liable (20M vs. 100M).</p>
+      <p>⇒ Both parties can be made better off if Hæhre is not liable.</p>
+    </section>
+
+    <section>
+      <h2>Summary: Liability for Delay</h2>
+      <ul>
+        <li>The state should cover delays caused by its own actions (e.g., slow utility relocations, late approvals) since it controls these processes and is the <em>least-cost avoider</em> for such risks.</li>
+        <li>Hæhre should cover delays caused by inefficiencies in execution (e.g., poor scheduling, resource mismanagement) since it controls construction planning and is the <em>least-cost avoider</em> for such risks.</li>
+      </ul>
+    </section>
+
+    <!-- * Penalty for delay / * Chapter 8 III. An Economic Theory of Contract Remedies -->
+    <section><div class="pollmount" data-poll="cl_daily_penalty"></div></section>
+
+    <section class="dense">
+      <h2>Penalties Should Not Be Too Low</h2>
+      <p><strong>Assume:</strong></p>
+      <ol>
+        <li>Traffic congestion caused by delay costs 2M per day</li>
+        <li>Hæhre's cost of finishing by the deadline is 1,500M</li>
+        <li>If they finish 100 days later the cost is only 1,450M</li>
+      </ol>
+      <p>Assume the penalty is less than 500,000 per day.</p>
+      <p>Then Hæhre prefers to delay 100 days:</p>
+      <ul>
+        <li>They save 50M in costs</li>
+        <li>They pay less than 50M in penalties</li>
+      </ul>
+      <p>⇒ The daily penalty should be at least 500,000</p>
+    </section>
+
+    <section class="dense">
+      <h2>But They Should Also Not Be Too High</h2>
+      <p>Assume that due to an unexpected subcontractor bankruptcy it will cost Hæhre 1,000M extra to complete on time.</p>
+      <p>In that case, it is cost effective to let Hæhre delay 100 days:</p>
+      <table>
+        <thead><tr><th>Cost of allowing delay</th><th>Benefit of allowing delay</th></tr></thead>
+        <tbody><tr><td>200M in traffic congestion</td><td>1,000M saved in construction costs</td></tr></tbody>
+      </table>
+      <p>But if penalties are higher than 10M, Hæhre will finish on time.</p>
+      <p>The state ultimately pays for this, as Hæhre will charge more to take on the risk of having to pay 1,000M to finish on time.</p>
+      <p>⇒ The state should set the penalty lower than 10M.</p>
+    </section>
+
+    <section>
+      <h2>The Optimal Penalty: 2M</h2>
+      <p>The optimal penalty is 2M per day = the traffic congestion cost</p>
+      <p>With this penalty, Hæhre will:</p>
+      <ul>
+        <li>Delay if they save more than 2M per day by delaying</li>
+        <li>Complete on time otherwise</li>
+      </ul>
+      <p>This behavior minimizes total construction and congestion costs.</p>
+      <p>⇒ Both parties should prefer 2M as the daily penalty</p>
+    </section>
+
+    <section>
+      <h2>Expectation Damages</h2>
+      <p><em>Expectation damages</em> is the standard remedy for breach of contract = <em>erstatning for den positive kontraktsinteresse</em>. They should compensate the victim to put them in the position they would have been in if the contract had been fulfilled.</p>
+      <p><em>In our case:</em> If Hæhre breaches the contract by delivering late, expectation damages require them to put the state in the position they would have been in if the delay had not occurred</p>
+      <p>⇒ They should compensate the state for the congestion costs. Expectation damages thus equal 2M per day. 2M per day is also the optimal penalty for delay. ⇒ Expectation damages are optimal!</p>
+    </section>
+
+    <section>
+      <h2>Expectation Damages Are Efficient</h2>
+      <blockquote class="big">Expectation damages induce efficient breach: the promisor internalizes the harm caused to the other party, and so performs or breaches only when it is efficient.</blockquote>
+      <p><em>Expectation damages accomplish two aims:</em></p>
+      <ol>
+        <li>Fully compensating victims of breach</li>
+        <li>Ensure that breach happen if and only if it is efficient</li>
+      </ol>
+    </section>
+
+
+    <!-- * Asymmetric Information -->
+    <section class="center">
+      <h2>Tunnel Construction</h2>
+      <img src="assets/espa.jpg" alt="Espa tunnel" style="max-height:360px">
+      <p style="margin-top:.4em">Part of the contract was to construct the Espa tunnel. Tunnel construction inherently involves uncertainty in ground conditions.</p>
+    </section>
+
+    <section class="center">
+      <h2>Discussion</h2>
+      <img src="assets/tunnel.jpg" alt="Tunnel" style="max-height:300px">
+      <p class="big" style="max-width:24em;margin:.4em auto 0">The state has conducted a geological survey. Hæhre proposes a clause requiring the state to cover additional costs if actual conditions differ from what the survey indicates. Should the state agree?</p>
+    </section>
+
+    <section>
+      <h2>Key Incentive Issues</h2>
+      <ol>
+        <li>Without the clause, the state has an incentive to produce an overly optimistic geological survey.
+          <ul><li>Hæhre, fearing worse conditions, would increase their bid to cover the risk.</li></ul></li>
+        <li>With the clause, Hæhre has no incentives to control costs if actual conditions are worse than expected.</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <h2>The State Is in a Similar Position as This Guy</h2>
+      <img src="assets/used_car_dealer.jpg" alt="Used car dealer" style="max-height:340px">
+      <p style="margin-top:.4em">The dealer has an incentive to overstate the condition of the car — <a class="bookref" href="../book.html#adverse-selection-moral-hazard">adverse selection</a>.</p>
+    </section>
+
+    <section>
+      <h2>Asymmetric Information A Source of Transaction Costs</h2>
+      <div class="cols">
+        <div class="col-narrow" style="text-align:center"><img src="assets/coase.jpg" alt="Ronald Coase" style="max-height:300px"><div class="muted" style="font-size:.62em">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg" style="color:inherit;text-decoration:none">University of Chicago Law School</a></div></div>
+        <div class="col-wide">
+          <blockquote>If <strong>transaction costs</strong> are low and legal rights are clearly defined, parties bargain to an efficient outcome regardless of the initial allocation of rights.</blockquote>
+          <p>Under asymmetric information some efficient "private bargains" might fail to happen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Solutions to Asymmetric Information</h2>
+      <table>
+        <thead><tr><th>Solution</th><th>Used car dealer</th><th>State building tunnel</th></tr></thead>
+        <tbody>
+          <tr><td>Certification</td><td>Get a certificate from a trusted used car certifier</td><td>Get a survey from a trusted independent geological surveyor</td></tr>
+          <tr><td>Warranties</td><td>Car dealer liable if car does not work as promised</td><td>State liable if conditions deviate from those suggested in the geological survey</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Hæhre Incentives</h2>
+      <p>Assume the clause requiring the state to cover additional costs if conditions differ from the survey is included in the contract</p>
+      <p>Then Hæhre has incentives to</p>
+      <ul>
+        <li>Overstate the costs due to difficult ground conditions</li>
+        <li>Care less about designing cost-effective solutions.</li>
+      </ul>
+      <p><em>Potential solutions</em>:</p>
+      <ul>
+        <li>The state only covers parts of the additional costs</li>
+        <li>Use independent arbitration panels to verify cost claims</li>
+        <li>...</li>
+      </ul>
+    </section>
+
+    <!-- * 8 IV. Economic Interpretation of Contracts -->
+    <section>
+      <h2>How Should Judges Interpret Contracts?</h2>
+      <p><em>Contracts might have:</em></p>
+      <ul><li>Contradictions</li><li>Ambiguities</li><li>Gaps</li><li>...</li></ul>
+    </section>
+
+    <section>
+      <h2>Example of Contract Gap</h2>
+      <div class="imgrow" style="margin-top:.2em">
+        <img src="assets/knuseverk.jpeg" alt="Crushing site" style="max-height:300px">
+        <img src="assets/knuseverk_site_map.svg" alt="Crushing site location" style="max-height:300px">
+      </div>
+      <p style="margin-top:.4em">Hæhre was paid to transport excavated stones to a crushing site. They chose to also produce crushed stones for the road construction there. The contract did not specify whether they would be paid also for transporting such stones.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="cl_judge_transport"></div></section>
+
+    <section>
+      <h2>Economic Interpretation of Contracts</h2>
+      <p>To increase economic efficiency the judge should interpret the contract in the most efficient way</p>
+      <p>Since the parties want an efficient contract this is the same as:</p>
+      <blockquote class="big">Impute the term that minimizes total expected cost — the term the parties would themselves have agreed to had they bargained over the risk.</blockquote>
+    </section>
+
+    <section>
+      <h2>What Is The Efficient Rule?</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <p><strong>A:</strong> crushing costs 100 and transportation 20</p>
+          <p><strong>B:</strong> crushing costs 105 and transportation 0</p>
+          <p>Site A is the worst option.</p>
+          <p>But Hæhre chooses A if the state pays for transportation.</p>
+          <p>⇒ Hæhre should pay!</p>
+          <p>Since Hæhre controls the crushing, they are the least-cost avoider here.</p>
+        </div>
+        <div class="col-narrow" style="text-align:center"><img src="assets/knuseverk_map.svg" alt="Crushing site map" style="height:auto;max-height:420px"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Judges Should Consider Efficiency in Contract Interpretation</h2>
+      <ol>
+        <li>If judges are expected to order the state to pay for transportation, Hæhre will choose the inefficient site A</li>
+        <li>But if judges have a reputation for interpreting contracts in an efficient way, Hæhre will choose the efficient site B</li>
+      </ol>
+      <p>Interpreting contracts with economic efficiency in mind thus enhances efficiency.</p>
+    </section>
+
+    <!-- * Testing Your Understanding -->
+    <section><div class="pollmount" data-poll="cl_risks"></div></section>
+
+    <section class="dense">
+      <h2>Solution</h2>
+      <ol>
+        <li><em>Traffic congestion.</em> Not clear-cut — <strong>both</strong> parties control it. The state plans detours, signage and coordination; Hæhre chooses construction methods (lane closures, phasing, night work) that drive congestion up or down. Liability should fall on whichever is the least-cost avoider — which party that is depends on the facts.</li>
+        <li><em>Environmental fines.</em> Hæhre should be liable because they control how construction is executed and can choose cost-effective ways to comply with regulations.</li>
+        <li><em>Bad weather.</em> Hæhre should be liable because they are best positioned to reduce these costs by using proper drainage, scheduling adjustments, weather-resistant materials, etc.</li>
+        <li><em>Regulatory changes.</em> The state should be liable because it controls laws and permit requirements.</li>
+      </ol>
+    </section>
+
+    <!-- * Summary -->
+    <section>
+      <h2>Summary of Contracts</h2>
+      <ol>
+        <li>Enforcing private agreements promotes economic efficiency.</li>
+        <li>Contract law should ensure enforcement and reduce transaction costs.</li>
+        <li>If parties are informed and rational, they will agree on all contract terms except price.</li>
+        <li>We can use CBA to determine whether to include a contractual clause.</li>
+        <li>Some contractual clauses can reduce asymmetric information.</li>
+        <li>Judges should keep efficiency in mind when interpreting contracts.</li>
+      </ol>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+
+  Poll.deck(room);   // scan-once follow QR + phones sync to the live slide
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

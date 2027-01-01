@@ -1,0 +1,2103 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:00:53,803 --> 00:01:04,947
+So welcome back. We are going today to finish probably the first part on 
+the criminal law. We're going to continue with this Wirecard case
+
+3
+00:01:08,168 --> 00:01:20,672
+as a motivation, and I'm going to sort of deliver the whole theory from 
+the book and apply it to this case. And we're going to do it together. So
+
+4
+00:01:20,712 --> 00:01:35,597
+just to remind you what we did last time, We first talked about why this 
+kind of corporate fraud is bad and we sort of tried to use a very naive cost
+
+5
+00:01:35,637 --> 00:01:46,782
+benefit analysis here. An investor lends some money to Wirecard, the 
+CEO steals it in terms of if you just count whatever the investor loses
+
+6
+00:01:46,882 --> 00:01:55,092
+and whatever the CEO gains, then there's no loss in society because 
+someone gains and someone loses. According to cost-benefit analysis,
+
+7
+00:01:55,152 --> 00:02:08,941
+we shouldn't care. But then we argued that there are some real costs here 
+that we didn't take into account, which are the sort of cost to capital.
+
+8
+00:02:09,261 --> 00:02:20,308
+The cost in terms of if these kinds of frauds are common, then it's going 
+to be hard for startups to attract capital because investors can't
+
+9
+00:02:20,348 --> 00:02:22,029
+trust capital.
+
+10
+00:02:24,011 --> 00:02:40,283
+these companies anymore, so we might get less capital to the best firms. 
+So that is sort of the real social cost of the fraud. These 100 who are
+
+11
+00:02:40,323 --> 00:02:50,298
+lost, that's not the cost of the fraud in a social sense. So this example 
+showed that cost-benefit analysis is not that easy because you have to
+
+12
+00:02:50,338 --> 00:03:01,720
+think about what are all the costs and all the benefits and also count the 
+benefit for the CEO, for instance, which is not obvious. But to apply
+
+13
+00:03:02,300 --> 00:03:07,721
+cost-benefit analysis really as it's supposed to be done, we need to 
+count also the benefit here.
+
+14
+00:03:18,243 --> 00:03:28,269
+Let me discuss that. And then we started to discuss how we can prevent 
+fraud because we don't like it. We need to think about how to prevent it in
+
+15
+00:03:28,309 --> 00:03:36,374
+an efficient way. And we talked about things like punishment and 
+probability of detection, things like that. And that's exactly the
+
+16
+00:03:36,774 --> 00:03:45,600
+theory that we're going to talk about now, which is the economic theory 
+of crime and punishment. It's the chapter in the book.
+
+17
+00:03:53,293 --> 00:04:04,180
+So this model is very simple. Don't be too scared about the x here and the 
+y. We can do this without using
+
+18
+00:04:07,555 --> 00:04:16,302
+letters but we can insert numbers as well on the exam you can always use 
+numbers instead of letters if you're not comfortable with um
+
+19
+00:04:17,623 --> 00:04:32,938
+representing things this abstract way so in this model there is some the 
+ceo can sort of decide how much to steal from the company there is some
+
+20
+00:04:32,978 --> 00:04:43,021
+punishment, which may be increasing in the amount the CEO steals, so it 
+could be a function of X, the amount stolen, and
+
+21
+00:04:45,998 --> 00:04:54,961
+There is some payoff to the CEO, so it could be just if the CEO steals one 
+million, the payoff could be one million, but it could also be maybe
+
+22
+00:04:55,021 --> 00:05:03,683
+less, for instance, because it's maybe not so easy to use the money or 
+something like that. So we're going to talk a little bit more about that.
+
+23
+00:05:11,606 --> 00:05:15,427
+And we're going to also introduce the probability of detection here 
+eventually.
+
+24
+00:05:19,568 --> 00:05:33,695
+Okay, so in our example, 1 million is how much the CEO embezzles. Assume 
+that the fine is 10 times this. So the fine is 10 million. Just assume that
+
+25
+00:05:33,735 --> 00:05:44,240
+the CEO is able to pay it for now. And assume that Y is just whatever is 
+stolen. So the CEO can
+
+26
+00:05:47,321 --> 00:05:48,762
+make use of all the stolen money.
+
+27
+00:05:55,071 --> 00:05:58,233
+I'm going to just briefly discuss this picture from the book
+
+28
+00:06:01,315 --> 00:06:08,920
+so you understand this picture. So there's the seriousness of the 
+crime, the amount stolen here, and the payoff is increasing in the
+
+29
+00:06:08,940 --> 00:06:15,965
+amount stolen, but maybe also the punishment is increasing. And here 
+you see the punishment is always higher than the payoff, so it's not
+
+30
+00:06:16,025 --> 00:06:18,086
+worth it to steal. Okay.
+
+31
+00:06:23,367 --> 00:06:32,109
+Okay, and here let me introduce the probability of detection. So there 
+might be a fine, but there might be a probability that you don't get the
+
+32
+00:06:32,149 --> 00:06:39,710
+fine because this fraud is not detected. In the Wirecard case, it was 
+eventually detected, but it could be many frauds that are never
+
+33
+00:06:40,010 --> 00:06:50,833
+detected. So there's a chance that you can get away without punishment. 
+And we're going to make this very simple assumption that the criminal
+
+34
+00:06:51,233 --> 00:07:05,963
+chooses whatever, to steal to maximize the expected profits from the 
+crime. So Y here is whatever the criminal can keep minus the probability
+
+35
+00:07:05,983 --> 00:07:18,010
+of detection times the fine or the punishment. So it's a very simple 
+model. It assumes that the criminal is what we call risk neutral, just
+
+36
+00:07:18,131 --> 00:07:28,075
+like the probability... evaluate this punishment as just a 
+multiplication between the probability of detection and the fine. So
+
+37
+00:07:28,175 --> 00:07:39,786
+it does not care about risks, in a sense. In reality, of course, people 
+are risk-averse. They don't want to have a high risk of paying a very
+
+38
+00:07:39,806 --> 00:07:50,348
+large penalty. So the fact that there is this riskiness here would deter 
+most people from crimes in addition to just the probability times
+
+39
+00:07:50,748 --> 00:08:00,632
+defined. We are going to assume mostly in this course as a baseline that 
+people are risk neutral because it just simplifies things. But of
+
+40
+00:08:00,692 --> 00:08:11,401
+course, on the exam, it's nice that you discuss how things might change 
+if people are risk-averse. So if this criminal is risk-averse, then he
+
+41
+00:08:13,583 --> 00:08:26,593
+or she would abstain from the crime, even if this is higher than zero, as 
+long as the benefit, of course, is not very high compared to the expected
+
+42
+00:08:26,613 --> 00:08:26,793
+cost.
+
+43
+00:08:29,837 --> 00:08:38,965
+I'm not going to introduce any math to talk about risk aversion, but you 
+should discuss it in that way. How would things change? In which
+
+44
+00:08:39,085 --> 00:08:50,836
+direction would things change if people are risk averse? You don't have 
+to do it, but it could improve your answer on the exam if you discuss that.
+
+45
+00:08:55,437 --> 00:08:59,799
+Okay, so assume in our example that the probability of getting caught is 
+5%. Let
+
+46
+00:09:05,941 --> 00:09:20,026
+me hide this. Okay. So go to mentimeter, menti.com, and use this code and 
+answer this on your own. Do you think that the executive is going to
+
+47
+00:09:20,126 --> 00:09:26,948
+embezzle the 1 million or not? assuming that the CEO behaves as in this 
+theory.
+
+48
+00:09:57,285 --> 00:09:59,547
+I'm going to wait for a couple of more responses.
+
+49
+00:10:04,850 --> 00:10:07,872
+Oh, so there's not much agreement here.
+
+50
+00:10:13,075 --> 00:10:25,838
+There's a majority of yes, and that's the correct answer. I don't have 
+the correct answer here, but yes is the correct answer. Why? Because 5%
+
+51
+00:10:27,018 --> 00:10:29,199
+times 10 million is 100,000.
+
+52
+00:10:33,060 --> 00:10:39,981
+That's the expected fine. Even though it's like a very large fine, 10 
+million, the probability is only 5% of you. When you multiply that
+
+53
+00:10:40,041 --> 00:10:44,523
+probability, that amount with 5%, you get 100%, the 100,000, which is 
+less than the 1 million here.
+
+54
+00:10:53,787 --> 00:11:04,715
+In expectation, the CEO will gain from M-Bestel this 1 million because 
+the expected gain is 1 million and the punishment is 100,000 in
+
+55
+00:11:04,775 --> 00:11:17,424
+expectation. This is, of course, assuming the CEO is risk neutral. If 
+the CEO is risk averse, the answer could be no. If the CEO is sufficiently
+
+56
+00:11:17,484 --> 00:11:21,567
+risk averse, don't want to take on this risk of paying this very large 
+fine.
+
+57
+00:11:25,698 --> 00:11:26,099
+Okay,
+
+58
+00:11:31,566 --> 00:11:37,474
+so this is just what I said. Sorry, it's not 100,000, it's 500,000, but 
+still.
+
+59
+00:11:43,656 --> 00:11:56,364
+So 5% times 10 million is 500,000. And so you have 1 million in gain minus 
+500,000 in expected punishment. So you expect to gain 500,000 from
+
+60
+00:11:56,404 --> 00:11:56,704
+this.
+
+61
+00:12:02,427 --> 00:12:07,010
+Okay, so here's the slide about risk aversion. I already said that.
+
+62
+00:12:12,178 --> 00:12:23,539
+So what would be the optimal amount to embezzle given this if we allow the 
+probability of being detected and the fine to vary with how much you
+
+63
+00:12:24,281 --> 00:12:33,156
+steal? Well, of course, it depends on how that varies, but maybe it's 
+possible for some low amount. If you steal it, the probability of
+
+64
+00:12:33,196 --> 00:12:43,503
+detection times to find is so small that it's worth it. But if you steal a 
+lot, it's going to be detected with very high likelihood. So the
+
+65
+00:12:44,583 --> 00:12:57,808
+expected punishment is higher than the payoff. So there could be some 
+point here. the optimal amount to embezzle, which here is 10,000, and it
+
+66
+00:12:58,088 --> 00:13:02,350
+maximizes this difference here between the payoff and the expected 
+punishment.
+
+67
+00:13:08,492 --> 00:13:18,477
+Okay, so this theory has a very simple and natural and intuitive 
+predictions. The prediction is that we're going to see more crime if the
+
+68
+00:13:18,517 --> 00:13:31,000
+probability of detection is low. The punishment is low and the profits 
+from crime is high. It's, I think, quite uncontroversial predictions.
+
+69
+00:13:32,120 --> 00:13:42,343
+Of course, it assumes that if you think that criminals are not rational, 
+maybe you don't think they react to these kinds of incentives. But most
+
+70
+00:13:42,383 --> 00:13:49,685
+people would agree that at least criminals are at least somewhat 
+rational and respond to these incentives.
+
+71
+00:13:55,373 --> 00:14:06,399
+Okay, so when we're now thinking about fighting crime, we can do it in 
+three ways. We can increase the probability of detection, we can
+
+72
+00:14:08,440 --> 00:14:17,364
+increase the punishment, or we can decrease the profits from crime. So 
+these are sort of three different ways of fighting crimes, and we're
+
+73
+00:14:17,384 --> 00:14:29,697
+going to discuss what is the best way. But first, maybe... Talk a little 
+bit to your neighbor and try to think of ways to reduce the profits from
+
+74
+00:14:29,757 --> 00:14:40,581
+crime. That's not obvious how to do it. So briefly talk to your neighbor, 
+and then I'm going to want to see some hands with some suggestions of how
+
+75
+00:14:40,642 --> 00:14:41,822
+to fight crime in this way.
+
+76
+00:14:58,319 --> 00:14:58,639
+Thank you.
+
+77
+00:15:23,072 --> 00:15:23,372
+Thank you.
+
+78
+00:15:52,545 --> 00:15:57,769
+Okay, so can we take this together? Any ideas? Yes.
+
+79
+00:16:08,267 --> 00:16:18,633
+Great. Okay, so minimizing the incentives to do the embezzlement, and 
+I'm going to just translate to English because of the non-Norwegians,
+
+80
+00:16:18,673 --> 00:16:28,459
+but it's very fine to answer in Norwegian, and then I'm going to 
+translate. And then increasing the punishment. So let me see. So
+
+81
+00:16:28,559 --> 00:16:34,603
+increasing the punishment, that's a different way of fighting crime. 
+That's this one. But then the...
+
+82
+00:16:38,540 --> 00:16:49,385
+Decreasing the incentives from doing the embezzlement is kind of like 
+maybe what we have in mind here, but how can we do that? So, correct
+
+83
+00:16:50,585 --> 00:16:56,288
+answer, but some specific ways of actually reducing that profit.
+
+84
+00:17:06,712 --> 00:17:06,832
+Yes?
+
+85
+00:17:10,012 --> 00:17:19,076
+Yes, but that is this way. That is increasing the punishment. But 
+decreasing the profits, this is like decreasing the profits, even
+
+86
+00:17:19,116 --> 00:17:30,301
+like, say, if the probability of the fine is zero, you can still think of 
+ways to decrease the profits or the whatever. So in terms of the model,
+
+87
+00:17:30,381 --> 00:17:43,440
+what I have in mind is the why here. So maybe you steal one million, but you 
+cannot sort of like spend all of it or you cannot enjoy the fruits of all of
+
+88
+00:17:43,520 --> 00:17:53,963
+it for some reason, which could happen even though it's not detected. 
+There could be some reason why stealing one million doesn't give you the
+
+89
+00:17:53,983 --> 00:17:57,544
+same satisfaction as actually having one million
+
+90
+00:18:01,665 --> 00:18:02,445
+gained otherwise.
+
+91
+00:18:09,630 --> 00:18:12,171
+Anyone
+
+92
+00:18:13,211 --> 00:18:16,733
+else want to have an idea? Yes?
+
+93
+00:18:23,536 --> 00:18:33,101
+Okay, control systems. So that is kind of like detection, right? Or is 
+this, do you have in mind something different than detection? So it's
+
+94
+00:18:33,141 --> 00:18:40,941
+detection, basically. Yeah. Okay. Okay, anyone, last chance?
+
+95
+00:18:46,483 --> 00:18:54,385
+I mean, it's going to be obvious when you hear me saying it, but we always 
+think a lot about these two ways of fighting crime, but this way of
+
+96
+00:18:54,425 --> 00:19:01,348
+fighting crime is something that we don't think about, but actually we 
+do in practice. So this would be things like
+
+97
+00:19:05,969 --> 00:19:16,101
+making money laundering difficult. So, say you embezzle this one 
+million, it's very hard to spend that one million, say you have it in cash
+
+98
+00:19:16,141 --> 00:19:30,992
+or something, or you need some way of, like, making it look like this gain 
+is not illegal. I mean, it sort of interacts a bit with the probability of
+
+99
+00:19:31,032 --> 00:19:34,115
+detection, because if you sort of...
+
+100
+00:19:40,268 --> 00:19:49,551
+if you just spend a lot of money in cash, the likelihood of detection is 
+high, but there's a separate reason here that actually you're going to
+
+101
+00:19:49,591 --> 00:19:59,314
+have to spend a lot of money for money launderers, meaning that the 
+actual benefit of having this one million that you stole is not the same
+
+102
+00:19:59,374 --> 00:20:05,916
+as having one million that you gained in a legal way. Yeah.
+
+103
+00:20:08,972 --> 00:20:19,579
+So you could, here is one rule. I'm not sure if this was actually 
+implemented in, I think this is in Malaysia, where it was going to be a
+
+104
+00:20:19,639 --> 00:20:30,867
+crime to live beyond your means. So if you cannot prove that you gain, if 
+you're spending a lot and you cannot prove where this money comes from,
+
+105
+00:20:31,548 --> 00:20:44,524
+then it's going to be a crime. And that makes it very hard to actually 
+spend money. the money you stole, so whatever benefit you get from the
+
+106
+00:20:44,564 --> 00:20:48,888
+stolen one million is going to be much lower because it's going to be very 
+hard to spend it.
+
+107
+00:20:52,551 --> 00:21:01,480
+And this is a separate way of fighting crime than to just increase the 
+punishment or increase the probability of detection. Of course, these
+
+108
+00:21:01,780 --> 00:21:16,980
+things could interact. So this kind of law could also possibly make it 
+easier to detect crimes, because if you cannot justify how you gained
+
+109
+00:21:17,000 --> 00:21:25,306
+the money, then maybe law enforcement will enter and try to figure out 
+what you did. Any comment? Yeah.
+
+110
+00:21:31,771 --> 00:21:44,080
+Yeah, so, for instance, cash is going to be... Typically, it's very hard 
+to use a lot of cash due to anti-money laundering rules. So, like,
+
+111
+00:21:44,440 --> 00:21:49,304
+limiting the possibility of using cash is one way of making it harder to 
+spend. Yeah.
+
+112
+00:21:57,410 --> 00:22:12,090
+Yeah. Yep, excellent. So just to translate, so rules that makes it 
+harder to spend cash is going to make it increase this Y here.
+
+113
+00:22:17,114 --> 00:22:26,262
+And there are limits, like in Norway, for instance, there are limits on 
+how much you can use, like how big of purchase you can use, you can do with
+
+114
+00:22:26,402 --> 00:22:27,363
+just cash, for instance.
+
+115
+00:22:33,610 --> 00:22:34,931
+More comments or questions?
+
+116
+00:22:40,373 --> 00:22:51,457
+Okay, so now let's go back to the punishment versus the probability of 
+detection. We're going to keep this third way of fighting crime in mind,
+
+117
+00:22:51,537 --> 00:23:00,998
+but now let's think about whether we want to fight crime by increasing 
+the probability of detection or increasing the punishment. It's not
+
+118
+00:23:01,078 --> 00:23:08,001
+obvious. So there are three ways of fighting crime, and it's not obvious 
+which one is the most efficient way of fighting crime.
+
+119
+00:23:12,563 --> 00:23:13,503
+Okay, so let's...
+
+120
+00:23:20,686 --> 00:23:26,849
+The way we're going to think about what is the best way is going to be to use 
+cost-benefit analysis.
+
+121
+00:23:29,550 --> 00:23:41,327
+So... We introduced that idea last time. We talked about, well, there 
+are some drawbacks, but in many settings, at least me, I argue that we can
+
+122
+00:23:41,447 --> 00:23:52,115
+use it. In some settings, it's controversial. I'll let it be up to you to 
+decide if you think this is a controversial or not way of using
+
+123
+00:23:52,515 --> 00:24:02,654
+cost-benefit analysis, but we're going to apply that to criminal 
+justice. So, for instance... Just like an example, police body
+
+124
+00:24:02,674 --> 00:24:13,183
+cameras. So assume that if the police wears these cameras, it's going 
+to, say, decrease the harm from crime by five euros, but increase the
+
+125
+00:24:13,223 --> 00:24:23,292
+cost of policing because you have to pay for these cameras by seven. 
+Should we require them? Well, no, because the cost is higher than the
+
+126
+00:24:23,732 --> 00:24:31,577
+benefit. So this is like very simple cost-benefit analysis. Of course, 
+there could be many more costs and benefits here that we didn't count,
+
+127
+00:24:31,697 --> 00:24:46,848
+but just a simple example of how to think. Of course, there are... 
+differences here in who pays the cost and who has the gain and so on, so
+
+128
+00:24:46,868 --> 00:24:56,514
+there are distributional consequences here. But in cost-benefit 
+analysis, we just see if it increases the total value in society.
+
+129
+00:25:02,798 --> 00:25:11,437
+Okay, so according to cost-benefit analysis, the aim of criminal law 
+should be to minimize the social cost of crime. which is the sum of the
+
+130
+00:25:11,477 --> 00:25:19,259
+harm that the crime causes and the cost of preventing it. So we had to 
+think not only about the cost of the crime, but also the cost of fighting
+
+131
+00:25:19,319 --> 00:25:19,399
+it.
+
+132
+00:25:22,540 --> 00:25:31,823
+And we should use a particular way of fighting crime if it decreases the 
+social cost, basically.
+
+133
+00:25:37,471 --> 00:25:47,353
+So we can ask questions such as how much crime should we deter? You might 
+think that we want to get rid of all crime in society, but that might not be
+
+134
+00:25:47,393 --> 00:26:00,696
+the case because it might be extremely costly to get rid of all crimes. 
+And maybe some crimes are not really that harmful for society, but it's
+
+135
+00:26:00,776 --> 00:26:07,058
+extremely costly to fight them. So maybe we should let those crimes just 
+happen and just give up.
+
+136
+00:26:15,742 --> 00:26:29,715
+So I'm going to explain this graph from the book just to keep in line with 
+the book. Here is the reduction in crime. This is 100% reduction in
+
+137
+00:26:29,755 --> 00:26:34,516
+crime. This is zero crime. And
+
+138
+00:26:35,817 --> 00:26:45,387
+this is just like not fighting any crime. And there are two lines here, 
+the marginal social benefit and the marginal social cost. There are two
+
+139
+00:26:46,569 --> 00:26:58,544
+lines here, but just think of one of them. So... according to what they 
+say in the book. So maybe in the beginning, the first crimes you try to
+
+140
+00:26:58,724 --> 00:27:09,311
+fight, you want to start with the most harmful crimes, and maybe the ones 
+who are cheaper to fight. So in the beginning, you start with fighting
+
+141
+00:27:09,351 --> 00:27:18,484
+very harmful crimes that are cheap to fight, and the value of fighting 
+those crimes is going to be very high, because the the benefit of getting
+
+142
+00:27:18,564 --> 00:27:29,213
+rid of those crimes is much higher than the cost. But as you sort of try to 
+fight more and more crime, maybe you're
+
+143
+00:27:30,334 --> 00:27:38,641
+going to end up with a situation where it's like extremely costly to 
+fight additional crimes. Those crimes that are still existing in
+
+144
+00:27:38,681 --> 00:27:48,686
+society are very costly to fight because you need like very much police, 
+like police to be present, everywhere is very costly or something like
+
+145
+00:27:48,706 --> 00:27:57,311
+that. And maybe some of these crimes are not so costly for society, so we 
+should let them happen. And there might be some optimal level of crime in
+
+146
+00:27:57,351 --> 00:27:57,771
+society.
+
+147
+00:28:03,194 --> 00:28:10,478
+You don't have to completely understand this picture. You don't have to 
+draw a graph like this on the exam, but I want you to be able to understand
+
+148
+00:28:10,498 --> 00:28:10,698
+the book.
+
+149
+00:28:15,380 --> 00:28:19,570
+Okay, so let's have...
+
+150
+00:28:22,981 --> 00:28:30,587
+a discussion together, first talk to your neighbors, and then 
+together, what are the costs of deterring crime? And there's going to be
+
+151
+00:28:30,627 --> 00:28:39,915
+a list here. There's going to be much more than one. Actually, let me 
+allow
+
+152
+00:28:40,735 --> 00:28:48,381
+answering on Mentimeter now for this particular question, because 
+it's just like having this list. So talk together in your group, and
+
+153
+00:28:48,582 --> 00:28:53,724
+whenever you have something That's not up here. You should just add it on 
+Mentimeter.
+
+154
+00:29:20,590 --> 00:29:20,971
+Thank you.
+
+155
+00:29:42,592 --> 00:29:43,112
+Thank you.
+
+156
+00:30:15,277 --> 00:30:15,657
+Thank you.
+
+157
+00:30:54,676 --> 00:31:06,365
+All right, so let me know if you can't answer on Mentimeter. So if you can 
+add whatever the cost you're thinking about on Mentimeter, that would
+
+158
+00:31:06,385 --> 00:31:06,525
+be good.
+
+159
+00:31:36,577 --> 00:31:39,780
+Great. Okay, this is already a nice list.
+
+160
+00:31:56,874 --> 00:32:08,712
+Of course, the cost, it's a very good point that come up here that the cost 
+depends on how we fight it, of course. If it's imprisonment, it's
+
+161
+00:32:08,792 --> 00:32:21,545
+extremely costly to put people in prison. Policing is obviously a big 
+cost. If we just put people in prison without taking them to court, of
+
+162
+00:32:21,585 --> 00:32:27,410
+course, we can save on the lawyer and the court costs, but we don't do that 
+for good reasons.
+
+163
+00:32:33,105 --> 00:32:46,294
+So this is a good list. Okay. Excellent. So we have to keep in mind all 
+these costs. I'm not going to let you talk about this. I think what the
+
+164
+00:32:46,334 --> 00:32:54,959
+benefits of deterring a crime is depends on what the crime is. So, for 
+instance, fighting corporate fraud, the benefit of doing that is
+
+165
+00:32:55,440 --> 00:32:56,881
+better capital allocation.
+
+166
+00:32:59,404 --> 00:33:06,472
+the benefit of fighting or I'm not going to talk about the benefit of 
+fighting theft because that's going to be I think if I remember
+
+167
+00:33:06,513 --> 00:33:09,516
+correctly the first assignment
+
+168
+00:33:15,524 --> 00:33:22,870
+But we can think of the benefit of fighting different crimes. The 
+benefit of fighting drug trafficking is maybe less consumption of
+
+169
+00:33:22,910 --> 00:33:25,953
+drugs, and so on.
+
+170
+00:33:32,499 --> 00:33:42,986
+So when we're thinking about The cost and benefit of deterring crime, we 
+should think about all of these costs, which are real costs, and the
+
+171
+00:33:43,006 --> 00:33:50,233
+benefits, which could be actual reduced crime or more trust in society 
+and so on.
+
+172
+00:33:56,859 --> 00:34:11,146
+Okay. So I think we already... talked about this example so the 
+executive embezzled 1 million what is the cost of this crime um well let
+
+173
+00:34:11,186 --> 00:34:24,415
+me check if you remember what i said uh or understood what we said earlier 
+so try to answer this question before we move on you can talk to your
+
+174
+00:34:24,455 --> 00:34:26,617
+neighbor while you while you answer
+
+175
+00:34:44,328 --> 00:34:44,750
+Okay.
+
+176
+00:35:19,837 --> 00:35:29,705
+All right. So let me comment on this. There's a majority now for more than 
+1 million, but this is kind of a herding behavior. Once you saw that that
+
+177
+00:35:29,745 --> 00:35:33,948
+was a majority, maybe this one got a lot of responses.
+
+178
+00:35:38,331 --> 00:35:49,921
+I would say, well, probably that's likely the correct answer. but in 
+general i think it's not possible to tell in this case because the social
+
+179
+00:35:49,982 --> 00:36:01,808
+cost of this fraud is the is going to be less efficient allocation of 
+capital in the future or something. So the executive embezzles $1
+
+180
+00:36:02,028 --> 00:36:10,752
+million. That's going to be a benefit for the executive and a cost for 
+investors. So those two cancel out, or maybe they don't completely
+
+181
+00:36:10,772 --> 00:36:23,504
+cancel out because the executive cannot use that money in an efficient 
+way because it's hard to spend stolen money. But... The point is that
+
+182
+00:36:23,864 --> 00:36:31,988
+it's not going to be one million because we have to count also the benefit 
+for this executive. And the real cost is the less efficient allocation
+
+183
+00:36:32,029 --> 00:36:42,935
+of capital because now investors will trust less capital markets. And 
+most likely that cost is way larger than one million. But in general, it
+
+184
+00:36:43,295 --> 00:36:45,136
+might not be possible to tell. It might be smaller.
+
+185
+00:36:55,267 --> 00:37:05,932
+Okay, so just a small note, the book prefers to not make a stance on 
+whether the executive's benefit should be counted. I think it should,
+
+186
+00:37:07,052 --> 00:37:14,296
+but the book think that's controversial to say that we should count the 
+benefit of the thief for the thief in the cost-benefit analysis. I think
+
+187
+00:37:14,316 --> 00:37:25,661
+we should. That's like the only way of applying cost-benefit analysis 
+in sort of a principled way. It says we should take into account the cost
+
+188
+00:37:25,741 --> 00:37:38,023
+and benefit across the whole society, and the thieves are also members 
+of the society, so we should care about their well-being also.
+
+189
+00:37:40,604 --> 00:37:49,065
+We don't want them to steal, but we should care about their well-being. 
+It's not like they don't matter in society. And we don't want them to
+
+190
+00:37:49,145 --> 00:37:59,307
+benefit a lot from crime because we want them to stop from crime. But it's 
+not that we don't care about them. So I disagree a little bit with the book
+
+191
+00:37:59,327 --> 00:37:59,507
+here.
+
+192
+00:38:05,068 --> 00:38:15,551
+This one we already talked about. It's not going to be optimal to deter 
+all crime. For instance, if some frauds are extremely hard to uncover
+
+193
+00:38:15,972 --> 00:38:21,840
+and they do not cause that much social loss, it might be better to just not 
+try to prevent them.
+
+194
+00:38:24,969 --> 00:38:35,472
+So think about insider trading. Maybe it's extremely hard to figure out 
+insider trading, and really the cost to society is not that high of
+
+195
+00:38:35,552 --> 00:38:42,174
+insider trading, because in the end, insiders, they have a lot of 
+information to trade on and so on. So maybe you can argue that, oh, we
+
+196
+00:38:42,194 --> 00:38:50,816
+should not make insider trading illegal, even though it causes some 
+loss to society. It's very hard to fight insider trading, so we should
+
+197
+00:38:50,836 --> 00:38:53,437
+just give up, for instance.
+
+198
+00:38:59,127 --> 00:39:09,893
+Okay, so to test your understanding again, so according to this 
+economic theory of crime that I've been discussing, which factor
+
+199
+00:39:09,913 --> 00:39:24,601
+should lead us to be less willing to prevent a particular crime? So which 
+of these crimes should we be more willing to accept happen and just let it
+
+200
+00:39:24,841 --> 00:39:34,797
+happen, not fight it? So for instance, if it's hard for a criminal to 
+spend the stolen money, does that mean that we should let this crime,
+
+201
+00:39:35,417 --> 00:39:43,001
+it's more likely we should just let this crime happen or not? So you can 
+discuss with your neighbor before you answer.
+
+202
+00:39:46,462 --> 00:39:48,183
+There could be more than one answer here.
+
+203
+00:39:55,723 --> 00:39:56,884
+Thank you.
+
+204
+00:40:33,291 --> 00:40:33,791
+Thank you.
+
+205
+00:41:02,919 --> 00:41:04,040
+Thank you.
+
+206
+00:41:47,501 --> 00:41:51,082
+Okay, so let me comment on this.
+
+207
+00:41:54,383 --> 00:42:05,006
+Crime is hard to prove in court, that's correct. If it's very hard to 
+prove it in court, we should probably give up trying to fight it. Let me
+
+208
+00:42:05,286 --> 00:42:15,673
+remind myself what the correct answers are for the others. So here, 
+criminals gain a lot from the crime. We should be more inclined to let
+
+209
+00:42:15,713 --> 00:42:23,318
+those crimes happen for two reasons. First, if they gain a lot, it might 
+be hard to fight. And second, if they gain a lot, I mean, it's good for
+
+210
+00:42:23,358 --> 00:42:25,720
+them. We care about them. So, I mean...
+
+211
+00:42:30,140 --> 00:42:38,993
+Of course, if they gain a lot, maybe the cost for society is high as well, 
+but if the cost for society is the same, but criminals gain a lot, those
+
+212
+00:42:39,053 --> 00:42:48,876
+are better crimes than those where the criminal doesn't gain that much. 
+So say like insider trading, maybe the insider traders, they gain a lot
+
+213
+00:42:48,916 --> 00:43:02,446
+from this. Good for them. That's the reason why we could let it happen. Of 
+course, if the cost for other investors are very high as well, then
+
+214
+00:43:03,067 --> 00:43:03,907
+that's a different factor.
+
+215
+00:43:07,330 --> 00:43:16,989
+If the crime is victimless, okay, basically... If it means that there 
+are no victims, there are no people paying any cost, that should be
+
+216
+00:43:17,209 --> 00:43:27,996
+legal. But maybe people have different interpretations of this. For 
+instance, way back, gay sex was illegal. There weren't really any
+
+217
+00:43:28,337 --> 00:43:38,644
+victims of that crime. No reason to have that as a crime. Or you could 
+argue that maybe you can make a stance that drugs... Selling drugs is not
+
+218
+00:43:39,364 --> 00:43:47,870
+having... There are no victims here because people who pay for these 
+drugs, they want them. So who are really the victims? Of course, you
+
+219
+00:43:47,890 --> 00:43:51,692
+could argue that people are not rational when they buy drugs.
+
+220
+00:43:54,694 --> 00:44:01,999
+Hard for a criminal to spend the stolen money. If it's very hard for a 
+criminal to spend the stolen money, well, that means that...
+
+221
+00:44:04,795 --> 00:44:17,585
+it's going to be easier to fight it because they don't benefit that much 
+from the crime. So the cost of fighting it is low and also the benefit of
+
+222
+00:44:17,625 --> 00:44:23,609
+this crime. If we're counting the benefit for the criminal, that's also 
+lower here.
+
+223
+00:44:30,434 --> 00:44:42,040
+Okay. Okay, very good point. So if this already is sufficient for this 
+crime not to happen, we don't have to fight it, in a sense. Maybe this is
+
+224
+00:44:42,060 --> 00:44:47,344
+sufficient so it's already not happening, then we don't need to fight 
+it. So it's a valid point, yeah.
+
+225
+00:44:51,627 --> 00:45:05,032
+All right, so let me see what's coming next. This is just the answer. 
+Okay, so after the break, we're going to talk about what I alluded to,
+
+226
+00:45:05,472 --> 00:45:12,175
+what is the best way of fighting crimes in terms of increasing the 
+probability of detection versus increasing the punishment. So that's
+
+227
+00:45:12,195 --> 00:45:14,396
+going to be what we're going to talk about after the break.
+
+228
+01:00:41,685 --> 01:00:50,849
+Okay, so before we continue with this, let me briefly talk a little bit 
+more about cost-benefit analysis and whether we can use it in this
+
+229
+01:00:50,969 --> 01:01:00,373
+criminal law setting. So here is an example where you might think, well, 
+maybe it's not such a good idea. So think about Robin Hood, who took from
+
+230
+01:01:00,393 --> 01:01:10,283
+the rich and gave to the poor. That is a crime, and in terms of a 
+cost-benefit analysis, that is sort of... decreasing the value in
+
+231
+01:01:10,323 --> 01:01:18,785
+society because the rich needs to pay a lot of money to protect 
+themselves from Robin Hood, Robin Hood needs to hide in the woods. A lot
+
+232
+01:01:18,825 --> 01:01:26,666
+of costs here, even though whatever Robin Hood is stealing from the rich 
+is given to the poor, so the amount stolen is not the real cost of that
+
+233
+01:01:26,726 --> 01:01:37,428
+theft, but all of the other stuff like the rich not feeling safe about 
+their properties and not investing or things like that would be a social
+
+234
+01:01:37,468 --> 01:01:48,406
+cost. So in terms of the cost benefit analysis, we should make that a 
+crime, what Robinhood was doing. But what Robin Hood was doing was also
+
+235
+01:01:48,486 --> 01:01:57,969
+to take from the rich and give to the poor. So it increases equality in 
+society. So maybe we should allow those crimes because they
+
+236
+01:01:58,029 --> 01:02:09,973
+redistribute from the rich to the poor. So maybe cost-benefit analysis 
+is not a good tool in criminal settings. So you can argue like that. But
+
+237
+01:02:09,993 --> 01:02:19,612
+the counter-argument is that, well, maybe it's better to make that a 
+crime and then do the redistribution in a more efficient way through the
+
+238
+01:02:19,672 --> 01:02:29,657
+tax system. So we just put a tax on the rich and they transfer to the poor 
+instead of letting the poor steal from the rich because that Theft is
+
+239
+01:02:29,998 --> 01:02:41,504
+very socially costly, and taxation may be less so. So it's a more 
+efficient way of redistribution. So if you take that counterargument,
+
+240
+01:02:41,544 --> 01:02:50,168
+if you agree with that counterargument, then we can sort of say that, 
+well, actually we can use cost-benefit analysis in criminal law. And we
+
+241
+01:02:50,188 --> 01:03:00,445
+think about redistribution through the tax and benefit system. Okay, 
+so that is sort of the way you can argue for using cost-benefit analysis
+
+242
+01:03:00,705 --> 01:03:09,971
+here. Even though there are, in the criminal law setting, a lot of 
+distributional issues, many times the criminal is a poor person.
+
+243
+01:03:11,472 --> 01:03:11,672
+Right.
+
+244
+01:03:14,514 --> 01:03:25,634
+So, and of course, you might disagree with... what I just said, but this 
+is sort of like the justification for actually using cost-benefit
+
+245
+01:03:25,654 --> 01:03:26,034
+analysis.
+
+246
+01:03:29,155 --> 01:03:42,537
+Okay, so let's go to this question, what is the best way of deterring 
+crime? So think about the punishment, the fine can be 10, and the
+
+247
+01:03:42,577 --> 01:03:55,736
+probability of detection is one, which is you're always going to be 
+detected and you have to pay the fine of 10. the expected punishment is
+
+248
+01:03:55,756 --> 01:04:06,805
+going to be 10 in expectation. But there could be another type of way of 
+creating the same level of deterrence, which is to have probability of
+
+249
+01:04:06,825 --> 01:04:11,588
+detection is 50% and the punishment is 20. So 20 times 50% is also 10.
+
+250
+01:04:15,157 --> 01:04:27,482
+Or you could have just 10% chance of being detected and a 100 fine, which 
+also in expectation gives 10. So all of these four different ways of
+
+251
+01:04:27,722 --> 01:04:41,027
+fighting crimes, they give the same deterrence. So if the profit of 
+doing the crime is lower than 10, then you wouldn't do it. So these...
+
+252
+01:04:42,410 --> 01:04:47,338
+ways of fighting the crime is like equally effective in terms of 
+preventing crime.
+
+253
+01:04:51,324 --> 01:05:00,551
+But which one should we go for? Should we go for 10% 10-euro
+
+254
+01:05:00,731 --> 01:05:14,960
+fine and probably 100%, 20-euro fine with probably 50%, or so on? So talk 
+briefly to your neighbors before you answer and think about the
+
+255
+01:05:15,040 --> 01:05:17,662
+economics of this, the cost-benefit analysis.
+
+256
+01:05:36,605 --> 01:05:36,845
+Thank you.
+
+257
+01:06:07,280 --> 01:06:07,640
+Thank you.
+
+258
+01:06:33,954 --> 01:06:39,856
+Okay, so I'll give you one minute more to respond, and then I'm going to 
+show the answers.
+
+259
+01:07:03,941 --> 01:07:04,201
+Thank you.
+
+260
+01:07:29,675 --> 01:07:43,324
+All right. Interesting. So there is, so you went for the extremes, 
+either it is like 100% probability or the highest possible probability
+
+261
+01:07:43,344 --> 01:07:47,867
+of detection or the lowest possible. So can anyone try to defend any of 
+these options?
+
+262
+01:08:09,534 --> 01:08:17,701
+even if you cannot connect it to economic theory, what is the reason for 
+selecting this one or the reason for selecting this one?
+
+263
+01:08:37,177 --> 01:08:37,298
+Yes.
+
+264
+01:08:53,164 --> 01:09:06,420
+So you, well, okay. Good point. So the point here, well, the fine is, 
+quite small, so if the benefit of doing this crime is higher than 10,
+
+265
+01:09:07,320 --> 01:09:18,086
+you're going to do it and just take the fine. Perfect. But if you're risk 
+neutral, you're going to do, so if the benefit of doing the crime is 11
+
+266
+01:09:19,526 --> 01:09:32,102
+euros and you have a 10% chance of a 100 fine, that is an expectation 10 
+euros, you're going to do it also here. So if the criminal is risk
+
+267
+01:09:32,162 --> 01:09:32,562
+neutral,
+
+268
+01:09:36,325 --> 01:09:46,471
+the criminal is going to do a crime under this punishment regime, if and 
+only if he's going to do the crime here. So whether a crime happens or not
+
+269
+01:09:47,172 --> 01:09:55,357
+is independent on whether you choose this one, this one, this one, or 
+this one. And, of course, under the assumption of risk neutrality.
+
+270
+01:09:58,339 --> 01:10:03,299
+Okay. So, but anyone else who wants to attempt to defend one of these?
+
+271
+01:10:09,022 --> 01:10:13,845
+Or maybe we can just say that they're like equally well, we don't care, 
+they're just exactly the same.
+
+272
+01:10:17,027 --> 01:10:17,907
+But that's not the answer.
+
+273
+01:10:21,709 --> 01:10:29,782
+One of these is better in terms of cost benefit. gives more benefits at a 
+lower cost.
+
+274
+01:10:51,356 --> 01:10:58,860
+Of course, you have to assume something about what those costs and 
+benefits are. It's not a complete set of assumptions here.
+
+275
+01:11:09,745 --> 01:11:13,767
+Let me say, anyone, last chance? Yeah.
+
+276
+01:11:19,010 --> 01:11:19,210
+Is the...
+
+277
+01:11:36,321 --> 01:11:45,248
+So you think 10% is more expensive? Yes. In terms of which costs? Who are 
+paying this cost? Society, with the resources it costs to detect.
+
+278
+01:11:48,413 --> 01:11:53,114
+Okay, but why would 10% detecting... So think about
+
+279
+01:11:56,395 --> 01:12:06,998
+detecting people who don't pay their tickets in the metro system. 
+Having a 10% probability of detection means that you just go and check
+
+280
+01:12:07,038 --> 01:12:07,538
+every 10
+
+281
+01:12:10,579 --> 01:12:16,961
+trains. But here you have to check all of the trains, which to me seems 
+more costly.
+
+282
+01:12:28,559 --> 01:12:39,161
+But I think it's right to think about which one of these are more costly, 
+like 10% or 100%. But I think the answer is the opposite, that this one is
+
+283
+01:12:39,342 --> 01:12:49,644
+more expensive than this one. Because if you want to make the 
+probability of detection 100%, you need to check everyone. Everyone on
+
+284
+01:12:49,664 --> 01:12:53,905
+the metro, you need to check their tickets. Here you only need to check 
+every 10%.
+
+285
+01:12:58,723 --> 01:13:09,532
+Of course, if you check fewer on the metro, you need to have a higher fine 
+once you get detected. So you need to have a 100 euro fine instead of a 10
+
+286
+01:13:09,692 --> 01:13:10,272
+euro fine.
+
+287
+01:13:14,976 --> 01:13:17,558
+Anyone who have different perspectives?
+
+288
+01:13:21,682 --> 01:13:31,783
+So this is my answer, is that... According to the theory so far, it's 
+better to have a low probability of detection and a high fine than a low
+
+289
+01:13:31,863 --> 01:13:42,810
+fine and a high probability of detection because it saves resources in 
+society because having a very high detection rate requires a lot of
+
+290
+01:13:42,850 --> 01:13:46,532
+police costs and detection costs.
+
+291
+01:13:49,614 --> 01:14:02,066
+And the fine, well, the fine is really... it's higher here, but that's 
+not the cost, because, well, it's a cost for the criminal to pay this
+
+292
+01:14:02,106 --> 01:14:08,169
+fine, but the state will keep that 100 euro and can spend it on something, 
+right? Yeah.
+
+293
+01:14:21,220 --> 01:14:32,849
+Yeah, so okay, very good point. So the 90% here of the crimes you are going 
+undetected, how to think about them? So first, if really this is
+
+294
+01:14:32,909 --> 01:14:45,090
+sufficient to deter the crime, so the benefit of this crime is eight 
+euros, say, then there's not going to be any crime happening because say
+
+295
+01:14:45,110 --> 01:14:53,354
+the probability of that being detected on the metro is so high that no one 
+actually, like everyone pays their ticket because the 10% probability
+
+296
+01:14:53,374 --> 01:15:00,037
+of a 100 fine is sufficient for everyone to pay their ticket because the 
+ticket is only eight euros, right? So
+
+297
+01:15:02,818 --> 01:15:11,706
+this 10% probability detection rate doesn't mean that there's going to 
+be a lot of crimes happening that are not detected. necessarily. But of
+
+298
+01:15:11,746 --> 01:15:15,987
+course, there could be people who have a very high benefit of
+
+299
+01:15:18,988 --> 01:15:27,809
+not paying the ticket or something that won't be deterred. And in that 
+case, you will only detect 10% of them and the other one are going to
+
+300
+01:15:28,850 --> 01:15:40,232
+remain unpunished. Is that a problem? Well, you can think maybe it's a 
+problem because of inequality in a sense. It's kind of like some are able
+
+301
+01:15:40,252 --> 01:15:47,834
+to get away with it, others are not. So it kind of creates a little bit of 
+inequality between the criminals. So some are able to get away with it,
+
+302
+01:15:48,194 --> 01:15:59,917
+others are not. So in a sense, if we care about inequality, this is maybe 
+worse than this, because here we have full equality.
+
+303
+01:16:22,517 --> 01:16:36,547
+Okay. Okay. Let me try to translate this. So the idea was that if really 
+it's possible to do this 100% rate, it must be like... very cheap or
+
+304
+01:16:36,567 --> 01:16:48,033
+something. So the fact that you can actually do this means that it is 
+cheaper than here. Maybe I misunderstood, but so, well, so that this
+
+305
+01:16:48,433 --> 01:16:56,558
+says that something about, well, actually this crime is very easy to 
+detect or something. So, of course, if these crimes are not the same,
+
+306
+01:16:56,958 --> 01:17:07,764
+this one is much easier to detect. And, of course, we want to... we want to 
+have crimes that are easy to detect. But for a given crime with a given
+
+307
+01:17:09,006 --> 01:17:16,454
+cost of detecting it, it's natural that higher detection probability 
+is going to be more costly.
+
+308
+01:17:21,780 --> 01:17:22,561
+More comments?
+
+309
+01:17:36,103 --> 01:17:46,948
+Okay, this is what I said. Okay, so this is Gary Becker, famous economist 
+who was one of the founders of the field of law and economics. He had this
+
+310
+01:17:47,008 --> 01:17:57,734
+argument that, well, it's optimal to issue a very high fine at a very low 
+probability. That's the best way of fighting crime. Okay, so now let's
+
+311
+01:17:59,294 --> 01:18:08,548
+think about this. do you see any problems with that argument? So we just 
+argued that, well, this is the best way of fighting crimes. You should
+
+312
+01:18:08,668 --> 01:18:18,793
+have just extremely high fines, and a small probability detection is 
+much cheaper than to have a high detection probability. So can you see
+
+313
+01:18:18,853 --> 01:18:20,314
+any problems with that argument?
+
+314
+01:18:23,875 --> 01:18:28,698
+You can discuss with your neighbor if you want, and then when you have 
+something, you can raise your hand.
+
+315
+01:18:43,133 --> 01:18:43,573
+Thank you.
+
+316
+01:19:13,077 --> 01:19:13,558
+Thank you.
+
+317
+01:19:40,397 --> 01:19:40,777
+Thank you.
+
+318
+01:20:20,890 --> 01:20:28,936
+Okay, so I'm just going to wait until I see a hand, so just continue 
+discussing, but eventually I want to see someone raising their hand.
+
+319
+01:20:46,608 --> 01:20:47,229
+Yes, Alexander.
+
+320
+01:20:59,381 --> 01:21:12,320
+Okay, so let me translate that to English. So the point was that there's 
+not like a proportionality between the severity of the crime and the
+
+321
+01:21:12,360 --> 01:21:21,269
+punishment. If you have like a very small crime, not paying your ticket 
+on the metro and the fine is one million. It doesn't feel like
+
+322
+01:21:21,409 --> 01:21:24,592
+proportional in a sense. Yeah.
+
+323
+01:21:36,757 --> 01:21:41,882
+Yeah. So the punishment can be very severe. I
+
+324
+01:21:48,448 --> 01:22:00,478
+think it's a valid point. So we can think about this in terms of the 
+inequality perspective. So like... This is going to be extremely bad
+
+325
+01:22:00,538 --> 01:22:11,321
+for the few unlucky who are caught, who are going to suffer a lot. And 
+maybe there aren't ways of really compensating them through the tax
+
+326
+01:22:11,341 --> 01:22:15,882
+system. So maybe you should think about the inequality issue when you 
+have these extremely high fines.
+
+327
+01:22:18,705 --> 01:22:27,748
+But of course, if the fine is high enough, you never have to actually 
+impose it because people are going to behave and to pay their ticket in
+
+328
+01:22:27,788 --> 01:22:28,028
+the end.
+
+329
+01:22:31,569 --> 01:22:38,451
+But yeah, there is this idea in law that the fine should be proportional 
+to the crime somehow.
+
+330
+01:22:41,431 --> 01:22:52,194
+Why that is the case, we can probably, in the end, we can sort of have a law 
+in economics or an economic explanation of why that's the case but that
+
+331
+01:22:52,234 --> 01:22:59,340
+must that should be the case but we don't have that yet so one can argue 
+that well according to the law the punishment should be proportional
+
+332
+01:22:59,860 --> 01:23:09,028
+but we want to explain that using economic theory but it's correct that 
+the law typically has this idea that the punishment should be
+
+333
+01:23:09,068 --> 01:23:19,743
+proportional um Can anyone see any other problems with this argument? 
+Why we don't see that? So we don't see that in practice. We don't see,
+
+334
+01:23:20,504 --> 01:23:28,345
+like, extremely high fines for not paying the ticket on the metro and 
+very, very low probability of detection. Yep.
+
+335
+01:23:38,847 --> 01:23:38,947
+Yep.
+
+336
+01:23:47,640 --> 01:23:47,820
+Yeah.
+
+337
+01:23:52,423 --> 01:24:00,927
+Yeah, so, I mean, this, I think, is an argument that people aren't really 
+completely rational and risk-neutral. So there are a lot of, like,
+
+338
+01:24:01,127 --> 01:24:04,289
+there are theories in what's called behavioral economics where 
+people...
+
+339
+01:24:07,352 --> 01:24:14,878
+one has shown that people don't really care about that extremely small 
+probability. If there's an event that happens with an extremely small
+
+340
+01:24:14,918 --> 01:24:26,747
+probability, you kind of ignore that. And if there's an extremely small 
+probability of having to pay a 100 billion fine, you ignore that. So you
+
+341
+01:24:26,767 --> 01:24:34,253
+can say, well, even in expectation, you have to pay 10 in fine, you kind of 
+ignore these very small probabilities. I mean, that's one way of
+
+342
+01:24:34,313 --> 01:24:43,977
+rephrasing what you said. We are not going to cover those behavioral 
+economic theories in this course, but just that's my way of connecting
+
+343
+01:24:43,997 --> 01:24:44,618
+these to economics.
+
+344
+01:24:47,780 --> 01:24:51,203
+Other reasons why this is not going to be possible in practice.
+
+345
+01:25:01,151 --> 01:25:12,466
+You haven't mentioned my... the problem I'm going to talk about. So last 
+chance, anyone who wants to try? Okay,
+
+346
+01:25:13,146 --> 01:25:21,829
+so the problem I'm going to talk about is that, well, not everyone can 
+actually pay that fine. And if you can't pay that fine, I mean, there's a
+
+347
+01:25:21,889 --> 01:25:23,870
+limit to how high the fine can be. I
+
+348
+01:25:26,851 --> 01:25:36,303
+mean, you're not going to be able to pay it. A lot of people can't pay it. So 
+you can't have a very, very small probability of detection because
+
+349
+01:25:38,144 --> 01:25:46,110
+there's a limit to how high the fine can be. You cannot fine people more 
+than what they have or their future earnings or whatever.
+
+350
+01:25:49,052 --> 01:25:58,599
+Yeah. So most criminals won't be able to pay a very high fine. If you're 
+not able to pay the fine, typically you have to be sent to prison for
+
+351
+01:25:58,679 --> 01:26:11,655
+criminal offenses. And imprisonment is extremely costly. A fine is 
+very good because it doesn't have a social cost. So in terms of the
+
+352
+01:26:11,695 --> 01:26:19,517
+cost-benefit analysis, the cost is that the criminal has to pay the 
+fine, but the benefit is that the state gains this value and can use it to,
+
+353
+01:26:19,577 --> 01:26:31,717
+say, pay for schools or whatever. So paying a fine is not socially 
+costly, but imprisonment is extremely costly for society. So the cost
+
+354
+01:26:31,937 --> 01:26:42,562
+is, of course, the cost of maintaining prisons. In Norway, I think the 
+cost of having a person imprisoned for a year is one million Norwegians,
+
+355
+01:26:42,882 --> 01:26:56,387
+Norwegian kroner or something. It's extremely costly to maintain the 
+prisons. It's also costly for the criminal to be incapacitated. Of
+
+356
+01:26:56,447 --> 01:27:06,970
+course, that's the punishment. But the punishment here leads to a gain 
+for the state, but the punishment here doesn't lead to any benefit for
+
+357
+01:27:06,990 --> 01:27:14,274
+the state. Unless you have people like work in like prison work or 
+something like force people to work, which we don't do, there's no
+
+358
+01:27:14,314 --> 01:27:26,181
+benefit of people having people in prison. So imprisonment is 
+extremely costly and doesn't have any benefit. So we want to rely on
+
+359
+01:27:26,301 --> 01:27:28,102
+fines as much as possible,
+
+360
+01:27:30,812 --> 01:27:44,355
+So if you're thinking about this picture that we saw, okay, so there is a 
+100% detection probability, punishment is 1,000 fine, or a 10%
+
+361
+01:27:44,995 --> 01:27:50,376
+probability with a 100,000 fine. Maybe many people can't pay that, so 
+you have to put
+
+362
+01:27:53,717 --> 01:28:05,448
+them in prison instead to get that same deterrence. say 15 days of 
+prison, well, then this is going to be much more costly than having a 25%
+
+363
+01:28:05,788 --> 01:28:16,633
+detection rate. Even though this is more costly in terms of policing, 
+this is much more costly in terms of the punishment, if you actually have
+
+364
+01:28:16,653 --> 01:28:26,377
+to punish people. So likely, it's better to have a higher detection 
+probability so you can have a fine that people can actually pay.
+
+365
+01:28:36,507 --> 01:28:48,731
+Okay, so I already said this, so let me skip this. Well, actually, okay, 
+you already saw the answer, but it's not as easy because
+
+366
+01:28:51,571 --> 01:29:02,875
+maybe if this is really deterring people, if people aren't committing 
+this crime because of the probability of 10% of having to spend 15 days in
+
+367
+01:29:02,915 --> 01:29:12,213
+prison, if people aren't doing the crime, then you don't have to 
+actually carry out the punishment. So this seems extremely costly, but
+
+368
+01:29:12,453 --> 01:29:22,836
+if you actually are able to deter everyone and no one is committing the 
+crime anymore, you don't have to do that. So it could still be optimal to
+
+369
+01:29:22,876 --> 01:29:32,819
+have a low detection probability and threaten with imprisonment, but 
+if that's sufficient to make sure that no one actually commits that
+
+370
+01:29:32,839 --> 01:29:35,719
+crime and you don't have to carry out that very costly punishment.
+
+371
+01:29:40,417 --> 01:29:50,124
+which is why it's not possible to tell what is optimal here. It depends on 
+whether you're actually able to deter a substantial number of people or
+
+372
+01:29:50,164 --> 01:29:54,447
+not, or whether you actually have to carry out this punishment.
+
+373
+01:29:58,789 --> 01:29:59,030
+Okay.
+
+374
+01:30:02,632 --> 01:30:15,554
+So what if fines are not possible at all? So think of... a crime that has a 
+lot of benefits for the criminal. You cannot devise a fine that is high
+
+375
+01:30:15,594 --> 01:30:28,981
+enough for that criminal to be deterred. You have to rely on 
+imprisonment. What is the optimal years in prison for this crime? Well,
+
+376
+01:30:29,241 --> 01:30:40,382
+we can do the same discussion, should you have a one-year imprisonment 
+and a high probability of detection, or a 10-year imprisonment but a low
+
+377
+01:30:40,422 --> 01:30:49,065
+probability of detection. And it could be the case that all of these, so 
+let's assume that all of these strategies, they give the same level of
+
+378
+01:30:49,105 --> 01:31:03,707
+deterrence, so the same people are going to commit crime under each of 
+these rules. The social cost per day of prison is one thousand euros,
+
+379
+01:31:06,628 --> 01:31:19,174
+what is the best way of doing this in this case? So try to answer this 
+question and feel free to discuss with your neighbors before you answer
+
+380
+01:31:19,194 --> 01:31:19,234
+it.
+
+381
+01:32:19,284 --> 01:32:19,725
+Thank you.
+
+382
+01:32:46,098 --> 01:32:46,938
+Thank you.
+
+383
+01:33:14,980 --> 01:33:19,722
+Okay, so I'm going to give you one minute to respond, and then I'm going to 
+show your answer.
+
+384
+01:34:00,926 --> 01:34:04,569
+Okay, so 10 seconds left if you want to submit your response.
+
+385
+01:34:18,271 --> 01:34:20,652
+Okay, safe bet to say not possible to tell.
+
+386
+01:34:25,453 --> 01:34:26,234
+So let me...
+
+387
+01:34:29,618 --> 01:34:40,786
+tell you my first take. So, well, 10 years of prison, it sounds much 
+costlier than one year of prison, right? Because each year of
+
+388
+01:34:41,026 --> 01:34:52,949
+imprisonment is very costly. So it seems like 10 years of prison is going 
+to be much costlier for society. But remember, this is only 10%
+
+389
+01:34:52,989 --> 01:35:05,604
+detection rate. So only 10% of the criminals are going to be in prison. So 
+if you count the total number of person prison years, this is going to be
+
+390
+01:35:05,644 --> 01:35:16,211
+the same. Because here, say there are 10 criminals, they will each serve 
+one year prison here, so this will be 10 years in total. Here, there's
+
+391
+01:35:16,251 --> 01:35:27,018
+only one of them, but one of them will serve that is caught, but that 
+person is going to be 10 years in prison. So this is 10 years in total as the
+
+392
+01:35:27,059 --> 01:35:30,721
+prison cost for both of these. Alexander? No.
+
+393
+01:35:35,310 --> 01:35:38,473
+Yeah, so definitely,
+
+394
+01:35:38,954 --> 01:35:45,980
+yeah. So this is like 100%, 50%, 25%, and 10%. But I should have added that 
+here maybe so it was clear.
+
+395
+01:35:49,324 --> 01:35:53,408
+So in terms of the actual punishment cost, this is the same.
+
+396
+01:35:56,207 --> 01:36:04,869
+And then we have to think about the policing cost, and 10% probability of 
+detection is cheaper than 100% probability of detection. So again, we
+
+397
+01:36:04,889 --> 01:36:17,672
+have the Gary Becker result that a low probability of detection is 
+better, is cheaper for society, and then have high prison sentences.
+
+398
+01:36:25,934 --> 01:36:26,014
+Yep.
+
+399
+01:36:36,485 --> 01:36:46,870
+The point of doing this having imprisonment is the deterrence effect, 
+that you are not doing this crime. And we hope that actually we don't have
+
+400
+01:36:46,890 --> 01:36:54,174
+to carry out the punishment at all, but maybe for some criminals they are 
+not deterred and we have to actually carry out the punishment, and then
+
+401
+01:36:54,194 --> 01:36:55,615
+we have to think about the punishment cost.
+
+402
+01:36:58,917 --> 01:37:06,782
+So you could say, well, actually, we never have to actually put people in 
+prison because people are not going to commit the crime. Then it doesn't
+
+403
+01:37:06,822 --> 01:37:14,864
+matter what you do. here, or it does matter because it matters in terms of 
+policing cost, but we don't have to think about the punishment cost.
+
+404
+01:37:19,487 --> 01:37:26,472
+Okay, so this is Gary Becker again making his argument, same argument 
+for fines can be applied for prison sentences.
+
+405
+01:37:31,146 --> 01:37:40,570
+So can you see a problem with this argument for imprisonment? So I'm not 
+going to give you that much time for this, because I want to finish this
+
+406
+01:37:42,091 --> 01:37:43,771
+slide deck today. But
+
+407
+01:37:47,553 --> 01:37:58,658
+I'll give you some time, like one minute to talk. And then I hope there is 
+at least one hand. If not, I'm going to tell you what is the problem with
+
+408
+01:37:58,678 --> 01:37:59,158
+this argument.
+
+409
+01:38:16,847 --> 01:38:17,487
+Thank you.
+
+410
+01:38:52,244 --> 01:39:05,247
+Okay, so anyone wants to try to guess what I have in mind, or maybe you have 
+other ideas, that means what is the problem with this argument? And
+
+411
+01:39:05,468 --> 01:39:11,649
+while we don't see this happen in practice, we don't have very large 
+imprisonments for all kinds of crimes.
+
+412
+01:39:14,687 --> 01:39:21,834
+And we don't have very small detection. I mean, who knows what a 
+detection rate is, but what we don't see at least is to have very large
+
+413
+01:39:22,415 --> 01:39:30,063
+prison sentences for all kinds of crime. We have this proportionality 
+principle where the punishment is proportional to the crime.
+
+414
+01:39:33,866 --> 01:39:38,091
+Okay, so let me tell you the problem. The problem is this.
+
+415
+01:39:41,298 --> 01:39:52,488
+So assume there's life imprisonment for robbing a bank. This guy has 
+just robbed the bank. The policeman is chasing. The criminal can escape
+
+416
+01:39:52,568 --> 01:40:05,900
+by killing the policeman. Would the criminal do that? Yes, because 
+there is no additional punishment. There's already life imprisonment
+
+417
+01:40:06,040 --> 01:40:16,683
+for this. So actually killing someone on top of that doesn't add to the 
+punishment. So the problem with having very large fines or large
+
+418
+01:40:16,723 --> 01:40:27,709
+imprisonment for small crimes is that if you fear you're getting 
+caught, then you have incentives to do all sorts of crime to avoid
+
+419
+01:40:27,729 --> 01:40:35,068
+getting caught. Or similarly, if you have engaged in one crime, maybe 
+you know you're going to be detected, you're going to... to engage in
+
+420
+01:40:35,108 --> 01:40:43,231
+more crimes because the additional punishment of engaging in more 
+crime doesn't really matter because you're going to get life
+
+421
+01:40:43,271 --> 01:40:53,355
+imprisonment in the end. So there is a cap. In Norway, it's 21 years. Of 
+course, in other countries, it could be life imprisonment for the rest
+
+422
+01:40:53,375 --> 01:41:05,639
+of your life, but there's a cap there. we cannot have large imprisonment 
+sentences for all kinds of crimes because then you can get situations
+
+423
+01:41:06,179 --> 01:41:17,262
+like this. So in the end, we need to have some moderate detection 
+probabilities. So this argument of Gary Becker doesn't really apply in
+
+424
+01:41:17,302 --> 01:41:26,184
+practice. We need to have a sufficient detection probability, and we 
+need to invest in policing. And just having very large punishment won't
+
+425
+01:41:26,224 --> 01:41:37,929
+work. So I gave you this Gary Becker argument for why we might want to have 
+small probability detection and high punishment, but then I gave you
+
+426
+01:41:37,949 --> 01:41:47,581
+the counter argument. So this counter argument implies that we need to 
+invest sufficiently in the probability of detection.
+
+427
+01:41:53,451 --> 01:42:03,934
+Okay, so back to Wirecard. Should we spend more efforts in detecting 
+fraud would be one question. Should we increase the detection rate?
+
+428
+01:42:10,477 --> 01:42:15,418
+Let me just check how much I have left of this slide deck so I can see if I can 
+finish.
+
+429
+01:42:20,880 --> 01:42:20,960
+Yep.
+
+430
+01:42:26,687 --> 01:42:34,630
+So we don't have time to talk about this, but you can think about which 
+factors determine whether prosecutors or police should spend more
+
+431
+01:42:34,670 --> 01:42:45,935
+time detecting fraud. And one thing to think about is whether we're 
+reaching this limit of the punishments are getting too high, so the
+
+432
+01:42:45,975 --> 01:43:00,612
+fines maybe are so high that the criminals cannot pay them. maybe we want 
+to increase the detection rate to be able to have fines instead of
+
+433
+01:43:00,692 --> 01:43:11,196
+imprisonment for fraud. Or maybe even if we accept that we need to have 
+imprisonment for fraud because fines are not going to be sufficient, we
+
+434
+01:43:11,216 --> 01:43:12,037
+need to think about...
+
+435
+01:43:15,315 --> 01:43:24,617
+whether this imprisonment sentence needs to be very high to deter fraud 
+and whether that creates a problem for, say, the CEO is going to commit a
+
+436
+01:43:24,657 --> 01:43:38,859
+lot of crimes to cover up the fraud. So these are kind of factors to think 
+about when deciding whether to increase the effort in detecting crime
+
+437
+01:43:39,320 --> 01:43:41,440
+compared to just increasing the punishment.
+
+438
+01:43:48,426 --> 01:43:55,135
+Okay, so if this CO is able to pay huge fines, then it's OK with a small 
+probability detection.
+
+439
+01:43:57,839 --> 01:44:03,807
+But this is unlikely to be true, so you likely want to have a decent 
+detection probability.
+
+440
+01:44:06,932 --> 01:44:20,221
+Okay, so next lecture, we're going to talk about other ways of 
+preventing fraud, like tort law, the investors can sue the CEO, and what
+
+441
+01:44:20,381 --> 01:44:31,526
+I call non-legal punishment, which is basically things like 
+reputation and all. punishment and social sanctions. So let's talk
+
+442
+01:44:31,546 --> 01:44:40,012
+about that next week. And I think by now you should have all you need for 
+the first assignment, so you can start the first assignment. I've given
+
+443
+01:44:40,032 --> 01:44:44,455
+you the whole theory that you need for the assignment. Okay, so see you 
+next week.
+

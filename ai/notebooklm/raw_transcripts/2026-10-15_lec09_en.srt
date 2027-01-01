@@ -1,0 +1,1962 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:02:00,115 --> 00:02:11,739
+So welcome to lecture. We're going to finish talking about efficient 
+contracts very quickly. Then we're going to discuss a little bit the
+
+3
+00:02:12,600 --> 00:02:22,964
+second assignment that I hope you all have started on. I'm not going to 
+give you the answers, but I'm going to give you some hints and comments on
+
+4
+00:02:23,524 --> 00:02:26,205
+your ideas to make sure you're on the right track.
+
+5
+00:02:31,145 --> 00:02:32,785
+We're almost at the end here.
+
+6
+00:02:36,786 --> 00:02:41,227
+Just to remind you, we've been talking about
+
+7
+00:02:48,468 --> 00:02:53,750
+different clauses in the contract, what is a good clause versus not.
+
+8
+00:02:57,866 --> 00:03:09,489
+We've been talking about the repair clauses, who is going to be liable 
+for repairs. We have talked about who is going to pay for delays and how
+
+9
+00:03:09,789 --> 00:03:10,949
+much should you pay.
+
+10
+00:03:14,110 --> 00:03:27,232
+Then we have talked about this tunnel construction case. where we 
+introduced this second aspect of what is a good clause in a contract,
+
+11
+00:03:27,713 --> 00:03:38,518
+which is the asymmetric information idea. So sometimes you include a 
+clause in a contract to deal with asymmetric information, not just to
+
+12
+00:03:38,598 --> 00:03:41,500
+increase the total pie created by the contract.
+
+13
+00:03:46,976 --> 00:03:57,264
+And what we started talking about last week was the question about, 
+well, how should judges ideally interpret contracts when the
+
+14
+00:03:57,304 --> 00:04:05,710
+contracts are contradictory? Maybe there are contradictory clauses 
+in the contract. There are some ambiguities. The contract doesn't
+
+15
+00:04:05,750 --> 00:04:06,651
+mention certain things.
+
+16
+00:04:09,953 --> 00:04:23,407
+And then we talked about this specific gap in this contract that led to a 
+big lawsuit about whether the construction company was going to be paid
+
+17
+00:04:23,467 --> 00:04:31,415
+for the stones that they transported to the crushing site but then used 
+again in the construction.
+
+18
+00:04:33,914 --> 00:04:42,638
+the contract said they were going to be paid for transporting the stones 
+to this crushing site, but it didn't say if that included also the stones
+
+19
+00:04:42,678 --> 00:04:44,699
+that they used themselves in the construction.
+
+20
+00:04:52,623 --> 00:05:10,690
+My argument is it's a bad idea to make them pay for this. to make the state 
+pay for those trips because the construction of the road is controlled
+
+21
+00:05:10,810 --> 00:05:21,416
+by the construction company. So they can sort of manage those costs and 
+they would choose this crushing site only if it's efficient.
+
+22
+00:05:24,785 --> 00:05:35,949
+And if they are paid to actually use that particular crushing site, they 
+might do it even though it's not an efficient solution. So the idea was,
+
+23
+00:05:35,989 --> 00:05:46,772
+well, what if there's a crushing site here they could have used instead? 
+Then the fact that they get paid for transporting the stones all the way
+
+24
+00:05:46,832 --> 00:05:52,794
+here and all the way back distorts their incentives to do something that 
+is not efficient. Yes? Why is the crushing site
+
+25
+00:05:59,696 --> 00:06:11,785
+Oh, yeah, because to not give you the idea. I mean, this is, of course, I'm 
+not sure if this was true or this could be possible, but this is sort of my
+
+26
+00:06:11,845 --> 00:06:19,671
+argument that, well, it could have been the case that they could have 
+crushed the stones somewhere closer to that, and it would have been
+
+27
+00:06:19,711 --> 00:06:30,427
+cheaper. But of course, you could think of another argument why this 
+might be inefficient. But of course, if I had already given you that
+
+28
+00:06:30,467 --> 00:06:36,668
+there is a crushing site B, then it would have been easier for you
+
+29
+00:06:37,608 --> 00:06:38,428
+to see the argument.
+
+30
+00:06:45,769 --> 00:06:56,203
+Okay, so the argument here is that the efficient rule it's likely that 
+the construction company is going to pay for the transportation of
+
+31
+00:06:56,283 --> 00:07:05,827
+whatever stones they use again in the construction to not distort their 
+incentives to do something that is inefficient. They control the
+
+32
+00:07:05,867 --> 00:07:14,151
+crushing. They are what's called the least cost avoider. They can 
+control this cost, so they should pay for all the costs involved in the
+
+33
+00:07:14,171 --> 00:07:27,454
+crushing of these stones that are used inside the project. why they got 
+paid for transporting the stones to this crushing site as a specific
+
+34
+00:07:29,075 --> 00:07:32,478
+clause in the contract at all. I'm not sure, but maybe there was some good 
+reason.
+
+35
+00:07:42,446 --> 00:07:52,931
+Okay, so this argument is, well, if they had written the contract with 
+efficiency in mind, increasing the total pie, they would have written
+
+36
+00:07:52,951 --> 00:08:00,053
+this in. Does that mean that the judge should interpret it that way? 
+That's the next step in the argument.
+
+37
+00:08:03,154 --> 00:08:15,078
+And my argument for that is that, well, if everyone expects the judge to 
+have a reasonable interpretation of the contract, the interpretation
+
+38
+00:08:15,098 --> 00:08:19,199
+of the contract that would minimize the total cost of the project, then
+
+39
+00:08:21,842 --> 00:08:31,309
+how they would realize that, and they would realize that the judge is not 
+going to agree with their interpretation of the contract, and they
+
+40
+00:08:31,329 --> 00:08:33,991
+would have chosen construction site B in the first place.
+
+41
+00:08:37,794 --> 00:08:46,701
+So for economic efficiency, it would be good if judges interpret gaps 
+and contradictions in contracts according to what would have been the
+
+42
+00:08:46,741 --> 00:08:55,474
+efficient contract. because that would give the parties incentives to 
+behave in a more efficient way
+
+43
+00:08:58,615 --> 00:09:03,215
+if they realize how the judge is likely going to make those decisions.
+
+44
+00:09:06,156 --> 00:09:14,517
+So this is the case for using economic theory in interpreting contracts 
+when there are gaps or inconsistencies in the contract. Of course, if
+
+45
+00:09:14,557 --> 00:09:16,678
+judges do that in practice, I'm not sure.
+
+46
+00:09:20,898 --> 00:09:33,842
+but hopefully in many instances, the judge will think about the real 
+consequences of those decisions for the incentives of the parties
+
+47
+00:09:34,002 --> 00:09:41,904
+involved and not make an interpretation of the contract that wouldn't 
+make sense in terms of economic efficiency.
+
+48
+00:09:46,245 --> 00:09:55,691
+All right, any questions about this part? Of course, none of you are 
+going to be judges, I assume, because very few end up becoming judges,
+
+49
+00:09:55,771 --> 00:09:57,292
+but you may be
+
+50
+00:10:00,495 --> 00:10:08,183
+thinking about what is a reasonable interpretation of a contract is 
+something that is useful still, and maybe this can aid you in that.
+
+51
+00:10:13,047 --> 00:10:26,110
+All right, so here is... And a question for you. This is to test whether we 
+have understood some of the things we have talked about when we talk
+
+52
+00:10:26,150 --> 00:10:37,472
+about efficient contracts. So which of these risks should HADA be 
+liable for? And here you can select more than one. So select those you
+
+53
+00:10:37,533 --> 00:10:45,079
+think that HADER should be liable for and not those you think that the 
+state should be liable for. Discuss this with your neighbors.
+
+54
+00:10:48,221 --> 00:11:00,011
+Some of these are not very obvious. So think about it before you answer 
+and discuss with your neighbors. Thank
+
+55
+00:11:00,271 --> 00:11:01,892
+you.
+
+56
+00:11:52,017 --> 00:11:52,837
+Thank you.
+
+57
+00:12:21,924 --> 00:12:22,446
+Thank you.
+
+58
+00:12:54,167 --> 00:13:01,273
+All right, so let me start commenting on this. So there's a strong 
+agreement for B, environmental fines.
+
+59
+00:13:04,416 --> 00:13:14,298
+I'm not going to ask you for a reason. seems obvious to you, and the reason 
+is if they're not responsible for environmental fines, then they won't
+
+60
+00:13:15,018 --> 00:13:26,401
+behave in a way that is sort of good towards the environment. They might 
+sort of dump things into MIOSA that is environmentally dangerous, and
+
+61
+00:13:26,421 --> 00:13:34,402
+the state will have to pay for the fines so they can save on the 
+construction by doing something that is bad for the environment if
+
+62
+00:13:34,422 --> 00:13:36,623
+they're not liable for this.
+
+63
+00:13:40,929 --> 00:13:42,189
+And this you can put that
+
+64
+00:13:47,911 --> 00:13:59,334
+in the framework of sort of reducing the total pie if you include these 
+environmental costs as sort of the cost benefit of the project.
+
+65
+00:14:05,413 --> 00:14:17,661
+if you don't give HADA the liability of paying these fines, they would 
+maybe save on the cost of construction, but the increase in the cost due
+
+66
+00:14:17,681 --> 00:14:23,625
+to environmental damage will be higher, so the total value of the 
+project is going to go down.
+
+67
+00:14:27,608 --> 00:14:35,869
+And, of course, the state doesn't like these environmental damages. so 
+they would be willing to pay less for the project, and it would be a bad
+
+68
+00:14:35,929 --> 00:14:39,530
+idea for Harit to say that they won't be able to take on those fines.
+
+69
+00:14:44,452 --> 00:14:55,417
+The other ones are more interesting, so let's start with bad weather. 
+Any arguments on either side for bad weather? Yes.
+
+70
+00:15:01,182 --> 00:15:14,057
+Yeah, let's say heavy raining, just to make it clear. Might make it hard 
+to construct a road if there's very heavy raining and a lot of water
+
+71
+00:15:14,217 --> 00:15:18,843
+floating around. Yep.
+
+72
+00:15:36,698 --> 00:15:48,062
+Yeah, definitely. So that applies to any of these points, that if you 
+give higher-digit liability, they will have to be compensated by a
+
+73
+00:15:48,082 --> 00:15:59,870
+higher price. The big question is, will they be compensated 
+sufficiently or not? Right. is it likely that the state is going to be
+
+74
+00:15:59,890 --> 00:16:04,671
+willing to compensate them sufficiently so they can take on that risk or 
+not?
+
+75
+00:16:14,115 --> 00:16:14,535
+More thoughts?
+
+76
+00:16:28,449 --> 00:16:40,315
+So we here have to think about what is increasing the total pie. Because 
+if giving HADA, the liability here, is increasing the total value of the
+
+77
+00:16:40,816 --> 00:16:50,661
+project, then the state is going to be willing to compensate, and more 
+than compensate for that. Because what the state gets back is more,
+
+78
+00:16:50,801 --> 00:16:58,165
+because the pie increases. So the question is, does the pie increase or 
+decrease if HADA takes on this liability?
+
+79
+00:17:11,348 --> 00:17:19,953
+Or you can also argue that it doesn't matter. It won't change the pie at 
+all, if you like.
+
+80
+00:17:22,934 --> 00:17:28,558
+That might feel like the natural answer because no one can control the 
+weather, not even the state.
+
+81
+00:17:32,635 --> 00:17:41,602
+For environmental fines, this is something that clearly HADEC can 
+control because they are in charge of how environmentally damaging the
+
+82
+00:17:42,082 --> 00:17:47,326
+construction is. For bad weather, this is something that HADEC cannot 
+control.
+
+83
+00:17:52,329 --> 00:18:00,275
+So maybe my preliminary answer is that, well, it doesn't matter who 
+takes it. But anyone disagreeing with that?
+
+84
+00:18:09,584 --> 00:18:18,243
+I disagree with that, by the way. There's an argument here, either in 
+favor of Hara taking the liability or the state.
+
+85
+00:18:35,835 --> 00:18:45,121
+So think about what this means. So it's not just bad weather that you have 
+to pay some fixed amount, but the idea here would be that if the
+
+86
+00:18:45,161 --> 00:18:57,568
+construction costs more or is delayed because of bad weather, then HUD 
+is going to pay for that. So think about the delay case, for instance. If
+
+87
+00:18:57,608 --> 00:19:05,453
+there's a delay because there was bad weather, HUD should pay for the 
+consequences of that delay.
+
+88
+00:19:18,637 --> 00:19:22,438
+Or for the additional costs that
+
+89
+00:19:26,099 --> 00:19:27,240
+this bad weather is causing.
+
+90
+00:19:31,561 --> 00:19:32,401
+Okay, last chance. So...
+
+91
+00:19:43,001 --> 00:19:54,467
+Okay, I'm going to give you my answer. So my argument is that it's good 
+that HAT is liable for the costs due to bad weather. Let me see if I can show
+
+92
+00:19:54,487 --> 00:20:02,230
+you the example. No, okay, let me explain it. So say, think about heavy 
+rainfall.
+
+93
+00:20:04,912 --> 00:20:17,098
+This could mean that there's a delay in the construction because of the 
+water is flooding all over. But there are things that HADI can do to avoid
+
+94
+00:20:17,578 --> 00:20:29,423
+that. So they can build like drainage and different ways to get the water 
+flowing away from the construction site. So if they are liable for
+
+95
+00:20:29,703 --> 00:20:40,843
+delays due to bad weather, they have incentives to dig those drainage 
+systems to make sure it's not delayed due to the bad weather. So they
+
+96
+00:20:40,863 --> 00:20:51,590
+cannot control the bad weather, but they can control the consequences 
+of bad weather. So it makes sense that they are liable for the
+
+97
+00:20:51,610 --> 00:21:04,459
+consequences of bad weather so they can control this cost and make sure 
+that even though the weather is very bad, they are able to deal with that
+
+98
+00:21:04,519 --> 00:21:12,963
+in a cost-effective way. But if they know the state is going to pay for 
+those, so they're not going to pay penalties for delay if there is bad
+
+99
+00:21:13,003 --> 00:21:21,348
+weather, maybe they just won't dig those drainage systems and the water 
+is going to be floating all around. And they say like, okay, there were 50
+
+100
+00:21:21,688 --> 00:21:28,832
+days where the water was like, made it impossible to continue the 
+project. So we're not going to be liable for those 50 days.
+
+101
+00:21:33,835 --> 00:21:48,021
+Any comments or disagreements or different perspectives? Yes. Yeah. 
+What if the bad weather never comes? Isn't it waste that goes? OK, very
+
+102
+00:21:48,061 --> 00:21:55,426
+good. So if the bad weather doesn't come, then maybe it was a waste of 
+resources to dig those drainage systems.
+
+103
+00:21:58,705 --> 00:22:10,595
+The point is that, or my defense is, well, if they have to pay this cost, 
+they're only going to do that if they expect the rain to come or if they
+
+104
+00:22:10,675 --> 00:22:23,486
+expect... They won't do it no matter what. They're going to do it if the 
+cost of digging those drainage systems is lower than the cost of getting
+
+105
+00:22:23,506 --> 00:22:32,530
+the delay due to the... So they're going to do that. Maybe they're going 
+to follow the weather forecast and see if there's likely to be heavy
+
+106
+00:22:32,570 --> 00:22:36,113
+rainfall, and then they're going to dig it when they see that.
+
+107
+00:22:39,296 --> 00:22:47,063
+If they pay the cost, they're going to do it in an efficient way to make 
+sure it's not wasted. In the end, it might be wasted because the weather
+
+108
+00:22:47,123 --> 00:22:51,987
+is unpredictable, but there's no way of getting around that.
+
+109
+00:22:55,828 --> 00:22:56,588
+More comments?
+
+110
+00:23:01,930 --> 00:23:18,575
+Okay, so now we have, I've trained you a bit on this, so maybe you can 
+answer A. Or give me some ideas on A. So A is also kind of something that
+
+111
+00:23:18,815 --> 00:23:25,696
+none of them can control, in a sense. I mean, the number of people 
+traveling or who wants to travel
+
+112
+00:23:30,220 --> 00:23:39,567
+in this stretch is something that is hard to control for any of them. But 
+is there an argument for Haida being liable or an argument for the state
+
+113
+00:23:39,587 --> 00:23:40,488
+being liable for that? Yes.
+
+114
+00:24:01,749 --> 00:24:01,949
+Yes.
+
+115
+00:24:25,930 --> 00:24:40,164
+Excellent. So I'm not sure if you're in favor of HADA being liable or not. 
+But the first thing you said is sort of in favor of making HADA liable
+
+116
+00:24:40,204 --> 00:24:51,371
+because they will make adjustments like that to work when there is less 
+traffic. So if there's a longer queue, if they get sort of a penalty for
+
+117
+00:24:51,651 --> 00:25:04,278
+the length of the queue that they cause, they would adjust the 
+construction in a way that reduces the queue. if that is like working by
+
+118
+00:25:04,338 --> 00:25:06,079
+night or maybe
+
+119
+00:25:09,221 --> 00:25:21,427
+making sure that the traffic flows while they're working or like 
+something like that. So they can sort of control some of these costs in
+
+120
+00:25:21,467 --> 00:25:30,512
+that way. Of course, that's going to be more expensive for them to make 
+those adjustments. So they will have to be compensated for it. And the
+
+121
+00:25:30,532 --> 00:25:39,271
+big question is, again, if... making them liable is going to increase 
+the total value of the contract, the total value construction, sort of
+
+122
+00:25:39,331 --> 00:25:46,660
+the value of the road minus the cost of the congestion. And you can make an 
+argument for that.
+
+123
+00:25:50,364 --> 00:26:05,731
+Because it gives... had incentives to actually adjust the 
+construction to avoid the cost of traffic, then maybe it makes sense
+
+124
+00:26:05,751 --> 00:26:13,060
+that they're sort of liable for the line of cars that they cost or 
+something. More thoughts?
+
+125
+00:26:21,748 --> 00:26:27,712
+You can also make a case for the state being liable for this.
+
+126
+00:26:40,280 --> 00:26:54,286
+So my argument for maybe making the state liable is that the state can 
+sort of maintain alternative routes or some some ways for the cars to to
+
+127
+00:26:54,326 --> 00:27:04,492
+go that's sort of like going around the construction site and maybe 
+using the roads the other roads of the state or something like that so uh
+
+128
+00:27:05,793 --> 00:27:10,377
+If the state is in charge of the rerouting of the traffic, it makes sense 
+that
+
+129
+00:27:13,099 --> 00:27:26,107
+they get the strongest incentives to actually do that rerouting in an 
+efficient way and not get compensated. From here, they're just... When
+
+130
+00:27:26,127 --> 00:27:35,850
+there's more queues, then they get more compensation. They will have 
+incentives to sort of like not make this rerouting, in a sense. Yep?
+
+131
+00:27:45,012 --> 00:27:45,432
+Measure...
+
+132
+00:27:54,395 --> 00:27:58,917
+Yeah. For this particular question? Yeah.
+
+133
+00:28:01,540 --> 00:28:05,623
+Yeah, it's a good question. And maybe the right answer is that
+
+134
+00:28:08,805 --> 00:28:17,829
+depending on the cause of this increased traffic, one of them should pay 
+and the other should not. So if the cause of the increased traffic jam is
+
+135
+00:28:17,869 --> 00:28:25,935
+because of the construction being done in an inefficient way, it makes 
+sense for the construction company to do it. If the cause is that the
+
+136
+00:28:25,975 --> 00:28:38,999
+state didn't maintain the alternative route, then it's better that the 
+state is paying for it. So probably the optimal clause in here is, will be
+
+137
+00:28:39,019 --> 00:28:48,883
+something like, well, it depends on who is creating the traffic jam. I 
+mean, exactly how to set that up is not clear to me. And of course, the more
+
+138
+00:28:48,923 --> 00:28:58,186
+complicated clause you put, the more likely there is to be a dispute or 
+different possible readings. And it's hard to argue, hard to know if
+
+139
+00:28:58,226 --> 00:29:01,647
+this particular traffic jam was caused by one side or the other side.
+
+140
+00:29:08,457 --> 00:29:17,282
+But if you were to choose one of the clauses, either had is liable for all 
+the increased traffic versus the state is liable for all the increased
+
+141
+00:29:17,322 --> 00:29:18,642
+traffic or all the traffic jumps,
+
+142
+00:29:23,445 --> 00:29:35,672
+you can sort of set it up you can sort of assume that there's a different 
+cost for the two parties to reduce the traffic, and then whoever has the
+
+143
+00:29:36,253 --> 00:29:44,921
+lowest cost of reducing the traffic should have the liability, in a 
+sense. So that's the least cost avoider principle. So the one who can
+
+144
+00:29:44,981 --> 00:29:49,045
+control this at the lowest cost should have the liability. Okay.
+
+145
+00:29:53,299 --> 00:29:59,706
+And then you should argue that, well, that is increasing the total 
+benefit of the contract.
+
+146
+00:30:06,093 --> 00:30:11,058
+Okay. The last one, regulatory changes. Anyone who wants to comment on 
+that?
+
+147
+00:30:29,681 --> 00:30:38,642
+Great. So they should adopt to their regulatory changes. If they don't, 
+they should be liable.
+
+148
+00:30:42,203 --> 00:30:43,083
+But what about if they...
+
+149
+00:30:45,996 --> 00:30:57,160
+They comply, but complying is now just much more costly. Should they pay 
+for that extra cost of complying with the new regulation or not? That's a
+
+150
+00:30:57,200 --> 00:31:08,824
+different question. Yeah. I think on the other side, does the state make 
+the changes? Great. Very good. So the state is making those changes, and
+
+151
+00:31:09,764 --> 00:31:20,069
+if suddenly... after signing the contract, they will say, well, now the 
+rules have changed, the environmental rules are not much stricter, and
+
+152
+00:31:20,089 --> 00:31:26,935
+they sort of have to pay those extra costs. That's something that they 
+didn't sign up to, in a sense. Yeah. It's kind of the same, but that would
+
+153
+00:31:26,955 --> 00:31:32,139
+mean that the state changes the conditions of the contract that they 
+have already agreed on. Yeah. And it wouldn't compare
+
+154
+00:31:35,182 --> 00:31:37,124
+more to, like,
+
+155
+00:31:39,082 --> 00:31:39,302
+be
+
+156
+00:31:44,044 --> 00:31:52,488
+liable for those changes after the contract has been signed. Yeah. Very 
+good. So it's the same point. And the point here is that the state can sort
+
+157
+00:31:52,508 --> 00:32:06,034
+of control this or can... I mean, it's... If the state was, like, had 
+really bad... If the state was only interested in sort of squeezing the
+
+158
+00:32:06,074 --> 00:32:15,669
+construction company, they could sort of fool them into a trap and then 
+just like we change the regulations and then, well, the contract stays
+
+159
+00:32:15,689 --> 00:32:25,696
+the same, but you have to comply with the regulations, of course, so it's 
+much more expensive to comply with. And that would be a problem also for
+
+160
+00:32:25,716 --> 00:32:34,603
+the state because then the state would have a hard time finding someone 
+who is willing to sign this contract because they would be worried about
+
+161
+00:32:34,623 --> 00:32:37,045
+the state doing this.
+
+162
+00:32:41,152 --> 00:32:42,573
+Very good. More thoughts?
+
+163
+00:32:45,294 --> 00:32:56,060
+It would kind of remove the whole point of the contract if they can just go 
+in and change. Yeah. Yeah. Isn't that the whole point of the contract
+
+164
+00:32:56,140 --> 00:32:56,600
+too? Yeah.
+
+165
+00:33:01,780 --> 00:33:14,131
+Exactly. But you could imagine a contract that says the road is going to 
+comply with the environmental regulations, and then you change the
+
+166
+00:33:14,171 --> 00:33:25,821
+regulations in that way. But it is a way of changing the contract, 
+basically. But it would probably not be illegal for the state to do that.
+
+167
+00:33:26,302 --> 00:33:34,122
+I'm not sure, but... most likely there would be a clause in the contract 
+that say, like, if the regulations change or something that... I'm not
+
+168
+00:33:34,142 --> 00:33:37,562
+sure exactly how this is done in practice, but there has to be some kind of 
+clause, I think.
+
+169
+00:33:41,003 --> 00:33:41,603
+More thoughts?
+
+170
+00:33:45,044 --> 00:33:57,644
+Okay. Very good. So these are typical exam questions, clauses like 
+this, you should be able to discuss and reason And you have two
+
+171
+00:33:57,684 --> 00:34:07,530
+frameworks to do that. The one is the cost-benefit analysis, which 
+clause is increasing the total value created. And the other one is the
+
+172
+00:34:07,610 --> 00:34:18,838
+asymmetric information lens, which tells you that, well, typically if 
+there's a seller who knows more about the project than the buyer, then it
+
+173
+00:34:18,858 --> 00:34:28,261
+would be nice with some kind of clauses like a warranty or something like 
+that. It's a different kind of clause.
+
+174
+00:34:31,383 --> 00:34:41,510
+Okay, so this is basically what I said. For increased traffic, I only 
+mentioned the argument for the state, but there's the argument for the
+
+175
+00:34:41,911 --> 00:34:45,593
+HADA being liable is also a valid argument.
+
+176
+00:34:49,836 --> 00:34:51,097
+All right, so we're...
+
+177
+00:34:54,880 --> 00:34:58,186
+Okay. It's this
+
+178
+00:35:02,648 --> 00:35:03,028
+time.
+
+179
+00:35:28,760 --> 00:35:41,466
+Okay, I'm not sure what happened. Everything was reset, so hopefully 
+the recording was not lost. Okay, starting up again. Okay, so we now have
+
+180
+00:35:42,646 --> 00:35:52,771
+finished what we're going to talk about for contracts. We're going to 
+talk about the assignment after this, but just to summarize what we have
+
+181
+00:35:52,791 --> 00:36:03,177
+learned. First, we have argued that In general, private agreements and 
+contracts promote economic efficiency because whoever signs it, they
+
+182
+00:36:03,197 --> 00:36:11,583
+typically don't do it against their will. And if they understand what 
+they sign, then it means that they're better off than without signing.
+
+183
+00:36:11,664 --> 00:36:23,470
+So any kind of contracts or agreements are typically good, and we want 
+them. And we have discussed also when should the law or the state
+
+184
+00:36:26,413 --> 00:36:36,382
+meddle into these private agreements and one of the Case is where the one 
+who's signing, they don't understand, they're not sophisticated
+
+185
+00:36:36,422 --> 00:36:38,505
+enough. This is the rental market
+
+186
+00:36:41,229 --> 00:36:46,898
+application. Or if there is some agreements that hurt third parties.
+
+187
+00:36:50,141 --> 00:36:58,127
+We have argued that because contracts are in general good, the contract 
+law should try to facilitate contracts and make it easy to enter into
+
+188
+00:36:58,167 --> 00:37:03,070
+contracts and to enforce them, to reduce what we call transaction 
+costs.
+
+189
+00:37:06,192 --> 00:37:17,080
+And then we have the discussion about what is a good contract and how you 
+determine whether a clause is good or bad in the contract.
+
+190
+00:37:20,577 --> 00:37:21,117
+Any questions?
+
+191
+00:37:37,161 --> 00:37:57,550
+OK. So how many of you are already done with problem set 2? Okay, just one, 
+okay. So that's good. But it also means that for the rest of you, it might
+
+192
+00:37:57,590 --> 00:38:04,534
+be useful to give you some hints or comments on how you're thinking, or 
+even if you've already done, you can get some comments on your way of
+
+193
+00:38:04,574 --> 00:38:04,834
+thinking.
+
+194
+00:38:12,077 --> 00:38:23,082
+So you should know this setting, there's a founder who has a good idea but 
+doesn't have the money and needs financing for this idea.
+
+195
+00:38:26,964 --> 00:38:43,269
+She can raise capital, typically this is, the investor wants ownership 
+of the company. So this is not a loan, but whoever is the investor, is
+
+196
+00:38:43,309 --> 00:38:56,981
+going to have an ownership stake in the company. And the more she raises, 
+the more she can expand, but the downside is that she will have to give up
+
+197
+00:38:57,282 --> 00:39:14,601
+her own ownership stake in the company. And the question is, How much 
+should she raise? So I want to hear your thoughts here. You can go on and
+
+198
+00:39:14,641 --> 00:39:20,982
+discuss, or if you already have made up your mind, you can just write your 
+ideas up here, and I'm going to comment on them.
+
+199
+00:39:53,882 --> 00:39:55,408
+Okay.
+
+200
+00:40:34,119 --> 00:40:35,959
+Thank you.
+
+201
+00:41:15,361 --> 00:41:16,342
+Thank
+
+202
+00:41:23,988 --> 00:41:24,129
+you.
+
+203
+00:41:42,761 --> 00:41:43,442
+Thank you.
+
+204
+00:42:20,295 --> 00:42:20,395
+Yes.
+
+205
+00:42:58,535 --> 00:42:59,096
+Thank you.
+
+206
+00:43:25,813 --> 00:43:35,063
+Okay, so if you have more, that's good. You have just one more minute, and 
+then we can take a break, and then I'm going to comment on this after the
+
+207
+00:43:35,083 --> 00:43:42,010
+break. But, I mean, this is something already to talk about after a 
+break.
+
+208
+01:00:24,233 --> 01:00:34,640
+Okay, so let me try to comment on what has come up here. So which factor 
+determine how much capital Ingrid should raise? So loss of ownership,
+
+209
+01:00:34,800 --> 01:00:44,867
+of course, it matters for her how much ownership she has to give up. So in a 
+sense, that is a factor. Um... Um...
+
+210
+01:00:56,915 --> 01:00:57,415
+Let me think.
+
+211
+01:01:02,896 --> 01:01:13,198
+But in a way, this loss of ownership is, of course, something that is 
+negotiated with the investors at the same time. So it's not something
+
+212
+01:01:13,238 --> 01:01:20,480
+that could be sort of cleanly separated from how much she raises. Of 
+course, the more she raises, the more she loses in ownership.
+
+213
+01:01:25,388 --> 01:01:34,293
+Maybe the rate at which she loses ownership by how much she raises in 
+capital
+
+214
+01:01:37,094 --> 01:01:37,815
+could be a factor.
+
+215
+01:01:45,959 --> 01:01:51,742
+Amount of work she puts in. So maybe if someone wants to explain more, 
+they can do.
+
+216
+01:01:57,843 --> 01:02:11,250
+It's not entirely clear to me. If she puts in more work before raising 
+capital, does that mean that she would want to raise more or less? Does
+
+217
+01:02:11,270 --> 01:02:18,554
+anyone want to explain how this factor would matter? Yes? If she uses the 
+control or the equity of the company?
+
+218
+01:02:32,498 --> 01:02:45,498
+Excellent. So this is then something that... is determined by how much 
+she raises. If she raises more, she owns less of the company. She has less
+
+219
+01:02:46,579 --> 01:03:01,460
+incentives to actually work hard for the company because, say, if she 
+only has like 1% ownership left, she gets... Only one cent per dollar she
+
+220
+01:03:02,740 --> 01:03:14,406
+earns for the company, in a sense. So this is an important factor that I 
+want you to keep in mind, how this is influencing the incentives of
+
+221
+01:03:14,726 --> 01:03:17,988
+Ingrid. So very good.
+
+222
+01:03:21,410 --> 01:03:25,132
+Very often in this type of questions, you have to think about incentives 
+like that.
+
+223
+01:03:30,452 --> 01:03:39,675
+Let me comment on this marginal benefit versus marginal cost. I'm not 
+sure if we use the words marginal benefit or marginal cost in this course
+
+224
+01:03:41,515 --> 01:03:53,719
+or not, but those are good terms. If you use them, it's good. I don't 
+remember if you actually use them. But it doesn't hurt if you use these
+
+225
+01:03:53,759 --> 01:04:05,041
+terms. It just means that... In this case, it would be the benefit of 
+raising one more dollar from the investors compared to the cost of
+
+226
+01:04:05,121 --> 01:04:17,226
+raising one more dollar. So this is a good framework. But you have to be 
+clear about what are the benefits and what are the costs. And are you
+
+227
+01:04:17,286 --> 01:04:26,962
+counting the benefits of only one side? or the benefit of both the 
+investor and Ingrid? So do you take
+
+228
+01:04:30,385 --> 01:04:31,105
+what you count here?
+
+229
+01:04:33,947 --> 01:04:41,232
+So the benefit of raising one more dollar is that she's going to get that 
+one more dollar, and it's also that she's going to work less because of
+
+230
+01:04:41,252 --> 01:04:55,511
+this. That's a benefit for her, but that she's going to work less is also a 
+cost for the investor. So do you take that cost into account or not?
+
+231
+01:04:55,911 --> 01:05:04,833
+That's important to make clear, and I would argue that you should take 
+that into account. So when we talk about efficient contracts, we
+
+232
+01:05:05,254 --> 01:05:13,716
+typically take into account the cost and benefits of both sides, not 
+just one side, because we are interested in knowing if the clause is
+
+233
+01:05:13,836 --> 01:05:23,796
+increasing the total pie or not. If it's increasing the total pie, then 
+you can adjust, the price. In this case, the price is how much
+
+234
+01:05:27,937 --> 01:05:37,601
+stake she gives up for a given amount of capital or something like that. 
+So you can adjust those terms. So if there is actually an optimal level of
+
+235
+01:05:39,799 --> 01:05:48,304
+financing for this that increases the total pie of the company, the 
+total value of the company, then you can do that and you can hopefully
+
+236
+01:05:48,444 --> 01:05:51,646
+adjust the terms to make both sides happy.
+
+237
+01:05:54,968 --> 01:06:06,475
+More comments or thoughts? I'm not going to give away my full solution. 
+I'm going to just give you my usual hints.
+
+238
+01:06:10,089 --> 01:06:11,429
+Well, there should be one more hint here.
+
+239
+01:06:14,630 --> 01:06:23,593
+The one is to use a cost-benefit analysis to do exactly the same thing 
+that I said, what is increasing the total pie here, taking into account
+
+240
+01:06:23,633 --> 01:06:25,074
+both the investor and the founder.
+
+241
+01:06:28,575 --> 01:06:38,556
+Okay, moral hazard. Basically, this is the fancy word for the 
+incentive. The one that should be here also that I want you to think about
+
+242
+01:06:38,676 --> 01:06:49,500
+is the asymmetric information story. So remember, the used car seller 
+who is trying to sell you a used car, you don't know what the motor is like.
+
+243
+01:06:50,860 --> 01:07:05,788
+If it's as good as the seller is saying, same thing applies here. So use 
+that kind of thinking as well and think about whether this clause, how
+
+244
+01:07:05,828 --> 01:07:13,832
+much she raises, if that conveys any information to this buyer, in this 
+case, the investor.
+
+245
+01:07:20,635 --> 01:07:24,417
+Let me just note down to add this bullet point.
+
+246
+01:07:35,953 --> 01:07:36,153
+Okay.
+
+247
+01:07:39,256 --> 01:07:50,786
+Second question is a similar kind of question. I also want to hear your 
+thoughts on this. So this is the question whether she should accept the
+
+248
+01:07:50,826 --> 01:07:56,531
+clause that will give the investor majority control of the company. 
+Okay.
+
+249
+01:07:59,383 --> 01:08:08,556
+That means that they can sort of override Ingrid's decisions. If she's 
+making a decision that they disagree with, they can override that and
+
+250
+01:08:08,576 --> 01:08:21,080
+they can even displace her as the CEO. Is that a good idea or not? Of 
+course, the answer might depend on some factors. And I'm interested in
+
+251
+01:08:21,160 --> 01:08:32,728
+hearing your thinking, your reasoning in whether this is a good or a bad 
+idea, not just if it's a good or a bad idea. So share your ideas with each
+
+252
+01:08:32,788 --> 01:08:36,331
+other and discuss and then write your thoughts on.
+
+253
+01:09:21,744 --> 01:09:24,147
+Majority Board of
+
+254
+01:09:26,990 --> 01:09:28,732
+Control.
+
+255
+01:10:10,828 --> 01:10:14,370
+Thank you very much.
+
+256
+01:10:38,926 --> 01:10:40,007
+Thank you.
+
+257
+01:11:16,533 --> 01:11:21,835
+Thank
+
+258
+01:11:21,935 --> 01:11:22,056
+you.
+
+259
+01:11:43,281 --> 01:11:44,021
+Thank you.
+
+260
+01:12:42,631 --> 01:12:47,673
+Thank you.
+
+261
+01:13:25,320 --> 01:13:28,983
+Okay, let me start commenting on this. There's already some good 
+points.
+
+262
+01:13:33,586 --> 01:13:41,515
+So there... there could be some benefits of actually having the control 
+because of some expertise they have.
+
+263
+01:13:45,021 --> 01:13:57,325
+But, so just to attack that idea. So they could, of course, use the 
+expertise and help Ingrid without being in control. So they could sort
+
+264
+01:13:57,345 --> 01:14:07,548
+of just give her advice, right? So you have to sort of connect this to 
+actually being in control, which means that they can not only advise
+
+265
+01:14:07,568 --> 01:14:17,052
+her, but they can also go against her will. So if she doesn't follow their 
+advice, they can sort of demand whatever change they want.
+
+266
+01:14:20,849 --> 01:14:22,651
+Losing control may weaken your incentives.
+
+267
+01:14:28,496 --> 01:14:33,000
+This could definitely be an issue, and it's very good to think about 
+incentives.
+
+268
+01:14:37,844 --> 01:14:43,729
+To make this story, you need to sort of argue, well, why does
+
+269
+01:14:44,129 --> 01:14:48,813
+the incentives decrease or change in a good or in a bad way?
+
+270
+01:14:51,876 --> 01:14:51,996
+um
+
+271
+01:14:57,258 --> 01:14:58,038
+there's also in a
+
+272
+01:15:01,639 --> 01:15:07,962
+in a in a sort of a good way it changes her incentives to actually try to um
+
+273
+01:15:09,942 --> 01:15:17,485
+okay i'm not going to reveal too much but it also it changes her 
+incentives in in different ways um
+
+274
+01:15:20,150 --> 01:15:33,420
+If she's less in control, she sort of has to take more into account the 
+wishes of the investor, in a sense, which could be good or it could be bad.
+
+275
+01:15:43,600 --> 01:15:52,990
+But if she's in total control, she can decide things that is sort of 
+against the investor's wishes, that is bad for investors, but she's
+
+276
+01:15:53,090 --> 01:16:05,357
+pursuing her own sort of pet ideas, and the investors lose all their 
+money. that's bad for the investors and it might be bad for Ingrid in the
+
+277
+01:16:05,377 --> 01:16:15,280
+first place because she won't be able to attract the investors because 
+they worry that she will be sort of just taking their money and playing
+
+278
+01:16:15,320 --> 01:16:15,560
+with it.
+
+279
+01:16:21,502 --> 01:16:33,746
+But you can also think about maybe stories where her incentives become 
+worse for the project, maybe she just tries to please the investor or
+
+280
+01:16:34,787 --> 01:16:44,932
+she's not actually doing what is best for growing the company because 
+she's worried about the investors not understanding the company or
+
+281
+01:16:45,012 --> 01:16:51,415
+something like that. So you have to make a story about how these 
+incentives change and if it's good or bad.
+
+282
+01:16:56,597 --> 01:16:57,377
+And this is the same here.
+
+283
+01:17:03,037 --> 01:17:15,502
+So in terms of her shares, she won't lose shares, so she will still have 
+the same economic incentives to contribute to the company. But of
+
+284
+01:17:15,542 --> 01:17:25,864
+course, she can't control the company, which means that she might be 
+less excited about it. The company, if you can't determine the
+
+285
+01:17:25,944 --> 01:17:34,629
+directions of it, you can think about some internal motivation maybe 
+for running this company and things like that.
+
+286
+01:17:37,691 --> 01:17:41,593
+More thoughts, comments, or questions? Yes.
+
+287
+01:18:09,388 --> 01:18:10,049
+Good. So
+
+288
+01:18:14,791 --> 01:18:18,012
+I think that is relevant.
+
+289
+01:18:21,952 --> 01:18:35,381
+But I'm not sure exactly if I can answer this, do an analysis of how that 
+matters without thinking through it. So she has stakes in the company
+
+290
+01:18:35,441 --> 01:18:44,087
+not only because of her ownership, but also the salary she takes out as a 
+CEO. And...
+
+291
+01:18:48,925 --> 01:18:57,127
+I guess the less she owns of the company, the more interested she is in the 
+salary compared to the ownership, in a sense. But that's for question
+
+292
+01:18:57,247 --> 01:18:57,367
+one.
+
+293
+01:19:00,848 --> 01:19:06,390
+I'm not sure exactly how this matters here. But did you have... Yes.
+
+294
+01:19:18,459 --> 01:19:21,082
+Yeah, yeah, definitely. So
+
+295
+01:19:24,345 --> 01:19:33,535
+when we're going to analyze this using the cost-benefit analysis, we 
+take into account the cost and the benefit of both sides. And the CEO
+
+296
+01:19:33,555 --> 01:19:41,857
+salary is just a transfer in that category. So it's a benefit for Ingrid 
+and it's a cost for the owners of the company, which is Ingrid and the
+
+297
+01:19:41,877 --> 01:19:51,521
+investors. So in terms of counting the cost and the benefit and sort of 
+increasing the total pie, it doesn't matter. But it could matter for the
+
+298
+01:19:51,561 --> 01:19:52,041
+incentives.
+
+299
+01:19:55,422 --> 01:20:07,319
+So if the CEO's salary changes her incentives and that those incentives 
+are different when she's no longer in control of the company, then that
+
+300
+01:20:07,399 --> 01:20:11,282
+could matter for the total pie if it changes her incentives
+
+301
+01:20:14,344 --> 01:20:16,125
+to work in favor of the company.
+
+302
+01:20:18,467 --> 01:20:21,329
+But directly, it's just a transfer, and it doesn't count.
+
+303
+01:20:24,351 --> 01:20:24,531
+Yeah.
+
+304
+01:20:29,534 --> 01:20:31,275
+So we also don't count the...
+
+305
+01:20:36,273 --> 01:20:48,380
+the transfer of shares to the investors and their payment because those 
+are also transfers, but they matter in the cost-benefit analysis
+
+306
+01:20:48,420 --> 01:20:51,141
+because of the incentives that they change.
+
+307
+01:20:56,284 --> 01:20:57,445
+More questions or thoughts?
+
+308
+01:21:03,047 --> 01:21:11,071
+OK, so it should say asymmetric information here as well instead of 
+moral hazard. I mean, moral hazard is sort of the incentive story. We
+
+309
+01:21:11,091 --> 01:21:22,517
+haven't used this term a lot in the slides, but this is a term that we use in 
+the book for this kind of incentive when she is working
+
+310
+01:21:25,970 --> 01:21:35,413
+on behalf of the owners, but she only has a share of her ownership, so 
+she's sort of working on behalf of someone else, then the problem is what
+
+311
+01:21:35,453 --> 01:21:45,975
+we call moral hazard, which is that her incentives might not be aligned 
+with the so-called principle, the owners in this case. She is the owner,
+
+312
+01:21:46,015 --> 01:21:49,316
+but she's not the full owner, so she doesn't take into account
+
+313
+01:21:52,417 --> 01:21:54,118
+the full company, in a sense.
+
+314
+01:21:57,030 --> 01:22:10,516
+So you should think about this in terms of cost-benefit analysis. Does 
+this clause change some real behavior or real costs and benefits? If
+
+315
+01:22:10,556 --> 01:22:18,459
+yes, does it change it in a way that it increases the total pie, it 
+increases the value created by the company, or decreases it? So think
+
+316
+01:22:18,499 --> 01:22:25,422
+about what are the real costs and the benefits. And of course, those 
+might depend on
+
+317
+01:22:29,233 --> 01:22:31,255
+whatever are the transfers between the parties.
+
+318
+01:22:33,996 --> 01:22:40,260
+In this case, there's not much transfers.
+
+319
+01:22:41,241 --> 01:22:59,620
+So there is a trade-off here between how much they raise. I mean, the 
+price here of this 60 million is not written in the text. So how much
+
+320
+01:22:59,800 --> 01:23:08,724
+ownership she needs to give up might depend on whether she accepts this 
+clause or not. So think about that as something that's not determined.
+
+321
+01:23:08,744 --> 01:23:20,009
+She's first deciding whether to accept this clause, and then they can 
+bargain over the price of this contract, let's say. And the price is how
+
+322
+01:23:20,049 --> 01:23:21,550
+much ownership she has to give up.
+
+323
+01:23:24,592 --> 01:23:37,119
+So you can think of these, question one and question two, in a similar way 
+as we thought about the construction contract in the hade and the state
+
+324
+01:23:37,460 --> 01:23:53,773
+slides. Think about these as terms in the contract in a similar way as we 
+did in the slides. And think about the... the price here as to how much
+
+325
+01:23:53,893 --> 01:24:00,619
+ownership she will give up. So that is equivalent to the price that the 
+state paid for their construction contract.
+
+326
+01:24:03,501 --> 01:24:14,009
+So you should use a very similar idea. You should think about the cost and 
+the benefits of this clause, and if the costs are lower than the
+
+327
+01:24:14,049 --> 01:24:24,701
+benefits, then it's a good idea and they can adjust the price to make both 
+sides better off. And then the other hint should have been asymmetric
+
+328
+01:24:24,741 --> 01:24:31,467
+information, because whether she resists or not this clause could give 
+some information to the investor.
+
+329
+01:24:34,950 --> 01:24:46,655
+In the same way as whether if the used car dealer says he doesn't want the 
+warranty clause, That would be a warning sign for the buyer. If she
+
+330
+01:24:46,695 --> 01:24:54,578
+doesn't want this clause, think about what that tells the investors 
+about the quality of her idea or her intentions.
+
+331
+01:24:58,779 --> 01:25:03,460
+So think about asymmetric information for both question one and 
+question two.
+
+332
+01:25:07,782 --> 01:25:14,033
+All right. The last question, it's a different kind of question 
+Question is a different kind of clause.
+
+333
+01:25:18,535 --> 01:25:29,580
+So this same company, they have the engineers that the employees sign a 
+two-year non-compete clause, which means that after
+
+334
+01:25:32,961 --> 01:25:44,852
+quitting from her company, they cannot start working for a competitor 
+until after two years. This is a kind of clause that you might see.
+
+335
+01:25:48,014 --> 01:25:57,762
+And the question here is, should we ban these kind of clauses? So there 
+are arguments. floating around that these clauses are bad because they
+
+336
+01:25:57,802 --> 01:26:12,975
+sort of restrict the flow of workers across firms and lead to a less 
+dynamic labor market and makes it hard for a new firm to get workers and so
+
+337
+01:26:13,075 --> 01:26:21,742
+on. And the question here is, is there a case for actually banning or 
+restricting these kinds of clauses?
+
+338
+01:26:25,430 --> 01:26:35,817
+So this is a different kind of question. So go back and remember the 
+rental market case where we talked about should the state
+
+339
+01:26:38,698 --> 01:26:48,144
+ban certain clauses in the rental market. This is a similar kind of 
+question. Should the state or the law intervene in these private
+
+340
+01:26:48,184 --> 01:26:53,508
+contracts or should we just let them be like they are?
+
+341
+01:26:57,567 --> 01:27:02,513
+So I'm curious to hear your thoughts on this question, and I'm going to 
+comment on them in the same way.
+
+342
+01:27:51,916 --> 01:27:52,113
+Thank you.
+
+343
+01:29:19,464 --> 01:29:21,169
+Amen.
+
+344
+01:29:48,670 --> 01:29:50,971
+Thank you.
+
+345
+01:30:43,898 --> 01:30:51,842
+Okay, just to comment on this. So the question is, should I ban or 
+restrict compared to not doing anything? But of course, the question of
+
+346
+01:30:51,882 --> 01:31:00,105
+whether to banning or restricting is also important. So it should have 
+been phrased differently, but this is like, should I ban or restrict
+
+347
+01:31:00,145 --> 01:31:12,290
+versus not doing anything, just like let the market do it. The point here 
+is here that, well, there is some reason why these clauses are there,
+
+348
+01:31:12,330 --> 01:31:24,755
+right? Because this person might have some information that the 
+company doesn't want the competitor to know. If the employees could
+
+349
+01:31:24,775 --> 01:31:34,722
+just run to the competitor with that information, they might not share 
+the information with the workers. So the firm might not work in a very
+
+350
+01:31:34,782 --> 01:31:41,266
+efficient way because you're afraid of telling even your own workers 
+about the secrets of the company.
+
+351
+01:31:47,288 --> 01:31:50,090
+This is an
+
+352
+01:31:54,414 --> 01:32:00,639
+important point. Startups will have a hard time with these bands to find 
+anyone willing to work for them because they have to wait two years
+
+353
+01:32:00,780 --> 01:32:12,108
+before starting a new job. Maybe startups will move somewhere else. For 
+instance, in Silicon Valley, they don't have this. They're famous for
+
+354
+01:32:12,168 --> 01:32:20,470
+not having, they're banning these non-compete clauses. And some 
+people say that this is like why Silicon Valley is so successful. And
+
+355
+01:32:20,550 --> 01:32:29,071
+it's a good place for startups. And it's also one of the reasons why it 
+feels like a reasonable idea to maybe ban these clauses.
+
+356
+01:32:33,272 --> 01:32:33,752
+More ideas?
+
+357
+01:32:38,373 --> 01:32:38,613
+Yes. Yes.
+
+358
+01:33:13,600 --> 01:33:28,917
+Good. Okay. So the prisoner's dilemma is a situation where it's best if 
+no one does this, but if one of... Actually, in the prisoner's dilemma,
+
+359
+01:33:28,937 --> 01:33:30,839
+you have incentives to do something.
+
+360
+01:33:34,720 --> 01:33:44,404
+that is bad for the other firms, no matter what the other firm is doing. 
+And it seems like maybe it could be the case here that even no matter what
+
+361
+01:33:44,444 --> 01:33:54,469
+the other firm is doing, you have incentives to have these clauses. And 
+then the question is, would it be better for all the firms if none of the
+
+362
+01:33:54,509 --> 01:34:08,149
+firms had this clause, basically? And that's a key question. Maybe it's 
+rational for each of the firms to have this clause, but maybe taking into
+
+363
+01:34:08,169 --> 01:34:12,510
+account all the firms, it might be a bad idea in a sense.
+
+364
+01:34:16,811 --> 01:34:17,271
+More thoughts?
+
+365
+01:34:22,352 --> 01:34:30,531
+So you have to, when you're answering this, everything we've said is... 
+are reasonable things, but you have to put it in the framework of the
+
+366
+01:34:30,651 --> 01:34:31,711
+course, the theories.
+
+367
+01:34:38,693 --> 01:34:51,355
+The key framework is what we call the quotient benchmark, which is the 
+idea that contracts in general are good as long as three different
+
+368
+01:34:51,395 --> 01:35:01,456
+conditions, like you're signing the contract voluntarily, all the 
+parties are perfectly informed about what they sign, and there are no
+
+369
+01:35:01,496 --> 01:35:11,619
+third parties who are adversely affected. So for this kind of question, 
+in order to argue that the state should intervene, you have to argue that
+
+370
+01:35:12,419 --> 01:35:23,821
+one of these three conditions are failing. And you need to be able to 
+point out which one, and ideally why it's failing, if you want to make the
+
+371
+01:35:23,861 --> 01:35:34,461
+case for restricting these clauses. If you can't identify any 
+violations to those three assumptions, then
+
+372
+01:35:37,482 --> 01:35:45,225
+it's probably a good idea for the state to not intervene and just let 
+these companies have these clauses because they are efficient in some
+
+373
+01:35:45,245 --> 01:35:45,385
+way.
+
+374
+01:35:48,966 --> 01:35:55,308
+Okay, so those are my hints. Any questions?
+
+375
+01:36:00,858 --> 01:36:06,990
+So I think it shouldn't, I mean, you don't have to actually do CBA here.
+
+376
+01:36:14,845 --> 01:36:18,670
+All right, so that's it for
+
+377
+01:36:19,891 --> 01:36:29,683
+assignment two. Good luck with writing it up, and the deadline is before 
+next week's lecture, so next week I'm going to give you the solutions, or
+
+378
+01:36:29,883 --> 01:36:33,908
+go over the solutions, and of course post the full solutions on the site.
+
+379
+01:36:41,241 --> 01:36:53,990
+All right. We have eight minutes left, so let me briefly start on the new 
+topic, which is going to be about corporate law and corporate
+
+380
+01:36:54,231 --> 01:37:03,858
+governance. This is a new topic this year, so it's the first time I'm 
+teaching it, so I'm learning it at the same time as you. And...
+
+381
+01:37:07,197 --> 01:37:17,402
+The chapter in the book is already out for the first part. This is chapter 
+15. but I'm continuously writing the other chapters, so they might sort
+
+382
+01:37:17,422 --> 01:37:26,246
+of just be released just before the lectures, because I want to make sure 
+that things are correct and as good as possible before I release it to
+
+383
+01:37:26,286 --> 01:37:36,951
+you. So you probably won't have much to read before the lectures, but you 
+can read it after. But, of course, go and check in the book if the chapter
+
+384
+01:37:37,031 --> 01:37:41,393
+is already there, and you can prepare for lecture if you want.
+
+385
+01:37:44,308 --> 01:37:54,334
+The first question that we're going to talk about is a very sort of simple 
+question that is actually not as simple, which is why do we have
+
+386
+01:37:54,414 --> 01:37:56,616
+corporations? Why do we have companies?
+
+387
+01:38:00,438 --> 01:38:12,574
+This is chapter 17, sorry. Okay, so let's start with a very simple 
+business. This is Kari who wants to buy this fishing boat to go and fish
+
+388
+01:38:12,694 --> 01:38:17,518
+and sell the fish. It's a very simple business.
+
+389
+01:38:19,619 --> 01:38:27,445
+The boat costs $4 million and she wants to get a loan in the bank to buy it 
+and then go fishing.
+
+390
+01:38:32,528 --> 01:38:44,914
+Then the question is, should she hold this Both should do this business 
+through a limited company in Norwegian, the Aksjeselskap. or just have
+
+391
+01:38:45,695 --> 01:38:53,542
+owned the boat herself and sort of run it without bothering to have a 
+company at all. So Enkid Mons for the Tug is basically not a company at
+
+392
+01:38:53,622 --> 01:39:03,491
+all. This is just you own the boat and you set up this thing for tax 
+purposes, but this is basically just owning the boat, go fishing. So is
+
+393
+01:39:03,511 --> 01:39:10,137
+there a reason to have a company in this case at all? So talk to your 
+neighbors about this.
+
+394
+01:39:17,575 --> 01:39:19,296
+Thank you.
+
+395
+01:40:28,249 --> 01:40:28,569
+All right.
+
+396
+01:40:32,171 --> 01:40:46,378
+There are some arguments in favor of doing this as a company. So far, the 
+argument is that it gives limited liability. Why? Because in a limited
+
+397
+01:40:46,438 --> 01:40:59,103
+company, you're just liable for whatever you put into the company, and 
+if this company If something bad happens to the company, say the boat is
+
+398
+01:40:59,223 --> 01:41:08,711
+capsizing, then the bank can't go after you. You just lose the boat, but 
+the bank can't go after your house.
+
+399
+01:41:16,998 --> 01:41:25,472
+Great, so it's the same point. So this seems to suggest she should do a 
+limited company. Okay, let me do the counter argument and argue why
+
+400
+01:41:25,492 --> 01:41:25,673
+it's...
+
+401
+01:41:28,775 --> 01:41:40,866
+This argument is not really that strong in the end. So even without the 
+company, she could ask the bank for a loan, like a non-recourse loan,
+
+402
+01:41:41,667 --> 01:41:52,874
+that she doesn't have to pay back. The bank can only take the boat if... 
+She's not paying back the loan, but they can't take the house or anything
+
+403
+01:41:52,934 --> 01:42:04,805
+else. So she can negotiate a loan like that with the bank. It's a 
+perfectly sensible and possible loan that she could get, at least in
+
+404
+01:42:04,825 --> 01:42:15,855
+theory, with the bank. If the boat sinks, she can just walk away, exactly 
+the same as with a limited company. So this is limited liability, a
+
+405
+01:42:16,596 --> 01:42:22,582
+clause in a contract. You don't need a company to get limited liability.
+
+406
+01:42:26,065 --> 01:42:26,565
+Question, yeah? Yeah.
+
+407
+01:42:35,793 --> 01:42:47,878
+Okay, excellent. So that's the next slide. Probably, even if she had a 
+company, the bank wouldn't accept to just give out a loan like that. Even
+
+408
+01:42:47,898 --> 01:43:00,464
+with a company, the bank would argue that she's going to have a personal 
+guarantee for the boat. So the banker said, well, this is a limited
+
+409
+01:43:00,524 --> 01:43:10,126
+company. We're only getting it we can only take the boat and it's very 
+risky. We're not going to do that. We need to be able to take your house as
+
+410
+01:43:10,166 --> 01:43:18,470
+well. And they can write that in the contract that, well,
+
+411
+01:43:19,330 --> 01:43:28,976
+she is there as a personal guarantor for this loan. Even if the loan is in 
+the name of the company, she can be a personal guarantor. And you can
+
+412
+01:43:29,356 --> 01:43:39,929
+argue that that probably in this case this is the most efficient 
+contract and they will end up with this contract even if they try to
+
+413
+01:43:39,989 --> 01:43:49,453
+negotiate this and she would maybe start with the idea of having this 
+non-recourse loan or just have a loan
+
+414
+01:43:53,294 --> 01:43:57,856
+in the name of the limited company then that would be a bad idea because
+
+415
+01:44:01,647 --> 01:44:19,754
+because for two reasons. The first one is moral hazard, that if she is not 
+liable personally, then she can sort of do risky things and just gamble
+
+416
+01:44:19,774 --> 01:44:29,398
+with the money of the bank. The bank would realize that, and they will 
+charge a very high interest rate to compensate for that. And probably
+
+417
+01:44:29,438 --> 01:44:38,000
+she would be much worse off than without the personal guarantee. So 
+there's argument here that she would accept this personal guarantee
+
+418
+01:44:38,040 --> 01:44:47,262
+because that will allow her to get a much better loan with the bank. All 
+right. We are running out of time, but we're going to talk more about
+
+419
+01:44:47,302 --> 01:44:54,343
+this. And you see where we're going. We're trying to argue or to 
+understand why we actually need companies at all.
+

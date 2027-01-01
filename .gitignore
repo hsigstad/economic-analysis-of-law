@@ -1,0 +1,170 @@
+# Build outputs
+build/output/
+
+# Course site — generated, assembled fresh by CI (never commit a copy)
+docs/index.html
+_site/
+*.pdf
+# but DO track the committed per-deck slide PDFs (build/build_notebooklm.py +
+# build/build_site.py read them at CI time to build reading pages + annotated PDFs)
+!ai/notebooklm/published/*.pdf
+# the annotated PDFs are GENERATED at build time (into _site/notebooklm), never committed
+ai/notebooklm/published/*_annotated.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.bcf
+*.bbl
+*.blg
+*.run.xml
+*.nav
+*.snm
+*.vrb
+compile_output.txt
+export_html_output.txt
+
+# Generated files from org-mode export
+problem_sets/*.tex
+book/book-pdf.tex
+book/book-html.html
+book/book.tex
+book/master.tex
+book/export-pdf.tex
+book/export-html.html
+
+# Other generated HTML exports
+book/book-*-html.html
+book/export_*_output.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor files
+.idea/
+.vscode/
+*.sublime-*
+\#*\#
+.\#*
+
+# Emacs/Org-mode
+.org-id-locations
+*.org~
+ltximg/
+auto/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Student data (feedback pipeline CSVs)
+*_feedback*.csv
+feedback_*.csv
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.backup
+
+# NotebookLM source files: generated at deploy time into _site/notebooklm/
+# (build_notebooklm.py). Local output dir is regeneratable, never committed.
+build/notebooklm_out/
+
+# Transcript pipeline intermediate cache (regeneratable)
+ai/notebooklm/splits/
+
+# QC run reports
+ai/reports/qc_run_*/
+
+# Case pool raw sources (decision PDFs, media clippings) — later moved to Dropbox.
+# The catalog + per-case notes ARE tracked; only the raw source files are not.
+cases/raw/*
+!cases/raw/.gitkeep
+
+# Claude Code personal settings (local permission allowlist; per-user)
+.claude/settings.local.json
+
+# Shared slide toolkit — fetched from github.com/hsigstad/teach-kit by
+# slides/fetch-kit.sh (CI runs it before building). Single source of truth is
+# teach-kit; keep these OUT of git here. IMPORTANT: these rules live in the repo
+# ROOT .gitignore on purpose — a .gitignore inside slides/reveal/ would be copied
+# into _site/decks/ and make the gh-pages publish step skip these very files.
+/slides/reveal/poll.js
+/slides/reveal/widget.js
+/slides/reveal/theme.css
+/slides/reveal/config.js
+/slides/reveal/transcript.js
+/slides/reveal/vote.html
+/slides/reveal/lib/
+
+# ==========================================================================
+# PUBLIC REPO — keep private material out (enforced by build/check_public_safe.py)
+# These live ONLY in the private satellite repo:
+#   - the live / upcoming exam and its drafts
+#   - past / released exam papers (institution policy: NOT shared publicly; only reskinned into the book)
+#   - the future question bank
+#   - any student / candidate data (GDPR)
+# ==========================================================================
+/exams/exam*_fall*
+/exams/exam*_spring*
+/exams/drafts/
+/exams/past_exams/
+/source_questions/
+*student*.csv
+*candidate*.csv
+
+# Instructor-internal / student-derived — kept private
+/docs/midterm_evaluation_2026.md
+/book-server-info.txt
+/feedback_summary.json
+/ai/feedback/edit_log.jsonl
+
+# Scratch / test / generated artifacts — keep out of the clean public repo
+/archive/
+/drafts/scratch/
+/drafts/deprecated_sections/
+book/test_*
+book/chapters/master.tex
+*.upa
+*.upb
+/slides/4review/
+/slides/interactive/
+
+# Draft/experimental chapters live in the private repo, not here
+/drafts/
+book/drafts/
+
+# Idea backlogs (future exam/case material) — live only in the private satellite repo.
+# A "repo-only, not in any build" note is not enough: that only hides from the
+# site/book builds, not from this public repo. Also in build/private_paths.txt.
+/docs/case_ideas.md
+/problem_sets/ideas.org
+
+# Fetch-annotations process logs — reports/scratch, not committed (see CLAUDE.md).
+/.claude/annotation_responses_*.md
+
+# Branded teaching build config (institutional course code/title live here, NOT in the
+# public repo). See build/branding.example.json for the committed template.
+/build/branding.local.json
+
+# Delivery config — the live schedule, exam datetime, room/section and Canvas ids.
+# Kept out of this public repo; CI and adopters build from the committed, sanitized
+# docs/course.example.json (materialized to docs/course.json at build time).
+# See build/private_paths.txt.
+/docs/course.json
+ai/reports/
+/DONE.org
+/TODO.org
+/workflow/fall_restoration.org
+
+# Syllabus lives in the private satellite repo (see build/private_paths.txt)
+/syllabus/

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Set 3</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<!-- Problem Set 3 (Corporate Governance — ch 17–19). In-class HINTS deck for all
+     three questions (Q1 Sofies Kaffe · Q2 directed issue, (a)+(b) · Q3 distressed
+     airline, (a)+(b)): set up each case, state the question, run a free-text poll
+     (phones), then give a hint pointing to the relevant framework. Deliberately
+     stops before the full answer — students write it themselves. Modelled on
+     ps2.html / ps1.html. Question text tracks problem_sets/3corpgov.org; framework
+     hints track problem_sets/3corpgov_solution.org (Q1 Transaction costs+CBA ·
+     Q2a CBA+Legal Incentives Model · Q2b CBA+Transaction costs · Q3a CBA ·
+     Q3b CBA+Legal Incentives Model). Polls ps3_q1/q2a/q2b/q3a/q3b live in polls.js.
+     PS3 deadline 2026-11-11; discussed in the corp-gov block (wire into course.json
+     discussions + the review session's slides_extra/deck_order once scheduled). -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Problem Set 3</div>
+      <h1>Corporations</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section>
+      <h2>Guidelines for answering the exam and assignments</h2>
+      <p>It is your task to demonstrate that you have understood the course material. Answer the questions in a way that demonstrates your understanding:</p>
+      <ul>
+        <li>Use concrete examples related to the question. (If your examples are connected to the specific case discussed in the question you show that you have not just memorized the course material, but that you have understood it.)</li>
+        <li>It is a good idea to use concrete numerical examples to make your points.</li>
+        <li>Explicitly use the theory discussed in the course in your answers. For example, if your answer relies on cost-benefit analysis, explicitly state that you use cost-benefit analysis and explain why it is relevant.</li>
+        <li>Explicitly state the assumptions behind your analysis. If possible, also state how your conclusions would change if your assumptions do not hold.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Question 1 — Sofies Kaffe (ch 17) ===== -->
+    <!-- Self-contained discussion slide: scenario + question on one slide. -->
+    <section style="font-size:0.8em; text-align:left">
+      <div class="src" style="text-align:left">Problem Set 3 · Question 1</div>
+      <ul>
+        <li><strong>Sofies Kaffe AS</strong> runs 24 cafés. <strong>Sofie</strong> founded the chain and owns <strong>80 %</strong>; outside investors own <strong>20 %</strong>.</li>
+        <li>She wants to build a single <strong>central kitchen</strong> to supply all 24 cafés. It costs about <strong>NOK 40m</strong>, would cut food cost and raise quality, and has spare capacity to sell to other chains, hotels and shops. It is capital-intensive, with its own risks (food-safety liability; a lease and workforce paid whether or not the cafés are busy).</li>
+        <li>Financing is the <strong>same either way</strong>: <strong>NOK 24m of her own money + NOK 16m of outside equity</strong> (no debt). Only <em>where</em> the kitchen sits differs:
+          <ul>
+            <li><strong>inside Sofies Kaffe AS</strong> — issue the new shares there; the outside money buys into the whole chain and her stake falls below 80 %;</li>
+            <li>or a <strong>new company, Sentralkjøkken AS</strong>, that she controls (<strong>~60 %</strong>, outside investors <strong>~40 %</strong>), selling food to Sofies Kaffe at a wholesale price <strong>she sets</strong>.</li>
+          </ul>
+        </li>
+      </ul>
+      <p style="margin-top:.7em; border-top:2px solid var(--accent); padding-top:.5em"><strong>Which should Sofie do — build inside Sofies Kaffe, or in a separate company she controls?</strong> What determines the answer? Use economic theory.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ps3_q1"></div></section>
+
+    <section>
+      <h2>Hint — Question 1</h2>
+      <ul>
+        <li><strong>Transaction costs</strong>
+          <ul>
+            <li>a <em>joint</em> company: the minority must monitor a more complex, bundled business</li>
+            <li>a <em>separate</em> company she controls: the cost of the agency problem with its minority shareholders</li>
+          </ul>
+        </li>
+        <li><strong>Cost–Benefit Analysis</strong></li>
+      </ul>
+    </section>
+
+    <!-- ===== Question 2 — Directed share issue (ch 18) ===== -->
+    <!-- Self-contained discussion slide: the scenario + the 2(a) question on ONE slide
+         so it can stay open while students discuss. Smaller font; simplified from the
+         two former "Setting" slides. The brief repair-offering line is kept so Q2(b)
+         (which turns on reparasjonsemisjon) still has its definition on the slide before it. -->
+    <section style="font-size:0.8em; text-align:left">
+      <div class="src" style="text-align:left">Problem Set 3 · Question 2(a)</div>
+      <ul>
+        <li>A listed company needs <strong>NOK 225m</strong>. Its shares trade at <strong>NOK 4.00</strong>.</li>
+        <li>The <strong>dominant owner</strong> holds <strong>45 %</strong> and controls the board; the other <strong>55 %</strong> is many small investors.</li>
+        <li>Instead of a rights issue, the board runs a <strong>directed issue</strong> (rettet emisjon): it sets aside the <strong>pre-emption rights</strong> (fortrinnsrett) and sells <strong>70m new shares at NOK 3.20</strong> — a <strong>20 % discount</strong> — to a chosen few.</li>
+        <li>The dominant owner and two funds take most: his stake rises to <strong>53 %</strong>, the minority falls from 55 % to about <strong>40 %</strong>.</li>
+        <li>The board's reason: it was <strong>faster and more certain</strong> and brought in committed investors. A small <strong>repair offering</strong> (reparasjonsemisjon) to those left out <em>may</em> follow.</li>
+      </ul>
+      <p style="margin-top:.7em; border-top:2px solid var(--accent); padding-top:.5em"><strong>Should the board have been allowed to raise capital this way?</strong> Why can a directed issue be problematic, and why does the law give shareholders a <strong>pre-emption right</strong>? Use economic theory.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ps3_q2a"></div></section>
+
+    <section>
+      <h2>Hint — Question 2(a)</h2>
+      <ul>
+        <li><strong>Cost–Benefit Analysis</strong> — a lower ownership <em>percentage</em> is not a real social cost — so where <em>is</em> the real cost?</li>
+      </ul>
+    </section>
+
+    <!-- Self-contained discussion slide: brief recap + the 2(b) policy question. -->
+    <section style="font-size:0.8em; text-align:left">
+      <div class="src" style="text-align:left">Problem Set 3 · Question 2(b)</div>
+      <ul>
+        <li>In a <strong>directed issue</strong> the board sets aside pre-emption rights and sells new shares to a chosen few — diluting the shareholders left out.</li>
+        <li>Today those left out are protected only by a <strong>voluntary repair offering</strong> (reparasjonsemisjon) — a catch-up offer the company <em>may</em> make — plus the requirement of a legitimate business reason.</li>
+        <li>Directed issues are about <strong>90 %</strong> of all the capital raised on the Oslo Stock Exchange.</li>
+      </ul>
+      <p style="margin-top:.7em; border-top:2px solid var(--accent); padding-top:.5em"><strong>Should the law make a repair offering mandatory after every directed issue, or keep the current regime?</strong> Use economic theory.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ps3_q2b"></div></section>
+
+    <section>
+      <h2>Hint — Question 2(b)</h2>
+      <ul>
+        <li><strong>Cost–Benefit Analysis</strong></li>
+        <li><strong>Transaction costs</strong></li>
+      </ul>
+    </section>
+
+    <!-- ===== Question 3 — Distressed airline (ch 19) ===== -->
+    <!-- Self-contained discussion slide: scenario + the 3(a) question on one slide. -->
+    <section style="font-size:0.8em; text-align:left">
+      <div class="src" style="text-align:left">Problem Set 3 · Question 3(a)</div>
+      <ul>
+        <li>A listed Norwegian <strong>airline</strong> is hit by a sudden collapse in demand and can no longer service its debt; it now owes <strong>far more than its assets are worth</strong>. Its main creditors are a <strong>bank</strong> and several <strong>aircraft-leasing companies</strong>.</li>
+        <li>It proposes a <strong>restructuring</strong> (rekonstruksjon): convert most of the debt into equity — the creditors become the new owners — and keep flying; the old shareholders keep only a small stake.</li>
+        <li>The alternative: the creditors refuse, enforce their claims, and the airline is <strong>liquidated</strong> — its aircraft and other assets sold off.</li>
+      </ul>
+      <p style="margin-top:.7em; border-top:2px solid var(--accent); padding-top:.5em"><strong>Which factors determine whether the bank should agree to the debt-for-equity restructuring, rather than push to liquidate?</strong> Use economic theory.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ps3_q3a"></div></section>
+
+    <section>
+      <h2>Hint — Question 3(a)</h2>
+      <ul>
+        <li><strong>Cost–Benefit Analysis</strong> — what does the bank recover if it <em>accepts</em>, versus if it forces <em>liquidation</em>?</li>
+      </ul>
+    </section>
+
+    <!-- Self-contained discussion slide: standalone framing + triggers + question. -->
+    <section style="font-size:0.8em; text-align:left">
+      <div class="src" style="text-align:left">Problem Set 3 · Question 3(b)</div>
+      <p>The bank once lent to an airline that collapsed and could not pay, leaving it to accept a debt-for-equity rescue or force a liquidation. For <strong>future</strong> loans it wants to protect itself with an <strong>automatic conversion clause</strong> — the loan converts into equity if the firm runs into trouble, recapitalising it <em>before</em> that crunch. <strong>Which event should trigger the conversion?</strong></p>
+      <ol>
+        <li>the firm <strong>misses a payment</strong> on the loan;</li>
+        <li>the firm's <strong>assets fall below its debts</strong> (equity is wiped out);</li>
+        <li>the firm's <strong>assets fall below 110 % of its debts</strong> (a thin cushion remains).</li>
+      </ol>
+      <p style="margin-top:.6em; border-top:2px solid var(--accent); padding-top:.5em"><strong>Which should the bank choose, and what determines the answer?</strong> Use economic theory.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ps3_q3b"></div></section>
+
+    <section>
+      <h2>Hint — Question 3(b)</h2>
+      <ul>
+        <li><strong>Cost–Benefit Analysis</strong></li>
+        <li><strong>Legal Incentives Model</strong> — how do the incentives of shareholders differ?</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

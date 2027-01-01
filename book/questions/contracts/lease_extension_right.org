@@ -1,0 +1,53 @@
+#+ATTR_HTML: :data-question-id limits-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Lease Extension Right
+#+PROPERTY: chapter 14
+#+PROPERTY: source lecture (Ch. 14, limits of private ordering); NOU 2024:19 Ny boligleielov
+#+PROPERTY: points 25
+
+Under current Norwegian law, a landlord and a residential tenant may agree a fixed-term lease (tidsbestemt leieavtale) that ends on a set date without notice. When the term expires, the tenant must move out unless the parties agree a new lease.
+
+A government-appointed committee has proposed a new tenancy act. Among its proposals (NOU 2024:19 Ny boligleielov), tenants would be given a right to demand extension of the lease (forlengelsesrett): at the end of the term the tenant could require the landlord to let them stay on. While the tenant stays, the landlord could not charge the tenant more than the going market rent.
+
+The proposal is contested. Tenant organisations argue that people who have made a home somewhere should not be forced out when a fixed term runs out, or be hit with a steep rent increase as the price of staying. Landlord organisations argue that an owner could be tied to the same tenant indefinitely — unable to take the flat back to live in or to sell it, or to be rid of a bad tenant.
+
+Is the proposed right of extension (forlengelsesrett) a good idea? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer uses the Coasean benchmark and cost–benefit analysis. A freely agreed lease is normally good for both sides, so overriding it needs a reason. Here it is that ordinary tenants may not see the renewal squeeze coming, or know to ask for protection, so they can be taken advantage of where an experienced party would not. A strong answer then weighs the cost of limiting free contracting — the landlord's lost flexibility (to sell, take the flat back to live in, or replace a bad tenant) and the fall in supply that follows — and separates the rent that simply changes hands from real resource costs. The conclusion should be conditional: weigh the harm the rule prevents against the cost of forcing it on everyone, which grows the more often the clause is the wrong fit and the more is lost when it is. Any sound economic treatment is credited. Students need not know the details of housing law.
+#+end_goodanswer
+
+#+begin_examplesolution
+*Object and counterfactual*
+
+The rule being judged lets a tenant force the landlord to extend the lease when the fixed term ends, with the rent rising only with inflation rather than jumping to the market rate. The alternative is today's law: the lease ends on the agreed date. The two sides can agree a new lease at whatever rent they negotiate, but if they do not, the tenant must leave.
+
+Should the law override what the landlord and tenant freely agree? The starting point is that a freely agreed lease is usually good for both — each side signs only if it expects to gain — so overriding it needs a reason why the tenant's agreement is not a reliable sign the deal is good for them.
+
+*Incentives and behavioral responses*
+
+The core problem is a hold-up. Once a tenant has settled into a flat, they have sunk costs into staying there — moving in, the children's school, doing up the home, roots in the area — that are lost if they move. This locks them in: they would now pay more to stay than a new tenant would, by roughly what moving would cost them. So at renewal the landlord can raise the rent above the market rate — up to the point where staying costs the tenant about as much as moving — and the tenant will still pay, because paying beats losing everything they put into the flat.
+
+The squeeze is a transfer from tenant to landlord — typically from poorer to richer — so it increases inequality. It is not, in itself, a waste of resources. The efficiency loss comes earlier: expecting to be squeezed, the tenant invests too little in settling in — stays ready to move and holds back on things that would have been worth doing in a secure home.
+
+*Transaction costs and private ordering*
+
+By the Coasean benchmark, a freely agreed lease is efficient as long as the parties understand what they are agreeing to and impose no costs on outsiders. If protection against the squeeze were worth having, nothing stops the two sides adding a renewal clause themselves — so the law should step in only where one of those conditions fails. The condition in doubt here is understanding. Renting is an occasional, high-stakes decision, and the squeeze is a subtle risk years away: an ordinary tenant focuses on the rent and the move-in, and may not foresee being held up at renewal, or know that a renewal clause is the fix. Then their consent to a plain lease is weak evidence that it is a good deal for them, and a mandatory right mostly just supplies the protection they would have wanted anyway. Where tenants do understand what they are signing, the Coasean benchmark holds and there is no reason to override their choice.
+
+*Real costs and benefits*
+
+- Benefit — the under-investment is cured, but only where the tenant would not have protected themselves: removing the squeeze lets the tenant make the home-specific commitments the hold-up would otherwise scare them off. This gain appears only for tenants who would otherwise have been misled to sign an unprotected lease that was bad for them.
+- Cost — the landlord loses flexibility, but only where the landlord would not have agreed to the clause. Tied to the tenant, the landlord cannot sell the flat empty, take it back to live in, or replace a bad tenant — so the flat cannot move to whoever would use it best, and because letting is now riskier, landlords offer fewer flats and vet applicants more strictly, which tends to shut out the weaker applicants the rule is meant to help. This falls only on landlords who value that flexibility — who might need to sell, move in, or be rid of a bad tenant. A landlord happy to let long-term would have agreed to the clause anyway, so the rule costs them nothing.
+
+The rent itself is a transfer between landlord and tenant, not a real cost. It bears on efficiency only through the behavior it affects.
+
+*Conditional conclusion*
+
+The rule is worth it when the harm it prevents is worth more than the cost of forcing it on everyone. The benefit is the waste it avoids — tenants no longer under-invest in settling in — not the rent that changes hands. The cost lands on the landlord–tenant pairs the rule does not suit, and is how often the clause is the wrong fit times how much is lost when it is.
+
+That cost shows up where a settled tenant wants to stay but the landlord has a strong reason to take the flat back. Good exceptions — for genuine own use or sale — carve out exactly those cases, so where the exceptions are sensible the leftover cost is small. The rule is then a good idea where many exposed tenants who do not know to protect themselves would benefit and the exceptions are well drawn, a poor idea where few need it, or the exceptions are too narrow to spare landlords with real reasons to take the flat back.
+
+What about fairness? The rule does move money to sitting tenants, who are often poorer than their landlords. If the rule is already efficient — the hold-up it cures outweighs the flexibility it costs — this redistribution comes essentially for free, and only strengthens the case for it. Fairness becomes the decisive argument only where the rule is efficiency-reducing: where we would keep it despite a net cost, purely to help tenants. There it is a weak tool — the gain goes to whoever holds a tenancy, not to those who need it most, and a housing benefit (bostøtte) or the tax system would redistribute to poor households more directly and without the efficiency cost.
+#+end_examplesolution
+
+#+end_examquestion

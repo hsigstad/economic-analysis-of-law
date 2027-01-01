@@ -1,0 +1,821 @@
+{
+  "_about": "Third-party images used in the slide decks (news/faksimile screenshots, press photos, logos, document/filing screenshots, book covers, infographics, historical/public-domain works). These are NOT relicensed under the repo's CC BY 4.0 — they remain their owners' property, reproduced for teaching (fair use / citation). This file is the provenance ledger: `source` is the credit shown on the slide; `url` points an adapter (or its agent) to where the material came from, for re-sourcing or replacement. Own-made diagrams, game trees, payoff tables, economic graphs and AI-generated images (see ai-images.json) are NOT listed here. PUBLIC-BUILD STRIP: this ledger doubles as the strip-list — build/img_strip.py replaces every non-free-licensed entry's <img> with a captioned placeholder in the public repo and moves the real pixel into MST0035-private/slides-assets/ (run `img_strip.py . restore` to rebuild the full teaching decks). Freely-licensed/AI/own images are left as real pixels. See docs/image_strip_workflow.md.",
+  "_schema": {
+    "file": "asset filename",
+    "decks": "decks that use it",
+    "kind": "news-screenshot | press-photo | logo | filing | book-cover | infographic | historical",
+    "source": "credit string shown on the slide ('Source: <outlet>', 'Photo: <>', 'Logo: <>'), 'Public domain — <>' for pre-1929/PD works, or 'NEEDS SOURCE' if unresolved",
+    "url": "link to the originating article/page where known, else \"\"",
+    "note": "optional; 'VERIFY' = classification itself unconfirmed (may be own-made or AI-not-yet-recorded)"
+  },
+  "_status": "IN PROGRESS — first pass by image name + alt text. Public-domain items are flagged (safe to keep even in a stripped public build). 'NEEDS SOURCE' awaits Henrik; 'VERIFY' means confirm own-vs-third-party-vs-AI first.",
+  "images": {
+    "arrested.svg": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Markus Braun; headline: The Guardian",
+      "url": "",
+      "note": "SVG embedding a press photo of Markus Braun + a Guardian headline screenshot; stripped from public repo, pixels in MST0035-private/slides-assets/."
+    },
+    "ey_report.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Source: EY",
+      "url": "",
+      "note": "EY report/logo."
+    },
+    "arthur_andersen.jpg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "historical",
+      "source": "Public domain — Arthur E. Andersen (National Cyclopaedia of American Biography, 1920)",
+      "url": "https://commons.wikimedia.org/wiki/File:Arthur_Edward_Andersen.png",
+      "note": "Free-licensed swap (PD portrait)."
+    },
+    "ey_class_action.png": {
+      "decks": [
+        "auditing",
+        "negligence"
+      ],
+      "kind": "news-screenshot",
+      "source": "Headline: Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2022-03-15/ernst-young-faces-german-civil-mass-trial-over-wirecard",
+      "note": "Bloomberg headline (15 Mar 2022)."
+    },
+    "ey_logo.svg": {
+      "decks": [
+        "auditing",
+        "negligence"
+      ],
+      "kind": "logo",
+      "source": "Logo: EY (Wikimedia Commons, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ernst_%26_Young_logo_(2019).svg",
+      "note": "Current EY corporate logo (2019), PD-textlogo on Commons. Replaced an un-sourced EY-signage stock photo (ey_class_action2.png)."
+    },
+    "revisor_okokrim1.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "news-screenshot",
+      "source": "Økokrim (press release)",
+      "url": "https://www.okokrim.no/ansvarlig-revisor-doemt-til-betinget-fengselsstraff.5990476-411472.html",
+      "note": "Screenshot of Økokrim press release «Ansvarlig revisor dømt til betinget fengselsstraff» (Sponsor Service ASA responsible-auditor conviction, Borgarting lagmannsrett; 90 dagers betinget fengsel + 30 000 kr bot). Deck credits Økokrim. Text verbatim-matched to the release."
+    },
+    "revisor_okokrim2.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "news-screenshot",
+      "source": "Økokrim (press release)",
+      "url": "https://www.okokrim.no/ansvarlig-revisor-doemt-til-betinget-fengselsstraff.5990476-411472.html",
+      "note": "Continuation of the same Økokrim press release as revisor_okokrim1 (Sponsor Service auditor case)."
+    },
+    "finance_credit.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: NTB/Scanpix (byråfoto)",
+      "url": "https://www.nrk.no/okonomi/--kjente-til-falsk-underskrift-1.555477",
+      "note": "Torgeir Stensrud (left) & Trond Kristoffersen (right), Finance Credit founders (~2002). Google Lens reverse search: widely syndicated wire photo — the same frame runs in NRK (2004, url above), Dagens Perspektiv, Dagens Næringsliv, Nettavisen and the book 'Penger i arbeid' (B.O. Jahr). No page exposes a photographer byline, consistent with an un-bylined NTB/Scanpix byråfoto; credited as such."
+    },
+    "kpmg_finance_credit.png": {
+      "decks": [
+        "auditing",
+        "ps1_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Screenshot: Dagbladet",
+      "url": "https://www.dagbladet.no/nyheter/ma-betale-656-millioner/66113810",
+      "note": "Dagbladet: «Må betale 656 millioner» (Finance Credit)."
+    },
+    "haukland.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "press-photo",
+      "source": "Screenshot: E24",
+      "url": "https://e24.no/naeringsliv/i/vQ9wzV/finance-credit-revisor-doemt",
+      "note": "John Haukland, KPMG responsible auditor for Finance Credit; sentenced to 30 days (Oslo tingrett 2008). Deck already credits E24."
+    },
+    "opinion1.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)",
+      "url": "",
+      "note": "Audit-opinion excerpt."
+    },
+    "opinion2.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)",
+      "url": "",
+      "note": ""
+    },
+    "opinion3.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)",
+      "url": "",
+      "note": ""
+    },
+    "opinion4.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)",
+      "url": "",
+      "note": ""
+    },
+    "opinion5.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG annual report — independent auditor's report (Ernst & Young)",
+      "url": "",
+      "note": ""
+    },
+    "income1.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG — consolidated income statement (annual report)",
+      "url": "",
+      "note": "Income-statement excerpt."
+    },
+    "income2.png": {
+      "decks": [
+        "auditing",
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG — consolidated income statement (annual report)",
+      "url": "",
+      "note": ""
+    },
+    "assets1.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG — 2016 annual report (balance sheet)",
+      "url": "",
+      "note": "Balance-sheet excerpt."
+    },
+    "assets2.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG — 2016 annual report (balance sheet)",
+      "url": "",
+      "note": ""
+    },
+    "liabilities.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "filing",
+      "source": "Source: Wirecard AG — 2016 annual report",
+      "url": "",
+      "note": ""
+    },
+    "fico.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "logo",
+      "source": "Logo: FICO",
+      "url": "",
+      "note": ""
+    },
+    "experian.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "logo",
+      "source": "Logo: Experian",
+      "url": "https://commons.wikimedia.org/wiki/File:Experian_logo.svg",
+      "note": "PD-textlogo (logo below the threshold of originality); free via Wikimedia Commons."
+    },
+    "norsk_gjeldsinformasjon.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "logo",
+      "source": "Logo: Norsk Gjeldsinformasjon",
+      "url": "",
+      "note": ""
+    },
+    "gjeldsregisteret.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "logo",
+      "source": "Logo: Gjeldsregisteret",
+      "url": "",
+      "note": ""
+    },
+    "kredittsjekk.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "news-screenshot",
+      "source": "Own screenshot",
+      "url": "",
+      "note": "Personal credit-score app dashboard (own screenshot)."
+    },
+    "airbnb.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "infographic",
+      "source": "Source: Airbnb",
+      "url": "https://www.airbnb.com/",
+      "note": "Reviews UI screenshot."
+    },
+    "airbnb_scam.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: MakeUseOf",
+      "url": "",
+      "note": "Airbnb-scam news."
+    },
+    "decade_ago.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: Financial Times, 2021",
+      "url": "",
+      "note": "'Wirecard fraud allegations a decade ago' — likely Financial Times; confirm."
+    },
+    "ponzi.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "infographic",
+      "source": "Source: Investopedia",
+      "url": "",
+      "note": "Pyramid-scheme graphic"
+    },
+    "moody_2019_1.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Moody's",
+      "url": "",
+      "note": "Moody's 2019 rating."
+    },
+    "moody_2019_2.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Moody's",
+      "url": "",
+      "note": ""
+    },
+    "wirecard_moody_2020.png": {
+      "decks": [
+        "nonlegal_punishment"
+      ],
+      "kind": "filing",
+      "source": "Source: Moody's",
+      "url": "",
+      "note": "Moody's 2020 Wirecard rating."
+    },
+    "rockefeller.jpg": {
+      "decks": [
+        "competition"
+      ],
+      "kind": "historical",
+      "source": "Public domain — John D. Rockefeller, 1914",
+      "url": "https://commons.wikimedia.org/wiki/File:John_D._Rockefeller_1885.jpg",
+      "note": ""
+    },
+    "standard_oil_octopus.jpg": {
+      "decks": [
+        "competition"
+      ],
+      "kind": "historical",
+      "source": "Public domain — Udo Keppler, «Next!», Puck, 1904",
+      "url": "https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg",
+      "note": "PD political cartoon."
+    },
+    "ford_galaxy.jpg": {
+      "decks": [
+        "competition"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: LanjuM98 / Wikimedia Commons (CC BY-SA)",
+      "url": "",
+      "note": ""
+    },
+    "vw_sharan.jpg": {
+      "decks": [
+        "competition"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: heb / Wikimedia Commons (CC BY-SA)",
+      "url": "",
+      "note": ""
+    },
+    "seat_alhambra.jpg": {
+      "decks": [
+        "competition"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Vauxford / Wikimedia Commons (CC BY-SA)",
+      "url": "",
+      "note": ""
+    },
+    "ch14/nrk_barnefamilie_leiesmell.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: NRK",
+      "url": "",
+      "note": ""
+    },
+    "ch14/ssb_oslo_rent_over_time.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "infographic",
+      "source": "Source: Statistics Norway (SSB)",
+      "url": "https://www.ssb.no/",
+      "note": ""
+    },
+    "ch14/e24_makspris_husleie.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: E24",
+      "url": "",
+      "note": "'Vil ha makspris på husleie'."
+    },
+    "ch14/sr_stockholm_photo.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: Sveriges Radio",
+      "url": "",
+      "note": ""
+    },
+    "ch14/sr_stockholm_headline.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "news-screenshot",
+      "source": "Source: Sveriges Radio",
+      "url": "",
+      "note": ""
+    },
+    "ch14/nou2024_19_masthead.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "filing",
+      "source": "Source: NOU 2024:19 «Ny boligleielov» (Regjeringen)",
+      "url": "https://www.regjeringen.no/",
+      "note": "Official public document."
+    },
+    "ch14/ovgj_ny_husleielov_forslagene.png": {
+      "decks": [
+        "limits_private_ordering"
+      ],
+      "kind": "filing",
+      "source": "Screenshot: Øverbø Gjørtz (law firm)",
+      "url": "",
+      "note": "Øverbø Gjørtz: «Ny husleielov: Her er forslagene» (9 Sep 2025)."
+    },
+    "wirecard_building.jpg": {
+      "decks": [
+        "negligence",
+        "review"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Kaethe17 / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg",
+      "note": "Free-licensed swap (Wirecard HQ, Aschheim)."
+    },
+    "hand.jpg": {
+      "decks": [
+        "negligence"
+      ],
+      "kind": "historical",
+      "source": "Public domain — Judge Learned Hand (Harvard Law School Library, c. 1910)",
+      "url": "https://commons.wikimedia.org/wiki/File:LearnedHand1910a.jpg",
+      "note": "Free-licensed swap (public domain)."
+    },
+    "iaasb_handbook.png": {
+      "decks": [
+        "negligence"
+      ],
+      "kind": "book-cover",
+      "source": "Source: IAASB Handbook (IFAC)",
+      "url": "https://www.iaasb.org/",
+      "note": ""
+    },
+    "isa.png": {
+      "decks": [
+        "negligence"
+      ],
+      "kind": "logo",
+      "source": "Source: IAASB / IFAC (International Standards on Auditing)",
+      "url": "https://www.iaasb.org/",
+      "note": ""
+    },
+    "maddoff.jpg": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: U.S. Department of Justice (public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg",
+      "note": "Free-licensed swap (2009 DOJ mugshot). No free pre-arrest portrait exists on Commons."
+    },
+    "oslo_bors.jpg": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Wolfmann / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Oslo_B%C3%B8rs",
+      "note": "Already a free image, credited on-slide; no swap needed."
+    },
+    "rig_creditors.jpg": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Tom Jervis / Wikimedia Commons (CC BY 2.0)",
+      "url": "",
+      "note": "Offshore drilling rig — NOT the AI rig set (rig-drillship/semisub/jackup); stock/news photo."
+    },
+    "asfaltkartellet.jpg": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: Oregon DOT / Wikimedia Commons (CC BY 2.0)",
+      "url": "",
+      "note": "Asphalt-cartel photo."
+    },
+    "google_shopping.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "logo",
+      "source": "Source: Google",
+      "url": "",
+      "note": "Google Shopping (EU antitrust case) — logo/screenshot."
+    },
+    "wirecard_audit.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "news-screenshot",
+      "source": "Screenshot: Financial Times",
+      "url": "",
+      "note": "FT «The Big Read»: 'EY and Wirecard: anatomy of a flawed audit'."
+    },
+    "collapse8.png": {
+      "decks": [
+        "tort"
+      ],
+      "kind": "infographic",
+      "source": "Chart: Bloomberg",
+      "url": "",
+      "note": "Bloomberg chart «Fast Rise, Steep Fall» (Wirecard share price); 'Source: Bloomberg' on image."
+    },
+    "coase.jpg": {
+      "decks": [
+        "clauses",
+        "review"
+      ],
+      "kind": "press-photo",
+      "source": "Photo: University of Chicago Law School",
+      "url": "https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg",
+      "note": "Free-licensed swap (attribution-only). Replaced an un-sourced crop."
+    },
+    "becker.jpeg": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "portrait",
+      "source": "Portrait: Gary Becker",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "booking-card-ps4.jpg": {
+      "decks": [
+        "ps4_solution"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: Booking.com",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "collapse2.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: Financial Times",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "collapse6.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: Financial Times",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "collapse9.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: Financial Times",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "living_beyond_means.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: news article",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "scandic-own-ps4.jpg": {
+      "decks": [
+        "ps4_solution"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: Scandic",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "seadrill-balancesheet-2013.png": {
+      "decks": [
+        "debt-and-distress"
+      ],
+      "kind": "filing",
+      "source": "Seadrill 2013 annual report",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "seadrill-headline.png": {
+      "decks": [
+        "debt-and-distress"
+      ],
+      "kind": "screenshot",
+      "source": "Screenshot: news headline",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "press-photo",
+      "source": "Press photo: Wirecard",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard3.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "press-photo",
+      "source": "Press photo: Wirecard",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_global.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "report",
+      "source": "Wirecard annual report",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_innovative.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "infographic",
+      "source": "Wirecard (corporate infographic)",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_innovative2.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "infographic",
+      "source": "Wirecard (corporate infographic)",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_shareholders1.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "infographic",
+      "source": "Wirecard (investor materials)",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_shareholders2.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "report",
+      "source": "Wirecard annual report",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "wirecard_shareholders3.png": {
+      "decks": [
+        "wirecard"
+      ],
+      "kind": "portrait",
+      "source": "Portrait: Markus Braun",
+      "url": "",
+      "note": "Stripped from public repo; pixels in MST0035-private/slides-assets/."
+    },
+    "booking-ps4.jpg": {
+      "decks": [
+        "ps4_solution"
+      ],
+      "kind": "screenshot",
+      "source": "Booking.com search-results screenshot",
+      "url": "",
+      "note": "PS4 solution figure."
+    },
+    "seadrill-headline-2021.png": {
+      "decks": [
+        "debt-and-distress"
+      ],
+      "kind": "news-screenshot",
+      "source": "Newspaper faksimile — «Seadrill søker konkursbeskyttelse»",
+      "url": "",
+      "note": ""
+    },
+    "deloitte.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: Deloitte",
+      "url": "https://commons.wikimedia.org/wiki/File:Logo_of_Deloitte.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "ey.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: EY",
+      "url": "https://commons.wikimedia.org/wiki/File:EY_logo_2019.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "kpmg.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: KPMG",
+      "url": "https://commons.wikimedia.org/wiki/File:KPMG_blue_logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "pwc.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: PwC",
+      "url": "https://commons.wikimedia.org/wiki/File:PricewaterhouseCoopers_Logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "moodys.svg": {
+      "decks": [
+        "nonlegal_punishment",
+        "review"
+      ],
+      "kind": "logo",
+      "source": "Logo: Moody's",
+      "url": "https://commons.wikimedia.org/wiki/File:Moody%27s_Logo_2024.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "sp_global.svg": {
+      "decks": [
+        "nonlegal_punishment",
+        "review"
+      ],
+      "kind": "logo",
+      "source": "Logo: S&P Global",
+      "url": "https://commons.wikimedia.org/wiki/File:S%26P_Global_logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "fitch.svg": {
+      "decks": [
+        "nonlegal_punishment",
+        "review"
+      ],
+      "kind": "logo",
+      "source": "Logo: Fitch Ratings",
+      "url": "https://commons.wikimedia.org/wiki/File:Fitch_Ratings_logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "andersen.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: Arthur Andersen",
+      "url": "https://commons.wikimedia.org/wiki/File:Arthur_Andersen.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "ocbc.svg": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: OCBC Bank",
+      "url": "https://commons.wikimedia.org/wiki/File:Logo-ocbc.svg",
+      "note": "PD-textlogo; free via Wikimedia Commons. Relates to Wirecard's fake OCBC balances."
+    },
+    "carfax.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: Carfax",
+      "url": "",
+      "note": ""
+    },
+    "andersen_consulting.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: Andersen Consulting (now Accenture)",
+      "url": "",
+      "note": ""
+    },
+    "enron.png": {
+      "decks": [
+        "auditing"
+      ],
+      "kind": "logo",
+      "source": "Logo: Enron",
+      "url": "",
+      "note": ""
+    },
+    "danske.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "logo",
+      "source": "Logo: Danske Bank",
+      "url": "",
+      "note": ""
+    }
+  }
+}

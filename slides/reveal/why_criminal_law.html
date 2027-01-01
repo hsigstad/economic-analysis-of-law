@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tort Law versus Criminal Law</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course"></div>
+      <h1>Tort Law versus Criminal Law</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center"><h2><a class="bookref" href="../book.html#criminal-law">Chapter 11: Criminal Law</a> &amp; <a class="bookref" href="../book.html#tort-law">Chapter 12: Tort Law</a></h2></section>
+
+    <section>
+      <h2>How To Prevent Fraud</h2>
+      <ul>
+        <li>Criminal punishment</li>
+        <li><strong>Tort law</strong></li>
+      </ul>
+    </section>
+
+    <!-- * Tort Law -->
+    <section class="center">
+      <h2>Tort</h2>
+      <img src="assets/iwillsueyou.jpg" alt="I will sue you" style="max-height:440px">
+      <p>Tort = Harmful Behaviour</p>
+    </section>
+
+    <section>
+      <h2>Torts versus Crimes</h2>
+      <table>
+        <thead><tr><th>Torts</th><th>Crimes</th></tr></thead>
+        <tbody>
+          <tr><td>Harms individual</td><td>Hampers the social order</td></tr>
+          <tr><td>Need not be intentional</td><td>Intentional</td></tr>
+          <tr><td><strong>Tort law</strong> (<em>erstatningsrett</em>)</td><td><strong>Criminal law</strong></td></tr>
+          <tr><td>Aims to compensate plaintiff</td><td>Aims to punish defendant</td></tr>
+          <tr><td>Lawsuit filed by individual</td><td>Lawsuit filed by the state</td></tr>
+          <tr><td>"Preponderance of the evidence"</td><td>"Beyond a reasonable doubt"</td></tr>
+          <tr><td>(<em>overvektsprinsippet</em>)</td><td>(<em>ingen rimelig tvil</em>)</td></tr>
+        </tbody>
+      </table>
+      <p>Most crimes are also torts.</p>
+    </section>
+
+    <section class="center">
+      <h2>Originally, Tort and Criminal Law Were Indistinguishable</h2>
+      <img src="assets/vikings.jpg" alt="A Norse thing (þing) assembly settling a dispute" style="max-height:460px">
+    </section>
+
+    <!-- * Investors suing CEO for fraud? -->
+    <section>
+      <p>Why is fraud a criminal offense?</p>
+      <p>Is it not enough that investors can sue the CEO and obtain compensation for the fraud?</p>
+    </section>
+
+    <section class="center">
+      <h2><a class="bookref" href="../book.html#why-not-private-lawsuits">Book: Criminal Law — Why Not Rely on Private Lawsuits?</a></h2>
+    </section>
+
+    <section>
+      <h2>A Simple Model</h2>
+      <ul>
+        <li>Investor lends 100 to company</li>
+        <li>The CEO chooses whether to steal the money</li>
+        <li>The investor decides whether to sue</li>
+      </ul>
+      <p>If the investor sues:</p>
+      <ul>
+        <li>The court orders the CEO to pay any stolen money in damages to the investor</li>
+        <li>Litigation costs of 20 are payed by the loser of the lawsuit</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="wc_ceo_steal"></div></section>
+
+    <section class="center">
+      <img src="assets/tort-0.svg" alt="The CEO chooses steal or not, then the investor chooses sue or not" style="max-height:470px">
+      <p class="src" style="text-align:center">A litigation cost of 20 is payed by the loser of the lawsuit</p>
+    </section>
+
+    <section>
+      <h2>Solution</h2>
+      <p>The CEO will not steal</p>
+      <p>The investor will</p>
+      <ul>
+        <li>Sue if the CEO steals (getting 0 instead of &minus;100)</li>
+        <li>Not sue if the CEO does not steal (getting 0 instead of &minus;20)</li>
+      </ul>
+      <p>Thus the CEO gets 0 by not stealing and &minus;20 by stealing.</p>
+      <ul>
+        <li>The CEO prefers not to steal</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="wc_why_crime"></div></section>
+
+    <section>
+      <h2>One Potential Answer</h2>
+      <ul>
+        <li>Fraud is not always detected</li>
+        <li>Tort law is then not sufficient to deter fraud</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <img src="assets/tort_undetected.svg" alt="The fraud is detected only with probability 20%" style="max-height:470px">
+    </section>
+
+    <section>
+      <h2>Solving the Model</h2>
+      <ul>
+        <li>First, observe that the investor will only sue if the fraud was detected</li>
+        <li>If the CEO steals, he will thus be sued with probability 20% (getting payoff &minus;20) and not be sued with probability 80% (keeping the stolen 100). In expectation he will get:</li>
+      </ul>
+      <p class="eq">0.2 × (&minus;20) + 0.8 × 100 = 76</p>
+      <ul>
+        <li>Since this is more than he gets from not stealing (which gives payoff 0), he will choose to steal</li>
+      </ul>
+      <p>Thus, with imperfect detection tort law is not sufficient to deter fraud!</p>
+    </section>
+
+    <section class="center">
+      <p style="font-size:1.3em">If wrongdoers only have to return what they stole whenever they happen to be caught, the expected sanction falls short of the gain — so the behaviour is not deterred.</p>
+    </section>
+
+    <!-- * Alternative solution: Punitive damages -->
+    <section class="center">
+      <h2>Punitive Damages</h2>
+    </section>
+
+    <section class="center">
+      <img src="assets/tort_punitive.svg" alt="Punitive damages added to the sanction" style="max-height:470px">
+    </section>
+
+    <section><div class="pollmount" data-poll="wc_punitive"></div></section>
+
+    <section>
+      <h2>Solution</h2>
+      <p>Let <em>x</em> be the punitive damages. For the CEO to prefer not stealing, we must have</p>
+      <p class="eq">0.8 × 100 &minus; 0.2 × (20 + x) ≤ 0</p>
+      <p class="eq">80 ≤ 0.2 × (20 + x)</p>
+      <p class="eq">400 ≤ 20 + x</p>
+      <p class="eq">380 ≤ x</p>
+      <p>Punitive damages must be at least 380.</p>
+    </section>
+
+    <section class="center">
+      <img src="assets/tort_punitive2.svg" alt="Punitive damages of at least 380 deter the CEO" style="max-height:470px">
+    </section>
+
+    <section><div class="pollmount" data-poll="wc_why_still_crime"></div></section>
+
+    <section>
+      <h2>Reason 1: The CEO Might Not Be Able to Pay Damages</h2>
+      <ul>
+        <li>The CEO might not have 400 to pay in damages</li>
+        <li>Imprisonment necessary to provide enough deterrence</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Reason 2: Investors Might Abstain From Suing</h2>
+      <ul>
+        <li>Could be many small investors, none having enough money to pay for lawyers in a complex fraud case</li>
+        <li>Lawsuits are risky
+          <ul>
+            <li>New evidence can appear during trial</li>
+            <li>Investors do not know how the judge will think about the case</li>
+            <li>...</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="wc_why_no_sue"></div></section>
+
+    <section>
+      <h2>Why Investors Did Not Sue The Management of Wirecard</h2>
+      <ul>
+        <li>Investors lost €1.5 billion</li>
+        <li>They can not recover this amount of money from the management
+          <ul><li>Either the management no longer has the €1.5 billion or the money is very well hidden</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Next Lecture</h2>
+      <ul>
+        <li>"Non-legal" punishments</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js?v=3"></script>
+<script src="widgets.js"></script>
+<script src="widget.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);
+  document.querySelectorAll('.widgetmount').forEach(function (el) {
+    Widget.mount(el, WIDGETS[el.getAttribute('data-widget')],
+      { mode: el.getAttribute('data-mode') || undefined, room: room });
+  });
+</script>
+</body>
+</html>

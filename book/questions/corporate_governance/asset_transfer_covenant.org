@@ -1,0 +1,36 @@
+#+ATTR_HTML: :data-question-id debt-distress-eq5
+#+begin_examquestion
+#+EXAM_TITLE: A Covenant Restricting Asset Transfers
+#+PROPERTY: chapter 18
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+Nordlys Hotell AS operates a small chain of hotels in northern Norway. After two weak seasons the company is close to insolvency (/insolvens/), and there is a real risk it will be unable to pay its creditors (/kreditorer/). The owners have invested substantial private funds in the company.
+
+The owners are considering taking on a new loan to try to save the company. The prospective creditors require that the loan agreement include a clause (a covenant, /låneklausul/) restricting the company's ability to transfer assets without their consent. The owners worry that such a clause would reduce their freedom of action.
+
+What factors determine whether the owners should accept such a clause? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis and Adverse selection. The key is that creditors cannot observe whether these owners would move assets out of reach near bankruptcy, so accepting the clause signals that they will not and earns better terms. The clause trades cheaper capital against some blocked legitimate transfers, with the higher expected repayment an offsetting transfer that is not counted. A strong answer notes that the gain from a surplus-raising clause can be shared through the terms, leaving both sides better off. Treating one perspective well suffices. The best answers connect both.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and Adverse selection.
+
+*Object and counterfactual*
+The object is a loan covenant barring the owners from transferring assets without the creditors' consent. The counterfactual is the same loan without the clause, leaving the owners free to move assets as they choose.
+
+*Incentives and behavioral responses*
+The creditors cannot observe whether these owners would move assets out of reach as the firm approaches bankruptcy. Agreeing to the covenant is a costly, credible signal that they will not: an owner who planned to strip assets would value the retained freedom more and resist the clause. By accepting it, the owners separate themselves from would-be strippers and so obtain better terms — a lower rate, or a loan that would otherwise not be offered. The clause should be adopted if it raises total surplus, because the loan terms can then be set so that both sides are better off than without it.
+
+*Real costs and benefits*
+- Access to and cost of capital (benefit): without the clause, creditors who fear stripping demand a high interest rate, shrink the loan, or decline to lend. The covenant lets the firm borrow, and borrow more cheaply, to fund investment whose value depends on how productive the extra capital is.
+- Blocked legitimate transfers (cost): there may be sound business reasons to move assets to another company, and requiring creditor consent adds direct approval costs and causes some efficient transfers not to happen at all.
+
+The higher repayment the creditors expect under the clause is matched by the value the owners can no longer move out of reach — a transfer between the parties, so it is not counted as a real cost or benefit. The decision therefore turns on whether the gain in access to capital outweighs the cost of impeding legitimate transfers.
+
+*Conditional conclusion*
+The owners are more likely to be right to accept the covenant when it substantially improves their access to capital, when that capital is highly productive, and when the cost and frequency of blocked legitimate transfers are low. They are more likely to be right to refuse when they have little need for outside capital, or when the freedom to reorganize assets is valuable and frequently exercised. The conclusion is conditional on these magnitudes.
+#+end_examplesolution
+#+end_examquestion

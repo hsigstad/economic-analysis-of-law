@@ -1,0 +1,318 @@
+#+TITLE: Discussion of the Contracts Assignment (ArcticAI)
+#+AUTHOR: Henrik Sigstad
+#+DATE: Spring 2025
+#+startup: beamer
+#+LaTeX_CLASS: beamer
+#+OPTIONS: H:2 toc:nil
+#+LATEX_header: \input{../preamble.tex}
+# +LATEX_header: \usetheme{default}
+# +LATEX_header: \setbeameroption{show notes}
+# +LATEX_header: \setbeameroption{show only notes}
+#+LATEX_header: \usepackage{pgfpages}
+# +LATEX_header: \setbeameroption{show notes on second screen}
+
+* Guidelines for answering the exam and assignments
+** Guidelines for answering the exam and assignments
+
+  It is your task to demonstrate that you have understood the course
+  material. Answer the questions in a way that demonstrates your
+  understanding:
+
+  1. Use concrete examples related to the question. (If your examples
+     are connected to the specific case discussed in the question you
+     show that you have not just memorized the course material, but
+     that you have /understood/ it)
+  2. It is a good idea to use concrete numerical examples to make your
+     points
+  3. Explicitly use the theory discussed in the course in your
+     answers. Example, if your answer relies on cost-benefit analysis,
+     explicitly state that you use cost-benefit analysis and explain
+     why it is relevant.
+  4. Explicitly state the assumptions behind your analysis. If
+     possible, also state how your conclusions would change if your
+     assumptions do not hold.
+
+* Question 1: How Much Should the Founder Raise?
+**
+
+Ingrid must decide how much capital to raise in the first investment
+round. *Which factors* determine how much capital she should raise?
+Discuss using *economic theory*.
+
+** COMMENT Hints
+
+- Frame as *cost-benefit analysis* of raising more capital \medskip
+- Dilution is a /transfer/, not a social cost \medskip
+- The /real/ cost is moral hazard: weakened effort incentives \medskip
+- Signaling: raising less can signal confidence
+
+** Example Solution
+
+Frame as a *cost-benefit analysis* of raising more capital.
+
+\bigskip
+
+| *Benefits (real)*            | *Costs (real)*                     |
+|------------------------------+------------------------------------|
+| More resources to develop,   | Moral hazard: smaller ownership    |
+| hire, expand                 | share weakens Ingrid's effort      |
+| Higher probability of        | incentives (effort is not          |
+| large-scale success          | contractible)                      |
+|------------------------------+------------------------------------|
+
+** Key Insight: Dilution Is a Transfer
+
+- NordVentures demands a lower valuation for larger investments
+  $\Rightarrow$ Ingrid gives up more ownership per krone \medskip
+- But dilution /itself/ is a transfer from Ingrid to NordVentures
+  --- it does not destroy surplus \medskip
+- If raising more capital increases /total/ surplus, Ingrid and
+  NordVentures can in principle agree on a valuation that makes both
+  better off
+
+** The Real Cost: Moral Hazard
+
+- Ingrid remains CEO. Her effort is critical but /not contractible/
+  \medskip
+- With a smaller ownership share, her private incentive to exert
+  effort is reduced \medskip
+- This /reduces expected company value/ --- a real cost, not just a
+  transfer \medskip
+- Optimal amount: where *marginal benefit* of additional capital
+  = *marginal cost* of weakened incentives
+
+** Signaling / Asymmetric Information
+
+- NordVentures cannot directly observe ArcticAI's quality \medskip
+- Raising /less/ (retaining a larger equity share) is a credible
+  signal of confidence \medskip
+- A founder who believes the company will succeed prefers to keep more
+  equity, since she expects it to be valuable
+
+** Examples of Strong Answers
+
+- "How much Ingrid should raise follows from a cost-benefit analysis:
+  the best level of financing is the one that maximizes the firm's
+  total expected value."
+  - Names the framework and correctly maximizes /total/ value, not
+    just Ingrid's share
+- "Heavy dilution can weaken Ingrid's incentive to put in effort or
+  make value-maximizing decisions, which lowers total firm value."
+  - Identifies moral hazard as a /real cost/ --- reduced firm value,
+    not just reduced Ingrid payoff
+- "Raising NOK 60 million instead means giving up 40 percent of
+  ownership, but it lifts the probability of success to 50 percent."
+  - Good: plugs in concrete numbers and traces the trade-off
+- "Holding 80 percent after a NOK 20 million round leaves Ingrid with
+  strong incentives to maximize the firm's value."
+  - Connects ownership share to incentive strength with a specific
+    number
+
+** Examples of Weak Answers
+
+- "How much capital to raise depends on the trade-off between growth
+  potential and ownership dilution."
+  - Treats dilution as a /cost/. But dilution is a transfer --- the
+    real cost is the /moral hazard/ that dilution creates.
+- A weak answer lists factors (dilution, growth, probability of
+  success) without naming the underlying framework or explaining /why/
+  each factor matters. It reads like a pros-and-cons list rather than
+  an economic analysis.
+
+* Question 2: Board Control
+**
+
+Assume NordVentures invests NOK 60 million in ArcticAI. As part of
+the investment contract, NordVentures demands *majority control of
+ArcticAI's board of directors*. The board can outvote Ingrid on
+major decisions and can replace Ingrid as CEO.
+
+\bigskip
+
+Should Ingrid *accept* this clause? Discuss using *economic theory*.
+
+** Example Solution
+
+Frame as *CBA of the clause* from Ingrid's perspective.
+
+** Benefits of Board Control
+
+*Reduces moral hazard:* \medskip
+
+- Board can monitor Ingrid's decisions \medskip
+- Can replace her as CEO if performance is poor \medskip
+- This /strengthens/ her incentive to exert effort \medskip
+
+** Costs of Board Control
+
+*Monitoring costs:* \medskip
+
+- Real resources spent on oversight --- time in board meetings,
+  preparing reports, delays in decision-making \medskip
+- Risk that the board makes /worse/ decisions than Ingrid due to
+  information asymmetry (Ingrid knows the product better) \medskip
+
+** Key Insight: Efficiency and Distribution Are Separable
+
+- If the clause *increases total surplus*, Ingrid should accept it
+  \medskip
+- She can negotiate compensation through other terms (e.g., higher
+  valuation) \medskip
+- If monitoring costs are large relative to the moral hazard
+  reduction, the clause may /reduce/ total surplus and Ingrid should
+  resist it
+
+** Signaling / Asymmetric Information
+
+
+- Accepting board control signals that Ingrid is confident in her own
+  effort \medskip
+- A founder who intends to shirk would /resist/ oversight \medskip
+- This can make the deal more likely (real effect) and improve
+  Ingrid's terms (distributional effect)
+
+** Examples of Strong Answers
+
+- "The real question is whether the governance benefits of investor
+  control outweigh the real economic costs the clause introduces."
+  - Correctly frames this as a CBA of the clause itself
+- "Suppose expected firm value is NOK 220 million without board
+  control and rises by NOK 40 million with it, against expected
+  monitoring costs of NOK 25 million. The clause then yields a net
+  gain of NOK 15 million and should be accepted."
+  - Excellent: fully worked numeric CBA with explicit assumptions
+- "Being willing to accept board control and the threat of replacement
+  acts as a credible signal of quality to the investors."
+  - Applies signaling theory to the specific clause
+- "Efficient contracts maximize total surplus, so the parties should
+  only disagree over how that surplus is divided."
+  - The key insight: efficiency and distribution are separable
+
+** Examples of Weak Answers
+
+- A weak answer discusses only the /costs/ of board control (reduced
+  founder incentives, loss of autonomy) without considering the
+  /benefits/ (reduced moral hazard through monitoring). A CBA requires
+  both sides.
+- "A benefit of the clause is the NOK 60 million investment."
+  - The 60 million investment is /not/ a benefit of the board control
+    clause.
+- "Ingrid should reject the clause because she will lose control."
+  - Treats loss of control as automatically bad. But if the clause
+    /increases total surplus/, Ingrid should accept and negotiate
+    better terms elsewhere. Efficiency and distribution are
+    separable.
+
+* Question 3: Non-Compete Clauses
+**
+
+ArcticAI requires employees to sign a *non-compete clause* (1 year,
+competing firms). Ingrid argues it protects the firm's investment in
+training and proprietary knowledge.
+
+\bigskip
+
+Norwegian policymakers are debating whether to *ban or restrict*
+non-compete clauses. Critics point to Silicon Valley.
+
+\bigskip
+
+Using *economic theory*, discuss whether the state should ban or
+restrict non-compete clauses.
+
+** COMMENT Hints
+
+- Start from the *Coasean benchmark*: when should the state override
+  private contracts? \medskip
+- The clause is /privately/ optimal (solves a hold-up problem) \medskip
+- But it may be /socially/ inefficient (externalities on third
+  parties) \medskip
+- Consider alternatives that are less harmful to third parties
+
+** Example Solution
+
+Frame using the *Coasean benchmark*: when should the state override
+private contracts?
+
+** The Non-Compete Is Privately Optimal
+
+- Without the clause, ArcticAI underinvests in training and
+  knowledge-sharing \medskip
+- Employees could take proprietary algorithms to a competitor
+  (hold-up problem) \medskip
+- The clause /increases joint surplus/ of ArcticAI and the employee:
+  more investment $\Rightarrow$ better training, more productive
+  employee
+
+** When Is State Intervention Warranted?
+
+Start from the Coasean benchmark: if parties are informed and no
+third parties are affected, the private contract is efficient.
+
+\bigskip \pause
+
+Two possible reasons to intervene: \medskip
+
+1. *Information problems:* Do employees understand what they are
+   giving up? Possible but weak in a professional labor market.
+   \medskip
+2. *Adverse effects on third parties:* The strongest argument.
+
+** The Key Argument: Third-Party Effects
+
+- The non-compete prevents the employee from working for *other
+  firms* \medskip
+- Those firms are /not at the negotiating table/ \medskip
+- ArcticAI and the employee do not take into account the surplus that
+  /future employers/ would gain from hiring the employee \medskip
+- So the clause may be *privately optimal but socially inefficient*
+
+** Weighing the Two Sides
+
+| *Benefit of non-compete*     | *Cost of non-compete*            |
+|------------------------------+----------------------------------|
+| More firm investment in      | Blocks valuable future matches   |
+| training / knowledge-sharing | with other firms (externality)   |
+|------------------------------+----------------------------------|
+
+\bigskip
+
+Whether the clause is socially efficient depends on which effect
+dominates.
+
+** Alternatives to a Full Ban
+
+- *Trade secret law and IP protection* --- legal remedies after the
+  fact \medskip
+- *Shorter duration or narrower scope* --- preserves training
+  incentives while limiting third-party costs \medskip
+
+A full ban eliminates /both/ efficient and inefficient non-competes.
+Restrictions may be better.
+
+** Examples of Strong Answers
+
+- "Without some protection, employees could leave right away and carry
+  the knowledge to competitors, cutting the firm's return on its
+  investment."
+  - Correctly identifies the hold-up problem that justifies the
+    clause
+- "Non-compete clauses stop other firms from hiring the most qualified
+  people, which is a negative externality."
+  - Nails the key argument: third parties bear costs they did not
+    agree to
+- "If training costs NOK 100,000 and raises the employee's value by
+  NOK 200,000, Ingrid invests only if she is confident she can keep
+  the employee long enough to recoup it."
+  - Excellent: makes the hold-up problem concrete with numbers
+- "A full ban could weaken investment incentives, while unrestricted
+  use could harm innovation and efficiency."
+  - Good framing of the trade-off between the two sides
+
+** Examples of Weak Answers
+
+- A weak answer only asks whether the non-compete is good for ArcticAI
+  and the employee and does not consider the /third-party effects/.
+  The whole point of the question is whether the /state/ should
+  intervene --- and that requires looking beyond the two contracting
+  parties.

@@ -1,0 +1,49 @@
+#+ATTR_HTML: :data-question-id criminal-law-eq8
+#+begin_examquestion
+#+EXAM_TITLE: AML Firm Liability
+#+PROPERTY: chapter 11
+#+PROPERTY: source Problem Set 1, Question 2b
+#+PROPERTY: points 25
+
+Large financial institutions can face substantial penalties for failures in their anti-money laundering (AML) systems. A well-known real-world example is the enforcement actions against Danske Bank following large-scale money laundering through its Estonian operations. In that case, very large fines were imposed on the bank, even though neither senior management nor the firm's owners were directly involved in the misconduct at the Estonian subsidiary.
+
+Why might policymakers impose large fines on the firm for failures to comply with AML obligations by individual employees or subsidiaries, even when neither firm owners nor top management were directly involved? Why not rely solely on sanctions against the individual employees who engaged in the misconduct? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Legal Incentives Model. Good answers could also draw on Cost–Benefit Analysis. The core content is an incentive-based comparison between a regime that relies mainly on sanctions on individual employees and a regime that adds firm-level liability for AML failures. The key mechanisms are (i) wealth constraints and other caps on individual sanctions, which make it expensive to achieve deterrence through a high probability of detection, and (ii) the firm’s comparative advantage in continuous monitoring and in shaping employees’ private benefits and expected costs through internal controls and internal sanctions. Strong answers identify the relevant real resource costs (public enforcement, private compliance, residual external harm, and error/chilling) and explain why shifting some monitoring to firms can reduce total social costs even though fines themselves are transfers.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Legal Incentives Model and Cost–Benefit Analysis.
+
+*Object and counterfactual*
+The object is a policy choice: impose large monetary fines on the firm for AML failures committed by employees/subsidiaries, even if owners and top management were not directly involved. The counterfactual is an enforcement regime relying only on sanctions against the individual employees who engaged in (or facilitated) the misconduct.
+
+*Incentives and behavioral responses*
+Under the Legal Incentives Model, an employee engages in misconduct when the private benefit \(B\) exceeds the expected sanction \(pS\), i.e. when \(B > pS\). In AML settings, \(p\) (detection and successful enforcement) is imperfect and costly to raise. A central policy design question is therefore how to structure liability so that the relevant decision-makers face sufficient expected costs to deter misconduct, while minimizing total social costs of monitoring and enforcement.
+
+1) *Wealth constraints make individual-only deterrence expensive.* Individual employees are often wealth-constrained, which caps the maximum feasible monetary sanction \(S\). If \(S\) is capped, deterring a given \(B\) requires increasing \(p\), but raising \(p\) through public monitoring and enforcement is costly. A simple illustration: if an employee’s misconduct yields \(B=100\) and the maximum collectible individual penalty is \(S=50\), then deterrence requires \(p \ge 2\), which is impossible. Even if \(B=100\) and \(S=200\), deterrence still requires \(p \ge 0.5\), which can be very expensive to achieve via public enforcement. Firms can pay very large fines, so firm-level liability allows policymakers to substitute sanction severity for detection probability, maintaining deterrence without requiring extremely intensive public monitoring.
+
+2) *Firm liability changes who invests in detection (and can raise effective \(p\) for employees).* Monitoring is costly regardless of who performs it, and firm-level liability works partly by inducing firms to invest in internal monitoring, audits, and reporting systems that raise the effective probability that employee misconduct is detected and sanctioned. This does not eliminate public monitoring: the state must still “monitor the monitor” by auditing or supervising firms’ compliance systems. The economic rationale is comparative advantage: (i) firms often observe day-to-day transactions continuously and have better information than regulators, making them lower-cost monitors of employee conduct, and (ii) it can be cheaper for the state to audit a firm’s compliance systems than to directly detect each instance of employee money laundering. With firm liability, employees anticipate both greater internal detection and greater likelihood of referral/escalation, increasing the relevant \(p\) in \(pS\).
+
+3) *Firms can reshape employees’ payoffs ex ante in ways the state cannot.* Firms can reduce the private benefits \(B\) employees obtain from tolerating or facilitating AML violations (e.g., through internal rules, approval requirements, task separation, and compensation design that reduces gains from processing suspicious transactions). Firms can also impose internal sanctions (e.g., termination, loss of bonuses), raising the employee’s effective \(S\) even when criminal or civil sanctions are uncertain, delayed, or hard to apply. These private instruments directly change employees’ expected payoffs and complement public enforcement.
+
+A key implication is that if liability were imposed only on individual employees, the firm would not bear the expected cost of AML failures and would tend to underinvest in monitoring and compliance relative to the social optimum, because the external harm from money laundering is large and not fully internalized by the individual wrongdoer. Firm-level liability forces internalization by making the firm’s private payoff depend on expected misconduct losses.
+
+*Real costs and benefits*
+- *Public monitoring and enforcement costs:* Under individual-only liability, achieving deterrence may require very high \(p\) via costly public monitoring, investigation, and litigation. With firm liability, some detection effort is shifted to the firm, and public resources can focus on auditing compliance systems, which may be cheaper.
+- *Private compliance and monitoring costs:* Firm-level liability increases firms’ spending on internal controls, audits, training, and reporting. These are real resource costs (even if they also improve detection).
+- *Residual external harm from money laundering:* Individual-only liability risks underdeterrence because \(S\) is capped and \(p\) is imperfect, leaving more residual harm. Firm liability can reduce residual harm by increasing both effective \(p\) and the employee’s effective expected cost of misconduct.
+- *Error and chilling (over-compliance) costs:* Strong firm sanctions can lead to excessive caution, delayed transactions, or denial of legitimate customers. These are real costs of false positives and overly strict internal rules. They can be larger under firm liability if firms respond defensively.
+
+Overall, the relevant comparison is not “public vs. private” cost, but total social cost across regimes. Monitoring must occur under any regime. Firm-level liability is attractive when firms are relatively low-cost monitors of day-to-day conduct and when public oversight of firms (auditing compliance) is cheaper than direct public detection of employee misconduct.
+
+Sanctions and fines themselves are transfers and do not enter directly as real resource costs or benefits, but they matter because they change incentives and therefore the levels of residual harm and compliance activity.
+
+*Verifiability and enforcement*
+Money laundering and AML compliance involve verifiability constraints: regulators and courts cannot cheaply observe or prove all underlying conduct, and enforcement is imperfect, so \(p<1\). Increasing \(p\) through public enforcement requires resources and may be limited by evidentiary constraints. Firm-level liability partly addresses this by inducing firms to generate verifiable records (audits, logs, internal reports) that make misconduct easier to detect and prove, while the state focuses on supervising whether compliance systems are credible rather than reconstructing each underlying transaction.
+
+*Conditional conclusion*
+Imposing large firm-level fines can be efficient when (i) individual sanctions are capped by wealth constraints so individual-only liability would generate underdeterrence unless \(p\) is raised at very high public cost, (ii) firms are lower-cost monitors with better information than public authorities, so shifting monitoring to firms increases effective detection at lower total cost, and (iii) firms can materially reduce employee misconduct by changing internal controls and internal sanctions. If instead firms are not meaningfully better monitors, public auditing of compliance is as costly as direct public enforcement, or chilling/over-compliance costs are very large, then relying more heavily on individual sanctions (and less on firm-level fines) becomes relatively more attractive.
+#+end_examplesolution
+#+end_examquestion

@@ -1,0 +1,121 @@
+#+TITLE: Course Boundary Notes
+#+LANGUAGE: en
+#+OPTIONS: toc:nil num:nil
+
+* Purpose
+
+This file defines the **conceptual boundaries** of the course in Law and Economics.
+It clarifies what counts as *inside* versus *outside* the course toolkit.
+
+Its purpose is to:
+- prevent the introduction of external frameworks or terminology,
+- maintain consistency across chapters and example solutions,
+- and ensure that all analysis remains aligned with the pedagogical goals of the course.
+
+These boundary notes apply to:
+- example solutions,
+- "What a Good Answer Includes" guidance,
+- and any AI-assisted content generation for the book.
+
+---
+
+* General principle
+
+If a concept, framework, term, or notation is **not clearly present in the Foundations Toolkit
+or other core course materials**, it should **not be used**.
+
+When in doubt, prefer:
+- informal economic reasoning over formal terminology,
+- course-specific language over standard textbook labels,
+- and explicit assumptions over imported theory.
+
+---
+
+* Economic frameworks and methods NOT used in this course
+
+The course deliberately avoids the following frameworks, terms, and approaches:
+
+- **Pareto efficiency / Pareto improvements**
+- **Kaldor–Hicks efficiency**
+- Formal **general equilibrium analysis**
+- Formal **mechanism design** (beyond basic incentive intuition)
+- **Revelation principle** or incentive compatibility constraints
+- Formal **game-theoretic notation** (payoff matrices, extensive-form trees)
+- Welfare theorems
+- Social welfare functions
+- **Renegotiation** in contracts (the course analyzes contracts ex ante, not renegotiation dynamics)
+- **Principal–agent theory** as a named framework. The course uses the terms /principal/ and /agent/ to describe relationships where one party's actions affect another's payoff, but the analytical framework is the Legal Incentives Model — not a separate "principal–agent theory."
+- Contract theory terminology not developed in the course
+- Advanced industrial organization models not covered in the competition chapter
+
+Efficiency analysis should be conducted using the course's own
+**cost–benefit and total-surplus logic**, without invoking external labels.
+
+---
+
+* Preferred language and framing
+
+When discussing welfare or efficiency:
+
+- Use **"real costs and benefits"**, **"total surplus"**, or **"overall outcomes"**
+- Avoid abstract efficiency labels (e.g. "Pareto efficient", "Kaldor–Hicks efficient")
+- Do **not** use **"deadweight loss"** (or the bare word "deadweight"). Say **"efficiency loss"**, or describe it plainly as value lost to no one — as opposed to a transfer. (Enforced mechanically by =build/lint_book.py=.)
+- Explain *why* an outcome is desirable or undesirable in terms of incentives,
+  behavior, and real resource use
+
+When discussing strategic interaction:
+
+- Use intuitive descriptions of incentives, credibility, and expected payoffs
+- Avoid formal game-theoretic solution concepts or notation
+
+---
+
+* Modeling conventions and assumptions
+
+The course relies on simple, transparent modeling conventions, including:
+
+- Rational, forward-looking actors
+- Incentives analyzed *ex ante*
+- Simple expected-value reasoning where uncertainty matters
+- Enforcement and verifiability treated explicitly when relevant
+- Risk neutrality as a default, unless otherwise stated
+
+More advanced modeling assumptions should not be introduced unless they are
+explicitly part of the Foundations Toolkit.
+
+---
+
+* Numerical examples
+
+Numerical examples, when used, should be:
+
+- Simple and pedagogical
+- Based on round numbers
+- Clearly illustrative rather than realistic or calibrated
+
+They are used to make incentive effects visible, not to perform precise optimization.
+
+---
+
+* Handling boundary cases
+
+If a question appears to require tools, terminology, or frameworks that fall
+outside the course boundary:
+
+- Proceed using the closest available concepts from the course toolkit, and
+- Explicitly flag the limitation or modeling choice in a brief note for the author.
+
+Do **not** import external theory to "solve" the problem.
+
+---
+
+* Summary
+
+This course prioritizes:
+- clarity over generality,
+- incentives over doctrine,
+- and consistent economic reasoning over formal labels.
+
+Staying within these boundaries is essential for maintaining coherence across
+the book and for ensuring that example solutions reinforce—rather than dilute—
+the course's core logic.

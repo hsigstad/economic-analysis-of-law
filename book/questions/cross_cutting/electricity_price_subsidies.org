@@ -1,0 +1,45 @@
+#+ATTR_HTML: :data-question-id limits-eq6
+#+begin_examquestion
+#+EXAM_TITLE: Electricity Price Subsidies
+#+PROPERTY: chapter 14
+#+PROPERTY: source Norwegian course materials, strom.org Q2
+#+PROPERTY: points 25
+
+NordEnergi AS is a medium-sized electricity supplier selling power to both households and businesses. In 2024, the company experienced large fluctuations in electricity prices due to increased exports, varying inflows to hydropower reservoirs, and unpredictable weather conditions. Several customers and industrial companies believe prices have been unreasonably high, and a debate has emerged about whether the current market model for electricity is working as intended.
+
+As many struggle with high electricity prices, the government is considering introducing price support for households ("electricity support"), where the state covers part of the bill when the market price exceeds a certain level. Using economic theory, explain how such a scheme would affect price, quantity, and overall welfare in the electricity market. Discuss whether electricity price support is a good solution to the problem.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model to describe how a price support scheme changes households’ incentives to conserve electricity when scarcity drives the market price up. The analysis identifies the policy object (state coverage of part of the bill above a threshold) and compares it to a baseline where consumers face the full market price. It explains how the subsidy wedges the consumer’s marginal price away from the social marginal cost reflected in the market-clearing price, affecting both consumption and the price that clears the market. It then evaluates whether the distributional relief is achieved at the cost of higher real resource costs (more expensive generation/imports, weaker demand response, and administrative/enforcement costs), and states a conclusion that depends on market tightness, supply elasticity, and how well targeted the support is.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis, supplemented by the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is a household “electricity price support” scheme where the state pays a share of the bill when the market price exceeds a threshold. The counterfactual is no support: households pay the full market price and therefore internalize scarcity through their usage decisions.
+
+*Incentives and behavioral responses*
+The key mechanism is that the scheme lowers the marginal price households face when the market price is high. This weakens the incentive to reduce consumption in high-price (scarce) periods. In Legal Incentives Model terms, the policy reduces the “sanction” from consuming in scarcity: the household’s private cost of an extra kWh is no longer the full market price but the subsidized price.
+
+Two market outcomes follow.
+1. *Quantity:* When the consumer-facing marginal price is lower, households demand more electricity than they would at the full market price (less conservation, less shifting of consumption to off-peak).
+2. *Price that clears the market:* Because total demand is higher at any given market price, the market-clearing price tends to rise, especially when supply is tight in the short run (capacity constraints, limited import availability, hydropower constraints). A higher market price means the subsidy also becomes more expensive for the state and can raise prices paid by non-covered consumers (e.g., firms) if they are not included in the support.
+
+A simple illustration: Suppose the market price in a scarcity hour is 2 NOK/kWh. The scheme covers 50% of the price above 1 NOK/kWh, so the household pays \(1 + 0.5(2-1)=1.5\) NOK/kWh. The household therefore treats consumption as if electricity were 1.5 NOK/kWh, not 2. Relative to the counterfactual, more kWh are consumed in the very hours when the system is most costly to supply. If the system is tight, the extra demand pushes the market-clearing price above 2 NOK/kWh, raising both the fiscal cost and the resource cost of meeting demand.
+
+*Real costs and benefits*
+- *Reduced expected harm from high bills (risk of non-payment, severe cutbacks in essential consumption):* The scheme can reduce real hardship costs for liquidity-constrained households by smoothing extreme price spikes and preventing inefficiently large reductions in other essential spending.
+- *Higher real production and procurement costs in scarcity periods:* Because the subsidy reduces demand response, more electricity must be produced/imported precisely when marginal supply is expensive (costly imports, activation of higher-cost generation, or using scarce water with an opportunity cost for later periods).
+- *Misallocation from weakened conservation and load shifting:* The policy encourages consumption in high-cost hours and reduces incentives to invest in efficient appliances, insulation, or demand response. This is a real efficiency loss when the market price is a useful scarcity signal.
+- *Administrative and implementation costs:* Metering, billing integration, eligibility rules, and verification generate real resource costs.
+- *Risk of non-price rationing or reliability measures when supply is fixed in the short run:* If physical supply cannot expand in peak scarcity, higher subsidized demand increases the need for costly rationing arrangements or emergency measures.
+
+(Transfers are central for incentives but are not real resource costs: the subsidy payment itself largely reallocates money from taxpayers to electricity consumers and, indirectly via higher market-clearing prices, to producers.)
+
+Whether the efficiency costs dominate depends strongly on the supply situation. When supply is very inelastic (typical in the short run), the main effect of the subsidy is to raise the market-clearing price and shift money, while also increasing costly consumption in the tightest periods. When supply is more elastic (more available imports/generation), quantity expands more, but then the added kWh come with real marginal cost that must be compared to the consumers’ additional value from those kWh.
+
+*Conditional conclusion*
+Electricity price support can be a reasonable tool for protecting households against extreme price spikes if (i) the main policy objective is distributional relief or hardship reduction, (ii) the scheme is tightly targeted to households with high marginal utility of income and limited ability to adjust, and (iii) it preserves at least some marginal price signal so that consumption still falls when electricity is truly scarce. It is less attractive as a general solution to “high prices” when the underlying problem is scarcity, because lowering the consumer-facing marginal price reduces conservation and tends to increase the market-clearing price and real supply costs. If the market is competitive and prices mainly reflect scarcity, broad price support trades short-run bill relief for weaker efficiency. If instead prices are elevated by limited competition or other frictions, the same subsidy risks being captured by producers through higher market-clearing prices, making it an especially costly way to help households.
+#+end_examplesolution
+#+end_examquestion

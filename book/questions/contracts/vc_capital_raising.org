@@ -1,0 +1,64 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq11
+#+begin_examquestion
+#+EXAM_TITLE: How Much Should the Founder Raise?
+#+PROPERTY: chapter 15
+#+PROPERTY: source Assignment 3, Question 1
+
+ArcticAI AS is a Norwegian startup developing an AI-based logistics optimization system for mid-sized shipping companies. The founder, Ingrid, has developed a working prototype with two pilot customers.
+
+The venture capital fund NordVentures is considering investing in ArcticAI. The product still requires further engineering development, expansion of the sales team, and regulatory compliance work for international markets. Ingrid estimates that:
+
+- With NOK 20 million, the company can complete the product and attempt moderate growth in Norway.
+- With NOK 60 million, the company can scale aggressively across Europe.
+- With NOK 100 million, the company can attempt rapid global expansion and build significant data infrastructure early.
+
+Greater capital increases the company's probability of large-scale success. However, NordVentures indicates that a larger investment would require a lower valuation — meaning Ingrid must give up more ownership per krone invested.
+
+Ingrid will remain CEO after investment. Her effort, strategic focus, and long-term commitment are critical to the company's success.
+
+Ingrid must decide how much capital to raise in the first investment round. Which factors determine how much capital she should raise? Discuss using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Moral hazard. The central economic content is the trade-off between (i) the real productivity gains from additional funding (faster development, hiring, compliance, and a higher probability of scaling success) and (ii) the real efficiency loss from weakening Ingrid's incentives when she keeps a smaller ownership share and her effort is hard to contract on. A strong answer also recognizes that "dilution" is not itself a social cost (it is a transfer), while still explaining how ownership affects behavior. Good answers may also bring in the flexibility of staging the investment — raising less now and committing more once uncertainty about the product, customers, and regulation resolves — as a cost–benefit consideration weighed against the value of scaling fast. Finally, answers may note that asymmetric information about startup quality can make round size a signal that affects deal terms and the likelihood of getting funded (most naturally, retaining more equity as a signal of confidence). Strong answers need not resolve the direction of that signal.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and Moral hazard, focusing on how the size of the round changes both the firm's production possibilities and Ingrid's incentives to supply high effort.
+
+*Object and counterfactual*
+
+The object is Ingrid's choice of how much capital to raise now (NOK 20m vs 60m vs 100m) given that larger rounds come with a lower valuation (more equity given up per krone). The counterfactual is raising a smaller amount (or not raising) and therefore scaling more slowly, with Ingrid retaining a larger ownership share.
+
+*Actors and decision margin*
+
+The key actors are Ingrid (founder/CEO) and NordVentures (investor). The decision margin is round size, which mechanically affects (i) how many real resources the firm can deploy and (ii) Ingrid's post-money ownership share and therefore her private incentives to exert effort and remain committed.
+
+*Incentives and behavioral responses*
+
+Raising more capital relaxes resource constraints. The firm can hire engineers, build sales capacity, and do regulatory compliance, which should increase the probability of large-scale success. But because NordVentures requires a lower valuation for a larger check, Ingrid's equity stake falls faster when she raises more. If Ingrid's effort, focus, and long-term commitment are critical inputs, a smaller stake can weaken her private return from creating value. Since her effort is not fully contractible, this can reduce effort and strategic discipline, lowering the expected company value. How much her incentives actually fall — if at all — depends on how many kroner she personally gains by making the company more valuable, not simply on the percentage she owns: a smaller slice of a much larger company can leave her just as motivated. The size of this incentive loss is therefore itself one of the factors to weigh.
+
+There is also an information problem: NordVentures cannot perfectly observe ArcticAI's underlying quality, so the size of the round can act as a signal — though its direction is not obvious. Choosing a smaller round and keeping more equity can signal confidence, since a founder who expects high success is reluctant to sell much equity cheaply (and here a larger round comes at a lower valuation). But in a scalable venture the signal can run the other way: a confident founder may raise aggressively precisely because she expects the capital to compound into a much larger firm, whereas a weaker founder would not want to pour NOK 100m into a doubtful idea.
+
+How much to raise also interacts with uncertainty over time, and this is a straightforward cost–benefit consideration. Much of ArcticAI's risk — whether the product works, whether pilot customers convert, whether regulatory approval comes — will resolve over the next year or two. Raising a smaller round now and scaling in steps keeps Ingrid flexible: she can commit more capital once this uncertainty has resolved, rather than sinking NOK 100m into aggressive global expansion before she knows the product and the market. That flexibility is itself valuable — it is the option to adapt the investment to information she does not yet have — and raising a large round now gives it up. Against it stands the cost of moving too slowly in a competitive market, where a rival that scales first may capture it. So part of the decision is a trade-off between the value of waiting-and-learning (favouring smaller, staged rounds) and the value of scaling fast (favouring a larger round now).
+
+*Real costs and benefits*
+
+- *Real investment resources (engineering, sales, compliance, infrastructure):* Raising NOK 60m or 100m lets ArcticAI use more real inputs than NOK 20m. This is a real resource cost (those inputs have an opportunity cost elsewhere), but it can be efficient if it generates sufficiently large additional expected value.
+- *Expected value from a higher probability of large-scale success:* More capital can increase the chance that the product is completed, sold widely, and scaled effectively. This is the main benefit channel and is naturally evaluated in expected-value terms.
+- *Incentive/effort loss from weaker ownership (moral hazard):* If Ingrid's reduced ownership weakens effort, focus, or willingness to stay through difficult periods, expected firm value falls. This is a real efficiency loss because it changes behavior and outcomes, not just who gets paid.
+- *Potential surplus effect from signaling and deal feasibility:* If "raising less" improves credibility and reduces investors' perceived risk, it can increase the likelihood of obtaining funding and/or reduce time spent fundraising. These are real effects if they change whether funding happens or how quickly the company can proceed.
+- *Flexibility from staging (value of waiting under uncertainty):* Raising less now and scaling in steps lets Ingrid commit more capital only after key uncertainty (product, pilot customers, regulation) resolves, avoiding capital sunk into expansion that a bad outcome would waste. This flexibility is a real benefit of smaller rounds. Its counterpart is the real cost of slower scaling when speed matters competitively.
+
+Dilution itself (the shifting of equity from Ingrid to NordVentures) is a transfer and therefore is not counted as a real cost or benefit in the cost–benefit sense. It matters indirectly through incentives (and through whether the deal is acceptable to both parties).
+
+A simple illustration: suppose "large-scale success" creates NOK 1,000m of value (net of operating costs once successful). With NOK 20m the success probability might be 10% (expected value NOK 100m). With NOK 60m it might be 20% (expected value NOK 200m), an incremental expected benefit of NOK 100m for an extra NOK 40m of resources. But if the larger round and lower valuation meaningfully reduce Ingrid's effort so success probability is only 15%, expected value is NOK 150m. Then the incremental expected benefit falls to NOK 50m. Whether NOK 60m is "worth it" depends on how big the true probability gain is and how large the incentive-induced probability loss is.
+
+*Verifiability and enforcement*
+
+The key input—Ingrid's effort, strategic focus, and long-term commitment—is difficult to verify to a court or third party. That is why the equity share matters: it substitutes for direct enforcement by aligning Ingrid's private payoff with firm value. The weaker the ability to write and enforce a contract on effort, the larger the efficiency role of ownership incentives and credible signals.
+
+*Conditional conclusion*
+
+Ingrid should raise more capital up to the point where the marginal expected benefit of additional funding (higher probability of valuable success) is at least as large as (i) the marginal real resource cost of deploying additional capital and (ii) the marginal expected value loss, if any, from weakened founder incentives due to reduced ownership. If ArcticAI's probability of success is very sensitive to speed and early investment (engineering, sales, compliance, data infrastructure), raising NOK 60m or even NOK 100m can be efficient despite dilution. If success is highly sensitive to Ingrid's personal effort and commitment and that effort cannot be effectively verified or enforced, a smaller round (e.g., NOK 20m) that preserves stronger incentives is more likely to maximize total surplus. Raising less also preserves flexibility: when much uncertainty about the product, customers, and regulation will resolve soon, staging the investment and committing more only once she has learned is valuable, and this pushes toward a smaller first round unless speed is competitively decisive. Finally, if investors are uncertain about quality, round size may affect terms and the likelihood of closing through signaling, but the direction of that effect is ambiguous — raising less can signal confidence, yet in a scalable venture raising more can signal it instead — so it does not point cleanly toward either a larger or a smaller round.
+#+end_examplesolution
+#+end_examquestion

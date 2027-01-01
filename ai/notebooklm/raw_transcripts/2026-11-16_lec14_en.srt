@@ -1,0 +1,2200 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.]
+
+2
+00:01:44,362 --> 00:01:46,502
+Okay, welcome everyone.
+
+3
+00:01:50,623 --> 00:02:01,365
+Today we're going to go over the solutions to problem set three, and 
+we're going to do an overview of everything we've learned so far. The
+
+4
+00:02:01,405 --> 00:02:10,727
+last lecture on Thursday, we're going to discuss how to use AI in 
+preparation for the exam, and we're going to do some exam preparation
+
+5
+00:02:10,907 --> 00:02:12,808
+practice stuff.
+
+6
+00:02:17,087 --> 00:02:29,377
+Okay, so the first question was the question about whether she should 
+organize the kitchen into a separate company or to keep it inside the
+
+7
+00:02:29,417 --> 00:02:30,778
+same company.
+
+8
+00:02:37,040 --> 00:02:47,048
+With this question, as with any other questions, there are many ways of 
+solving the question in a perfect way, but this is my best effort
+
+9
+00:02:48,489 --> 00:02:49,010
+at the question.
+
+10
+00:02:52,632 --> 00:03:07,774
+For the benefits, I list... First of all, we should... think of this 
+question as a question about what is maximizing the total pie for Sofia
+
+11
+00:03:07,994 --> 00:03:13,196
+and the other investors. So whatever arrangement is maximizing the 
+total pie,
+
+12
+00:03:16,467 --> 00:03:28,094
+is can be chosen and then the terms of the trade between sofia and 
+investors basically how much shares they get in exchange for what they
+
+13
+00:03:29,214 --> 00:03:37,699
+invest can be adjusted to make sure that both sofia and the investors are 
+made better off so this should be a question about thinking about the
+
+14
+00:03:37,799 --> 00:03:53,459
+real costs and the benefits of these two ways of organizing the business 
+So at first glance, this is all formalities in a sense. So at first
+
+15
+00:03:53,519 --> 00:04:07,807
+glance, it shouldn't matter that much how you organize it. But there are 
+different kinds of transaction costs that are important in practice
+
+16
+00:04:09,328 --> 00:04:14,271
+and could be an argument for or against a separate company.
+
+17
+00:04:19,139 --> 00:04:30,608
+so the first benefit that I list is cheaper financing for both the 
+kitchen and the cafes and the idea here if you remember we were talking
+
+18
+00:04:32,910 --> 00:04:42,477
+about in the first lecture on corporate governance that one of the 
+reasons to set up separate companies is that whoever wants to invest in
+
+19
+00:04:42,818 --> 00:04:53,694
+or lend to that company they don't have to assess the assets of the owners 
+and the debts of the owners and whatever about the owners, you can apply
+
+20
+00:04:53,734 --> 00:05:04,981
+that same idea to these two companies. If you have a separate company, 
+you don't have to understand how the cafes are operated. You don't have
+
+21
+00:05:05,001 --> 00:05:12,123
+to understand the business model of the cafes and the financial 
+position of the cafes and their contracts and debts and so forth in order
+
+22
+00:05:12,183 --> 00:05:23,847
+to invest in the kitchen. It lowers the information requirement for 
+people who want to finance the kitchen if you have them as separate
+
+23
+00:05:23,867 --> 00:05:24,687
+companies. Yes.
+
+24
+00:05:45,981 --> 00:05:58,526
+Very good. So the point raised was that a new company can have a harder 
+time raising capital because of lack of a track record or a reputational
+
+25
+00:05:58,586 --> 00:06:08,571
+record, which is a very good point. It's not going to be part of my 
+solution, but it probably should. It's a good point.
+
+26
+00:06:17,236 --> 00:06:29,101
+My first benefit is that This somehow makes it easier for a bank to lend to 
+the kitchen because it's a simpler business to understand. And also for
+
+27
+00:06:29,141 --> 00:06:35,266
+people who want to invest, they sort of understand this is the kitchen, 
+this is what the kitchen is doing. They don't have to understand all the
+
+28
+00:06:35,287 --> 00:06:36,808
+complexities involving the cafes.
+
+29
+00:06:42,252 --> 00:06:51,967
+The second benefit I'm going to talk about in the next slide is that if 
+something bad happens to the kitchen, that doesn't mean that the cafes
+
+30
+00:06:51,988 --> 00:06:59,073
+go bankrupt and vice versa. We're shielding them from each other.
+
+31
+00:07:02,155 --> 00:07:15,726
+I'm going to explain why that is a real benefit. The second real related 
+benefit is that we can think of this as Sofia managing her own risk.
+
+32
+00:07:17,268 --> 00:07:27,757
+Because if she has two companies, she's not putting all her eggs in one 
+basket. One of them can fail and the other one can survive. So if she is
+
+33
+00:07:27,797 --> 00:07:41,503
+risk-averse, it means that having two companies is good for her. Of 
+course, she will have to pay the bank to pay higher risk. interest on the
+
+34
+00:07:41,543 --> 00:07:57,007
+loans because the bank will understand that if the kitchen fails, then 
+the cafes cannot rescue the kitchen anymore. So the likelihood of
+
+35
+00:07:57,107 --> 00:08:10,931
+default on the loans is going to be higher. So the bank is going to require 
+to be compensated for taking on this risk. But if the bank is more or less
+
+36
+00:08:11,091 --> 00:08:21,413
+risk-averse than Sofia, and you can argue that the bank, who has many 
+different loans, is basically close to risk-neutral because it can
+
+37
+00:08:21,573 --> 00:08:33,096
+diversify these kinds of risks across many different loans, then they 
+can take on that risk at a lower price than Sofia because Sofia has put all
+
+38
+00:08:33,136 --> 00:08:37,297
+her money into one business. She's not very diversified.
+
+39
+00:08:41,475 --> 00:08:58,247
+This is a real benefit because people care about the riskiness. If 
+people are risk-averse, reducing the risk is a real benefit to her. What
+
+40
+00:08:58,267 --> 00:09:07,736
+about the real costs of a separate company? We're going to talk about 
+this transfer pricing conflict, the fact that the kitchen is selling to
+
+41
+00:09:07,756 --> 00:09:17,945
+the cafes, and she's in control of both companies, so basically she can 
+set the price, and she will have incentives to change the price, to lower
+
+42
+00:09:17,965 --> 00:09:22,008
+the price in order to gain herself.
+
+43
+00:09:27,151 --> 00:09:36,974
+She will need some way of ensuring the investors that she's not going to 
+do that. And the investors are also going to have to monitor her or find
+
+44
+00:09:37,014 --> 00:09:42,416
+some way. There has to be some kind of way of managing that conflict. And 
+it's going to have costs.
+
+45
+00:09:45,377 --> 00:09:53,019
+Then there's a very simple cost, which is the duplicated 
+administration. You have to run two companies. You have to...
+
+46
+00:09:56,828 --> 00:10:05,923
+You have to file two accounts. There is some formalities connected to 
+having a company that you have to do twice, in a sense.
+
+47
+00:10:09,265 --> 00:10:15,787
+There's also the fact that once you have them as separate companies, 
+they need to contract with each other. You need to have formal
+
+48
+00:10:15,847 --> 00:10:25,489
+contracts. You sort of need to negotiate these contracts between the 
+two firms. There could be a lot of transaction costs connected to
+
+49
+00:10:26,269 --> 00:10:33,971
+actually trading with each other. And if you do everything inside one 
+company, you get rid of those transaction costs. You don't need a
+
+50
+00:10:34,751 --> 00:10:39,052
+contract, for instance, when everything is inside one business.
+
+51
+00:10:43,188 --> 00:10:44,529
+And then I'm also going to talk about
+
+52
+00:10:47,290 --> 00:10:56,434
+if this transfer pricing conflict cannot be managed totally, so she's 
+going to extract something, that means that she's going to be able to
+
+53
+00:10:56,534 --> 00:11:07,478
+raise less capital in the long term, which can be bad because those 
+investments could create value. And if she's not able to expand because
+
+54
+00:11:07,518 --> 00:11:11,297
+of this, then that could be a real cost.
+
+55
+00:11:14,717 --> 00:11:20,959
+So basically we can think of these benefits and costs, a lot of them being 
+transaction costs.
+
+56
+00:11:23,759 --> 00:11:28,000
+This is a different kind of benefit, which is the risk
+
+57
+00:11:31,041 --> 00:11:31,801
+diversification.
+
+58
+00:11:38,773 --> 00:11:39,635
+Any questions so far?
+
+59
+00:11:44,501 --> 00:11:57,142
+Okay, so let me explain this idea of no contagion of distress. Assume 
+that the kitchen has a certain amount of debt. It's not written in the
+
+60
+00:11:57,162 --> 00:12:06,427
+question that there is debt or not, but one can assume that the kitchen 
+will also raise money via debt, not on the equity, but separate
+
+61
+00:12:09,128 --> 00:12:20,014
+from what the investor is putting. And there's some chance that there's 
+a catastrophe that means that the kitchen is unable to pay and becomes
+
+62
+00:12:20,154 --> 00:12:33,897
+insolvent. If it's one company, then potentially the whole company, 
+including the cafes, can go bankrupt because of this disaster. Because
+
+63
+00:12:33,957 --> 00:12:46,620
+in order to pay for this debt, maybe that's more than even the cafes are 
+worth, and the creditor will push for bankruptcy. Just liquidate the
+
+64
+00:12:46,640 --> 00:12:49,300
+cafes, sell them off in order to pay the loan.
+
+65
+00:12:52,238 --> 00:13:06,686
+If it's a separate company, then only the kitchen goes bankrupt and not 
+the cafes. Okay. So this is the difference in what it means. But we have to
+
+66
+00:13:06,726 --> 00:13:10,788
+think about that as to connect that to some real costs and benefits.
+
+67
+00:13:14,750 --> 00:13:15,150
+Because if...
+
+68
+00:13:20,948 --> 00:13:21,528
+In this case,
+
+69
+00:13:25,149 --> 00:13:35,073
+this looks good because, well, the cafes are not affected. But of 
+course, it increases the loss for the bank, and we need to take into
+
+70
+00:13:35,093 --> 00:13:46,497
+account those costs as well. Because if we're imposing a cost on the 
+bank, they will just raise the interest rate. So in this case, with
+
+71
+00:13:46,557 --> 00:13:54,679
+separate company, the bank is going to charge a higher interest rate. to 
+compensate for the fact that there's not going to be any cafes who can
+
+72
+00:13:54,739 --> 00:14:08,573
+rescue if there is something bad going on. In order to connect this to a 
+real cost, we need to think of any real value that gets destroyed. My idea
+
+73
+00:14:08,653 --> 00:14:19,186
+is to think about the actual cost connected to the bankruptcy. So when 
+you liquidate the company, you sell them off in pieces. Maybe it's worth
+
+74
+00:14:19,266 --> 00:14:32,095
+less than what it's worth together. And that is a real loss that is not 
+incurred here. So here, the bank loses more, of course, and has to be
+
+75
+00:14:32,155 --> 00:14:37,819
+compensated for it. But there's no real additional loss. I mean, the 
+real loss here is much higher.
+
+76
+00:14:41,762 --> 00:14:42,142
+Comments? Yes.
+
+77
+00:14:48,427 --> 00:15:00,410
+What about efficient risk allocation? Assume the same kind of 
+catastrophe and think of it in the eyes of Sofia. If it's one company, she
+
+78
+00:15:00,430 --> 00:15:13,132
+will lose the entire business. The disaster in the kitchen can destroy 
+the cafes. She will lose the entire business and her entire savings
+
+79
+00:15:13,872 --> 00:15:24,807
+assuming that she has put all her money in that business. If it's a 
+separate company, she can keep the cafes. The bank will again bear the
+
+80
+00:15:24,828 --> 00:15:35,070
+loss, so this is not free. There's a cost here, and the cost of the 
+likelihood that the bank bears this loss will be reflected in the
+
+81
+00:15:35,110 --> 00:15:49,429
+interest rate. But you can argue that since the bank is diversified, 
+they will be more risk-neutral. Whereas Sofia, she has all her money or
+
+82
+00:15:49,489 --> 00:16:00,378
+potentially all her money in this business. She is not diversified. 
+This risk matter a lot to her. So she is willing to sell that risk off to the
+
+83
+00:16:00,418 --> 00:16:04,922
+bank in a way that makes both the bank and her better off.
+
+84
+00:16:08,465 --> 00:16:20,976
+So this can be considered as a real benefit of a separate company. her 
+ability to diversify her risk. Of course, if she is already owning a lot
+
+85
+00:16:21,017 --> 00:16:28,103
+of companies, this is just one of the companies she owns, then she is more 
+risk neutral and then this benefit is not there.
+
+86
+00:16:34,409 --> 00:16:36,691
+Okay, so just interrupt me if you have any questions.
+
+87
+00:16:39,631 --> 00:16:57,206
+Okay, so let's now think about the transfer pricing conflict. So if she 
+sells the products of the kitchen to the cafes at one Norwegian kroner
+
+88
+00:16:57,246 --> 00:17:06,514
+lover, then that will be costly to her as a kitchen owner, but since she 
+owns 60% of the kitchen, that will cost her 60 øre.
+
+89
+00:17:10,276 --> 00:17:19,520
+but she will gain 80 öre as the café owner because she owns 80%. So she has 
+incentives to put the price too low.
+
+90
+00:17:22,842 --> 00:17:32,286
+And this is not a cost in itself. You need to again connect this to some 
+real cost because in itself this is just a transfer from the minority
+
+91
+00:17:32,326 --> 00:17:42,734
+shareholders to Sofia. In order to say that this is decreasing the pie, 
+you need to connect that to some real cost, which could be, for instance,
+
+92
+00:17:43,995 --> 00:17:54,438
+the fact that the minority investors need to monitor her, making sure 
+that the price is correct, or maybe some independent audits that the
+
+93
+00:17:54,498 --> 00:18:04,802
+company needs to pay for in order to make sure that this price is the 
+correct level, or some other kind of independent verification of the
+
+94
+00:18:04,842 --> 00:18:09,343
+price. These are real costs. These are real transaction costs.
+
+95
+00:18:16,088 --> 00:18:30,910
+And then, if it's not possible to avoid, so it could be that this kind of 
+transfer pricing issue you cannot solve perfectly, maybe you can limit
+
+96
+00:18:31,190 --> 00:18:43,205
+the ability of Sofia to lower the price, but not perfectly, then she is 
+going to be able to extract value from the minority investors. And what
+
+97
+00:18:43,285 --> 00:18:46,889
+would be the ultimate real cost in this case?
+
+98
+00:18:50,030 --> 00:18:58,632
+If the investors, they understand she has these incentives and she's 
+going to do it, then they will just require a higher stake for investing.
+
+99
+00:18:59,392 --> 00:19:09,774
+So say they expect that she will siphon off 15% of the value of the 
+company, then when they put in 40% of the capital, they're going to
+
+100
+00:19:09,834 --> 00:19:26,149
+require a 47% stake. You can sort of set up the math and show that in order 
+for for them to put up 40% of the capital, but she's going to steal 15% of
+
+101
+00:19:26,189 --> 00:19:42,595
+that, they would want to have a stake of 47% instead in order for that to be 
+worth the capital that they put in. So I think if you do 47% times 85%, you
+
+102
+00:19:42,635 --> 00:19:42,735
+get 40%.
+
+103
+00:19:49,605 --> 00:20:02,833
+So still there's no real cost here. She just has to give up more of her 
+stake, but she gets that back by stealing 15% in the future. So it's not a
+
+104
+00:20:02,973 --> 00:20:17,044
+loss for Sofia. But the problem is that eventually this will... become a 
+problem when she's trying to expand her business more and more. She has
+
+105
+00:20:17,064 --> 00:20:20,829
+to give up more and more stake. Eventually, she has given up everything
+
+106
+00:20:23,472 --> 00:20:34,522
+and she cannot give more, basically. The maximum she can give away is the 
+full ownership to the minority investors. Of course, then she also
+
+107
+00:20:34,562 --> 00:20:38,965
+gives away her control. This probably kicks in earlier than that.
+
+108
+00:20:42,947 --> 00:20:55,735
+You don't have to show this math, but you can show that in this case, the 
+maximum she can raise is 136 million because she's putting only 24
+
+109
+00:20:55,775 --> 00:21:06,981
+herself. The investors keep 85% because she stiffens up 15%. If they get 
+a 100% stake of this and they put in 136, then they're sort of exactly
+
+110
+00:21:07,001 --> 00:21:10,324
+compensated for
+
+111
+00:21:12,766 --> 00:21:14,067
+that. They cannot get more than 100%.
+
+112
+00:21:23,289 --> 00:21:34,879
+So there's no way they're going to be willing to put up more than this 
+number. So basically this is a real cost insofar as Sofia plans to expand
+
+113
+00:21:34,940 --> 00:21:39,624
+and she wants to bring in a lot of money in the future.
+
+114
+00:21:43,647 --> 00:21:57,875
+And you can also bring in asymmetric information in this story. Because 
+maybe they expect her to stiffen up 15%, but maybe in reality she's not
+
+115
+00:21:57,895 --> 00:22:11,382
+going to do that. If they expect her to stiffen up 15%, but she knows she's 
+not going to do it, then that's another reason for her to do it as a
+
+116
+00:22:11,442 --> 00:22:18,586
+separate company, not to do it as a combined company. Because they think 
+she's going to be worse than she actually is going to do, so they
+
+117
+00:22:18,607 --> 00:22:30,641
+require... a 47% stake, but she's not going to get back those 15% because 
+she's not going to do it, then that's another reason for her to choose a
+
+118
+00:22:30,681 --> 00:22:31,461
+combined company.
+
+119
+00:22:34,582 --> 00:22:45,164
+Also, you can have a signaling story here. If she says she's going to do 
+this as a separate company, maybe that will raise suspicions that she is
+
+120
+00:22:45,204 --> 00:22:57,150
+of a type who is going to siphon off a lot of money. So you can use this 
+standard asymmetric information story that we have in the course.
+
+121
+00:23:00,932 --> 00:23:01,312
+Questions?
+
+122
+00:23:07,955 --> 00:23:12,638
+OK, so question 2a about the directed share issues.
+
+123
+00:23:16,080 --> 00:23:26,573
+The question here is really about why do we have this rule of preemption 
+where the minority shareholders have the right to buy in to any share
+
+124
+00:23:26,733 --> 00:23:29,977
+issues at the same price.
+
+125
+00:23:34,253 --> 00:23:45,775
+So the first thing to see that we already saw last week is the incentive 
+that the majority owner has to issue cheap shares to himself and dilute
+
+126
+00:23:45,976 --> 00:24:00,359
+the minorities. So say at the extreme, the one who controls the company 
+is running a directed issue of shares to himself at 0.01 per share, and he
+
+127
+00:24:00,379 --> 00:24:12,262
+basically buys up large amount of these shares and ends up owning close 
+to 100% of the company, basically expropriating the minority.
+
+128
+00:24:15,845 --> 00:24:18,508
+So here, it's sort of...
+
+129
+00:24:23,117 --> 00:24:28,823
+We already understand why this preemption right might be a good rule.
+
+130
+00:24:31,806 --> 00:24:44,034
+But again, as always, we need to connect this to a real cost. This is 
+basically just a transfer. the controller steals everything from the
+
+131
+00:24:44,894 --> 00:24:55,498
+minorities. So we need to connect it to some real costs in society, which 
+basically is the value creating investments that will go unfunded.
+
+132
+00:24:56,318 --> 00:25:05,343
+Because if this is going on, then the minority investors are not going to 
+be willing to invest in the first place in the company. and the companies
+
+133
+00:25:05,664 --> 00:25:13,956
+who maybe have valuable investment opportunities to create some real 
+value are not going to be able to create that value.
+
+134
+00:25:19,243 --> 00:25:23,904
+you could sort of compare this benefit to the cost
+
+135
+00:25:26,925 --> 00:25:35,809
+and you sort of have to argue that the benefit is higher than the cost in 
+order to justify the rule but there could be sometimes you can imagine
+
+136
+00:25:35,829 --> 00:25:47,736
+that there is some good reason to have these directed issues because you 
+can get sort of a committed investor on board who's willing to to save the
+
+137
+00:25:47,776 --> 00:26:01,024
+company and do things fast so maybe there are some benefits of these 
+directed issues so if you block this even the value creating ones you
+
+138
+00:26:01,105 --> 00:26:09,545
+you're sort of creating a cost which is probably why in reality there's 
+an exception to the rule. If there's a good business reason to do it, then
+
+139
+00:26:10,786 --> 00:26:16,447
+you're allowed to do it given that you get enough votes in the General 
+Assembly.
+
+140
+00:26:22,930 --> 00:26:35,103
+Okay. So in order to justify why the law... would have a rule like that, 
+you need to sort of argue, well, why don't they just put it into the
+
+141
+00:26:35,143 --> 00:26:44,869
+contract themselves? Why do we need to have a mandatory rule like that in 
+the law? So if there's just a few owners, you can just put that in the
+
+142
+00:26:44,909 --> 00:26:54,714
+shareholder agreement that the owner is not allowed to emit directed 
+issues like this.
+
+143
+00:26:57,556 --> 00:27:07,804
+But if you have many, many shareholders. It's a public market for 
+shares. There are so many owners, so maintaining a contract like that
+
+144
+00:27:07,844 --> 00:27:16,827
+with each of the shareholders is not feasible. You could think that you 
+could use the articles of the company
+
+145
+00:27:19,445 --> 00:27:28,648
+instead, but this is not perfect because if you sort of control 
+two-thirds of the vote, you can sort of change those articles after you
+
+146
+00:27:28,668 --> 00:27:37,511
+get the investors on board. So minority investors might not be 
+completely reassured by having this in the articles of the company
+
+147
+00:27:38,592 --> 00:27:50,177
+because they can think that after they invest, the controller is going 
+to find two-thirds of the shareholders and get together and vote to
+
+148
+00:27:50,217 --> 00:28:01,221
+change the rule and then expropriate. So this is the reason why actually 
+having this in the law as opposed to in a contract makes sense.
+
+149
+00:28:06,983 --> 00:28:07,303
+Questions?
+
+150
+00:28:14,662 --> 00:28:23,829
+So the second question was about whether a repair offering after these 
+directed issues should be mandatory.
+
+151
+00:28:28,193 --> 00:28:41,197
+And the benefit of this is going to be first that the minority can then 
+always buy in on the same terms, which means that they would fear
+
+152
+00:28:41,417 --> 00:28:51,891
+expropriation much less because they are going to get the opportunity 
+to buy in on that share price. So if the owner issues... shares at 0.001,
+
+153
+00:28:52,451 --> 00:29:06,396
+then they can also buy those shares and maintain their proportion of the 
+ownership of the rest of the company. You can show that if that's the
+
+154
+00:29:06,416 --> 00:29:15,017
+case, then it's not going to be possible for the controller to 
+expropriate because they can always buy up those shares if they have the
+
+155
+00:29:15,057 --> 00:29:26,486
+money and maintain their ownership of the post-emission company.
+
+156
+00:29:35,193 --> 00:29:43,333
+And again, we have to connect that to the real benefit, which is the 
+investments that this enables. the real investments because
+
+157
+00:29:43,634 --> 00:29:54,297
+investors are now reassured they can invest and the company creates 
+value.
+
+158
+00:29:55,517 --> 00:30:07,982
+These benefits should be traded off against the cost which first of all 
+is the transaction cost of actually organizing these repair issues.
+
+159
+00:30:10,160 --> 00:30:19,387
+you can also discuss whether this additional cost would mean that you 
+get fewer of these directed issues because of the additional cost of
+
+160
+00:30:19,427 --> 00:30:27,434
+doing so, which could be bad if you think that some of these directed 
+issues are creating value. Okay.
+
+161
+00:30:35,810 --> 00:30:50,262
+So should this be mandatory or not? It would depend on how often do 
+actually in practice controllers abuse this regime. So how bad is this
+
+162
+00:30:50,783 --> 00:31:04,474
+in practice and connecting that to the real loss in investments and 
+compare the benefit of that to the transaction costs.
+
+163
+00:31:10,907 --> 00:31:18,815
+Of course, you might have additional points that I don't have in my 
+solution, as always. Questions?
+
+164
+00:31:24,837 --> 00:31:36,681
+Okay, so let's go to the third question. The first part was, which 
+factors determine whether the bank should agree on these
+
+165
+00:31:37,142 --> 00:31:49,606
+restructuring where they become the owners of the company? And the 
+alternative is just to liquidate the company, sell off the airplanes.
+
+166
+00:31:54,310 --> 00:32:03,155
+Here, I wouldn't even call this a cost-benefit analysis because we're 
+only counting the cost and the benefit
+
+167
+00:32:04,315 --> 00:32:14,301
+of the bank here. The bank has this choice, accept the plan or liquidate. 
+You compare the cost and the benefit for the bank of these choices.
+
+168
+00:32:14,781 --> 00:32:24,876
+There's no more players to take into account here. So you could call it a 
+cost-benefit analysis, but it's sort of a narrow one. Typically, when
+
+169
+00:32:24,896 --> 00:32:34,884
+we just have one player weighing its own costs and benefits, we don't 
+call it that. But it's fine if you call it a cost-benefit analysis in this
+
+170
+00:32:34,924 --> 00:32:40,769
+case. It has the same flavor, at least. Yeah.
+
+171
+00:32:42,250 --> 00:32:48,171
+And the reason we don't have to take into account more players here is 
+that basically there aren't any more players. The shareholders, they
+
+172
+00:32:48,212 --> 00:32:49,332
+don't have any say anymore.
+
+173
+00:32:53,533 --> 00:32:57,674
+They sort of lost their money, basically.
+
+174
+00:33:01,875 --> 00:33:02,055
+So...
+
+175
+00:33:06,025 --> 00:33:24,194
+keeping the airlines flying, preserves the going concern value of this 
+airline. There's a lot of things, value in the company that is only
+
+176
+00:33:24,254 --> 00:33:36,015
+valuable to that firm that wouldn't be valuable when you try to sell it up 
+in pieces. Think about the painting of the airlines, for instance. If
+
+177
+00:33:36,055 --> 00:33:47,525
+someone buys it, they have to repaint over those very fancy tales of 
+Scandinavian heroes, for instance. A lot of things about how the
+
+178
+00:33:47,565 --> 00:33:52,749
+company is operating can only be realized by keeping it alive.
+
+179
+00:33:57,433 --> 00:34:07,896
+The downside of sort of taking control is that the creditors might be bad 
+owners, they might not have the expertise to run the company, can have a
+
+180
+00:34:07,936 --> 00:34:10,898
+hard time coordinating, could be a lot of transaction costs like that.
+
+181
+00:34:30,332 --> 00:34:39,059
+Excellent question. So the question is, does it matter whether the dip 
+in demand is short-term or long-term?
+
+182
+00:34:43,283 --> 00:34:56,373
+It's a bit hard question because if the... Let me try to think through it. 
+So if it's just a short-term dip, then it means that keeping the airline
+
+183
+00:34:56,693 --> 00:34:57,994
+flying is a good idea because...
+
+184
+00:35:01,626 --> 00:35:12,052
+you're going to get profits after a while in a sense. It also means that 
+it's easy to sell assets because there could be buyers. If it's a
+
+185
+00:35:12,112 --> 00:35:18,397
+complete drop in airline demand, no one is going to be willing to buy this 
+at all,
+
+186
+00:35:20,098 --> 00:35:32,067
+which means that maybe you have to keep running. It's not obvious to me 
+how it goes, but it's a nice factor to discuss. If you have a good reason to
+
+187
+00:35:32,107 --> 00:35:34,649
+think it goes in one or the other direction, then it's good.
+
+188
+00:35:41,420 --> 00:35:49,405
+In reality, it was the corona pandemic in the real case, which was a 
+temporary shock.
+
+189
+00:35:57,835 --> 00:36:02,778
+Basically, it all comes down to comparing whatever discount.
+
+190
+00:36:05,760 --> 00:36:21,150
+You should accept this if what you can get from selling the company in 
+pieces is lower than what you can get by running it. It depends on both
+
+191
+00:36:24,380 --> 00:36:31,442
+what is sort of the value that you preserve by keeping it running 
+compared to selling it in pieces and also how good the creditors would be
+
+192
+00:36:31,542 --> 00:36:41,384
+at running the company. And of course, the option is also to try to find 
+someone who can buy the entire company. That's not part of the plan here,
+
+193
+00:36:41,464 --> 00:36:53,547
+but maybe the creditors can keep the company for a while and then try to 
+find some buyer down the road who can actually have the expertise to run.
+
+194
+00:36:57,206 --> 00:36:59,647
+Which could be a better idea than to sell it in pieces.
+
+195
+00:37:05,991 --> 00:37:08,833
+Okay, last question. The conversion trigger.
+
+196
+00:37:13,636 --> 00:37:16,378
+When should the debt be converted to equity?
+
+197
+00:37:23,202 --> 00:37:29,597
+So we can think of Here, the option of converting soon or late, 
+basically.
+
+198
+00:37:32,539 --> 00:37:44,206
+If you convert soon, you sort of stop this gambling for resurrection 
+problem that we discussed in the lecture. But the cost is that you
+
+199
+00:37:44,607 --> 00:37:52,848
+actually have to hand control to creditors who may lack the expertise 
+and may be... having a hard time coordinating so there could be a lot of
+
+200
+00:37:53,369 --> 00:38:05,655
+costs connected to bad decisions or coordination costs and so on in this 
+scenario so basically the the question comes down to when are these
+
+201
+00:38:05,695 --> 00:38:16,182
+benefits higher than the cost so at one point the cost of the 
+shareholders gambling for resurrection is going to be higher than the
+
+202
+00:38:16,222 --> 00:38:24,829
+cost of creditors running the company and that's the point where you 
+should shift control according to a cost benefit analysis
+
+203
+00:38:30,454 --> 00:38:41,184
+okay so in in a good answer to this question you have to sort of explain why 
+the shareholders have incentives to gamble once they don't have much
+
+204
+00:38:41,284 --> 00:38:52,291
+equity left and ideally you want to explain when this problem is going to 
+be more severe because that that's one factor determining when this
+
+205
+00:38:52,351 --> 00:38:53,272
+cost kicks in
+
+206
+00:38:56,974 --> 00:39:01,998
+so to do that i set up a simple numerical example um
+
+207
+00:39:06,228 --> 00:39:18,671
+So assume that there's a safe option that gives 100, and there's a 
+gamble, 50% chance of 140 and 50% of 20. In expectation, this gives 80,
+
+208
+00:39:19,711 --> 00:39:33,099
+which destroys 20 compared to the safe option. And the question is, when 
+will the shareholders have incentives to do that? So first,
+
+209
+00:39:34,139 --> 00:39:39,102
+assume that the debt of the company is 30.
+
+210
+00:39:39,462 --> 00:39:50,887
+So if you do the safe option, the company keeps 70. This is what the 
+shareholders get after paying the debt. If they do the gamble, they get
+
+211
+00:39:50,887 --> 00:39:54,128
+140.
+
+212
+00:39:58,707 --> 00:40:01,989
+with 50% chance and with 50% chance they lose 30%. Why do they lose 30%? 
+...
+
+213
+00:41:00,415 --> 00:41:10,224
+OK, I'm not sure exactly how these numbers add up. But the point here, I'm 
+going to look at the numbers and maybe fix it after the lecture, because
+
+214
+00:41:10,244 --> 00:41:25,190
+I'm not sure if this is right. But the point is that once the shareholders 
+here, in this case, they basically get seventy if they play safe
+
+215
+00:41:28,292 --> 00:41:29,372
+if they're not able to pay
+
+216
+00:41:39,097 --> 00:41:52,401
+in the bad scenario they basically lose everything still because they 
+get twenty twenty is the value and then so that's not enough to pay So it
+
+217
+00:41:52,421 --> 00:42:01,948
+should be zero here, I think. But still, so basically in this case, 
+they're indifferent. But you can see if the numbers are a bit different,
+
+218
+00:42:04,230 --> 00:42:19,023
+or the company had less in debt, then safe will be the best option. But 
+here, the company owes $90,000. So basically almost the entire company
+
+219
+00:42:19,244 --> 00:42:33,594
+is debt. If you do the safe option, the shareholders keep only 10. But if 
+they gamble, there's a chance that they lose everything.
+
+220
+00:42:38,017 --> 00:42:50,722
+They get 20, so it should be zero here, but 50% times 140 is much higher 
+than playing safe. So in this case, they will gamble. So basically, one
+
+221
+00:42:50,782 --> 00:43:00,066
+factor that determines when they will gamble is how much debt the 
+company has compared to what is equity. So once the share of equity goes
+
+222
+00:43:00,126 --> 00:43:09,668
+down, even here it's not zero, but even though it's not zero, they have 
+incentives to start to gamble. So this incentive to gamble, it sort of
+
+223
+00:43:10,188 --> 00:43:26,241
+goes up the less equity has left. So even in this case of assets being 
+below 110% of its debt, even in that case, they have incentives to start
+
+224
+00:43:26,281 --> 00:43:26,562
+gambling.
+
+225
+00:43:33,458 --> 00:43:38,260
+which is an argument of why you should maybe intervene already at this 
+stage.
+
+226
+00:43:41,201 --> 00:43:50,606
+And the other factor is, how destructive are these gambles? How many 
+gambling opportunities are there? I'm not going to spend time walking
+
+227
+00:43:50,646 --> 00:44:02,930
+over this example, but the point is, If there are more opportunities for 
+gambling that can give a lot of value in the lucky scenario and
+
+228
+00:44:03,030 --> 00:44:11,816
+consequentially destroy a lot in the bad and destroy a lot in the bad 
+scenario, then the shareholders are going to be willing to take those.
+
+229
+00:44:13,698 --> 00:44:19,722
+So whether this gambling issue is a problem depends on the availability 
+of these kinds of gambles like that.
+
+230
+00:44:30,007 --> 00:44:38,070
+Most likely the missed payment trigger is way too late because that's 
+the point where basically the company doesn't have anything left to pay
+
+231
+00:44:38,110 --> 00:44:52,014
+with and likely the shareholders have already gambled away all the 
+value. And then of course if this rule or that rule is better depends on
+
+232
+00:44:52,534 --> 00:44:53,334
+factors such as
+
+233
+00:44:56,838 --> 00:45:07,568
+How available are these gambles? Do the shareholders have some 
+reputational incentives to not engage in those gambles? And what is the
+
+234
+00:45:07,688 --> 00:45:10,210
+cost for the creditors to take control?
+
+235
+00:45:12,953 --> 00:45:19,739
+All right, so let's take a break. And then after the break, we're going to 
+do the review of everything that we've learned in the course.
+
+236
+01:00:32,587 --> 01:00:43,313
+Okay, so let me now review everything that we learned so far, or in this 
+entire course. There's not going to be new things. So this is going to be
+
+237
+01:00:43,373 --> 01:00:43,693
+everything.
+
+238
+01:00:46,674 --> 01:00:57,820
+So here you see a picture of all the cases we've seen. Apparently, it's 
+supposed to... Here is the asphalt cartel and...
+
+239
+01:01:00,779 --> 01:01:02,739
+She and follow taxi here and so
+
+240
+01:01:07,221 --> 01:01:15,805
+on. In this course, you've been introduced to the field of law and 
+economics or economic analysis of law, which is to use economic theory
+
+241
+01:01:15,865 --> 01:01:24,309
+to understand how people and firms respond to rules and how to design 
+good rules.
+
+242
+01:01:28,702 --> 01:01:41,210
+I hope this has been a new way, this is sort of introducing a new way of 
+thinking compared to your traditional law courses. This tool sort of
+
+243
+01:01:41,290 --> 01:01:52,617
+gives us a framework to think about, understand and interpret the law 
+from sort of basically starting from cost-benefit analysis and
+
+244
+01:01:52,697 --> 01:01:53,998
+incentive analysis.
+
+245
+01:01:58,398 --> 01:02:12,661
+So here is sort of a big picture overview of what we have covered. These 
+are the main tools. Cost-benefit analysis is the main tool. And then
+
+246
+01:02:12,981 --> 01:02:27,954
+sort of incentive analysis is sort of the second main pillar. And 
+then... We also use this language of transaction costs and the
+
+247
+01:02:27,994 --> 01:02:39,219
+so-called quotient benchmark, when are contracts between parties 
+good and when should they be restricted. We also have in the toolkit the
+
+248
+01:02:39,239 --> 01:02:51,123
+stuff about information, asymmetric information most importantly. 
+We also briefly discussed self-enforcement mechanisms like
+
+249
+01:02:52,584 --> 01:03:06,434
+reputation, and then we also had this concept of market power that we use 
+in the competition. And we used these toolkits across five areas of the
+
+250
+01:03:06,474 --> 01:03:12,679
+law, criminal law, tort contracts, corporate governance and 
+corporate law, and competition law.
+
+251
+01:03:21,691 --> 01:03:32,680
+The most important concept is economic efficiency, which is basically 
+counting all the benefits minus the costs in society.
+
+252
+01:03:36,963 --> 01:03:39,325
+You can use the term economic surplus if you want.
+
+253
+01:03:42,584 --> 01:03:54,831
+most often you would just say, let's do a cost-benefit analysis and 
+count the benefits and the costs and see if the benefits are higher than
+
+254
+01:03:54,851 --> 01:03:55,251
+the costs.
+
+255
+01:04:00,294 --> 01:04:12,908
+This is sort of the key tool in the course, and we use it to analyze 
+questions about what should the law be what is a good rule, how should the
+
+256
+01:04:13,088 --> 01:04:17,591
+law be interpreted, and what is a good clause in the contract.
+
+257
+01:04:24,655 --> 01:04:39,978
+The key thing here that should be added to this perspective is the 
+inequality perspective. So certain laws could be good in terms of
+
+258
+01:04:40,358 --> 01:04:57,145
+generating more benefits at a low cost, but it could be increasing 
+inequality in society. And we would sometimes want to trade off the
+
+259
+01:04:57,185 --> 01:05:09,232
+inequality consequences and the efficiency consequences. And that's 
+typically the case where cost... benefit analysis is applied to an area
+
+260
+01:05:09,353 --> 01:05:22,746
+of the law where one of the aims of that area of the law is to increase 
+equality in society. This would be typical in cases like health,
+
+261
+01:05:24,327 --> 01:05:37,159
+education, other public services. and the tax system, but we also 
+discuss competition law as sort of partially being motivated by
+
+262
+01:05:37,660 --> 01:05:47,446
+reducing inequality. And if we apply cost-benefit analysis without 
+discussing inequality in such areas of the law, then it could go
+
+263
+01:05:47,606 --> 01:06:00,132
+potentially quite wrong. Because the rich, since they have more money, 
+they have more willingness to pay, they would be weighted more in the
+
+264
+01:06:00,172 --> 01:06:13,127
+cost-benefit analysis than the poor. And we don't require, even though 
+a rule is sort of generating more benefits in society in terms of
+
+265
+01:06:13,167 --> 01:06:22,483
+monetary term. So in principle, those who gain can compensate the 
+losers. We don't require that. So it could be that we're sort of just
+
+266
+01:06:22,763 --> 01:06:32,166
+seemingly generating benefit in society by just taking things from the 
+poor and give it to the rich, and that looks like a real improvement
+
+267
+01:06:32,466 --> 01:06:35,807
+because the rich is more willing to pay for that good.
+
+268
+01:06:39,345 --> 01:06:51,751
+But mostly in the course, we're going to use, we're going to think about 
+settings where inequality is not a central thing. So examples would be
+
+269
+01:06:51,791 --> 01:06:56,013
+like, what is the good contract between two firms? Things like that.
+
+270
+01:07:10,904 --> 01:07:14,825
+We've also seen simple
+
+271
+01:07:17,966 --> 01:07:28,928
+game trees like this that you could draw. There should be a title here. We 
+don't have any formal game theory in the course, but sometimes it's
+
+272
+01:07:29,028 --> 01:07:37,010
+useful to draw a tree like this if you want, or instead you can just talk 
+about it informally.
+
+273
+01:07:41,606 --> 01:07:55,250
+Basically, the point here is that the CEO is going to steal. It might 
+depend on whether the investor is going to sue. Maybe this particular
+
+274
+01:07:55,731 --> 01:07:58,832
+figure is not part of this year's course. I'm not sure.
+
+275
+01:08:02,813 --> 01:08:07,514
+Did we show this? Do you remember it? Maybe this is from last year.
+
+276
+01:08:12,008 --> 01:08:24,053
+We have a little bit about how legal problems can be solved without legal 
+processes, most importantly reputation, and our whole discussion of
+
+277
+01:08:24,073 --> 01:08:36,098
+auditing, why auditing sort of helps. It's sort of a third party. You can 
+certify the accounts of a firm and how that sort of helps with
+
+278
+01:08:36,138 --> 01:08:48,044
+information problems and sort of helps also for the reputation 
+mechanism to work in order for firms not to engage in fraud because it
+
+279
+01:08:48,064 --> 01:08:51,486
+will be easily detected and fraud will be punished by the market.
+
+280
+01:08:57,589 --> 01:09:06,454
+So in many exam questions, reputation could play a role and if 
+reputational arguments
+
+281
+01:09:09,325 --> 01:09:14,233
+are present, it's nice to mention those and how this reputational 
+mechanism work or might not work.
+
+282
+01:09:22,161 --> 01:09:32,044
+And the key feature for reputation to work is that information about 
+past behavior needs to be public or at least shared between people. So if
+
+283
+01:09:32,144 --> 01:09:41,467
+I engage in a fraud against you, then you will tell or have some way of 
+telling others what happened. Otherwise, my reputation is not at stake
+
+284
+01:09:41,507 --> 01:09:45,828
+and I don't have reputational incentives to not engage in fraud.
+
+285
+01:09:51,104 --> 01:09:57,988
+For third-party certification, we used the example of used car. This is 
+also
+
+286
+01:10:01,229 --> 01:10:09,534
+illustrating the point that we have about asymmetric information. 
+Sometimes you see some information that others don't have, and you can
+
+287
+01:10:09,594 --> 01:10:17,898
+use a third party to certify that information for you, where auditing 
+was our main example.
+
+288
+01:10:25,375 --> 01:10:38,281
+For tort, we had this economic theory of tort liability, where the key 
+ingredient is the level of precaution that the agent will choose. They
+
+289
+01:10:38,321 --> 01:10:50,707
+choose to be more or less precautious. And because of tort law, you have 
+incentives to be precautious and potentially take into account the
+
+290
+01:10:50,767 --> 01:11:00,386
+harm that you cause onto others. So that's sort of the economic theory of 
+tort law. We have tort law because people respond to incentives, and by
+
+291
+01:11:00,966 --> 01:11:11,790
+making people liable, we give them incentives to behave in a good way 
+that is increasing value in society. In this simple theory, there's a
+
+292
+01:11:11,830 --> 01:11:21,393
+link between the level of precaution and the probability of an 
+accident. There's a harm from that accident, and there's a cost of that
+
+293
+01:11:21,433 --> 01:11:32,559
+precaution. And the optimal precaution is the level of precaution that 
+minimizes the sum of the precaution costs and the accident costs. So
+
+294
+01:11:32,579 --> 01:11:42,247
+this perspective treats any kind of cost symmetrically, the cost that 
+you impose onto others and the cost that you impose on yourself by being
+
+295
+01:11:42,347 --> 01:11:42,848
+precautious.
+
+296
+01:11:45,415 --> 01:11:57,222
+And you shouldn't be more precautious and be more careful than what is 
+sort of necessary to limit the harm you impose on others. It's not that
+
+297
+01:11:57,242 --> 01:12:11,647
+harming others should be eliminated, but you should take into account 
+the harm that you cause others when deciding how careful to be. And that
+
+298
+01:12:11,707 --> 01:12:17,909
+is what is maximizing the value for society, including you and the 
+victim.
+
+299
+01:12:22,950 --> 01:12:34,333
+And we used the auditing case as our example, but on the exam, you can have 
+any kind of situation where there is tort liability. And you can get
+
+300
+01:12:34,393 --> 01:12:45,078
+questions like, well, what is the optimal level of behavior that we 
+would hope tort law is going to give you incentives to, and also
+
+301
+01:12:45,458 --> 01:12:54,121
+questions like when would tort law give you incentives to actually 
+engage in that level of precaution.
+
+302
+01:12:58,262 --> 01:13:07,749
+Since we already saw auditing in the lecture that's probably not going 
+to be what you see on the exam because the exam is going to be a totally new
+
+303
+01:13:07,809 --> 01:13:19,161
+case like on the exam practice on the assignment we looked at the 
+mcdonald's case for instance which is a totally different type of
+
+304
+01:13:19,561 --> 01:13:19,962
+precaution
+
+305
+01:13:27,765 --> 01:13:37,718
+but it's still useful to review what we learned about auditing because 
+the same ideas will apply in those new cases.
+
+306
+01:13:38,178 --> 01:13:52,568
+In that example, we talked about some firms being fraudulent or not, and 
+some being honest. The decision is how much to audit the firm, what is the
+
+307
+01:13:52,628 --> 01:13:58,054
+socially optimal audit, how many of these bank accounts should you 
+check.
+
+308
+01:14:01,298 --> 01:14:13,335
+Checking more reduces the chance of the firm being a fraud. After 
+checking 15, you're close to zero, so checking more is reducing the
+
+309
+01:14:13,355 --> 01:14:21,498
+probability by less and less, so the benefit of checking more goes down, 
+and the cost stays the same. So at one point,
+
+310
+01:14:24,559 --> 01:14:35,104
+the benefit of checking one more account is below the cost, and you 
+should stop. In our case, it was 21 bank accounts. Of course, that
+
+311
+01:14:35,264 --> 01:14:48,957
+optimal level depends on how much checking more actually reduces the 
+probability of the fraud, what is the benefit of that reduced
+
+312
+01:14:49,598 --> 01:14:59,147
+probability in terms of how much are investors going to invest in this 
+company, and what is the cost of checking.
+
+313
+01:15:15,439 --> 01:15:26,741
+Then we looked at whether different liability rules will give people 
+incentive to be precautious in the socially optimal way.
+
+314
+01:15:29,661 --> 01:15:40,863
+First, we looked at strict liability with perfect compensation. If 
+there's an accident, then the injurer is going to compensate the victim
+
+315
+01:15:41,323 --> 01:15:41,723
+perfectly.
+
+316
+01:15:45,081 --> 01:15:54,345
+And they showed that under strict liability, the auditor is going to 
+have incentive to actually audit the right number of accounts
+
+317
+01:15:55,506 --> 01:16:07,532
+intuitively because the auditor takes into account the cost that they 
+cost to the investors by not revealing the fraud. So as long as you
+
+318
+01:16:07,832 --> 01:16:11,914
+compensate perfectly the victim, you sort of take into account
+
+319
+01:16:14,552 --> 01:16:28,337
+the cost of the victim, and you're going to minimize the total cost of 
+your own effort into being precautious and the cost for the victims. And
+
+320
+01:16:28,377 --> 01:16:38,979
+this is the very general result that, of course, applies well beyond 
+auditing. But the problem with strict liability is that it doesn't give
+
+321
+01:16:39,039 --> 01:16:52,372
+the victim incentives to try to avoid accidents. So if the auditor is 
+going to compensate the investor if there's a fraud, then the investor
+
+322
+01:16:52,392 --> 01:16:58,838
+doesn't have incentive to actually do his or her own investigation into 
+whether the company might be a fraud.
+
+323
+01:17:02,916 --> 01:17:12,721
+So whether strict liability is a good or a bad idea depends on how 
+important is it that the victim actually tried to prevent these
+
+324
+01:17:12,821 --> 01:17:24,186
+accidents. So for some kinds of accident, maybe the victim can also be 
+blamed. For other types of accident, maybe it's most efficient that
+
+325
+01:17:24,347 --> 01:17:32,058
+it's actually the injurer who takes the precaution. And you could argue 
+that in this case, it might be more efficient that basically the
+
+326
+01:17:32,118 --> 01:17:44,167
+auditing company do all the checking so the investors, they don't have 
+to check. But still, there is not strict liability in auditing, so
+
+327
+01:17:44,647 --> 01:17:55,235
+probably there are some reasons that I'm not aware of that makes it a good 
+idea to have a negligence standard in audit instead.
+
+328
+01:18:01,323 --> 01:18:07,466
+So we think of negligence as some sort of level of precaution, X tilde,
+
+329
+01:18:10,108 --> 01:18:17,792
+such that if you're more precautious than that, you're not going to pay 
+any compensation to the victim. But if you're less precautious than
+
+330
+01:18:17,832 --> 01:18:21,033
+that, you pay compensation to the victim.
+
+331
+01:18:24,175 --> 01:18:25,876
+And that's the case for auditors.
+
+332
+01:18:32,621 --> 01:18:37,064
+So what should be this level of due care?
+
+333
+01:18:40,546 --> 01:18:53,115
+Law doesn't provide a very clear answer other than things like this, but 
+economic analysis gives one suggested interpretation of what due care
+
+334
+01:18:53,195 --> 01:19:03,621
+should be, and the suggestion is to define due care as the socially 
+optimal level of care. of precaution. There is no guarantee that the
+
+335
+01:19:03,681 --> 01:19:05,941
+judge will apply this level, but
+
+336
+01:19:09,002 --> 01:19:20,485
+as economists, we should hope that the judge will apply this level 
+because then people will have incentive to engage in precaution that
+
+337
+01:19:20,565 --> 01:19:24,466
+minimizes the cost in society of precaution and accidents.
+
+338
+01:19:27,846 --> 01:19:38,616
+And in this case, with the negligence rule, the victim is also going to 
+have incentive to try to avoid the accident, because under the rule, the
+
+339
+01:19:39,257 --> 01:19:47,019
+injurer has incentive to actually engage in precaution, so they're not 
+going to compensate the victim. And since the victim is going to bear the
+
+340
+01:19:47,059 --> 01:19:57,402
+cost of the accidents in the end, they have incentive to try to avoid them 
+as well. So that's... the clever idea behind this negligence rule, and
+
+341
+01:19:57,442 --> 01:20:01,263
+that's the economic justification for why we have these kinds of rules.
+
+342
+01:20:08,864 --> 01:20:19,247
+So economic theories suggest that we should interpret a term like 
+reasonable as whatever is socially efficient, and negligent should be
+
+343
+01:20:19,347 --> 01:20:31,930
+whatever is less precautious than that. But of course, again, no 
+guarantee that this is how judges will read these terms in practice.
+
+344
+01:20:36,974 --> 01:20:45,414
+Then we discussed the potential downsides with negligence rule, which 
+is... that it's kind of a vague rule, it's hard to know how others will
+
+345
+01:20:45,454 --> 01:20:54,678
+interpret that, and there could be different costs connected to that, 
+including the cost of actually figuring out whether someone was
+
+346
+01:20:54,738 --> 01:21:03,881
+negligent or not, proving that in the court, and also not knowing 
+exactly what is the standard that the judge is going to apply. It could
+
+347
+01:21:03,921 --> 01:21:07,943
+lead to people being too precautious, for instance.
+
+348
+01:21:19,905 --> 01:21:30,831
+Okay, so for contract law, this first started with the economic theory 
+of why we have contracts. And the reason was games like this, where some
+
+349
+01:21:31,311 --> 01:21:38,696
+player plays first and then the other player plays after. And the first 
+player needs to trust that the second player is going to do what was
+
+350
+01:21:38,756 --> 01:21:50,280
+promised. In this case, the construction company has incentives to 
+just run away with the money or do a bad job in constructing because they
+
+351
+01:21:50,300 --> 01:22:01,849
+already got paid. The solution is a contract saying that if the 
+construction is not good, then the state can sue the construction
+
+352
+01:22:01,889 --> 01:22:02,189
+company.
+
+353
+01:22:06,948 --> 01:22:20,593
+And in general, Ronald Coase, this famous founder of law and economics, 
+argued that if transaction costs are low and property rights are
+
+354
+01:22:20,933 --> 01:22:31,373
+well-defined and tradable, then private agreements is going to ensure 
+that the outcome is efficient. So in general, contracts are good. It's a
+
+355
+01:22:31,413 --> 01:22:40,416
+good idea and we should design the law in order to facilitate 
+contracting.
+
+356
+01:22:40,696 --> 01:22:45,057
+A lot of contract law we can read through the lens of this principle.
+
+357
+01:22:48,353 --> 01:23:00,057
+It's about making it easy to contract with each other and making it easy 
+to write this contract so the contract laws supplies a lot of background
+
+358
+01:23:00,597 --> 01:23:06,999
+law that are sort of default terms in the contract if you forgot to put 
+something in the contract, for instance.
+
+359
+01:23:12,541 --> 01:23:14,181
+And then this very general result.
+
+360
+01:23:17,095 --> 01:23:25,025
+When we're thinking about the contract clause, we should also always 
+think about what is maximizing the total pie for the parties involved in
+
+361
+01:23:25,065 --> 01:23:36,030
+that contract. Because if you maximize that pie, you can always adjust 
+the terms to make sure that everyone are better off. And here, when
+
+362
+01:23:36,070 --> 01:23:45,097
+you're doing this kind of analysis, you have to make sure that you only 
+count the real cost and benefit for the parties involved and not
+
+363
+01:23:45,377 --> 01:23:49,180
+whatever is just a transfer between them, such as the price or whatever.
+
+364
+01:23:52,562 --> 01:24:00,248
+And there's a distinction between what is sort of optimal for the 
+parties involved in the contract to agree on and what is socially
+
+365
+01:24:00,328 --> 01:24:10,071
+optimal. Because when we're thinking about what kind of clause would be 
+beneficial for the parties into the contract, we take into account only
+
+366
+01:24:10,131 --> 01:24:18,775
+those involved in the contract in the cost-benefit analysis. But if you 
+think about what is socially good, you have to take into account
+
+367
+01:24:18,815 --> 01:24:23,798
+potentially third parties who are affected by these contracts.
+
+368
+01:24:29,189 --> 01:24:38,480
+So in order to decide whether a particular clause in the contract is good 
+or not, we apply cost-benefit analysis, including the cost and benefit
+
+369
+01:24:38,500 --> 01:24:45,068
+for both parties. And the clause is a good idea if the benefit is higher 
+than the cost.
+
+370
+01:24:49,145 --> 01:25:00,293
+So for sure you're going to get something like this on the exam. Some kind 
+of question where you have to decide what is a good clause in the contract
+
+371
+01:25:01,133 --> 01:25:05,216
+or in the corporate government mechanism or something like that
+
+372
+01:25:08,318 --> 01:25:20,631
+is going to come on the exam. So we apply this not only to contract, but we 
+also apply it to the questions of corporate governance. And a lot of what
+
+373
+01:25:20,651 --> 01:25:31,195
+we saw in that part is basically just applying this to, say, clauses in a 
+term of a loan or
+
+374
+01:25:34,157 --> 01:25:40,199
+what is sort of a good rule in the charter of a company. Those are very 
+similar kinds of questions.
+
+375
+01:25:44,781 --> 01:25:59,111
+There is one sort of The most general way of analyzing contract losses is 
+cost-benefit analysis, but there's a shortcut in some cases, which is
+
+376
+01:25:59,151 --> 01:26:09,440
+the least-cost-avoider principle. It basically comes out of a 
+cost-benefit analysis, and it says that the liability should fall on
+
+377
+01:26:09,480 --> 01:26:22,422
+the party that can prevent or reduce the risk at the lowest cost. The 
+reason... Because if you put the liability on that party, you give them
+
+378
+01:26:22,462 --> 01:26:31,131
+incentive to actually... So the one who gets the liability has 
+incentive to try to avoid the risk. And in order to reduce the cost, it
+
+379
+01:26:31,151 --> 01:26:42,182
+makes sense to put the liability to those who can reduce the risk at the 
+lowest cost in order to decrease the cost of the contract, basically.
+
+380
+01:26:45,204 --> 01:26:54,511
+And we have discussed that in terms of defect liability clause, that 
+whoever is causing the defect should be liable because they would then
+
+381
+01:26:54,531 --> 01:27:03,317
+have incentives to avoid those defects, and they are best placed to 
+reduce the cost of such defects because they are in control of causing
+
+382
+01:27:03,357 --> 01:27:03,497
+them.
+
+383
+01:27:06,559 --> 01:27:17,163
+We also discussed the penalty clause for delay, who is going to pay for 
+bad weather, and actually no one can control the bad weather, but one of
+
+384
+01:27:17,203 --> 01:27:24,288
+the parties can control the costs of bad weather in a more efficient way, 
+and that party should pay for that cost.
+
+385
+01:27:28,336 --> 01:27:39,010
+And on the exam, you can see a totally new clause, not similar to anything 
+we've seen in the course or in the assignments. And you should be able to
+
+386
+01:27:39,070 --> 01:27:44,517
+tackle that using your general understanding of cost benefit analysis 
+and incentives.
+
+387
+01:27:54,466 --> 01:28:04,976
+The other perspective that we're going to use when studying good 
+contracts is the perspective of asymmetric information. This is
+
+388
+01:28:04,996 --> 01:28:14,366
+typically the case where someone is trying to sell something to another 
+one, but it could arise in other settings as well. In this case, the
+
+389
+01:28:14,406 --> 01:28:27,111
+seller knows the car is in good shape, but you don't trust him, so he needs 
+to find a way of reassuring you with a guarantee clause or something like
+
+390
+01:28:27,151 --> 01:28:37,317
+that. And we think of that as a separate mechanism from the mechanism of 
+just increasing the total pie. In a way, you can think of this as sort of
+
+391
+01:28:37,737 --> 01:28:49,397
+improving the bargaining position of this guy. It's not about... I 
+mean, it is about creating value because... Without this guarantee, it
+
+392
+01:28:49,657 --> 01:28:59,080
+might be trades that don't happen, but it's also about increasing the 
+bargaining position of this guy because if he can show that there's
+
+393
+01:28:59,120 --> 01:29:10,424
+actually proof that the car is in good condition, you're willing to pay 
+more. He's increasing his bargaining position like that.
+
+394
+01:29:19,895 --> 01:29:31,918
+The third topic was corporate governance. First, we talked about why we 
+have corporations, why do we have companies, and we discussed three
+
+395
+01:29:32,698 --> 01:29:43,320
+features of companies and the sort of economic justification for these 
+features. And basically, everything boils down to transaction costs.
+
+396
+01:29:44,333 --> 01:29:53,900
+In a world where there are no transaction costs, you can perfectly 
+organize business by just contract and ownership. But different kinds
+
+397
+01:29:53,940 --> 01:30:04,769
+of transaction costs means that it's not a good idea to run everything 
+through contracts. It's a better idea to combine activities into
+
+398
+01:30:04,909 --> 01:30:17,737
+firms. Once you combine activities into firms, you tend to get more than 
+one owner and then it becomes valuable to have a separate legal person.
+
+399
+01:30:19,437 --> 01:30:30,180
+The creditors of one owner can't go after the assets of the business. The 
+second feature is limited liability, which is something that you could
+
+400
+01:30:30,580 --> 01:30:41,343
+replicate with a contract. You can just have a contract with the bank 
+saying you're not paying back if the boat capsizes, so you can replicate
+
+401
+01:30:41,403 --> 01:30:55,426
+limited liability with contracting. But it's sort of convenient to put 
+that on the entire firm to avoid transaction costs connected to having
+
+402
+01:30:56,787 --> 01:31:07,410
+all the contracts of the firm having a clause like that. So it's sort of a 
+convenience that saves transaction costs to have the firm being
+
+403
+01:31:07,470 --> 01:31:17,785
+limited liability. And the second reason for limited liability, which 
+is a transaction called story, is that it enables you to sell and buy
+
+404
+01:31:17,865 --> 01:31:22,228
+shares without having to renegotiate all those contracts.
+
+405
+01:31:31,371 --> 01:31:42,098
+And of course, if people are not able to sell their shares, then people 
+are less willing to buy into companies and invest because they get
+
+406
+01:31:42,358 --> 01:31:47,942
+locked in. So this is also about encouraging investments.
+
+407
+01:31:52,715 --> 01:32:02,918
+Then we talked about two different so-called agency problems inside 
+corporation. The one was the conflict between the controller, the
+
+408
+01:32:02,998 --> 01:32:13,203
+majority shareholder, and the minority. Whoever is controlling the 
+company has a majority, or in this case, a blocking minority. has a lot of
+
+409
+01:32:13,263 --> 01:32:15,024
+influence of the management and can
+
+410
+01:32:18,227 --> 01:32:31,477
+run the business in his or her own favor and sort of disfavoring the 
+minority. And we saw two different ways of doing this. One is related
+
+411
+01:32:31,537 --> 01:32:42,864
+party transactions, and the other one is directed emissions of shares. 
+There could be other ways as well in which the majority owner can abuse
+
+412
+01:32:43,344 --> 01:32:53,967
+the power and sort of do things that is good for him or herself but bad for 
+the minority. And a lot of corporate law we can think of as
+
+413
+01:32:57,407 --> 01:33:11,149
+trying to contain this conflict and ensure that the minorities are 
+willing to supply the capital. and despite this problem
+
+414
+01:33:18,414 --> 01:33:27,901
+so we talked about different ways in which the law protects the minority 
+by sort of raising the chance that this kind of abuse is detected by
+
+415
+01:33:30,760 --> 01:33:41,659
+blocking the kinds of deals that favored the majority and having some 
+sort of super majority requirements for these kinds of transactions.
+
+416
+01:33:45,010 --> 01:33:58,438
+Also some kinds of sanctions, of course, and ways of limiting the harm so 
+the minority can get out, which will reassure the minority in the first
+
+417
+01:33:58,518 --> 01:34:04,422
+place to invest because they know that there's a way to get out
+
+418
+01:34:06,743 --> 01:34:17,146
+without losing everything they invested. Well, next time you could get 
+questions about any kind of... corporate law rule that is related to
+
+419
+01:34:18,407 --> 01:34:25,610
+this conflict. And you should be able to use the tools of the course to 
+justify if that is a good or a bad rule
+
+420
+01:34:28,391 --> 01:34:42,558
+or whether it's a good or a bad idea to put this rule in sort of the articles 
+of the company or in the shareholder agreement when you have that and so
+
+421
+01:34:42,598 --> 01:34:42,638
+on.
+
+422
+01:34:47,842 --> 01:34:53,885
+The other conflict we looked at is the conflict between shareholders 
+and debtors,
+
+423
+01:34:56,586 --> 01:35:10,973
+shareholders and lenders to the company. And the problem is basically 
+limited liability means that the shareholders, they gain from the
+
+424
+01:35:11,533 --> 01:35:13,514
+positive profits, but if the...
+
+425
+01:35:17,313 --> 01:35:26,936
+if there's a big downside, then it's the creditors who pay. because the 
+company will go bankrupt and the creditor will lose their money. So once
+
+426
+01:35:28,317 --> 01:35:42,428
+the capital of the shareholders go down, then they have the incentive to 
+try to gamble and get back some value for themselves, and basically, in
+
+427
+01:35:42,488 --> 01:35:54,374
+effect, gambling with the money of the bank, which sort of motivates 
+why... At one point, the bank and the creditors should take control of
+
+428
+01:35:54,414 --> 01:35:58,675
+the company and either liquidate or take it over.
+
+429
+01:36:03,737 --> 01:36:15,235
+The last topic was competition. First, we discussed why 
+anti-competitive behavior is bad. because it can destroy
+
+430
+01:36:16,416 --> 01:36:30,759
+value-creating trades because a cartel will charge a too high price, 
+making it so that some trades that would have been worth it for society
+
+431
+01:36:30,799 --> 01:36:36,780
+because the benefits are higher than the cost might not happen because 
+the price they charge is too high.
+
+432
+01:36:41,159 --> 01:36:43,161
+And then we discussed Article 101
+
+433
+01:36:46,043 --> 01:36:49,926
+of this EU agreement.
+
+434
+01:36:51,467 --> 01:37:07,780
+First, we discussed whether an agreement is limiting competition or 
+not. So this is the first question. And we used the idea of market power
+
+435
+01:37:07,841 --> 01:37:17,891
+and market shares to sort of discuss when that's a problem or not. And the 
+organizing idea is to think about, well, what would have happened in the
+
+436
+01:37:18,051 --> 01:37:24,575
+absence of this contract, of this agreement? Would there be more or less 
+competition in that case?
+
+437
+01:37:27,998 --> 01:37:36,983
+So the example of the Xi and Follow taxi, if it would have been the case 
+that without this agreement they would have not been able to compete,
+
+438
+01:37:37,504 --> 01:37:47,245
+then the agreement is... increasing competition as opposed to 
+decreasing it. So it always makes sense to think about the
+
+439
+01:37:47,325 --> 01:37:51,490
+counterfactual, what would have happened in the absence of the 
+agreement.
+
+440
+01:37:54,535 --> 01:38:06,898
+And then the second type of question you can get is, well, when would an 
+otherwise anti-competitive agreement nevertheless be good or should
+
+441
+01:38:06,938 --> 01:38:19,943
+be allowed? And this comes down to what we interpret as a cost-benefit 
+analysis. So trading off the benefits that... this agreement might
+
+442
+01:38:20,463 --> 01:38:25,227
+have in terms of increased efficiency against the cost of less 
+competition.
+
+443
+01:38:32,213 --> 01:38:39,460
+I think I already have talked through these guidelines, but just let me 
+repeat. On the exam...
+
+444
+01:38:43,590 --> 01:38:54,577
+The point of the exam is to test your understanding of the material and 
+your ability to apply the material in a new setting. So in your answer,
+
+445
+01:38:54,617 --> 01:39:02,562
+you have to make sure that you actually convey that understanding and 
+you show me who's going to grade the exam that you actually understood
+
+446
+01:39:03,703 --> 01:39:16,076
+the material. So you need to show that you can actually apply this to the 
+new setting so it's not that you're just... writing down whatever notes
+
+447
+01:39:16,096 --> 01:39:26,301
+you have um and it doesn't fit the exactly the exact question then i'm 
+going to be suspicious that you don't understand that you're just like
+
+448
+01:39:27,841 --> 01:39:34,885
+reciting something from memory and you don't know how to actually apply 
+it in a new setting so you have to connect it to the case
+
+449
+01:39:38,407 --> 01:39:48,095
+it's very often a good idea to use numerical examples Why? Because some 
+of these ideas are quite complex and it's hard to
+
+450
+01:39:49,436 --> 01:40:00,041
+convey the ideas in a very clear way without using some kind of numbers. 
+But this is not always the case. It's not like you always need a numerical
+
+451
+01:40:00,082 --> 01:40:10,547
+example. But if you think that by not using numbers it's going to be less 
+clear what you mean, then you should use numbers.
+
+452
+01:40:17,911 --> 01:40:27,053
+Always remember to explicitly cite the theory. Say that you use 
+cost-benefit analysis explicitly to make sure that I understand what
+
+453
+01:40:27,073 --> 01:40:32,515
+you're doing and that also I see that you understand when you should use 
+which theory.
+
+454
+01:40:35,916 --> 01:40:36,816
+About assumptions.
+
+455
+01:40:40,143 --> 01:40:47,085
+This is most important for assumptions that will change the 
+conclusion. So if you have some assumption that is very important for
+
+456
+01:40:47,105 --> 01:40:50,105
+the conclusion, then it's most important to discuss those 
+assumptions.
+
+457
+01:40:53,226 --> 01:40:54,447
+If you have very
+
+458
+01:40:57,447 --> 01:41:05,729
+unproblematic, non-controversial assumptions that don't change 
+anything, you don't have to discuss them a lot. Yeah.
+
+459
+01:41:12,279 --> 01:41:24,224
+We have one more lecture, so next time we're going to discuss how to use AI 
+for exam preparation and how to use the notebook. We're also going to
+
+460
+01:41:24,464 --> 01:41:31,307
+discuss the solutions for the last assignment. But do you have any 
+questions before we close down for today?
+
+461
+01:41:34,948 --> 01:41:38,450
+Okay, great. So see you on Thursday.
+

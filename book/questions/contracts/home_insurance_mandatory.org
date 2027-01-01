@@ -1,0 +1,51 @@
+#+ATTR_HTML: :data-question-id limits-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Home Insurance Mandatory
+#+PROPERTY: chapter 14
+#+PROPERTY: source Norwegian course materials, innbo.org Q1
+#+PROPERTY: points 25
+
+*TryggBolig AS* offers home contents insurance to private individuals. In recent years, more customers have chosen to go without insurance, while the number of large claim payouts has increased. The industry also reports a growing incidence of insurance fraud, particularly involving alleged thefts and fire damage. Some customers have had claims rejected because the company believes the damages are insufficiently documented.
+
+Management at TryggBolig AS is now considering various measures to reduce fraud, improve profitability, and maintain trust in the company. At the same time, the government is considering making home contents insurance mandatory for all households. You are employed as an economic advisor and asked to provide a professional assessment of the situation.
+
+An increasing number of households are without home contents insurance. The government is therefore considering introducing a requirement for mandatory insurance for all. The proposal has sparked political debate: right-wing parties warn against government intervention in a private market, while left-wing parties believe such a scheme is necessary to ensure social security. Discuss the proposal using economic theory.
+
+#+begin_goodanswer
+A good answer should use the Coasean benchmark. Good answers could also draw on Adverse selection. The key is to compare a mandate to the voluntary market outcome and explain when voluntary non-insurance is informative evidence of efficiency (consent, understanding, no costs shifted to outsiders) and when it is not. A strong answer connects the observed trend (more uninsured, more large payouts, and more fraud/disputed claims) to frictions that can undermine private ordering, especially risk-type sorting that makes premiums unattractive for low-risk households and information/verifiability problems that raise administrative and enforcement costs. The conclusion should turn on whether the main problem is distribution (“social security”) versus efficiency (transaction costs, missing third parties), and on how costly it is to enforce a mandate and deter fraud.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use the Coasean benchmark and Adverse selection.
+
+*Object and counterfactual*
+The object is a legal requirement that all households must buy home contents insurance. The counterfactual is the current regime where households can opt in or opt out, and insurers are free to contract and price risk.
+
+*Incentives and behavioral responses*
+Under the Coasean benchmark, voluntary insurance contracts are presumptively welfare-improving because both parties agree only if they expect to be better off. In that world, a growing share of uninsured households could simply reflect heterogeneous preferences and risk exposure: some households may rationally choose to self-insure (bear the risk) rather than pay the premium.
+
+A mandate changes behavior by eliminating the opt-out margin. It increases coverage mechanically, but it also changes who is in the pool and how contracts are priced. If the current voluntary market is unraveling because the remaining buyers are disproportionately high risk, forcing low-risk households into the pool can lower average payouts per policy and stabilize the market. At the same time, compulsory coverage can weaken incentives to avoid losses (and can increase fraud attempts), because more people will have a claim opportunity once insured.
+
+*Transaction costs and private ordering*
+The Coasean intuition behind the Coasean benchmark holds when rights are well-defined and tradable and transaction costs are close to zero. Put more operationally, voluntary contracts are good evidence of efficiency when (i) the agreement is genuinely voluntary, (ii) both parties understand the contract and act rationally, and (iii) the contract does not impose relevant costs on third parties.
+
+Here there are reasons to doubt that the voluntary outcome reliably aggregates to an efficient market outcome. The facts point to a high-transaction-cost environment driven by information problems about risk type. If the households who most want insurance are those with higher expected losses, insurers must raise premiums, and then low-risk households are the first to opt out. A simple illustration: suppose some households have expected annual losses of 10,000 (high risk) and others 1,000 (low risk). If insurers cannot price perfectly by type and must charge a pooled premium around 5,500, low-risk households will rationally drop out, leaving a worse pool and pushing premiums up further. In that case, the observed increase in non-insurance is not strong evidence that “the market is working”. It may instead reflect adverse selection that prevents mutually beneficial trades with low-risk households.
+
+*Verifiability and enforcement*
+The prompt also highlights rising fraud and disputed documentation (e.g., alleged theft and fire). That points to verifiability constraints: even if a loss is observable to the insured, it may be hard to prove to the insurer/court at acceptable cost. This raises real resource costs for claims handling (investigation, documentation, disputes), and it can lead to socially wasteful behavior (time and resources spent staging, hiding, or contesting claims).
+
+A mandate does not remove these constraints. It may increase claim volume and therefore increase the resources spent on verification and anti-fraud. Enforcement also matters on the coverage side: a mandatory rule requires some monitoring of whether households actually hold a valid policy (administration and compliance checks), which is itself costly.
+
+*Real costs and benefits*
+- *Risk-bearing and inefficient self-insurance:* Mandatory coverage reduces the need for households to hold costly buffers (e.g., excessive savings or other costly “self-insurance”) and reduces the real distress and disruption from uninsured large losses, relative to a world where some remain uninsured.
+- *Misallocation from adverse selection (“market unraveling”):* If adverse selection is driving low-risk households out, a mandate can reduce the inefficiency from missing mutually beneficial insurance trades by forcing broad pooling. This can lower the resources wasted on searching for, pricing, and re-pricing an increasingly risky pool.
+- *Administrative and enforcement costs:* A mandate increases real resource costs of administering compliance (verification of coverage) and may increase insurers’ claim-processing and investigative costs because more households are insured and can file claims.
+- *Fraud and loss-avoidance behavior:* Compulsory insurance can increase resources wasted on fraudulent activity and on defensive monitoring/investigation. It can also reduce private incentives to take loss-avoidance precautions if premiums or coverage terms do not reflect behavior well.
+- *Public relief and external costs (if present):* To the extent uninsured households receive public emergency support after large losses, broader coverage can reduce tax-financed relief administration and other spillover costs. If such third-party costs are small, this channel is weak.
+
+Premiums and claim payments are mainly transfers between insureds and insurers and are not themselves real resource costs or benefits, but they matter for incentives and for who opts in or out under voluntary insurance.
+
+*Conditional conclusion*
+If voluntary contracting conditions are approximately satisfied (low transaction costs, good risk-based pricing, limited fraud, and little or no shifting of costs onto third parties), then the Coasean benchmark implies that mandatory home contents insurance is likely to reduce welfare by forcing coverage on households who rationally prefer to self-insure and by adding compliance administration. If instead adverse selection and verifiability problems are sufficiently severe that the market is unraveling (high-risk households remain insured, low-risk households exit, and pricing cannot correct this), then a mandate can increase welfare by restoring pooling and preventing inefficient non-insurance—provided the added enforcement and anti-fraud costs do not outweigh these gains. The stronger the fraud problem and the higher the costs of monitoring compliance and verifying claims, the weaker the efficiency case for a mandate (even if the distributional “social security” case remains politically salient).
+#+end_examplesolution
+#+end_examquestion

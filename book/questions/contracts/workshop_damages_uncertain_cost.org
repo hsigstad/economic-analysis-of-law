@@ -1,0 +1,51 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq4
+#+begin_examquestion
+#+EXAM_TITLE: Damages for Uncertain Cost
+#+PROPERTY: chapter 15
+#+PROPERTY: source Question bank
+#+PROPERTY: points 25
+
+A small workshop builds custom-made machines to order for its customers. Since the workshop is low on cash, it prefers to receive half the payment before it starts building the machine. The remaining half of the payment is paid when the workshop delivers the machine to the customer.
+
+A customer requests a machine that the workshop fears could be difficult to build. To reduce risks, the workshop wants to have the option to breach the contract and pay damages if the machine turns out to be too costly to build. The workshop wants to include a term in the contract that explicitly states the amount to be paid in damages in case of breach of contract. How large would you recommend this amount to be? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on the Legal Incentives Model. The core content identifies the efficient-performance versus efficient-breach comparison by asking when the customer’s valuation exceeds the workshop’s realized cost, and then explains how a stipulated damages amount shifts the workshop’s incentives at that margin. Strong answers connect the recommended amount to expectation damages (making the customer indifferent between performance and breach) and show why too-high damages can force inefficient performance when cost is high. The best answers also flag the reliance complication: if the customer makes complementary investments in anticipation of delivery, standard expectation damages may induce excessive reliance, motivating a lower “hypothetical” measure tied to foreseeable, non-excessive reliance.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model.
+
+*Object and counterfactual*
+The object is a contractual term that fixes (liquidates) damages payable by the workshop if it breaches instead of delivering the machine. The counterfactual is a contract without such a term (or with a different stipulated amount), so that the workshop’s decision to perform or breach is governed by whatever consequences breach creates.
+
+*Actors and decision margin*
+The key actor is the workshop, which will learn the realized build cost and then choose between (i) performing (building and delivering the machine) or (ii) breaching and paying the stipulated damages. The customer’s relevant margin is whether to rely on the promise (e.g., invest in complementary equipment) once the contract is signed.
+
+*Incentives and behavioral responses*
+Use the Legal Incentives Model: after learning the realized cost, the workshop compares the private payoff from performance to the private payoff from breach. Performance creates value for the customer but costs the workshop the realized build cost. Breach avoids that cost but triggers the sanction-like payment (damages) to the customer.
+
+Using the numbers in the prompt sketch: the machine is worth 120 to the customer. With probability 50% the cost is 80, and with probability 50% the cost is 150. If the cost is 150, performance is not efficient because it does not raise total surplus: the customer’s gain (120) is below the workshop’s real resource cost (150). Efficient behavior in that state is breach.
+
+Therefore, the damages amount should be set so that the workshop performs if and only if realized cost is below the customer’s valuation (120). If damages were set above 150, the workshop would be induced to perform even when cost is 150, because breaching would be even more expensive than completing the project. That would force inefficient performance. Even damages of 150 are “too high” in this sense, because they still make breach unattractive in the high-cost state where breach is socially preferred.
+
+Setting damages equal to 120 makes breach privately costly by exactly the customer’s lost value from non-delivery. Then the workshop will perform when cost is 80 (since 80 is below 120), and will breach when cost is 150 (since 150 is above 120). This aligns the workshop’s decision with the efficient rule: produce if and only if value (120) exceeds cost.
+
+This is the logic of expectation damages: damages that put the customer in the position it would have been in had performance occurred, here equal to the customer’s valuation of receiving the machine (120). With that clause, the contract induces efficient breach and efficient performance, and (because it maximizes total surplus) it leaves more value to be divided between the parties. Exactly how they share that gain depends on their bargaining power.
+
+One important complication is reliance. Suppose the customer can invest in complementary equipment in reliance on delivery, raising the value of the machine from 120 to 140. Standard expectation damages would then suggest damages of 140 upon breach (to make the customer indifferent between performance and damages). But that can be inefficient because it gives the customer too strong incentives to rely: the customer does not internalize that there is a 50% probability the workshop will breach (when cost turns out to be 150). It may be socially efficient for the customer to wait with the complementary investment until delivery is certain.
+
+To correct that reliance incentive, the optimal damages level is “hypothetical expectation damages”: the customer is compensated only for the hypothetical harm it would have suffered absent excessive reliance. For example, if it was socially optimal to wait to invest, the customer should receive only 120 in damages (not 140), even if the customer in fact chose to invest and thereby increased its own valuation. In the United States, the doctrine of foreseeability can be understood as implementing this idea by limiting damages to reliance the workshop could reasonably expect the customer to undertake.
+
+*Real costs and benefits*
+- *Build (precaution/production) costs:* Building the machine is a real resource cost. The stipulated damages affect whether the workshop incurs the 80 cost (efficient) and whether it inefficiently incurs the 150 cost (inefficient if forced by overly high damages).
+- *Expected value created by performance (benefit to customer):* When the machine is delivered, the customer receives value (120 in the baseline, potentially higher with complementary investment). The damages clause affects whether this value is realized in low-cost states and forgone in high-cost states.
+- *Reliance and complementary-investment costs:* If the customer invests in complementary equipment, that investment is a real resource cost. Overly high damages (full reliance-based expectation damages when breach is likely) can induce inefficiently early or excessive investment.
+- *Waste from inefficient performance or inefficient reliance:* If damages are too high, the workshop may perform when cost exceeds value (wasteful). If damages are designed without regard to breach probability, the customer may rely too much (wasteful).
+
+Damages payments themselves are transfers between the parties, not real resource costs. They matter because they change incentives: setting damages near 120 tends to avoid the large inefficiency of producing at cost 150 while still protecting the customer against opportunistic breach in the low-cost state.
+
+*Conditional conclusion*
+If the only margin is the workshop’s perform/breach choice after learning cost, the recommended stipulated damages amount is 120 (the customer’s valuation), i.e., expectation damages, because it induces performance if and only if realized cost is below 120 and breach otherwise. If, however, the customer can make reliance investments that raise the value of performance (e.g., to 140) and those investments are socially excessive given the chance of breach, then “hypothetical expectation damages” are preferable—e.g., keeping damages at 120 to avoid encouraging over-reliance. The conclusion depends on whether reliance is important in the setting and whether it is efficient for the customer to invest before the workshop’s cost uncertainty is resolved.
+#+end_examplesolution
+#+end_examquestion

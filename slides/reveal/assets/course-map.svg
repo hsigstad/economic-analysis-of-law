@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 446" font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
+  <!-- ============================================================
+       Course map — the Foundations Toolkit (top) applied
+       across the five areas of law (bottom). Replaces the stale
+       course overview.png. Colours: crime=red, tort=green,
+       contracts=blue (continuity) + corp-gov=purple, competition=amber.
+       ============================================================ -->
+
+  <!-- ===== Top tier: the Foundations Toolkit ===== -->
+  <rect x="16" y="12" width="1248" height="150" rx="14" fill="#f6f7f9" stroke="#e3e5ea" stroke-width="1.5"/>
+  <text x="640" y="42" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="1.5" fill="#12508f">THE FOUNDATIONS TOOLKIT</text>
+  <text x="640" y="63" text-anchor="middle" font-size="13.5" fill="#5c6070">a shared way of thinking — one small set of frameworks, reused across every area of law</text>
+
+  <!-- six toolkit chips -->
+  <!-- chip width 190, gap 16, first x=28 -->
+  <g font-size="14.5" fill="#1a1a1a" text-anchor="middle">
+    <g>
+      <rect x="28"   y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="123"  y="122" font-weight="600">Cost–Benefit</text>
+      <text x="123"  y="140" font-weight="600">Analysis</text>
+    </g>
+    <g>
+      <rect x="234"  y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="329"  y="122" font-weight="600">Legal Incentives Model</text>
+      <text x="329"  y="140" fill="#5c6070">B · p · S</text>
+    </g>
+    <g>
+      <rect x="440"  y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="535"  y="122" font-weight="600">Transaction Costs</text>
+      <text x="535"  y="140" fill="#5c6070">Coasean benchmark</text>
+    </g>
+    <g>
+      <rect x="646"  y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="741"  y="122" font-weight="600">Information</text>
+      <text x="741"  y="140" font-weight="600">&amp; Verifiability</text>
+    </g>
+    <g>
+      <rect x="852"  y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="947"  y="131" font-weight="600">Self-Enforcement</text>
+    </g>
+    <g>
+      <rect x="1058" y="80" width="190" height="72" rx="10" fill="#ffffff" stroke="#d4d8e0" stroke-width="1.3"/>
+      <text x="1153" y="131" font-weight="600">Market Power</text>
+    </g>
+  </g>
+
+  <!-- bridge label -->
+  <text x="640" y="190" text-anchor="middle" font-size="13.5" font-style="italic" fill="#5c6070">applied across the five areas of law</text>
+
+  <!-- ===== Bottom tier: five areas of law ===== -->
+  <!-- 5 columns, width 235, start x=20, step 251 -->
+  <g font-size="14.5">
+    <!-- 1 · Crime & Deterrence (red) -->
+    <g>
+      <rect x="20"  y="206" width="235" height="44" rx="9" fill="#b3261e"/>
+      <text x="137" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Crime &amp; Deterrence</text>
+      <g fill="#1a1a1a">
+        <circle cx="38" cy="281" r="4" fill="#b3261e"/><text x="52" y="286">Why criminal law</text>
+        <circle cx="38" cy="317" r="4" fill="#b3261e"/><text x="52" y="322">Optimal deterrence · Becker</text>
+        <circle cx="38" cy="353" r="4" fill="#b3261e"/><text x="52" y="358">Non-legal punishment</text>
+        <circle cx="38" cy="389" r="4" fill="#b3261e"/><text x="52" y="394">Self-enforcing laws</text>
+      </g>
+    </g>
+    <!-- 2 · Tort (green) -->
+    <g>
+      <rect x="271" y="206" width="235" height="44" rx="9" fill="#0f9d78"/>
+      <text x="388" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Tort</text>
+      <g fill="#1a1a1a">
+        <circle cx="289" cy="281" r="4" fill="#0f9d78"/><text x="303" y="286">Strict liability</text>
+        <circle cx="289" cy="317" r="4" fill="#0f9d78"/><text x="303" y="322">Negligence &amp; due care</text>
+        <circle cx="289" cy="353" r="4" fill="#0f9d78"/><text x="303" y="358">Reasonable person</text>
+        <circle cx="289" cy="389" r="4" fill="#0f9d78"/><text x="303" y="394">Optimal precaution</text>
+      </g>
+    </g>
+    <!-- 3 · Contracts (blue) -->
+    <g>
+      <rect x="522" y="206" width="235" height="44" rx="9" fill="#12508f"/>
+      <text x="639" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Contracts</text>
+      <g fill="#1a1a1a">
+        <circle cx="540" cy="281" r="4" fill="#12508f"/><text x="554" y="286">Why contracts exist</text>
+        <circle cx="540" cy="317" r="4" fill="#12508f"/><text x="554" y="322">Efficient clauses (CBA)</text>
+        <circle cx="540" cy="353" r="4" fill="#12508f"/><text x="554" y="358">Limits of private ordering</text>
+        <circle cx="540" cy="389" r="4" fill="#12508f"/><text x="554" y="394">Asymmetric information</text>
+        <circle cx="540" cy="425" r="4" fill="#12508f"/><text x="554" y="430">Least-cost avoider</text>
+      </g>
+    </g>
+    <!-- 4 · Corporate Governance (purple) -->
+    <g>
+      <rect x="773" y="206" width="235" height="44" rx="9" fill="#7c3aed"/>
+      <text x="890" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Corporate Governance</text>
+      <g fill="#1a1a1a">
+        <circle cx="791" cy="281" r="4" fill="#7c3aed"/><text x="805" y="286">Why corporations</text>
+        <circle cx="791" cy="317" r="4" fill="#7c3aed"/><text x="805" y="322">Three features, one form</text>
+        <circle cx="791" cy="353" r="4" fill="#7c3aed"/><text x="805" y="358">Controller vs minority</text>
+        <circle cx="791" cy="389" r="4" fill="#7c3aed"/><text x="805" y="394">Debt &amp; distress</text>
+      </g>
+    </g>
+    <!-- 5 · Competition (amber) -->
+    <g>
+      <rect x="1024" y="206" width="235" height="44" rx="9" fill="#c77d0a"/>
+      <text x="1141" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#ffffff">Competition</text>
+      <g fill="#1a1a1a">
+        <circle cx="1042" cy="281" r="4" fill="#c77d0a"/><text x="1056" y="286">Cartels &amp; their real costs</text>
+        <circle cx="1042" cy="317" r="4" fill="#c77d0a"/><text x="1056" y="322">Art 101(1): agreements</text>
+        <circle cx="1042" cy="353" r="4" fill="#c77d0a"/><text x="1056" y="358">Art 101(3): exemption</text>
+        <circle cx="1042" cy="389" r="4" fill="#c77d0a"/><text x="1056" y="394">Market power</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Supply Damages
+#+PROPERTY: chapter 15
+#+PROPERTY: source Question bank
+#+PROPERTY: points 30
+
+You advise VoltCell AS, a company that develops and manufactures advanced batteries for electric vehicles. It has just developed a new high-performance battery cell, the "VX-900." The specialized cathode material required for the VX-900 is exclusively supplied by Nordic Cathode Materials AS. VoltCell is about to sign a long-term supply agreement with Nordic Cathode Materials. But it is worried that the supplier might fail to consistently supply the amount of cathode material necessary for large-scale production.
+
+The contract will include a clause stipulating the damages Nordic Cathode Materials should pay VoltCell if it fails to supply the cathode material. How large will you recommend these damages to be? Which factors determine your advice? Explain using economic theory. Pay specific attention to the fact that, after signing the contract, VoltCell will enter into significant investments to expand its capacity to produce the battery and bring it to market.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis. Good answers could also draw on Legal Incentives Model. The core content is an efficiency argument for setting contractual damages at (or close to) expectation damages so that Nordic Cathode Materials supplies when (and only when) performance is socially worthwhile, rather than too often (inefficient performance) or too rarely (inefficient breach). Strong answers connect that level of damages to the parties’ shared interest in maximizing total surplus (the “total pie”), which can then be split through the contract price, and they apply the logic to this case by identifying what counts as VoltCell’s expectancy loss when supply fails. The best answers also treat VoltCell’s post-contract investments as a reliance problem: damages that fully insure VoltCell against all sunk investments can induce inefficient overinvestment when supply risk is material.
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and the Legal Incentives Model, focusing on how the damages clause shapes performance, breach, and VoltCell’s post-signing investment incentives.
+
+*Object and counterfactual*
+The object is a liquidated-damages clause: the amount Nordic Cathode Materials must pay if it fails to supply the cathode material. The relevant counterfactual is (i) a lower-damages clause (including zero damages) that makes breach relatively cheap, or (ii) a higher-damages clause that makes breach very expensive, even when non-performance would save large real costs.
+
+*Actors and decision margin*
+- Nordic Cathode Materials chooses whether to perform (supply as promised) or breach (fail to supply) when supply is costly or difficult.
+- VoltCell chooses how much to invest after signing (capacity expansion, customer-qualification efforts) given the risk of non-supply and the promised damage payment.
+
+*Incentives and behavioral responses*
+Expectation damages put VoltCell in (approximately) the position it would have been in if Nordic Cathode Materials had performed. The economic rationale is that setting damages to VoltCell’s expectancy loss makes Nordic Cathode Materials internalize the social loss from non-delivery and therefore choose performance versus breach efficiently.
+
+A simple illustration shows why.
+- Let VoltCell’s value from timely delivery be \(V=100\) (e.g., profits from selling the VX-900, net of downstream non-cathode costs), and let the contract price for the cathode material be \(P=40\).
+- VoltCell’s expectancy from performance is then \(V-P=60\). So expectation damages are \(D=60\).
+
+Nordic Cathode Materials compares:
+- Perform: payoff \(P-C\), where \(C\) is its real cost of supplying.
+- Breach: payoff \(-D\).
+
+So Nordic Cathode Materials performs when \(P-C \ge -D\), i.e. when \(C \le P + D\). With expectation damages \(D=V-P\), that condition becomes \(C \le V\), which is exactly the efficiency test (supply when value \(V\) exceeds cost \(C\)).
+
+If damages are too high, Nordic Cathode Materials supplies even when supply costs exceed the value created (inefficient performance). Example: if \(D=120\) and \(C=130\), then perform yields \(40-130=-90\) while breach yields \(-120\). Nordic Cathode Materials performs even though \(C(=130) > V(=100)\).
+If damages are too low, Nordic Cathode Materials breaches even when supply is efficient (inefficient breach). Example: if \(D=10\) and \(C=90\), then perform yields \(40-90=-50\) while breach yields \(-10\). Nordic Cathode Materials breaches even though \(C(=90) < V(=100)\).
+
+Why both parties would want this: an efficient damages rule maximizes total surplus from the relationship. Because the contract also sets a price \(P\), the parties can split the resulting larger surplus between them (both sides end up better off than under an inefficient contract). So VoltCell should not treat “higher damages” as automatically better. It can shrink the total pie by forcing costly performance in states where breach is efficient.
+
+Investment complication (reliance): after signing, VoltCell will make relationship-specific investments (capacity expansion and qualification) that are valuable only if the cathode material arrives, especially because Nordic Cathode Materials is the exclusive supplier. If damages promise reimbursement of all sunk investments whenever supply fails, VoltCell can be pushed toward overinvestment: it captures the upside if supply occurs but is insured on the downside if supply fails. Efficient “hypothetical expectation damages” avoid this by compensating only the portion of lost profits and reliance that would have been efficient (surplus-increasing: value above cost) given the known risk of non-supply and the available alternatives (here, very limited substitution).
+
+*Real costs and benefits*
+- *VoltCell’s expected lost output (expected harm):* a higher damages clause reduces inefficient breach and thus lowers expected lost production and delayed customer deliveries relative to a low-damages baseline.
+- *Nordic Cathode Materials’ real supply/contingency costs:* higher damages induce the supplier to spend more on backup capacity, inventories, quality control, and expedited shipping to avoid breach. These are real resource costs that rise with damages.
+- *VoltCell’s precaution and planning costs:* if damages are low, VoltCell must spend more on contingency planning (e.g., idle capacity, alternative sourcing research, slower scaling) to protect itself from supply risk. Expectation damages reduce the need for inefficient “self-insurance.”
+- *Inefficient performance or inefficient breach:* damages that are too high create real waste when Nordic Cathode Materials supplies at cost exceeding the value created. Damages that are too low create real waste when breach occurs despite value exceeding cost.
+- *Inefficient investment (over- or under-reliance):* overcompensation of relationship-specific investments can lead to excessive capacity/qualification spending that has low expected surplus given breach risk. Undercompensation can lead to too little investment and underproduction even when expansion would be surplus-increasing.
+- *Dispute-resolution and administration costs:* more complex, state-contingent damage definitions (e.g., including lost profits, delay, and reliance) can raise measurement, auditing, and litigation costs compared to a simple number.
+
+Transfers (the damage payment itself) are not a real cost in the cost–benefit sense, but the size and design of the transfer matter because they change performance and investment incentives.
+
+Overall, the main trade-off is: raising damages improves performance incentives and protects efficient reliance, but also increases costly precaution by Nordic Cathode Materials, increases the risk of inefficient forced performance in high-cost states, and can distort VoltCell’s investment incentives if it becomes “too insured” against supply risk.
+
+*Verifiability and enforcement*
+Expectation damages require defining and proving what VoltCell would have earned with timely supply (lost profits, delay losses, and the extent to which investments become unusable without the cathode material). In practice, some components (e.g., realized sales after launch) may be easier to verify than others (e.g., reputational losses, which should be tied to verifiable real effects like future lost sales or higher financing costs). If key losses are hard to verify, a liquidated amount (or a schedule tied to verifiable milestones such as qualification stage, capacity installed, or committed sales) can reduce enforcement costs while approximating expectation damages.
+
+*Conditional conclusion*
+I would recommend damages set to (a practicable approximation of) expectation damages: the amount that makes VoltCell as well off as if Nordic Cathode Materials had supplied, so that the supplier performs when \(V \ge C\) and breaches when \(V < C\). In this case, expectancy should include verifiable lost profits from delayed or foregone VX-900 sales and verifiable downstream losses caused by non-supply, and it may include some relationship-specific investments that become worthless because Nordic Cathode Materials is the exclusive supplier. However, the damages clause should not automatically reimburse all investments VoltCell chooses to make. Otherwise VoltCell may invest too early or too much given supply risk. A good contractual implementation is therefore “hypothetical expectation damages”: compensate reliance only to the extent the investment was efficient given foreseeable non-supply risk (and possibly condition higher damages on verifiable milestones), with the exact level depending on (i) the magnitude and verifiability of lost profits and delay costs, (ii) the degree of supplier exclusivity and VoltCell’s ability to mitigate, (iii) the likelihood of non-supply and Nordic Cathode Materials’ ability to reduce it through costly precautions, and (iv) enforcement and measurement costs.
+#+end_examplesolution
+#+end_examquestion

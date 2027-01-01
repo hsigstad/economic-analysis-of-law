@@ -1,0 +1,58 @@
+#+ATTR_HTML: :data-question-id designing-contracts-eq7
+#+begin_examquestion
+#+EXAM_TITLE: M&A Warranties Indemnities
+#+PROPERTY: chapter 15
+#+PROPERTY: source Eksamensøving 5
+#+PROPERTY: points 25
+
+You are part of an advisory group assisting the owners of the company Norsk Teknologi AS in connection with an impending acquisition of the company by a larger foreign corporation, GlobalTech Inc. The acquisition is planned to take place through a Mergers and Acquisitions (M&A) transaction.
+
+Norsk Teknologi AS operates in the development of technological solutions for industrial production and has experienced steady growth over the past ten years. Although the company has strong future prospects, the buyers are concerned about several risk factors:
+
+1. Possible future litigation related to patent claims by competitors concerning the technology.
+2. A possible future decline in demand for the technology the company offers.
+3. That the cultures of the two companies may prove difficult to reconcile.
+4. Possible future tax claims as a result of the company’s tax planning having been close to the الحدود of legality.
+5. Possible future EU regulations that could render the technology unlawful.
+
+GlobalTech Inc. wishes to include a warranties and indemnities clause under which the sellers would be liable in damages if the above risks materialize. However, the owners of Norsk Teknologi AS are skeptical about assuming extensive liability if such risks materialize after the acquisition, and they ask you for advice. What advice would you give? Which of the risks (if any) should the sellers assume indemnification liability for? Explain using economic theory.
+
+#+begin_goodanswer
+A good answer should use Cost–Benefit Analysis and Adverse selection. The central move is to treat warranties and indemnities as an instrument for allocating specific risks to the party who can best control them or best price them, and to ask when shifting liability increases total surplus so that the sellers can be compensated through a higher purchase price. The analysis should distinguish risks tied to the pre-transaction history of Norsk Teknologi AS—where the sellers typically have superior information and can otherwise benefit from hiding or shading that information—from risks that mainly arise after closing and are largely controlled by GlobalTech’s post-merger choices or by market/regulatory developments. Strong answers also pay attention to whether the relevant facts are verifiable (so liability can be enforced) and how the clause changes the buyer’s discount for “unknown unknowns.”
+#+end_goodanswer
+
+#+begin_examplesolution
+To answer this question we will use Cost–Benefit Analysis and Adverse selection.
+
+*Object and counterfactual*
+The object is a “warranties and indemnities” clause that makes the sellers of Norsk Teknologi AS liable if specified risks materialize after closing. The counterfactual is a deal with limited or no seller liability for these future contingencies, so the buyer must bear (and price) the uncertainty.
+
+*Incentives and behavioral responses*
+From an efficiency perspective, a risk-allocation clause is desirable if it increases total surplus: i.e., if shifting the risk to the sellers increases the buyer’s willingness to pay by more than the expected real resource costs the sellers will incur when the risk materializes. If so, the deal raises total surplus: the buyer pays a higher price, and the sellers accept liability but are compensated.
+
+Adverse selection is key because the sellers typically know more about the firm’s past actions and “latent” legal exposures than the buyer. Without warranties/indemnities, sellers have an incentive to downplay or withhold negative information about (i) the probability of patent disputes based on past development choices and documentation, and (ii) the probability of future tax claims based on past tax planning. If the buyer cannot trust the seller’s statements, the buyer rationally discounts the firm’s value to protect itself against worst-case hidden risks. A credible liability clause reduces this adverse-selection problem by making it costly for the seller to misrepresent or omit material information: if the risk was higher than disclosed, the seller must later pay.
+
+By contrast, several listed risks are mainly determined by post-closing actions or external changes. Making the sellers liable for those risks does little to elicit better pre-sale information, and it can also distort incentives by shifting responsibility away from the party who will actually choose the relevant actions after closing.
+
+A simple illustration: suppose the expected real resource cost of a pre-closing tax exposure is \(pS = 0.2 \times 10 = 2\) (e.g., “2 million” in expected payments plus associated real compliance/litigation burden). If the absence of credible warranties causes the buyer to discount the price by 5 because it fears hidden tax issues, then adding the clause can increase total surplus by about 3: the buyer can pay up to 5 more, while the sellers expect 2 in costs. The extra 3 can be shared through the price, so seller liability need not make sellers worse off if priced correctly.
+
+*Real costs and benefits*
+- *Information acquisition and disclosure costs:* Warranties/indemnities can increase due diligence and internal investigation costs (the parties spend resources to identify and document risks), but they also reduce wasteful “precautionary discounting” by the buyer driven by distrust.
+- *Expected harm from inefficient trade or mispricing:* Without credible protection against hidden pre-closing liabilities, the buyer may underpay, delay, or walk away from an otherwise efficient transaction. Credible seller liability reduces this expected inefficiency by making disclosed information more reliable.
+- *Precaution/compliance incentives tied to pre-closing conduct:* For risks rooted in the seller’s past behavior (tax planning choices, IP clearance/documentation choices), seller liability can improve incentives to have taken (and documented) lawful/low-risk actions and to truthfully reveal what was done.
+- *Post-closing adaptation and management costs:* For risks driven by future demand changes, integration decisions, or future regulatory changes, shifting liability to sellers can reduce the buyer’s incentive to invest in adaptation (product changes, compliance, organizational integration), potentially increasing real resource waste.
+- *Enforcement and dispute-resolution costs:* Broad, vague indemnities can generate costly disputes about causation and scope. Narrower, well-defined categories reduce expected litigation/enforcement costs relative to a blanket “seller pays for any bad outcome.”
+
+(Any indemnity payment itself is a transfer between buyer and sellers and is not counted as a real resource cost. It matters because it changes incentives and credibility.)
+
+*Verifiability and enforcement*
+The clause works best where the triggering facts are verifiable. “Tax planning near the legal boundary” and “risk of patent claims tied to pre-closing technology choices” can be anchored in verifiable records (tax filings, internal memos, product specifications, IP searches, correspondence). This makes it feasible to enforce seller liability and therefore to use it as a credibility device against adverse selection.
+
+In contrast, “culture clash” and “future demand decline” are hard to verify as contractual breaches and are strongly influenced by GlobalTech’s post-closing actions. “Future EU rules making the technology illegal” is verifiable as a change in law, but it is not a fact about the seller’s pre-closing conduct. Making sellers liable would largely insure the buyer against an external shock rather than solve an information problem, and it risks creating extensive scope disputes (what counts as “illegal,” what adaptation was feasible, etc.).
+
+*Conditional conclusion*
+Sellers should generally accept warranties/indemnities for risks that (i) are tied to the pre-closing history of Norsk Teknologi AS and (ii) are relatively verifiable—especially (1) patent disputes to the extent they stem from pre-closing development/IP clearance and (4) future tax claims arising from pre-closing tax planning. This reduces adverse selection and can raise the purchase price enough to compensate the sellers, increasing total surplus.
+
+Sellers should generally resist (2) demand decline, (3) integration/culture problems, and (5) future EU regulatory changes as seller-liability items, because these are primarily post-closing/external risks that the buyer controls or must manage and where seller liability does less to improve pre-sale information and more to create enforcement disputes and weaken the buyer’s adaptation incentives. This recommendation is strongest when the parties can clearly separate pre- vs post-closing causes in the contract and when enforcement costs are kept low through narrow, well-defined clauses.
+#+end_examplesolution
+#+end_examquestion

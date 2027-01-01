@@ -1,0 +1,81 @@
+#+TITLE: Assignment 1
+#+SUBTITLE: Crime & Tort
+#+DATE: Deadline: Sep 23 2026
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+
+* 1. Enforcement, Compliance, and Firm Liability
+
+Large financial institutions can face substantial penalties for
+failures in their anti-money laundering (AML) systems. A well-known
+real-world example is the enforcement actions against Danske Bank
+following large-scale money laundering through its Estonian
+operations. In that case, very large fines were imposed on the bank,
+even though neither senior management nor the firm's owners were
+directly involved in the misconduct at the Estonian subsidiary.
+
+*(a)* Suppose a bank faces a large monetary sanction if employees fail
+to comply with required anti-money laundering procedures, such as
+customer due diligence and reporting obligations, even in the absence
+of direct involvement by senior management. Analyze how the bank should
+ensure that its employees comply with required anti-money laundering
+procedures under this liability regime. In your answer, discuss which
+factors determine how the firm should design its compliance
+arrangements. Use economic theory.
+
+*(b)* Why might policymakers impose large fines on the firm for
+failures to comply with AML obligations by individual employees or
+subsidiaries, even when neither firm owners nor top management were
+directly involved? Why not rely solely on sanctions against the
+individual employees who engaged in the misconduct? Discuss using
+economic theory.
+
+* COMMENT 2. The Tax Lawyer
+
+A firm hires a tax lawyer to advice on the best way to reduce its tax
+bill. Which factors determine the optimal number of hours that the
+lawyer should spend searching for ways to save on taxes?  Consider
+first the case where you only count the benefits and costs of the firm
+and the tax lawyer. Then consider the case where you count the
+benefits and costs for the entire society. Answer using economic
+theory and give concrete examples.
+
+
+* 2. Auditing
+
+*(a)* Your firm consider hiring audit firm A or audit firm B to audit
+the firm's accounts. The two audit firms are equally competent and
+charge the same price. The only difference is that audit firm A is
+wealthier. Firm A has more assets and less debt than firm B. Should
+this fact matter for which auditor you choose? Why? Explain using
+economic theory.
+
+*(b)* Use your answer to (a) to provide an economic argument for why
+auditing is dominated by four large firms (the "big four").
+
+\clearpage
+
+* 3. The McDonald's coffee burn case
+
+Stella Liebeck, a 79-year-old US woman, suffered third-degree burns
+when she accidentally spilled coffee in her lap after purchasing it
+from a McDonald's restaurant in 1992. She was hospitalized for eight
+days followed by two years of medical treatment. Liebeck sought to
+settle with McDonald's for $20,000 to cover her medical expenses. When
+McDonald's refused, Liebeck's attorney filed suit accusing McDonald's
+of gross negligence.
+
+Liebeck's attorneys argued that, at 180–190 °F (82–88 °C), McDonald's
+coffee was defective, and more likely to cause serious injury than
+coffee served at any other establishment.
+
+*(a)* Assume "negligent" means socially inefficient. Which factors then
+determine whether McDonald's should be considered negligent? Use
+economic theory.
+
+*(b)* Assume McDonalds had strict liability for any harm caused by
+their coffee. Would that be a good rule? Why/why not? Explain using
+economic theory.
